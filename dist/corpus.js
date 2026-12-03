@@ -2329,7 +2329,7 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Zevk erbâbının",
+          "Erbâb-ı zevkin",
           {
             "kind": "script",
             "lang": "ar",
@@ -2341,26 +2341,20 @@ window.ARVASI = {
             "lang": "ar",
             "text": "[والاسم إن أريد به اللفظ فغير المسمى لأنه يتألف من أصوات مقطعة غير قارة ويختلف باختلاف الأمم والأعصار ويتعدد تارة ويتحد أخرى والمسمى لا يكون كذلك وإن أريد به ذات الشيء فهو المسمى لكن لم يشتهر بهذا اللفظ وإن أريد به الصفة كما هو عند الأشعري انقسم انقسام الصفة عنده إلى ما هو نفس المسمى وإلى ما هو غيره وإلى ما ليس هو ولا غيره]"
           },
-          "ibâresi mütâlaa buyurulursa bu mes’ele ilmen de hall edilmiş olur.",
-          "Şerh-i Fusûs'un Fass-ı İdrîs'inde bu mes’eleye azıcık temâs eden şu ibâreyi tasavvur buyurunuz. Esmâ-i İlâhiyye'den her bir ism, o ismin müştakkun minh olan masdarı ile mukayyed ve mevsûf bir zât murâd olunur. O zât ise cemî‘ evsâf-ı kâmile ve esmâ-i İlâhiyye ile mevsûf ve muttasıfdır. Zâta delâlet ettiği haysiyyetiyle cemî‘ evsâfa delâlet eder. Bu evsâfın temâyüz ve tebâyünü ile Rabb, Hâlık, Musavvir gibi mütehayyiz ve münferid olur. Binâenaleyh ism,",
+          "ibâresi mütâlaa buyurulur ise bu mes’ele ilmen de hall edilmiş olur.",
+          "Şerh-i Fusûs’da Fass-ı İdrîs’de bu mes’eleye azıcık temâs eden şu ibâreyi tasavvur buyurunuz. Esmâ-i İlâhiyye'den her bir ism, o ismin müştakkun minh olan masdarı ile mukayyed ve mevsûf bir zât murâd olunur. O zât ise cemî‘ evsâf-ı kâmile ve esmâ-i İlâhiyye ile mevsûf ve muttasıfdır. Zâta delâlet ettiği haysiyyetiyle cemî‘ evsâfa delâlet eder. Bu evsâfın temâyüz ve tebâyünü ile mütehayyiz ve münferid olur. Rabb ve Hâlık ve Musavvir gibi. Binâenaleyh ism,",
           {
             "kind": "script",
             "lang": "ar",
             "text": "«من حيث الذات عين المسمى ومن حيث الصفات غير» — انتهى"
           },
-          "İsm-i Celâl ve Kelime-i Tevhîd olan",
-          {
-            "kind": "script",
-            "lang": "ar",
-            "text": "[لا إله إلا الله]"
-          },
-          "ve esmâ-i sâire-i İlâhiyye, velev ki kalben ve rûhan ve sırran yâd edilse dahî zikr değildir; âlet-i zikrdir. Zîrâ bunlar ism ve mezkûr olan ismlerin medlûlü bulunan müsemmâ olacaktır.",
+          "İsm-i Celâl ve Kelime-i Tevhîd ve esmâ-i sâire, velev ki kalben ve rûhan ve sırran yâd edilse dahî zikr değildir; âlet-i zikrdir. Zîrâ bunlar ism ve mezkûr olan ismlerin medlûlü bulunan müsemmâ olacaktır.",
           {
             "kind": "script",
             "lang": "ar",
             "text": "«ليس الاسم غير المسمى»"
           },
-          "ibâresi ma‘nâ-yı zâhirîsi üzere mülâhaza edilir ise kâğıdda ve menkûş, lisânen ve kalbde mezkûr olan kelimelerin Allâh olması lâzım gelir. Bunu ise âkıl değil, etfâl ve mecânîn kabul etmez. Elbette müdhiş bir hayrete düşer. Şu kadar var ki elfâzın iki vasfı vardır. Birisi lafzın",
+          "ibâresi ma‘nâ-yı zâhirîsi üzere mülâhaza edilir ise kâğıdda menkûş, lisânda melfûz ve kalbde mahtûr olan kelimelerin Allâh olması lâzım gelir. Bunu ise âkıl değil, etfâl ve mecânîn kabul etmez. Elbette müdhiş bir hayrete düşer. Şu kadar var ki elfâzın iki vasfı vardır. Birisi lafzın",
           {
             "kind": "break",
             "text": "Matbu s. 53"
@@ -2371,8 +2365,8 @@ window.ARVASI = {
             "lang": "ar",
             "text": "«تأويل هذا اللفظ»"
           },
-          "ta‘bîr olunur. O vakt ism müsemmânın aynıdır denilebilir. Bu mes’ele bir mes’ele-i kelâmiyye olduğundan, ilzâm-ı hasm için îrâd edilmiş bir delîlin netîcesi olmak i‘tibâriyle bizim mevzû‘-ı bahsimiz dâhil değildir. Allâhü Teâlâ'ya kavuşturan en akreb ve eshel ve akvâ ve ekmel ve efdal olan Tarîk-i Nakşbendiyye'nin ser-firâzları ta‘lîm-i tarîkatde mübtedîye şu vech ile ta‘lîm ederler: İbtidâda zikr gerekir; çâre bu kadar. Kalbine müteveccih olup oturursun ve Allâh ism-i mübârekini o kalb üzerinde tarîk-i hayâl ile gezdireceksin. Ya‘nî edersin. O vakit kasden hiçbir uzvunu tahrîk etmeyesin. Maksûd olan kalbe teveccühdür; kalbin sûretini tasavvur değildir. Allâh lafz-ı mübâreğinin ma‘nâ, medlûl ve müsemmâsını keyfiyet ve kemmiyyetden münezzeh mülâhaza edip hiçbir sıfatı ana zam eylemeyesin. Hâzır ve nâzır olmasını dahî mülâhaza etmeyesin. Zîrâ her ne ki mir’ât-ı kevnde zuhûr eder ise kevndir; kevnde olup basît-i hakîkîyi mülâhaza-i kesretden hâric taleb etmek gerekir.",
-          "Eğer zikr vaktinde sûret-i pîr bilâ-tekellüf zâhir olur ise o sûreti dahî kalbde hıfz ederek Allâh kelime-i mübârekesiyle meşgûl olmak gerekir.",
+          "ta‘bîr olunur. O vakt ism müsemmânın aynıdır denilebilir. Bu mes’ele bir mes’ele-i kelâmiyye olduğundan, ilzâm-ı hasm için îrâd edilmiş bir delîlin netîcesi olmak i‘tibâriyle bizim mevzû‘-ı bahsimiz dâhil değildir. Allâhü Teâlâ'ya kavuşturan en akreb ve eshel ve akvâ ve ekmel ve efdal olan Tarîk-i Nakşbendiyye'nin ser-firâzları ta‘lîm-i tarîkatde mübtedîye şu vech ile ta‘lîm ederler: İbtidâda zikr gerekir; çâre bu kadar. Kalbine müteveccih olup oturursun ve Allâh ism-i mübârekini o kalb üzerinde tarîk-i hayâl ile gezdireceksin. Ya‘nî edersin. O vakit kasden hiçbir uzvunu tahrîk etmeyesin. Maksûd olan kalbe teveccühdür; kalbin sûretini tasavvur değildir. Allâh lafz-ı mübâreğinin ma‘nâ, medlûl ve müsemmâsını keyfiyet ve kemmiyyetden münezzeh mülâhaza edip hiçbir sıfatı ana zam eylemeyesin. Hâzır ve nâzır olmasını dahî mülâhaza etmeyesin. Zîrâ her ne ki mir’ât-ı çûnda zuhûr eder ise çûndur. Bî-çûn değildir. Bî-çûnî verâ-yı çûnîde olup basît-i hakîkîyi mülâhaza-i kesretden hâric taleb etmek gerekir.",
+          "Eğer zikr vaktinde sûret-i pîr bilâ-tekellüf zâhir olur ise ânı dahî kalbde hıfz ederek Allâh kelime-i mübârekesiyle meşgûl ola.",
           {
             "kind": "script",
             "lang": "ar",
