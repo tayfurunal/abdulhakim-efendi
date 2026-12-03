@@ -1,15 +1,6 @@
 window.ARVASI = {
   "chapters": [
     {
-      "id": "kapak",
-      "start": "1",
-      "label": "Nüsha kapağı",
-      "title": "Basılı Nüsha",
-      "group": "1342 baskısı",
-      "author": "Seyyid Abdülhakîm-i Arvâsî",
-      "subtitle": "Necm-i İstikbâl Matbaası · İstanbul, 1342"
-    },
-    {
       "id": "mektup",
       "start": "3",
       "label": "Tarîkat Âdâbına Dair Mektup",
@@ -52,20 +43,8 @@ window.ARVASI = {
   ],
   "pages": [
     {
-      "id": "1",
-      "label": "Dış kapak",
-      "chapter": "kapak",
-      "scan": "nusha/01.webp",
-      "physical": 1,
-      "startMode": "nusha",
-      "size": [
-        1254,
-        1860
-      ]
-    },
-    {
       "id": "2",
-      "label": "Mektup kapağı",
+      "label": "Mektubun unvan sayfası",
       "chapter": "mektup",
       "scan": "nusha/02.webp",
       "physical": 2,
@@ -129,7 +108,8 @@ window.ARVASI = {
             "text": "1342"
           }
         ],
-        "status": "edition"
+        "status": "proofread",
+        "credit": "Matbu nüsha, mektubun unvan sayfası."
       }
     },
     {
@@ -162,23 +142,25 @@ window.ARVASI = {
           "١ - يالڭز ذكر لسانى: يعنى قلب برابر اولمادغى حالده ياپيلان ذكر در كه منفعتى آزدر.",
           {
             "kind": "epigraph",
-            "text": "[فويل للقاسية قلوبهم من ذكر الله] آيت كريمه‌سى آنك حقنده وارددر."
+            "text": "[فويل للقاسية قلوبهم عن ذكر الله] آيت كريمه‌سى آنك حقنده وارددر."
           }
         ],
         "status": "proofread",
+        "note": "Baskıda “عن ذكر الله” yazılıdır. Zümer sûresinin 22. âyetinde bu ibare “من ذكر الله” şeklindedir.",
         "credit": "Matbu nüsha, s. 3."
       },
       "latince": {
         "text": [
           {
             "kind": "basmala",
-            "text": "Bismillâhirrahmânirrahîm"
+            "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+            "lang": "ar"
           },
           {
             "kind": "title",
-            "text": "Mektub Sûreti"
+            "text": "Mektûb Sûreti"
           },
-          "Dânâ ve âgâh olunuz ki sizin ve kâffe-i nâsın saâdet-i dîniyye ve dünyeviyyesi, Mevlâ-yı Hakîkî olan Zât-ı Hak Celle ve Alâ’nın ism-i mübârekinin zikri ile evkâtını ma‘mûr eylemekle hâsıl olur.",
+          "Dânâ ve âgâh olunuz ki sizin ve kâffe-i nâsın saâdet-i dîniyye ve dünyeviyyesi, Mevlâ-yı Hakîkî olan Zât-ı Hak Celle ve Alâ’nın ism-i mübârekinin zikri ile evkātı ma‘mûr eylemekle hâsıl olur.",
           "Şu kadar ki: yâ bir mürşid-i kâmilden ve yâhut mürşid-i kâmilin âdâb-ı tarîkat ve şerîata bid‘atlar îcâd etmeyen sahîhu’l-intisâb me’zûnlarından ahz-ı ta‘lîm etmeksizin zikr ile iştiğâl olunursa fâidesi kalîl ve belki de adîm olur. Zîrâ izinli zikr amel-i mukarrabîndir, izinsiz zikr amel-i ebrârdır.",
           {
             "kind": "epigraph",
@@ -188,11 +170,12 @@ window.ARVASI = {
           "1. Yalnız zikr-i lisânî: Yani kalb beraber olmadığı halde yapılan zikirdir ki menfaati azdır.",
           {
             "kind": "epigraph",
-            "text": "[فويل للقاسية قلوبهم من ذكر الله] âyet-i kerîmesi onun hakkında vârid olmuştur."
+            "text": "[فويل للقاسية قلوبهم عن ذكر الله] âyet-i kerîmesi onun hakkında vârid olmuştur."
           }
         ],
-        "status": "edition",
-        "credit": "İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 221–227."
+        "status": "proofread",
+        "note": "Baskıda “عن ذكر الله” yazılıdır. Zümer sûresinin 22. âyetinde bu ibare “من ذكر الله” şeklindedir.",
+        "credit": "Matbu nüsha, s. 3."
       }
     },
     {
@@ -336,8 +319,8 @@ window.ARVASI = {
           "Kalb ise sol memenin altında iki parmak aşağı üçüncü parmağın yerinde bir parça ete taalluk etmiş bir kuvve-i nûrâniyyedir. O parça et âdetâ yumurtaya müşâbihtir. Sivri başı sol kaburganın altına, kalın başı içeriye doğru girmiştir. Buna “kalb-i sanûberî” derler. Kuvve-i nûrâniyyeye “kalb-i hakîkî” derler. Kalb-i sanûberî kalb-i hakîkîye hücre ve yuva gibidir.",
           "Zâkir vücûdunu eziyet ve cefâya ve ağrıya bırakmamak sûretiyle kemâl-i edeble namazda oturur gibi oturur ve başını ve vücûdunu azıcık"
         ],
-        "status": "edition",
-        "credit": "İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 221–227."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 6–7."
       }
     },
     {
@@ -441,9 +424,9 @@ window.ARVASI = {
           "Bunu dahî bilmek gerektir ki:",
           "Tarîkat-ı Aliyye’ye intisâb etmek evvelâ tevbe, sâniyen istihâreye tevakkuf eder. Mektubun vusûlünde arzu var ise şerâitini câmi‘ bir tevbe:"
         ],
-        "status": "edition",
+        "status": "proofread",
         "note": "İki Farsça beyitte düşük baskı kontrastı nedeniyle bazı sesletim/harf ayrımları belirsizdir; okuma basılı satırla karşılaştırılmıştır.",
-        "credit": "İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 221–227."
+        "credit": "Matbu nüsha, s. 8–9."
       }
     },
     {
@@ -465,7 +448,15 @@ window.ARVASI = {
           "اوراده اوكونان ختم خواجگان تمامى تمامينه بزم طريقتمزك آدابنه موافق ايسه سز دخى اوتورورسكز. دكل ايسه اوتورمغه حاجت يوقدر. شبهه ايتديكڭز، يعنى آنلامادغڭز شيلر اولور ايسه بزه يازارسكز. جوابنى گوندريم. باقى توفيق حق جل و علا‌دندر. دعاى حسن خاتمه ديلرم، برادرم.",
           {
             "kind": "signature",
-            "text": "ذى القعده سنه ١٣٤١ · ٣١ مايس سنه ١٣٣٩"
+            "text": "ذى القعده سنه ٣٤١ · ٣١ مايس سنه ٣٣٩"
+          },
+          {
+            "kind": "signature",
+            "text": "النقشبندى المجددى الخالدى"
+          },
+          {
+            "kind": "signature",
+            "text": "علمادن و كرد ديارى سيدلرندن"
           },
           {
             "kind": "signature",
@@ -473,7 +464,6 @@ window.ARVASI = {
           }
         ],
         "status": "proofread",
-        "note": "P.10’daki küçük imza formülü düşük kontrast ve yazı üslubu nedeniyle tam çözülemiyor; okunaklı yazar adı eklendi.",
         "credit": "Matbu nüsha, s. 10."
       },
       "latince": {
@@ -486,15 +476,23 @@ window.ARVASI = {
           "Duâ-yı hüsn-i hâtime dilerim, birâderim.",
           {
             "kind": "signature",
-            "text": "Zilkâde 1341 / 31 Mayıs sene 1339"
+            "text": "Zi’l-ka‘de sene 341 · 31 Mayıs sene 339"
+          },
+          {
+            "kind": "signature",
+            "text": "en-Nakşbendî el-Müceddidî el-Hâlidî"
+          },
+          {
+            "kind": "signature",
+            "text": "Ulemâdan ve Kürd Diyârı Seyyidlerinden"
           },
           {
             "kind": "signature",
             "text": "Arvâsîzâde Abdülhakîm"
           }
         ],
-        "status": "edition",
-        "credit": "İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 221–227."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 10."
       }
     },
     {
@@ -527,8 +525,8 @@ window.ARVASI = {
             "text": "Abdüküm Se‘îd"
           }
         ],
-        "status": "edition",
-        "credit": "Matbu nüsha, s. 11. Karşılaştırma için İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 228."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 11."
       },
       "osmanlica": {
         "text": [
@@ -555,7 +553,7 @@ window.ARVASI = {
     },
     {
       "id": "8",
-      "label": "Risâle kapağı",
+      "label": "Risâlenin unvan sayfası",
       "chapter": "rabita",
       "scan": "nusha/08.webp",
       "physical": 8,
@@ -567,7 +565,7 @@ window.ARVASI = {
         {
           "id": "8",
           "ownerId": "8",
-          "label": "Risâle kapağı",
+          "label": "Risâlenin unvan sayfası",
           "scan": "nusha/kapak.webp",
           "size": [
             1210,
@@ -750,7 +748,7 @@ window.ARVASI = {
       ],
       "osmanlica": {
         "status": "proofread",
-        "note": "17. sayfada mürekkep lekesinin örttüğü ibareler […] ile gösterildi.",
+        "note": "17. sayfadaki mürekkep lekesinin örttüğü “gevher-i kıymet” ve “yukarıda” okumaları harf izleri ve cümleye göre tamamlandı.",
         "credit": "Matbu nüsha, s. 16–17.",
         "text": [
           "امراض قلبيه‌يى شافى و توجهى علل معنويه‌يى رافع و دافع‌در. بو كمالات صاحبى امام الوقت و خليفة الزماندر. اقطاب و بدلا، آنك مقاماتنك ظلاليله قانع، اوتاد و نجبا آنك بحار كمالاتندن بر قطره ايله متسلّيدر. قرون متطاوله‌ده بر وجوده كلير. وفاتيله شمس تابان فيض افول بولماز. قبرنده دخى چوق زمان قلوب عباده افاضهٔ علوم ربانيه و معارف الهيه ايله تصرف ايدر. [٭]",
@@ -765,7 +763,7 @@ window.ARVASI = {
             "text": "Matbu s. 17"
           },
           "تدريجى تدريجى ترقى ايدر. مرور ايام ايله تسويه حاصل اولور، نفخ نفس رحمانيه استعداد كسب ايدر. شمسه‌نك تربيسيله منطبع و منطبخ اولان قاوونك پشمه‌سنه علمى ايرمديگى كبى، قاوونك دخى تربيسى نه‌دن اولديغنه علمى ايرميور. بو حال، جذبه‌نك سلوكه تقديميله كماله واصل اولان رهبرلرده واردر. سلوكى جذبه‌يه تقديم ايدن سالكك ايسه احوال مسترشدى بيلمسى لازم و ضروريدر.",
-          "بزم بو طريقه‌مز همان بلا زياده و لا نقصان صحابهٔ كرام طريقه‌سيدر. طريق جذبه‌يدر. بونده مرشدك تسليكينده، مسترشدك انسلاكينده اطلاعلرى اصلاً شرط دكلدر. ولينك ولايتنه و كذلك خوارقنه علم و اطلاعى شرط دكلدر. بناء عليه مسترشدك رابطه محبتيله وياخود مرشدك توجهيله سالك، منتهاى مقاصده واصل اولور. معلومدر كه بويله جامع كمالات فرديه اولان ذات عزيز الوجوددر. قرون بعيده و ازمنهٔ طويله‌ده بو قسم […] قيمت وجوده كليور. آنك ظهوريله عالم ظلمانى منوّر اولور. […] ذكر ايديلديگى كبى اوندن اوچ صورتله استفاده قابِلدر.",
+          "بزم بو طريقه‌مز همان بلا زياده و لا نقصان صحابهٔ كرام طريقه‌سيدر. طريق جذبه‌يدر. بونده مرشدك تسليكينده، مسترشدك انسلاكينده اطلاعلرى اصلاً شرط دكلدر. ولينك ولايتنه و كذلك خوارقنه علم و اطلاعى شرط دكلدر. بناء عليه مسترشدك رابطه محبتيله وياخود مرشدك توجهيله سالك، منتهاى مقاصده واصل اولور. معلومدر كه بويله جامع كمالات فرديه اولان ذات عزيز الوجوددر. قرون بعيده و ازمنهٔ طويله‌ده بو قسم گوهر قيمت وجوده كليور. آنك ظهوريله عالم ظلمانى منوّر اولور. يوقاريده ذكر ايديلديگى كبى اوندن اوچ صورتله استفاده قابِلدر.",
           "(١) برنجيسى: بر شخصك حالنه متوجه اولور. اثناى توجهده دل طالبده گويا بر «روزنه ـ دريچه» آچيلور. سالك توجه و اخلاصى قدرنجه او يولدن، او دريادن قانار.",
           {
             "kind": "script",
@@ -776,7 +774,7 @@ window.ARVASI = {
       },
       "latince": {
         "status": "proofread",
-        "note": "17. sayfada mürekkep lekesinin örttüğü ibareler […] ile gösterildi.",
+        "note": "17. sayfadaki mürekkep lekesinin örttüğü “gevher-i kıymet” ve “yukarıda” okumaları harf izleri ve cümleye göre tamamlandı.",
         "credit": "Matbu nüsha, s. 16–17.",
         "text": [
           "emrâz-ı kalbiyyeyi şâfî ve teveccühü ilel-i ma‘neviyyeyi râfi‘ ve dâfi‘dir. Bu kemâlât sâhibi imâmü’l-vakt ve halîfetü’z-zamândır. Aktâb ve büdelâ, anın makāmâtının zılâliyle kāni‘; evtâd ve nücebâ anın bihâr-ı kemâlâtından bir katre ile mütesellîdir. Kurûn-ı mütetâvilede bir vücûda gelir. Vefâtıyla şems-i tâbân-ı feyz ufûl bulmaz. Kabrinde dahî çok zamân kulûb-ı ibâda ifâza-i ulûm-ı Rabbâniyye ve maârif-i ilâhiyye ile tasarruf eder. [٭]",
@@ -792,7 +790,7 @@ window.ARVASI = {
             "text": "Matbu s. 17"
           },
           "tedrîcî tedrîcî terakkî eder. Mürûr-ı eyyâm ile tesviye hâsıl olur, nefh-i nefes-i Rahmânî’ye isti‘dâd kesb eder. Şemsin terbiyesiyle muntabı‘ ve muntabıh olan kavunun pişmesine ilmi ermediği gibi, kavunun dahî terbiyesi neden olduğuna ilmi eremiyor. Bu hâl, cezbenin sülûke takdîmiyle kemâle vâsıl olan rehberlerde vardır. Sülûkü cezbeye takdîm eden sâlikin ise ahvâl-i müsterşidi bilmesi lâzım ve zarûrîdir.",
-          "Bizim bu tarîkamız hemân bilâ ziyâde ve lâ noksân sahâbe-i kirâm tarîkidir. Tarîk-i cezbedir. Bunda mürşidin teslîkinde, müsterşidin insilâkinde ıttılâ‘ları aslâ şart değildir. Velînin velâyetine ve kezâlik havârıkına ilm ve ıttılâ‘ı şart değildir. Binâenaleyh müsterşidin râbıta muhabbetiyle veyâhud mürşidin teveccühüyle sâlik müntehâ-yı makāsıda vâsıl olur. Ma‘lûmdur ki böyle câmi‘-i kemâlât-ı ferdiyye olan zât azîzü’l-vücûddur. Kurûn-ı baîde ve ezmine-i tavîlede bu kısm […] kıymet vücûda geliyor. Ânın zuhûruyla âlem-i zulmânî münevver olur. […] zikr edildiği gibi ondan üç sûretle istifâde kābildir.",
+          "Bizim bu tarîkamız hemân bilâ ziyâde ve lâ noksân sahâbe-i kirâm tarîkidir. Tarîk-i cezbedir. Bunda mürşidin teslîkinde, müsterşidin insilâkinde ıttılâ‘ları aslâ şart değildir. Velînin velâyetine ve kezâlik havârıkına ilm ve ıttılâ‘ı şart değildir. Binâenaleyh müsterşidin râbıta muhabbetiyle veyâhud mürşidin teveccühüyle sâlik müntehâ-yı makāsıda vâsıl olur. Ma‘lûmdur ki böyle câmi‘-i kemâlât-ı ferdiyye olan zât azîzü’l-vücûddur. Kurûn-ı baîde ve ezmine-i tavîlede bu kısım gevher-i kıymet vücûda geliyor. Ânın zuhûruyla âlem-i zulmânî münevver olur. Yukarıda zikr edildiği gibi ondan üç sûretle istifâde kābildir.",
           "(1) Birincisi: Bir şahsın hâline müteveccih olur. Esnâ-yı teveccühde dil-i tâlibde gûyâ bir «revzene = derîçe» açılıyor. Sâlik teveccüh ve ihlâsı kadrince o yoldan, o deryâdan kanar.",
           {
             "kind": "script",
@@ -1035,28 +1033,26 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "bu Hadîs-i Şerifi, bir Hadîs’in sâbit olmasına âid kâ’idelere aykırı görsünler, kendi ictihâdlarında sübût derecesine varmadığı yolunu tercih etsinler ve mutlakâ Hadîs değildir diye hükm etsinler! Hadîs olmazsa, muhâlif vâki‘ olması lâzımgelmez. Bunun hakikatlerine keşf ehlinin ittifâkı, kâfidir.",
-          "Allâhü Teâlâ’mn rasûllerinin ekmelinin “sallallâhü aleyhi ve sellem” rûhâniyyetinden feyz almaya ehliyyet kazanmış kimse, bulunduğu yerden O’na “sallallâhü aleyhi ve sellem” teveccüh ederse, Rasûl-i Ekrem’in “sallallâhü aleyhi ve sellem” rûhâniyyeti Medîne-i Münevvere’de bulunan se‘âdetli kabrinden o kimseye feyz verir. Bunun gibi, vârisleri hükmünde olan sâlikler, bulundukları yerlerden kabrlerinde bulunan velîlerin rûhlarından menfe’atlenirler. Bundan ötürü râbıta, kendisine râbıta edilenin teveccühü olmaksızın feyzlenmekte kâridir. Bir de feyzler vermeye vâsıta olan kâmil mürşidlerin teveccühleri olursa, nûr üzerine nûr olur.",
+          "Bunu hadîsin sübûtuna âid olan kavâide münâfî görürler ise ve kendi ictihâdlarında derece-i sübûta varmadığına zâhib olurlar ise mutlakā hadîs değildir diye hükm etmezler. Hadîs olmazsa muhâlif-i vâki‘ olması lâzım gelmez. Bunun üzerine ittifâk-ı ehl-i keşf kâfîdir.",
+          "Rûhâniyyet-i Hazret-i Ekmelü’r-Rüsül sallallâhu aleyhi ve sellemden istifâzaya kesb-i ehliyyet etmiş olan zât bulunduğu mahalden ona teveccüh eder ise rûhâniyyet-i Resûl-i Ekrem sallallâhu aleyhi ve sellem Medîne-i Münevvere’de bulunan kabr-i saâdetinden o zâta ifâza eder. Kezâlik hükm-i irs ile mahallerinde bulunan sâlikîn kabirlerinde bulunan evliyânın ervâhından müntefi‘ olurlar. Binâenaleyh râbıta, teveccühsüz istifâzada kâfîdir. Bu yolda istifâza edenler hesâba gelmediklerinden îrâd-ı misâle hâcet görülmez. Sâlik tarafından olan râbıtaya vâsıta-i ifâza olan kâmilinden teveccüh cem‘ olursa «نُورٌ عَلَى نُورٍ»dur.",
+          "Ancak medâr-ı feyezân râbıtanın kuvvetidir. Ahvâl-i tarîkat ve kemâlât-ı hakîkat râbıtaya devâm eden sâlike hâsıl olur. Râbıtası muhtel olan zevâtın istifâzasından bir şey hâsıl olmaz. Ahvâl-i sülûk ve esrâr-ı vusûle mazhar olmaz.",
           {
-            "kind": "script",
-            "text": "نُورٌ عَلَى نُورٍ"
+            "kind": "title",
+            "text": "Râbıtanın âdâbı"
           },
-          "Râbıta ile feyzlere kavuşanların sayısı hesâba sığmayacak kadar çok olduğundan, misâller vermeye hâcet yoktur.",
-          "Feyzlerin geliş medârı, esâsı rabıtanın kuvvetidir. Tarîkatin hâlleri ve hakikatin kemâlleri râbıtaya devâm eden sâlike hâsıl olur. Râbıtası muhtel, hatâlı, ânzalı olan kimseler, râbıta ettikleri zâtlardan feyzlenemezler ve tarikat yolculuklarındaki hâllere ve vâsıl olmak sıralarına mazhar olamazlar. Rabıtanın Âdâbı:",
-          "Mürîdin, râbıta ettiği şeyhin bâtınî kemâlâtının, rûhâniyyetinden ayrılmadığına, şeyhin rûhâniyyetinin bir zemâna ve bir mekâna bağlı olmadığına,",
+          "Mürîd için şeyhin kemâlât-ı bâtıniyyesinin rûhâniyyetinden müfârakat etmediğine, şeyhin rûhâniyyetinin bir zamân ve mekân ile mukayyed olmadığına,",
           {
             "kind": "break",
             "text": "Matbu s. 23"
           },
-          "nerede bulunursa bulunsun, şeyhini tesavvur ve kendisine râbıta ettiğinde hemen yanında bulunmuş gibi feyzlenmesinin kâbil olduğuna, şeyhin rûhânî tesarrufunun Hakk Sübhânehû Ve Teâlâ’nın tesarruflanndan alınmış tesarruf olduğuna i‘tikâd etmesi râbıtanın âdâbındandır.",
-          "Mürîdin, şeyhinin muhabbetini ve her hâlde nisbetini muhâfaza etmesi de lâzımdır. Mürîdde râbıtayla temekkün ve rusûh derecesine varan ya‘nî kalbinde istikrâr eden, sâbit hâle gelen hâller hâsıl olursa, mürîd, râbıtayı terk eder. Hâsıl olan hâller istikrâr etmezse, kalbinde rusûh kazanıp da iyice yerleşmezse, râbıta terk edilmez. Râbıtamn terkiyle, hâsıl olan hâller de zâ’il olur, kalkar. Zîrâ mürîddeki o hâller, şeyhinin hâllerinden olup, râbıta nisbetiyle kendisine âriyet olarak nasîb edilmiş hâllerdir. Mürîdin bütün zemânlarında râbıtaya devâm etmesi ve râbıtadan aslâ ayrılmaması lâzımdır.",
-          "Ma‘lûm olsun ki sâlik, vâsıta olmadan Hakk Celle Ve Alâ’dan feyzlenmeye kudreti olmadığı takdirde, râbıta etmeye muhtâcdır. Hakk Celle Ve Alâ’dan hiçbir vâsıta olmaksızın feyzlenmeye kâdir olunca râbıtayı terk etmesi vâcib olur. Zîrâ o hâlde râbıta ile meşgûl olmak, terakkiden tenezzüldür ya‘nî ilerlemekten gerilemek; mertebeden düşmek; hicâb mertebesini şühûd mertebesine tercih etmek demektir ki, bu da yüz çevirmeyi, müşâhede makâmmı istememeyi bildirir.",
-          "Hiçbir vâsıta olmaksızın Hakk Teâlâ Ve Tekaddes Hazretleri’nden feyzlenmek kâbil olduğu takdirde dahî, mürîdin, tâbi‘ olduğu şeyhine muhabbetini ve nisbetini muhâfaza etmesi muhakkak lâzımdır. Zîrâ bu muhabbet ve nisbet, sâliki Hakk Celle Ve Alâ ile ünsiyyet etmek ve konuşmak makâmına yaklaştırır ve sâlikin müşâhedesini arttırır.",
-          "Allâhü Teâlâ’ya yakın olmak makâmlarına kavuşanlar, kendisine râbıta edilmesi mürîd için fâ’ideli ve kavuşturucu olan kâmil şeyhden murâdın, kendisiyle tevessül etmeye, Allâhü Teâlâ’ya kavuşmak için vesile edilmeye sâlih kimse olduğunu ya‘nî o zâtın etemm, tâm fenâ makâmından sonra bekâ-yı ekmele, en kâmil bekâ makâmına kavuşmuş olmasının şart olduğunu bildirmişlerdir."
+          "nerede olursa olsun şeyhini tasavvur ve râbıta ederse hemen orada bulunmuş gibi istifâzası kābil olduğuna ve şeyhin tasarrufât-ı rûhâniyyesi Hak Sübhânehû ve Teâlâ’nın tasarrufâtından münba‘is olduğuna i‘tikād etmek âdâb-ı râbıtadandır. Şeyhin muhabbetini ve her hâlde nisbetini muhâfaza etmek dahî lâzımdır.",
+          "Ba‘zı ahvâlin husûlünde temekkün ve rüsûh hâsıl olur ise râbıta terk ediliyor. Husûl bulduğu hâlde temekkün ve rüsûh hâsıl olmaksızın râbıta terk edilmez. Râbıtanın terkiyle o hâl dahî zâil olur. Zîrâ o hâl şeyhin ahvâlinden olup mürîdde âriye sûretiyle ve nisbet-i râbıta ile devâm bulmuşdu. Cemî‘ evkātda râbıtaya devâm edip aslâ râbıtadan müfârakat etmemek lâzımdır.",
+          "Ma‘lûm olsun ki sâlik bilâ vâsıta Hak celle ve alâdan istifâzaya kādir olmadığı takdîrde râbıtaya muhtâcdır. Bilâ vâsıta istifâzaya kādir olunca râbıtayı terk etmek vâcib olur. Zîrâ o hâlde râbıta ile iştigāl terakkîden tenezzüldür. Mertebe-i hicâbı mertebe-i şühûda tercîh demek oluyor ki bu da i‘râzı müş‘irdir.",
+          "Bilâ vâsıta cânib-i kudsden istifâza kābil olduğu takdîrde dahî şeyh-i muktedânın muhabbet ve nisbetini muhâfaza etmek lâbüddür. Zîrâ muhabbet ve nisbet sâliki makām-ı üns ve muhâzâta takrîb ve müşâhedeyi tezyîd eder.",
+          "Mukarrer-i ehl-i kurb-i ilâhîdir ki râbıtası müfîd ve mûsıl olan şeyh-i kâmilden murâd kendisiyle tevessül etmeye sâlih olan zâtdır. Ya‘nî o zâtın fenâ-yı etemmden sonra bekā-yı ekmele vâsıl olması şartdır."
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 22–23 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir. Basılı s. 22’de “nûr üzerine nûr” ibaresinin Arapçası ayrı script paragrafıyla korundu.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 669–670."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 22–23."
       }
     },
     {
@@ -1108,7 +1104,18 @@ window.ARVASI = {
           },
           {
             "kind": "script",
-            "text": "من العبد الذليل الأقل من كل قليل إلى خادم بابه وقدوة أحبابه الشيخ فلان عصمه الله عما وصمه وصانه عما شانه آمين.\nأما بعد، فقد قال كثير من نجوم الاهتداء ومصابيح الاقتداء بأن الكفران هو نسيان المنعم بسبب الاشتغال بنعمه وصرف القلب عنها.\nوصرح محققو طريقتنا بأن رابطة من لم يفن عن وجوده لا تورث الفناء للسالك، بل قد تورطه المهالك.\nوأنتم ما كان المأمول منكم أن تقطعوا عنا السلام والكلام، بل كمال المروءة والوفاء كان مقتضيا أن تواجهونا أحيانا بأنفسكم، والآن فتراجعونا بالنقير والقطمير، وتذكرونا دائما بالتحرير مع السفير.\nومن خدامنا من هو أبعد شقة منكم، وأقدم صحبة، وأكثر خدمة، لا يتحرك بدون إشارتنا.\nولا تقيسوا هذه الطريقة بخزعبلات متشيخي العصر وترهات أرباب الخداع والمكر، فالشيخ المحقق واسطة بين المريد وربه، والإعراض عنه إعراض عنه.\nفلا تعلموا رابطة صورتكم لأحد، ولو ظهرت له، فإنه من تلبيس إبليس.\nولا تستخلفوا أحدا إلا بأمري، فضلا عن مزاحمتهم لخلفاء الأطراف من نحو أرزنجان وبدليس.\nولئن تماديتم في التغافل الذي تستعملونه"
+            "lang": "ar",
+            "text": "من العبد الذليل إلى قدوة أحبابه فلان عصمه الله عما وصمه وصانه عما شانه."
+          },
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "أما بعد، فقد قال كثير من نجوم الاهتداء ومصابيح الاقتداء بأن الكفران هو نسيان المنعم بسبب الاشتغال بنعمه. وصرح محققوا طريقتنا بأن رابطة من لم يفن عن وجوده لا تورث الفناء للسالك بل قد تورطه المهالك. وأنتم ما كان المأمول منكم أن تقطعوا عنا السلام والكلام، بل كمال المروءة والوفاء كان مقتضياً أن تواجهونا أحياناً بأنفسكم وإلا فتراجعونا بالنقير والقطمير وتذكرونا بالتحرير مع السفير."
+          },
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "ومن خدامنا من هو أبعد شقة منكم وأقدم صحبة وأكثر خدمة لا تحرك بدون إشارتنا. ولا تقس هذه الطريقة بخزعبلات متشيخي العصر وترهات أرباب الخدع والمكر. فالشيخ المحقق واسطة بين المريد وربه والإعراض عنه إعراض عنه. فلا تعلموا رابطة صورتكم لأحد ولو ظهرت له فإنه من تلبيس إبليس. ولا تستخلفوا أحداً إلا بأمري فضلاً عن مزاحمتهم لخلفاء الأطراف من نحو أرزنجان وبدليس ولئن عدتم في التغافل الذي تستعملونه"
           }
         ],
         "status": "ocr",
@@ -1116,29 +1123,40 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Ma‘lûm olsun ki, burası, ayakların kaydığı yerdir.",
-          "Tarikat yolcusuna fenâ makâmına kavuşmasından evvel ba‘zı hâller hâsıl olur ve sâlik de kemâle erdiğim zann eder; kendisine râbıta edilmesini emr eder; izn verir, hüsrâna düşer ve mürîdlerini de hüsrâna düşürür.",
-          "Râbıta edilmeye ehl olmak, şeyhin, kâmil mürşidin veyâhûd ricâlullâhın ya‘nî Allâh âdâmı makâmına kavuşmuş kemâl ve fazilet ehli zâtların şâhidlikleriyle sâbit olur. Şehâdet edenlerin sayısı artar. Artık zanndan ve tahminden çıktığı zemân, kendisine râbıta ettirmeye me’zûn, iznli olur. Ancak ondan hâsıl olan tehlüke büyük olduğundan, bununla iktifâ etmez. Şeyhi ve mürşidi, kendisini râbıta ettirmeye sözlü ve yazılı olarak emr eder; onun ihtiyârına, isteğine bırakmaz. Ondan sonra hiçbir tereddüd kalmaksızın kendisine râbıta ettirmeye me’zûn edilmiş demektir. Başkasını râbıta ettirmeye ruhsat verilmez. Şeyhimiz bulunan üstâdımız Şeyh Hâlid-i Şehrizorî, mürîdlerine ve mensûblanna kendisine râbıta edilmesini emr etmedi. Şeyhi ve üstâdı Gulâm-i Alî Abdullâh-i Dehlevî, yazılı ve sözlü olarak kendisinin kemâline, insâniyyet vahdâniyyetinin hey’etine ânz olan etemm fenâya ve ekmel bekâya vâsıl olduğuna şâhidlik edip bütün mürîdlerin tek bir şahsda toplanmalarını münâsib gördüklerinde kendisine râbıta ettirmeye te’kîdle emr buyurdular. Şeyhimiz ve üstâdımız Mevlânâ Hâlid-i Bağdadî Hazretleri, şeyhi ve üstâdı Gulâm-i Alî Seyyid Abdullâh-i Dehlevî Hazretleri’nin bu te'kîdli emrine uyarak, kendisinden başka hîçbir kimseye râbıta edilmesini câ’iz görmediler. Hattâ halîfelerini ve kendine tâbi‘ olanları te’kîden, şiddetle men‘ ederlerdi. Halîfelerinden birisine bu me’âlde yazdığı mektûbu buraya aynen alıyorum:",
+          "Ma‘lûm olsun ki burası mezlekat-i akdâmdır. Sâlike fenâdan evvel ba‘zı ahvâl hâsıl olur, zann eder ki kemâle erdi. Kendisini râbıtaya emr eder, izin verir ve hüsrâna düşer, mürîdânı dahî hüsrâna düşürür.",
+          "Râbıtaya ehl olmak şeyhin ve mürşid-i kâmilin veyahut ricâlullâh mebâliğine bâliğ olan ehl-i fazl ve kemâlin şehâdetiyle sâbit olur. Şehâdet taaddüd eder, artık zan ve tahmînde kalmaz ise o vakit kendisini râbıta etdirmeye me’zûn olur. Ancak andan hâsıl olan hatar büyük olduğundan bununla iktifâ etmez. Şeyhi ve mürşidi kendisini râbıta etdirmeye takrîren ve tahrîren emr eyler, ihtiyârına bırakmaz. Ba‘dehû bilâ-tereddüd kendisine râbıta etdirir. Başkasını râbıta etdirmeye ruhsat verilmez.",
+          "Şeyhimiz bulunan üstâdımız Şeyh Hâlid-i Şehrizorî, mürîdân ve mensûbînine kendisini râbıtaya emr etmedi. Şeyhi ve üstâdı Gulâm Alî Abdullah ed-Dehlevî, tahrîren ve şifâhen kemâline ve hey’et-i vahdâniyye-i insâniyyeye ârız olan fenâ-yı etemm ve bekā-yı ekmele vusûlüne şehâdet edip kâffe-i mürîdânın bir şahs-ı vâhidde ictimâlarını münâsib gördüklerinden kendisini râbıta etdirmeye emr verip te’kîd buyurdular. Bu emre imtisâlen kendisinden mâadâ hiç kimseye râbıtayı tecvîz buyurmadılar. Hattâ hulefâsını ve etbâını te’kîden men‘ buyururlardı. Hulefâsından birisine bu meâlde yazdığı mektûbu aynen derc ediyorum:",
           {
             "kind": "break",
             "text": "Matbu s. 25"
           },
-          "Mevlânâ Hâlid Hazretleri’nin Mektubunun Sureti136:",
+          {
+            "kind": "title",
+            "text": "Sûret-i mektûb-ı Hazret-i Mevlânâ"
+          },
           {
             "kind": "basmala",
-            "text": "بسم الله الرحمن الرحيم"
+            "lang": "ar",
+            "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
           },
           {
             "kind": "script",
-            "text": "من العبد الذليل الأقل من كل قليل إلى خادم بابه وقدوة أحبابه الشيخ فلان عصمه الله عما وصمه وصانه عما شانه آمين.\nأما بعد، فقد قال كثير من نجوم الاهتداء ومصابيح الاقتداء بأن الكفران هو نسيان المنعم بسبب الاشتغال بنعمه وصرف القلب عنها.\nوصرح محققو طريقتنا بأن رابطة من لم يفن عن وجوده لا تورث الفناء للسالك، بل قد تورطه المهالك.\nوأنتم ما كان المأمول منكم أن تقطعوا عنا السلام والكلام، بل كمال المروءة والوفاء كان مقتضيا أن تواجهونا أحيانا بأنفسكم، والآن فتراجعونا بالنقير والقطمير، وتذكرونا دائما بالتحرير مع السفير.\nومن خدامنا من هو أبعد شقة منكم، وأقدم صحبة، وأكثر خدمة، لا يتحرك بدون إشارتنا.\nولا تقيسوا هذه الطريقة بخزعبلات متشيخي العصر وترهات أرباب الخداع والمكر، فالشيخ المحقق واسطة بين المريد وربه، والإعراض عنه إعراض عنه.\nفلا تعلموا رابطة صورتكم لأحد، ولو ظهرت له، فإنه من تلبيس إبليس.\nولا تستخلفوا أحدا إلا بأمري، فضلا عن مزاحمتهم لخلفاء الأطراف من نحو أرزنجان وبدليس.\nولئن تماديتم في التغافل الذي تستعملونه"
+            "lang": "ar",
+            "text": "من العبد الذليل إلى قدوة أحبابه فلان عصمه الله عما وصمه وصانه عما شانه."
           },
-          "Allâhü Teâlâ’nın zelîl kulundan, Allâhü Teâlâ’nın sevdiklerinin kıdvesi fülân zâta “Allâhü Teâlâ, onu günâh işlemekten ma ‘sûm ve çîrkîn işler yapmaktan masun buyursun.” gönderilmiştir.",
-          "Bundan sonra, şöyle ma‘lûm olsun ki, hidâyet yıldızlarının ve kendilerine uyulan dîn büyüklerinin ekserîsi ni‘mete nânkörlük etmenin, nimetleriyle niyetlenenlerin o ni‘metleri vereni unutması olduğunu bildirmişlerdir. Tarîkatimizin tahkîk ehli, muhakkak kendi vücûdundan fânî olmayana yapılan râbıtanın, tarikat yolcusunu fenâya kavuşturmadığı gibi vartaya, tehlükeye düşürdüğünü gâyet sarîh olarak haber vermişlerdir. Sizden beklenen, vefânın ve mürüvvetin kemâliyle, bizden selâmı ve kelâmı kesmemenizdi. Nefslerinizle ahyânen, her zemânda bize teveccüh etmeniz iktizâ ederdi. Bu, sizin için meşakkatli bir şey değildir. Bu da sohbetin en kıdemlisi, en fâ’ideli olanındandır. Bizim hizmetimizde olanlar, bizim işâretimiz olmadan hareket etmezler. Bu tarîkat, bu asrın sâhte şeyhlerinin dalâlet yollarıyla, mekr ve hîle erbâbının türrehâtıyla kıyâs edilemez. Muhakkak, muhakkik şeyh, mürîd ile Rabbi arasında vâsıtadır. Müridin, şeyhinden yüz çevirmesi demek, Rabbinden yüz çevirmesi demektir. Sûretiniz, talebelerinize zâhir olsa da, sakın kendi sûretinize râbıta edilmesini öğretmeyin; hîçbir kimseyi kendinize râbıta ettirmeyin! Bir kişiye sûretiniz zâhir olsa bile, muhakkak İblîs’in aldatmasıdır. Benim emrim olmadan sakın bir kimseyi halîfe etmeyin!",
-          "Bir fazilet olarak, her tarafda halîfelerimiz çoktur. Erzincân’da ve Bidlîs’de dahî vardır. Gaflet içinde yapmakta olduğunuz amellere devâm ederseniz,"
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "أما بعد، فقد قال كثير من نجوم الاهتداء ومصابيح الاقتداء بأن الكفران هو نسيان المنعم بسبب الاشتغال بنعمه. وصرح محققوا طريقتنا بأن رابطة من لم يفن عن وجوده لا تورث الفناء للسالك بل قد تورطه المهالك. وأنتم ما كان المأمول منكم أن تقطعوا عنا السلام والكلام، بل كمال المروءة والوفاء كان مقتضياً أن تواجهونا أحياناً بأنفسكم وإلا فتراجعونا بالنقير والقطمير وتذكرونا بالتحرير مع السفير."
+          },
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "ومن خدامنا من هو أبعد شقة منكم وأقدم صحبة وأكثر خدمة لا تحرك بدون إشارتنا. ولا تقس هذه الطريقة بخزعبلات متشيخي العصر وترهات أرباب الخدع والمكر. فالشيخ المحقق واسطة بين المريد وربه والإعراض عنه إعراض عنه. فلا تعلموا رابطة صورتكم لأحد ولو ظهرت له فإنه من تلبيس إبليس. ولا تستخلفوا أحداً إلا بأمري فضلاً عن مزاحمتهم لخلفاء الأطراف من نحو أرزنجان وبدليس ولئن عدتم في التغافل الذي تستعملونه"
+          }
         ],
-        "status": "edition-draft",
-        "note": "Mektubun Arapça metni basılı s. 25’teki görüntüye göre geri eklendi; çeviri edisyon taslağı olarak kaldı. Özellikle “بالتحرير مع السفير” ibaresi silik baskı nedeniyle paralel Arapça metinle desteklendi.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 670–671."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 24–25."
       }
     },
     {
@@ -1177,10 +1195,12 @@ window.ARVASI = {
         "text": [
           {
             "kind": "script",
+            "lang": "ar",
             "text": "لنعرضن عنكم بالكلية وخرط القتاد دونه، ومن أنذر فقد أعذر، والسلام ختام."
           },
           {
             "kind": "signature",
+            "lang": "ar",
             "text": "قاله بلسانه ورقمه ببنانه العبد المسكين خالد النقشبندي المجددي الكردي العثماني"
           },
           "فناء اتم وبقاء اكمله وصولنه شهادت ایدلمیان ذوات هر نقدر که تعلیم اذکاره\nمأمور ايسه ارده کندولرینی رابطه ایتدیره مزار . بومهی قطعی بی\nارتکاب ایدنلره قارشى لاحول ولاقوة الا بالله العلى العظيم اينه مقابله\nابد لمشدر .\nحضرت خالدك وامثالنك وفاتنده ودار آخرته انتقاللرندن\nصکره دار دنیایه ارتباط والتفاتلری قالماز فکرنده بولنانلر و هر حالده\nحياند . كيلره رابطه ايتمك لازمدرديه قائل اولانلر نفسنده کماله\nایر شدیکنه ذاهب اولانلرك خطاسندن اشد بر خطایه دو شد کلرینه\nقانع اولسونلر . زیرا بوذهاب اوليانك بعد الموت تصرفاتي انكاری\nمستلزمدر . بو تصرفات نبی کریمده ارثى اولمق اعتباريله اولديغندن\nانکارک آنلره ده سرایی احتمالندن جناب حقه استعاذه اولنور .\nشاء نقشبند الله عبد الخالقك آره سنده بش واسطه و ار ايكن آنك\nروحانيتندن استفاضه مى ابا يزيدك قاسمك روحانيتندن كذلك ابو الحسن",
@@ -1197,27 +1217,36 @@ window.ARVASI = {
         "text": [
           {
             "kind": "script",
-            "text": "لنعرضن عنكم بالكلية وخرط القتاد دونه، ومن أنذر فقد أعذر، والسلام ختام.\nقاله بلسانه ورقمه ببنانه العبد المسكين خالد النقشبندي المجددي الكردي العثماني"
+            "lang": "ar",
+            "text": "لنعرضن عنكم بالكلية وخرط القتاد دونه، ومن أنذر فقد أعذر، والسلام ختام."
           },
-          "elbette sizden külliyen yüz çeviririz de içinde bulunduğunuz seviyeden dahâ aşağılara düşer, apaçık felâketlere uğrarsınız. İnzâr edilen, uyarılan kimse, özr diler. Son sözümüz, selâmdır!",
-          "Lisânıyla söyleyen ve kalemiyle yazdıran miskin kul:",
-          "Kâmil ma‘nâda tâm fenâ makâmına ve ekmel ma‘nâda bekâ makâmına vâsıl olduğuna şâhidlik edilmeyen zâtlar, her ne kadar tarikat zikrlerini ta‘lîme me’mûr iseler de, mürîdlerini, kendilerine râbıta ettiremezler. Bu kat‘î yasağa uymayıp da kendilerine râbıta ettirenlere karşı “Lâ havle ve lâ kuvvete illâ billâhi’l-‘Aliyyi’l-‘Azîm!” ile mukâbele edilmiştir.",
-          "Hazret-i Hâlid’in ve emsâlînin vefâtı zemânında ve âhıret yurduna intikâllerinden sonra “Bu dünyâ yurduna irtibâtları ve iltifâtları ya 'nî bu dünyâ ile bağlantdarı ve bu dünyâ ile ülfetleri kalmaz/” fikrinde bulunanlar ve “Muhakkak, dünyâ hayâtıyla hayâtda olanlara râbıta etmek lâzımdır!” diye söyleyenler, nefsinde kemâle eriştiği fikrine kapılanların hatâsından dahâ şiddetli bir hatâya düştüklerine kâni‘ olsunlar! Zîrâ bu yol, bu fikr, Allâhü Teâlâ’nın velîlerinin dünyâ hayâtıyla hayâtda olmalarından sonra tesarruflarının devâm ettiği hakikatini inkâr etmeyi lüzûmlu kılar. Allâhü Teâlâ’nın velîleri, Allâhü Teâlâ’nın Rasûlü’nün “sallallâhü teâlâ aleyhi ve sellem” hakîkî vârisleri olduğundan, Allâhü Teâlâ’nın velîlelerinin dünyâ hayâtlarının sona ermesiyle tesarruflarının da bittiğini, kesildiğini söylemek ve böyle inanmak Allâhü Teâlâ’nın Rasûlü’ne “sallallâhü teâlâ aleyhi ve sellem” sirâyet edeceği ihtimâlinden dolayı böyle kötü i’tikâddan Cenâb-i Hakk’a sığınırız!",
-          "Abdülhâlik-ı Gocdüvânî ile arasında beş vâsıta var iken Şâh-ı Nakş-bend’in Abdülhâlik-ı Gocdüvânî’nin",
+          {
+            "kind": "signature",
+            "lang": "ar",
+            "text": "قاله بلسانه ورقمه ببنانه العبد المسكين خالد النقشبندي المجددي الكردي العثماني"
+          },
+          "Fenâ-yı etemm ve bekā-yı ekmele vusûlüne şehâdet edilmeyen zevât her ne kadar ki ta‘lîm-i ezkâra me’mûr iseler de kendilerini râbıta etdirmezler. Bu nehy-i kat‘îyi irtikâb edenlere karşı «لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ» ile mukābele edilmişdir.",
+          "Hazret-i Hâlid’in ve emsâlinin vefâtında ve dâr-ı âhire intikāllerinden sonra dâr-ı dünyâya irtibât ve iltifâtları kalmaz fikrinde bulunanlar ve her hâlde hayâtdakilere râbıta etmek lâzımdır diye kāil olanlar, nefsinde kemâle erişdiğine zâhib olanların hatâsından eşedd bir hatâya düşdüklerine kāni‘ olsunlar. Zîrâ bu zehâb evliyânın ba‘de’l-mevt tasarrufâtını inkârı müstelzimdir. Bu tasarrufât Nebiyy-i Kerîm’den irsî olmak i‘tibâriyle olduğundan inkârın anlarda sirâyet ihtimâlinden Cenâb-ı Hakk’a istiâze olunur.",
+          "Şâh-ı Nakşbend ile Abdülhâlik’ın arasında beş vâsıta var iken anın",
           {
             "kind": "break",
             "text": "Matbu s. 27"
           },
-          "rûhâniyyetinden; Ebû Yezîd-i Bistâmî’nin Kâsim’in rûhâniyyetinden; Ebu’l-Hasen-i Harakânî’nin Ebû Yezîd-i Bistâmî’nin rûhâniyyetinden feyzlenmesi bu kazıyyenin, bu sözümüzün doğruluğuna şâhiddir. Hâlid-i Nakş-bendî Hazretleri’nin halîfelerinin hiçbirisi ve makâmının kâ’imi bulunan Şeyh İsnıâ‘îl ve Şeyh Abdullâh-i Hirevî, mübârek rûhları dünyâdan ayrılıp da en yüce makâmlara yükselmelerine kadar kendilerine râbıta yapılmasına izn ve ruhsat vermezlerdi ve bunu dâ’imâ yasaklarlardı. Zi’I-Cenâhayn Mevlânâ Hâlid Hazretleri’nin halîfelerinin, Nakş-bendî Tarîkat-i Aliyyesi’nin en hâss büyükleri oldukları hâlde, Nakş-bendî Tarîkati Sâdât-i Kirâmı’na ve yollarının en büyüklerine ri‘âyetlerinin derecesi buradan anlaşılır. “Tarikatin temâmı edebdir!” denilmiştir. “MesnevT’de Mevlevî buyuruyorlar ki:",
-          "Ez-Hudâ cûyîm tevfîk-ı edeb",
-          "Bî-edeb mahrûm-mând ez-lutf-i Rabb [Tevfîkıyle ve lutfuyla Hudâ’nın bize edeb ihsân etmesini taleb edelim. Zîrâ edebsiz, Rabbü Teâlâ 'nın lutfundan mahrûm olur.]",
-          "Bî-edeb tenhâ ne höd-râ dâşt-bed",
-          "Belki âteş ber-heme-i âfâk-zed1 738",
-          "3 [Edebsizin kötülüğü yalnız kendisine değildir. Belki bütün ufkları ya ‘nî cihânın her tarafını âteşe verir.] Gurûrlanmaktan ve gurûrlandırmaktan tahzîre ve tenbîhe binâ’en söz uzatıldı. Zîrâ bu mes’ele, mürîde büyük zarar îrâs eder. Râbıtadan maksad, müridin kalbinden gafleti tard ve zulmeti def etmek olmalıdır. Kendi kalbinden gafleti tard ve zulmeti def etmekten âciz olacak kadar nâkıs olan, kendisine râbıta eden kimsenin kalbindeki gafleti ve zulmeti nasıl söküp atabilir?! Allâhü Sübhânehû Ve Teâlâ insâf ihsân buyursun ki, ne kendimizi ve ne de bize mürâce‘a edenleri dînî bir zarara uğratmayalım! Kâmil ma’nâda tâm fenâ makâmma ve ekmel ma‘nâda bekâ makâmına vâsıl olduğuna şâhidlik edilmeyen zâtların ba‘zısı, bu tarîkatin büyüklerinin nihâyetde kavuştukları mertebelere"
+          "rûhâniyyetinden istifâzası, Ebâ Yezîd’in Kāsım’ın rûhâniyyetinden, kezâlik Ebü’l-Hasan Harakānî’nin Ebâ Yezîd’in rûhâniyyetinden istifâzası bu kaziyyenin sıdkına şâhiddir.",
+          "Hazret-i Hâlid-i Nakşbendî’nin hulefâsının hiç birisi ve kezâlik cânişîni bulunan Şeyh İsmâîl ve Şeyh Abdullah-ı Herevî rûh-ı zekîleri dünyâdan makāmât-ı aliyyeye irtikālarına kadar kendilerine râbıtaya izin ve ruhsat vermezler ve dâimâ men‘ ve nehy ederlerdi.",
+          "Zü’l-cenâhayn Hazret-i Mevlânâ Hâlid’in hulefâsı tarîk-i aliyye-i Nakşbendiyye’nin ehass-ı ricâli oldukları hâlde sâdât-ı kirâm ve ekâbir-i meşâyihe riâyetlerinin derecesi bununla anlaşılıyor. «الطَّرِيقَةُ كُلُّهَا أَدَبٌ» denilmişdir.",
+          "Mesnevî’de Mevlevî buyururlar ki:",
+          {
+            "kind": "script",
+            "lang": "fa",
+            "text": "از خدا جوییم توفیق ادب / بی‌ادب محروم ماند از لطف رب\nبی‌ادب تنها نه خود را داشت بد / بلکه آتش در همه آفاق زد"
+          },
+          "İğtirâr ve tağrîrden tahzîr ve tenbîhe binâen tatvîl-i kelâm edildi. Zîrâ bu mes’ele mürîde zarar-ı azîm îrâs eder. Râbıtadan maksad mürîdin kalbinden tard-ı gaflet ve def‘-i zulmet olmak gerekdir. Nâkıs ise kendi kalbinden tard-ı gaflet ve def‘-i zulmet edemezken râbıtasını eden kimseden ne sûretle gafleti tard ve zulmeti ref‘ ve def‘ edebiliyor?",
+          "Allah Sübhânehû ve Teâlâ insâf ihsân buyursun ki ne kendimizi ve ne de bize mürâcaat edenleri zarar-ı dînî ile mutazarrır etmeyelim.",
+          "Bu iki kısımdan birisi erbâb-ı ahvâlden olup nihâyet-i sâdâtı"
         ],
-        "status": "edition-draft",
-        "note": "Mektubun s. 26’daki kapanışı ve imzası Arapça aslıyla eklendi; ardından mevcut Türkçe çeviri gelir. Sayfa 27’den sonraki Osmanlıca OCR henüz tam okunmuş değil.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 671–673."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 26–27."
       }
     },
     {
@@ -1440,19 +1469,46 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Taşkend’li Hâce-i Ahrâr Şeyh Ubeydullâh Hazretleri şöyle buyurmuştur: “{Ey îmân edenler! Korkulması gerektiği gibi Allâh ’dan korkun ve sâdıklarla berâber olun!} me’âlindeki Âyet-i Kerîme’de {kûnû!} y a ‘nî {olunuz!} ibâresinin yüksek ma ‘nâsı, ‘sâdıklarla berâber devâmlı kâ ’im olmak, devâmlı sâdıklarla berâber bulunmaktır. ‘Keynûnet’ ya'nî ‘olmaklık, bulunmaklık’ mutlak olarak zikr edildiğinden, ‘hakîkî keynûnet’i ve ‘hükmî keynûnet’i şâmildir. ‘Hakîkî keynûnet’ ya'nî ‘hakîkî bulunmaklık’, sâdıkların meclislerinde kalb huzûru ile bulunmaktan ve ‘hükmî keynûnet’ ya'nî ‘hükmî bulunmaklık’ da sâdıkların hâzır olmadığı, sâdıklarla aynı meclislerde bulunmadığı zemânlarda kendilerini tehayyül ederek, hayâl yollu onlarla birarada bulunmaktan ibâretdir. Bu hayâl etme ise, bu yolun başındakiler için ancak kâmil mürşidin sûretini ve sîmâsının hayâlin hızânesinde rüsûh ve istikrâr hâsıl oluncaya, hayâlden aslâ çıkmayacak şeklde sâbit kalıncaya kadar muhâfaza etmektir. Bu manâ, ehlinin katında mu'teberdir ve meşkûrdur.” Tafsilâtı “Raşehât” kitâbında yazılıdır.",
-          "Râbıtanın hakikatlerini inkâr eden gâfıllerin “râbıtanın ıstılâhî ma‘nâsını ya‘nî tarîkatin büyüklerinin kasd ettiği ma‘nâsını düşünmemiş oldukları umulur. Gâfıllerin kalbleri, râbıtanın ıstılâhî ma‘nâsını tarîkatin keremli büyüklerinin irâde ettikleri gibi idrâk etseydi, değil inkâr etmek, huzûr ehlinin kalblerinin tasdiki gibi tasdik etmeleri lâzımgelirdi. Zîrâ yüce tarîkatlerde “râbıta”, tarîkate sülük eden müridin, fâni nefsini, bâkî Allâh’da yok eden şeyhinin sûretini muhabbet hayâli ile temâmı temâmına hayâl etmeye ri‘âyetle mürşidinin rûhâniyyetinden istimdâd etmesinden ibâretdir. Tarikat yolcusunun bu latif ma‘nâ sâyesinde zarûrî olarak edebe ri‘âyetle, mürşidinin bulunmadığı zemânda ve mekânda bile tarîkatde terakki edeceğine şübhe yoktur. Mürîd, mürşidinin sûretini hayâlinin hazînesinde hâzır ederek, hayâl yoluyla iki gözünün önüne getirerek sûrî huzûrunu kemâle erdirir. Bu hâl, alınlarının sahîfeleri hüsrân âteşiyle dağlanmış ve kalbleri nasîbsizlik mührüyle mührlenmiş münkirlerin inkârları hâriç, inkârı tesavvur edilemeyen ma‘lûm bir hâl, ma‘lûm bir hakîkatdir.",
+          "Hâce Ahrâr Ubeydullâh Taşkendî:",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ"
+          },
+          " âyet-i kerîmesinde ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "كُونُوا"
+          },
+          " cümlesinin mazmûn-ı âlîsi, sâdıklarla berâber alâ’d-devâm kā’im olmakdır. Keynûnet mutlak olarak zikr edildiğinden keynûnet-i hakîkiye ve keynûnet-i hükmiyeye şâmildir. Keynûnet-i hakîkiye sâdıkların meclislerinde huzûr-ı kalb ile bulunmakdan ibâret olduğu; keynûnet-i hükmiye gaybûbetlerinde kendilerinin tahayyülünde bulunmakdan ibâretdir. Bu tahayyül ise mübtedîler için ancak kâmilin sûret ve sîmâsı hazîne-i hayâlinde rüsûh ve istikrâr hâsıl oluncaya kadar muhâfaza etmekdir. Bu ma‘nâ ehli indinde mu‘teber ve meşhûrdur. Raşehât’ında tafsîl üzere mestûrdur.",
+          "Gürûh-ı gaflet-âyîn münkirîn-i râbıtanın ma‘nâ-yı ıstılâhîsini, ya‘nî sâdât-ı tarîkatin kasd eyledikleri ma‘nâyı düşünmemiş olmaları melhûzdur. Eğer ma‘nâ-yı ıstılâhîyi o kavm-i kerîmin irâde etdikleri gibi düşünselerdi, ebedî fâzılların kalbî râbıtayı inkâr değil, ehl-i huzûrun kalbî keyf-i tasdîk eylemeleri lâzım gelirdi. Zîrâ tarîkat-i aliyye’de râbıta, sâlik-i tarîkat olan mürîdin, kâmil ve fânî fi’llâh olan şeyhinin sûretini hayâl-i muhabbet ile tamâm-ı tâmına tahayyülüne ri‘âyetle rûhâniyyetinden istimdâd etmekden ibâretdir. Sâlik bu ma‘nâ-yı latîf sâyesinde bi’d-darûre edebli bulunarak mürşidin bulunmadığı zamân ve mekânda dahi kesb edeceğine şübhe yokdur. İstihzâr-ı sûret ile bile huzûr-ı sûrî kemâle erdirir. Bu hâl inkârı mutasavver olmayan bir emr-i ma‘lûmdur. Meğer ki inkâr edenlerin sahîfe-i cebînleri dâğ-ı hüsrân ile dağlanmış ve kalbleri hatm-i hızlânullâh ile mühürlenmiş ola.",
           {
             "kind": "break",
             "text": "Matbu s. 33"
           },
-          "Bu hakikati tasdik ve ikrâr eden bizler ise, bu mefsedetden, nasîbsizlikten ve mahrûmluktan dâ’imâ Cenâb-i Hakk’a ilticâ ve tezarru‘ etmek makâmındayız.",
-          "Allâhü Teâlâ’nın keremli velîlerinin yüce hâllerine i ‘tikâd edenlerden isek, onların “râbıtanın pek çok fâ’ideli ve pek çok güzel olduğuna delil olarak te’lîf buyurdukları kitâblarım ve risâlelerini kâfi görürüz. Allâhü Teâlâ’nın keremli velîlerinin kudsî kelimelerini tetebbu‘ edenlere ve zevkle okuyanlara, ölü kalbleri diriltici mübârek nefeslerini kalblerine çekmiş ve koklamış bahtiyârlara gizli değildir ki, Allâhü Teâlâ’nın keremli velîleri “râbıta”ya rfâyeti ittifakla ve defalarca emr ve fermân etmekle elbette yüksek lütflarda ve ihsânlarda bulunmuşlardır. Şerî‘atin müctehid imâmlamun ve dînin esâslarını bildiren fıkh ilmi âlimlerinin kelâmlarına i‘tikâd edenlerden isek, râbıtanın muhakkak fâ’ideli vazifelerden olduğunu kitâblannda ve risâlelerinde yazan dört mezhebin büyük imâmlarının yazılarının ve sözlerinin bu mes’elede kâfi olduğunu görürüz. Buna dâ’ir sözlerden ba‘zısını, yerlerini göstererek burada yazayım ki, kalbleri gaflet hastalığıyla hasta olanlar, zikr edilecek kitâblara mürâce‘at ederek, Allâhü Teâlâ’nm keremli velîlerinin koyduklan esâslan sırf nefsânî hevâlanna ve heveslerine uymaları sebebiyle inkâr etmek gibi âkıbeti hüsrân ve ziyân olan bir belâya ve musibete tutulmasınlar! Doğru yola hidâyet eden, kavuşturan Allâhü Teâlâ’dır!",
-          "Kur’ân-ı Kerîm’in nasslannın husûsîleştirilmesine ve te’vîl edilmesine ihtimâl bırakmayacak derecede Kur’ân-ı Azîmüşşân’ın mes‘ûd edici hizmetinde bulunmak se‘âdetine nâ’il olan Tefsir ilminin ve Usûl-i Tefsir ilminin büyük âlimlerinin ve felâh makâmına yakın zâtların hemen hepsi Yûsuf Aleyhisselâm Sûresi’nde {Şâyed Rabbinin burhânını görmeseydi...} me’âlindeki Âyet-i Kerîme’nin tefsirinde “ledünnî ma 'rifetler, kalb ilmleri sâhibleri için sâbit olan tesarruf ve imdâd etmek selâhıyyeti”ni gâyet açık olarak bildirirler. \"Keşşaf’m sâhibi Mu‘tezile mezhebinden olmakla Ehl-i Sünnet’den ayrıldığı hâlde, diğer müfessirlerin yolundan ayrılmayıp Âyet-i Kerîme’deki {burhan} kelimesini “Muhakkak O y a ‘nî"
+          "Biz mükırr ise bu mefsedet ve hırmândan dâimâ Cenâb-ı Hakk’a ilticâ ve tezarru‘ makâmındayız. Evliyâ-yı kirâmın ahvâl-i aliyyelerine i‘tikâd edenlerden isek, onların râbıtanın emr-i nâfi‘ ve müstahsen olduğuna kâil olmalarına delîl olarak te’lîf buyurdukları kütüb ve resâili kâfî görürüz. Belki kelimât-ı kudsiyelerini tetebbu‘ ve istikrâ, nefehât-ı ünsiyelerini istişnâk ve istişmâm buyuran nîk-bahtlara nev‘-i insâna hafî değildir ki, râbıtaya ri‘âyete emr ü fermân ve ittifâk u kerrât unvânında bulunmuşlardır.",
+          "Amme-i şer‘ ve esâtîn-i asl u fer‘in kelâmlarına mu‘tekid olanlardan isek, mezâhib-i erba‘adan e’imme-i izâm tasrîh ve telvîhleriyle râbıta-i şerîfe ile ârâyiş-i ruhsâre-i hitâb olmuşlardır. Bu bâba dâ’ir akvâlden ba‘zısını mahall-i irâe etmekle berâber bu makâmda imlâ ederim ki, kalbleri maraz-ı gafletle haste olanlar kütüb-i mezkûreye mürâca‘atla mücerred hevâ ve garaz-ı nefsânîye uymak misillü evliyâ-yı kirâmın vaz‘ eyledikleri esâsı inkâr gibi âkıbeti hüsrân ve hızlân olan bir belâ ve musîbete giriftâr olmayalar.",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "وَاللَّهُ هُوَ الْهَادِي إِلَى سَوَاءِ الطَّرِيقِ"
+          },
+          "Müfessirîn-i izâm nass-ı Kur’ânî’yi tahsîs ve te’vîl ihtimâlini bırakmayarak Kur’ân-ı Azîmü’ş-şânın hidmet-i sa‘îdesine vâzıh bir meslekde bulunan zevât-ı felâh-karînin hemen kâffesi Sûre-i Yûsuf’da ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "لَوْلَا أَنْ رَأَى بُرْهَانَ رَبِّهِ"
+          },
+          " kavl-i ilâhîsinin tefsîrinde erbâb-ı kulûb u irfân için sâbit olan tasarruf ve imdâdı tasrîh ederler. Sâhib-i Keşşâf mezheb-i i‘tizâl ve inhirâfda bulunduğu hâlde müfessirîn-i sâireden ayrılmayup âyet-i kerîmede ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "أَنَّهُ سَمِعَ"
+          }
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 32–33 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 676–677."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 32–33."
       }
     },
     {
@@ -1495,21 +1551,41 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Yûsuf Aleyhisselâm, babasının sesini işitti ve ondan yüz çevirmedi. Babasının sesini biraz dahâ yükselterek kendisine hitâb ettiğini ikinci kez işitti ancak yine vazgeçmedi. Üçüncüsünde babasının ‘Ondan yüz çevir!’ sözünü duydu; yine terk etmedi. Tâ ki, Ya ‘kûb Aleyhisselâm, kendi parmağını ısırır hâlde oğlu Yûsuf a Aleyhisselâm’a göründü. Ba ‘zıları ‘Ya‘kûb Aleyhisselâm, eliyle Yûsuf Aleyhisselâm’ın sadrına, göğsüne vurdu.’ demişlerdir ibâresiyle tefsir etmiştir.",
-          "Hanefî Mezhebi imâmlanndan olup da “Eşbâh” kitâbına “Hâşiye” yazan zâtın “Nefehâtü’d-Kurbi Ve’l-İttisâl'ûe yazdıklarının hulâsası şudur: “Allâhü Teâlâ’nın keremli velîleleri, rûhâniyyetlerinin cismâniyyetlerine gâlib gelmesi cihetiyle müte'addid suretlerde zahir olurlar. Delilleri {Cennetin bütün kapılarından çağrılacak olanlar vardır.} Ebû Bekr ‘Radıyallâhü anh ’ dedi ki: ‘Yâ Rasûlallâh! Cennetin bütün kapılarından cennete giren biri var mıdır?’ Rasûlullâh ‘Sallallâhü Aleyhi Ve Sellem’ buyurdular ki: {Evet, ümîd ederim ki sen cennetin her bir kapısından girenlerden olursun!f me’âlindeki Hadîs-i Şerif dir.”",
-          "Bu Sahih Hadîs-i Şerifi Allâhü Teâlâ’nm keremli velîlelerinin rûhâniyyetlerinin cismâniyyetleriyle temessül ederek müte‘addid sûretlerde zuhûr ettikleri ma‘nâsına hami edip deriz ki: Rûh, külli olduğu ya‘nî Arş’m üstünde olan âlem-i emrdeki aslî mertebesine rücû‘ etmek nûrâniyyeti kazandığı vakt, bu dünyâda bir ânda yetmiş sûretde görünerek zuhûr eder. Âhiretde ise dünyâdan ayrılmış olması sebebiyle istiklâli dahâ gâlib ve şiddetli olacağından, Bu, zımnen ya‘nî ma‘nâ olarak Nakş-bendî Tarîkat-i Aliyyesi'nin sâdât-i izâmını tevkîr etmektir ya‘nî vakarlarını, büyüklüklerini göstermektir. Zîrâ Hadîs-i Şerif deki {onlardan} murâd, yalnızca zât ile alâkalı olmayıp {onların} sıfâtıyla sıfatlanmış olanlardır. [Kitâbın aslındaki dipnotu.] en evlâ yolla müte‘addid görünebilir. Ya‘nî cennetin sekiz aded kapısının her birinden farz olan bir ‘ameli yapan kimse girer. Kapıların ehli, kapılardan da‘vet olunur. Mezkûr farzların temâmını îfâ edenler, mükellef oldukları sekiz uzvunu yaradılış gâyesine muvâfık kullandıklarından, bir ânda cennetin sekiz kapısından cennete dâhil",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "يُوسُفَ عَلَيْهِ السَّلَامُ صَوْتًا إِيَّاكَ وَإِيَّاهَا فَلَمْ يَكْتَرِثْ لَهُ فَسَمِعَهُ ثَانِيًا فَلَمْ يَعْمَلْ بِهِ فَسَمِعَ ثَالِثًا أَعْرِضْ عَنْهَا فَلَمْ يَنْجَعْ فِيهِ حَتَّى مَثَلَ لَهُ يَعْقُوبُ عَلَيْهِ السَّلَامُ عَاضًّا عَلَى أَنَامِلِهِ وَقِيلَ ضَرَبَ بِيَدِهِ عَلَى صَدْرِهِ"
+          },
+          "ibâresiyle tefsîr buyurmuşlardır. Eimme-i Hanefiyye’den Muhşî-i Eşbâh, Nefehâtü’l-Kurb ve’l-İttisâl ismiyle mevsûm olan kitâbında îrâd eylediği kavlin hulâsası budur ki: Evliyâ-yı kirâm rûhâniyyetlerinin cismâniyyetlerine galebesi cihetiyle sûret-i müte‘addidede zâhir olurlar. Delîlleri ise bu hadîs-i şerîfdir:",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "يُنَادَى مِنْ كُلِّ أَبْوَابِ الْجَنَّةِ أَهْلُ أَبْوَابِ الْجَنَّةِ، وَقَالَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ: هَلْ يَدْخُلُ أَحَدٌ مِنْ تِلْكَ الْأَبْوَابِ كُلِّهَا؟ قَالَ: نَعَمْ، وَأَرْجُو أَنْ تَكُونَ مِنْهُمْ."
+          },
+          "Hadîs-i sahîhi sûret-i müte‘addidede zuhûr ma‘nâsına haml edip deriz ki: Rûh-ı küllî olduğundan, ya‘nî fevk-i arş olan âlem-i emrdeki mertebe-i asliyyesine rücû‘ nûrâniyyeti kesb eylediği vakit bu dünyâda zamân-ı vâhidde yetmiş sûretde nümâyân olarak zuhûr olur. Âhiretde ise dünyâdan müfârekatı sebebiyle istiklâli dahâ gâlib ve şedîd olacağından, evlâ bi’t-tarîki’l-ûlâ müte‘addid görünebilir. Ya‘nî cennetin sekiz aded kapısının herbirinden bir amel-i mefrûzı âmil olan kimse girer. Kapıların ehli kapılardan nidâ ile çağırılır. Ferâiz-i mefrûzadan birini tamâmen îfâ edenler, a‘zâ-yı teklîfiyye-i semâniyeyi mâ hulika lehû sarf etdiklerinden, bir ânda ebvâb-ı semâniye-i cennetden dâhil ",
+          "[1] Bu zımnen tarîkat-i Nakşbendiyye’nin sâdât-ı izâmını tevkîrdir; zîrâ onlardan murâd zâtî değil, onun sıfatıyla muttasıf olanlardır.",
           {
             "kind": "break",
             "text": "Matbu s. 35"
           },
-          "olacaklardır. Hayru’l-Verâ Muhammed Mustafâ “Sallallâhü Aleyhi Ye Sellem” , ümmetine böylece müjdelemişlerdir. “Sekiz uzv”dan murâd, sekizincisi kalb olup, kalb de huşû‘ ve huzû‘ yeridir ve Allâhü Teâlâ’nın, zâtıyla tecellî ettiği mahalldir. Secde esnâsındaki yedi a‘zâya kalb de ilâve edilince, sekiz olur. Nemâz kılanın alnı, iki eli, iki dizi, iki ayağı secde uzvlandır. Bu amel ise ancak nemâzda ve secdede husûl bulmaktadır. Nemâzın yüce dereceleri bununla da gâyet açık olarak ma‘lûm olur. Secdenin her bir rik‘atde ikişer def‘a olduğunun hikmetini bundan dahî anlarız.",
-          "Şâfî‘î Mezhebi imâmlarından Huccetü’l-İslâm İmâm-i Gazâlî, “İhyâ’ü ’l-‘Ulûm” kitâbında, edâ edilmesi kulluğumuza farz olarak zimmetlenen beş vakt nemâzın her bir rik‘atinde nemâz kılanın kalbine getirmesi lâyık olan hâli tafsilâtlı yazarken, ”râbıta”ya telmihle demiştir ki:",
-          "“Söylenen sözün başka bir ma ‘nâya hami edilmesi muhtemel olmayan m a‘nâsı budur. Ey nemâz küan muvahhid mü’min! Ettehıyyâtü’yü okurken Risâlet-me’âb-i Ahmedî’nin suretini ve Nübüvvet-me’âb-i Muhammedi’nin zâtını kalben önünde görüp, konuşan bir kimsenin karşısında hâzır, şâhid olana, konuşmakta olduğu muhâtabına hitâb ettiği bir hitâb ile y a ‘nî {Es-Selâmü ‘Aleyke Eyyühe’tı-Nebiyyü Ve Rahmetüllâhi Ve Berakâtüh!} selâmlama ibâresini okuyasın ve Allâhü Sübhânehû Ve Teâlâ’nın indinden tebliğine me ’mûr olan meleğin işbu selâmını Muhammedi ‘Sallallâhü Aleyhi Ve Sellem ’ huzura tebliğ edip Ahmedî Zât ’ı ‘sallallâhü aleyhi ve sellem ’ selâm ile selâmını kabul edip karşılık verdiğini kalbinle tasdik edesin, demektir",
-          "Bunun gibi, yine Şâfî‘î Mezhebi imâmlarından Şihâbüddîn-i Hafâcî’nin üstâdı Şihâb İbn-i Hacer-i Mekkî “Şerh-i ‘Ubâb” kitâbında. teşehhüdde okunacak du‘âlann ma‘nâlarını beyân ederken buyurmuşlardır ki:"
+          "olacaklardır. Hayru’l-verâ Muhammed Mustafâ ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          " böylece ümmetine tebşîr buyurmuşdur. A‘zâ-yı semâniyeden murâd sekizincisi kalbdir ki mahall-i huşû‘ ve huzû‘dur ve mahall-i tecellî-i zâtdır. Secdedeki a‘zâ-yı seb‘aya kalb de zam olunursa sekiz olur. Musallî’nin alnı, iki eli, iki dizi, iki ayağı ki secdede bi’l-mübâşere ‘âmil olan a‘zâlardır. Bu ‘amel ise ancak namazda ve secdede husûl bulur. Namazın derece-i âliyesi bununla da celî bir sûretde ma‘lûm olur ve secdenin her bir rek‘atinde ikişer def‘a olduğunun hikmetini bundan dahi anlarız.",
+          "E’imme-i Şâfi‘iyye’den Huccetü’l-İslâm İmâm Gazâlî İhyâ’ü’l-‘Ulûm’unda, edâsı zimmet-i ubûdiyyetimize farz olan beş vakit namazın her bir rek‘atinde musallînin kalbine getirmesi lâyık olan hâli tafsîl eylediği esnâda râbıtaya telmîh demişdir ki: Lafzın gayre muhtemel olmayan ma‘nâsı budur. Ey musallî, mü’min-i muvahhid! Elfâz-ı tehiyyâtı okurken zât-ı Nebî-me’âb-ı Muhammedî ve sûret-i Risâlet-me’âb-ı Ahmedî’yi bi’l-kalb önünde görüp mütekelliminin muhâtabı meşhûd ve murâdına hitâb eylediği bir hitâb ile ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ"
+          },
+          " ibâre-i selâmiye’sini okuyasın; ve men indihî Sübhânehû ve Te‘âlâ teblîğine me’mûr olan meleğin işbu selâmını huzûr-ı Muhammedî’ye teblîğ edip zât-ı Ahmedî bi’s-selâm ile selâmı mukābele buyuracağına kalben tasdîk edesin, demekdir.",
+          "Ke-zâlik Şâfi‘iyye’den Şihâb-ı Hafâcî’nin üstâdı Şihâb İbn Hacer-i Mekkî Şerh-i ‘Ubâb’ında kelimât-ı teşehhüdün ma‘nâlarını beyân eylediği esnâda şu vechle îrâd-ı maksad buyurmuşlardır:"
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 34–35 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 677–678."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 34–35."
       }
     },
     {
@@ -1553,20 +1629,63 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "“{.Es-Selâmü ‘Aleyke Eyyühe’n-Nebiyyü!} ile muhâtab olan, Server-i Kâ’inât ‘Sallallâhü Aleyhi Ve Sellem’ Hazretleri’dir. Muhâtab olan, günâhkârların şefâ'atçisi Sallallâhü Aleyhi Ve Sellem’in, nemâz kılanların önünde hâzır gibi bulunup peygamberlik emrine uyarak farz olan beş vakt nemâzı hakkıyla edâ etmek ve kendisini de edâya şâhid ve hâzır bulunduğu ve bu cihetle de ümmetinin amellerinin en faziletlisine şâhid olmak ve ümmet-i merhumesini dahî neşr olunan felâh huzurunu hâtırlatarak huşu ‘unu ve huzû ‘unu arttırmak için Allâhü Teâlâ ’nın ezellerin ezelindeki irâdesiyle Cenâb-ı Hakk’ın Ümmet-i Muhammed’in nemâz kılanlarından hicâbı, perdeyi kaldırıp şefâ‘atin sâhibi Muhammedi Zât’a ‘sallallâhü aleyhi ve sellem’ ümmetinin nemâz kılanlarını gösterdiğine işâret olması düşünülebilir.”",
-          "Şihâb İbn-i Hacer-i Mekkî’nin bu kelâmı, İmâm-i Gazâlî'nir kelâmını te’yîd etmektedir. Yine Şâfi‘î Mezhebi imâmlarından İmâm-i Sühreverdî Avârifü’l-Me‘ârif ’ kitâbında, Allâhü Teâlâ’ya yakın olanların, nemâzlannda Fahr-i Âlem’i ‘sallallâhü aleyhi ve sellem’ kalb gözünün arasındû temsîl ve tasvîr ettikleri hâlde selâm verdiklerini bildirmektedir. İbn-i Hacer-i Mekkî “Şerh-i Şemâ’il” kitâbında İmâm-i Sühreverdî’nin bu kelâmına muvâfık bir beyânda bulunmuş; Celâlüddîn-i Süyûtî “Tenvîru’l-Halek Fî R u ’yeti’n-Nebî Ve’l-Melek” kitâbında bu bâbda tafsilâtlı yazmıştır: “Müfessirlerin re’îsi Abdullah tbn-i ‘Abbâs’dan şöyle nakl edilmiştir: İbn-i Abbâs diyor ki: Allâhü Teâlâ’nın Rasûl-i Ekremi’ni ‘sallallâhü teâlâ aleyhi ve sellem’ rü’yâmda gördüm. Şefkat ve muhabbet gösterdiler. Sonra mü’minlerin annelerinden birisini ziyaret ettim. Allâhü Teâlâ’nın Rasûlü’nün ‘sallallâhü teâlâ aleyhi ve sellem’ aynasını bana gösterdi. Aynaya baktığımda, Muhammedi ‘Sallallâhü Aleyhi Ve Sellem’ Nûrâniyyet’in suretini gördüm; kendi suretimi aynada görmedim. ’ İşte bu hâl sofilerin ıstılâhındaki rabıta ’nın neticesi ve semeresidir. ‘Râbıtada müridin şeyhinde fâni olması ’ budur.\"",
-          "Bu nakllere göre “İ'tirâz, Allâhü Teâlâ’nın",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ"
+          },
+          " ile muhâtab olan Server-i Kâ’inât ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          "’dir. Muhâtab bulunan Şefî‘-i ‘Usât ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          "’in musallîlere hâzır gibi bulunup emr-i risâletine imtisâlen bu mefrûzayı kemâ-hakkıhâ edâ ve kendisi dahi edâya şâhid ve hâzır bulunduğunu ve bu cihetle de ümmetin efâzıl-i a‘mâline şehâdet buyurup, ümmet-i merhûmeye dahi huzûr-ı felâh-neşûrunu tezkîr ederek mezîd-i huşû‘ ve huzû‘a mübâderet etmek irâde-i ezeliyye-i ilâhiyye; Allâhü Te‘âlâ Cenâb-ı Hakk’ın ümmet-i Muhammediyye’nin musallîlerinden hicâbı ref‘ edip zât-ı şefâ‘at-âyât-ı Muhammediyye’yi namazda bulunduklarını göstermeye işâret-i ûlâ me’mûldür. Bu sûretle Şihâb Gazâlî’nin kelâmını te’yîd etmişdir.",
+          "Ke-zâlik e’imme-i Şâfi‘iyye’den İmâm Sühreverdî ‘Avârifü’l-Me‘ârif’inde ehl-i kurbun namazlarında mümessel olan bu mes’eleye müte‘allik kelâmından birisi, ehl-i kurb namazlarında Fahr-i Âlem’i ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          " kalb gözünün arasında temsîl ve tasvîr eyledikleri hâlde selâm verirler, demekden ibâretdir. İbn Hacer-i Mekkî ‘Şerh-i Şemâ’il’de Sühreverdî’nin kelâmına muvâfık bir beyânda bulunmuşdur. Celâleddîn-i Süyûtî ‘Tenvîrü’l-Halek fî Rü’yeti’n-Nebî ve’l-Melek’ nâm kitâbında bu bâbda bast-ı kelâm eder. Reîsü’l-müfessirîn İbn Abbâs’dan şöylece nakl u hikâye eder: Resûl-i Ekrem ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          "’i âlem-i menâmda gördüm. İzhâr-ı şefkat ve muhabbet buyurdular. Ba‘dehû ümmehât-ı mü’minînden birisini ziyâret etdim. Âyîneye Resûlullâh’ı bana gösterdi. Baktığımda sûret-i nûrâniyye-i Muhammediyye’yi gördüm; kendi sûretimi görmedim. İşte bu hâl ıstılâh-ı sûfiyyede râbıtanın netîce ve semeresidir. Fenâ fî sûreti’r-râbıta budur. Bu nakillere göre i‘tirâz sûret-i",
           {
             "kind": "break",
             "text": "Matbu s. 37"
           },
-          "Nebîsi’nin sûretinin zuhur etmesinde değildir. Belki râbıtanın sûretinedir.\" denilirse, buna cevâb şudur: Bu hâl, peygamberlere mahsûs hâllerden değildir. Zîrâ peygamberlerin hasâ’isım ve bilhâssa Fahr-i Âlem’in “sallallâhü aleyhi ve sellem” hasâ’isım, kendisine mahsûs hâllerini Fıkh ilminde müctehid âlimler ve dînin esâslarını bildiren büyük imâmlar biraraya getirmişler, toplamışlardır. Bu hâli, o hâllerin arasında saymamışlardır. Fıkh ilmi ve Usûl-i Fıkh ilmi kâ‘idelerindendir ki, Peygamber “Aleyhissalâtü Vesselâm”ın her hâline ya‘nî hasâ’isından başka hâllerine ümmeti ve bilhâssa ümmetinden hakîkî vârisleri olan ârifler de ve âlimler de dâhildir. Bu bâbda Fıkh ilmine ve Usûl-i Fıkh ilmine mürâce‘at etmek lâzımdır. Evliyânın büyükleri bunu böylece isbât etmişlerdir.",
-          "Nemâzda Allâhü Teâlâ’nın Rasûlü “Sallallâhü Aleyhi Ve Sellem” ile konuşmanın nemâzı ifsâd etmemesi, bozmaması Allâhü Teâlâ’nın peygamberlerine “aleyhimüssalâtü vesselâm” tahsîs ettiği hâllerdendir. Nemâz esnâsında evliyâ ile konuşmak, câ’iz değildir. Muhammed Aleyhissalâtü Vesselâm’ın sûretini ihzâr ya‘nî gözünün önünde hâzır etmek ve şerefli huzûrlarında olduğu gibi o sûretin sâhibine şifâhen, ağızla, sözle salât ve selâm etmek Makâm-ı Mahmûd sâhibinin “sallallâhü aleyhi ve sellem” husûsıyyetlerinden olduğundan, kâmil ve mükemmil mürşid de Server-i Alem’in “sallallâhü aleyhi ve sellem” hakîkî vârislerinden bulunduğundan, kâmil ve mükemmil mürşidin sûretini gözünün önüne getirmenin ve mübârek rûhâniyyetinden istimdâd etmenin câ’iz olduğu gâyet âşikârdır. İşte nasîbli gözlerin görmesi, fâ’idelenmesi için bu bahsin bu sahîfeye nakş edilmesi, yazılması şâyândır ve lâyıkdır.",
-          "Şâfi‘î Mezhebi imâmlarından Celâlüddîn’in “Tabekât-i Kübrâ”sının kerâmetlerin çeşitlerinin yazılı olduğu kısmında, kerametlerin yirmi ikinci nev‘inde diyor ki: “Allâhü Teâlâ’nın velîlerinin muhtelif tavrlar, hâller ile hâllere, tavrlara bürünmesi, tesavvuf büyüklerinin ‘âlem-i misâl’ dedikleri hâldir. Ve tesavvuf büyükleri, evliyânın ruhlarının tecessüd ederek y a ‘nî cesedlere, bedenlere bürünerek misâl âleminden muhtelif suretlerde zâhir olduklarını Meryem ‘Radıyallâhü A nhâ’ Sûresi’nde, me’âlen {Biz O’na ruhumuzu [Cebrâ’îl Aleyhisselâm’ı] gönderdik de O, kendisine [Meryem Radıyallâhü A n h â’ya] tıpkı bir insân suretinde göründü.} Âyet-i Kerîmesi’yle delil göstermişler; [Şeyh Seyyid Abdülkâdir-i Geylânî “Radıyallâhü A nh” Hazretleri’nin en hâss mulıiblerinden ve talebelerinden Melâmîler’in sultânı M usul’lu] Kadîbü’l-Bân’ın ma'lûm hikâyesini"
+          "Nebî’nin zuhûrunda değildir, belki sûret-i râbıtadadır. Denilirse cevâb budur ki: Bu hâl hasâis-i enbiyâdan değildir. Zîrâ hasâis-i enbiyâ ve husûsan Fahr-i Âlem’in ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          " hasâis-i fıkhiyyesi e’imme-i izâm ve e’imme-i kirâm cem‘ ve intişâr etmişlerdir. Bu hâli anların cümlesinden add etmemişlerdir. Ve fıkıh ve usûl-i fıkıh kavâ‘idindendir ki Peygamber ‘aleyhissalâtü vesselâm’ın her hâli, ya‘nî hasâisinden mâ‘adâsı ümmetine ve husûsan vâris-i mahsûs olan ‘urefâ ve ‘ulemâya dahi şâmildir. Bu bâbda fıkıh ve usûl-i fıkha mürâca‘at lâzımdır. Ekâbir-i evliyâ böylece isbât etmişlerdir. Namazda zât-ı Risâlet-me’âb ile tekellüm namazı ifsâd etmediği hasâis-i enbiyâdandır. Binâen aleyh evliyâ ile namazda tekellüm câiz değildir. Sûret-i Muhammediyye’yi ihzâr ve o sûretin sâhibine huzûrunda olduğunu, şifâhî salât u selâm ibtidâr etmek rûh-ı vücûd ve sâhib-i makâm-ı Mahmûd’un ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+          },
+          " hasâisinden olmadığından, ihzâr-ı sûret ve istimdâd ve isti‘ânet-i rûhâniyyet-i pîr-i kâmil-i mükemmil ki vâris-i Hazret-i Muhammedî’dir, câiz olduğu âşikârdır. İşte bu bahsin nakş-ı sahîfeye geçmesi şâyân ve sezâvârdır. E’imme-i Şâfi‘iyye’den Celâleddîn ‘Tabakât-ı Kübrâ’sında kerâmâtın envâ‘ını beyân sırasında kerâmetin yirmi ikinci nev‘inde diyor ki: Evliyânın etvâr-ı muhtelife ile tatavvur eden hâli, sûfiyye-i kirâmın âlem-i misâl dedikleri hâldir. Ve hazerât-ı sûfiyye ervâhın tecessüd ederek âlem-i misâlden sûret-i muhtelife zuhûruna dâ’ir kavlini bu hâl üzerine binâ etmişlerdir. ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا"
+          },
+          " âyet-i kerîmesinin delâletiyle âlem-i misâli bilip görmüşlerdir. Kadîbü’l-Bân’ın kazıyye-i ma‘lûmesini"
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 36–37 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 678–680."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 36–37."
       }
     },
     {
@@ -1610,22 +1729,44 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "ve sâ’ir buna benzer vak'aları nakl edip bu çeşit kerâmetlerden saymışlardır.”",
-          "Şâfi‘î Mezhebi imâmlarından Abdülvehhâb-i Şa‘rânî “Nefehâtü’l- Kudsiyye”smde, zikrin edeblerini yazdığı yerde “Müridin, iki gözünün ortasında mürşidinin suretini tehayyül etmesi, tesavvuf büyüklerine göre zikr âdâbının en mü’ekkedi, en kuvvetlisidir.” buyurmuşlardır.",
-          "Nakş-bendî Tarîkat-i Aliyyesi’nde “râbıta”mn ancak bu ma‘nâdan ibâret olduğu bu mübârek yolun büyüklerinin mu‘teber kitâblarının hemen hepsinde yazılıdır. Yine Şâfi‘î Mezhebi imâmlarından Allâme Halebî, “Buhârî Şerhi”nde diyor ki: “Şeytân, Server-i Âlem’in ‘sallallâhü teâlâ aleyhi ve sellem' pâk ve pâkîze sûretine girip de halka O’nun ‘sallallâhü aleyhi ve sellem’ aslî suretiyle görünmeye muktedir olamadığı gibi, kemâlâtın zirvesinde bulunan kâmil ve mükemmil mürşidlerin aslî sûretine girerek halka o aslî suretle görünmeye de muktedir olamaz.”",
-          "Söfiyyenin en büyüklerinden Allâme Seyyid Şerîf-i Cürcânî 'Şerh-i Mevâkıf ’ kitâbmın sonlarında İslâm fırkalarını bildirdiği kısmdan önce ve “Şerh-i Metâli(” kitâbına yaptığı hâşiyelerinin başlarında mürîdlere ve sâliklere evliyânın zuhûrunu, zâhir olan o sûretlerden hayâtları ve memâtlan hâlinde mürîdlerin ve sâliklerin feyz aldıklarını beyân etmiştir.",
-          "Hanefî Mezhebi imâmlarından ârif-i billâh Tâcüddîn-i Hanefî “Risâle-i Tâciyye”sinde Cenâb-i Halde’a vusûl yollarını beyân buyurduğu faslda diyor ki: “Allâhü Teâlâ’ya vâsıl olmanın üçüncü yolu, müşâhede makâmına kavuşmuş, Allâhü Teâlâ’nın zâtî sıfatlarının hakikatlerine gark",
+          "Ve sâ’ir buna benzer vukū‘âtı nakl edip bu nev‘-i kerâmâtdan ‘add etmişlerdir.",
+          "Ke-zâlik e’imme-i Şâfi‘iyye’den İmâm Abdülvehhâb Şa‘rânî Nefehâtü’l-Kudsiyye’sinde âdâb-ı zikri ta‘dâd ederken diyor ki: Mürîd şeyhini iki gözünün ortasında tahayyül etmelidir. İşte bu âdâb, sâdât-ı sûfiyye indinde âdâb-ı zikrin en ziyâde müekkedidir, buyurmuşlardır. Ma‘şer-i Nakşbendiyye indinde râbıtanın ancak bu ma‘nâdan ibâret olduğu kütüb-i mu‘teberelerinin cümle tasrîhâtındandır.",
+          "E’imme-i Şâfi‘iyye’den Allâme Cîlî Şerh-i Buhârî’sinde ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "ثُمَّ حُبِّبَ إِلَيْهِ الْخَلَاءُ"
+          },
+          " kavl-i şerîfin şerhi sırasında şeytânın sûret-i pâkîze-i peygamberiyeye misâl edebilmek, ya‘nî sûret-i nûrâniyye-i Muhammediyye’ye girip halka görünmeğe muktedir olmadığı gibi sâ‘id-i evc-i kemâl olan erbâb-ı velâyetin, ya‘nî velî-i kâmil-i mükemmil sûretine girip görünmekde muktedir olamaz, demişdir. Şu kadar var ki bu adem-i iktidâr için hilye-i şerîfe ile tahallî şartdır.",
+          "Ekâbir-i Hanefiyye’den Allâme Şerîf Cürcânî Şerh-i Mevâkıf’ın evâhirinde fırak-ı İslâmiyye’yi zikr etmeden evvel ve Şerh-i Metâli‘ üzerine olan havâşîsinin evâilinde mürîdân ve sâlikîne sûret-i evliyânın zuhûrunu ve ol sûret-i zâhireden hâl-i hayât ve memâtda mürîdânın ahz-ı feyz almalarının sıhhatini nakş-tırâz-ı sahîfede beyân etmişdir.",
+          "Ke-zâlik e’imme-i Hanefiyye’den İmâm ‘Ârif billâh Tâcüddîn-i Hanefî Risâle-i Nâciye’sinde Cenâb-ı Hakk’a vusûl yollarını beyân buyurduğu faslda der ki: Üçüncü yol, makām-ı müşâhedeye vâriş ve sıfât-ı zâtiyye ile mütehakkık ",
           {
             "kind": "break",
             "text": "Matbu s. 39"
           },
-          "olmuş kâmil bir mürşide râbıta etmektir. Zîrâ bu sıfâtları hâ ’iz bir kâmil ve mükemmil şeyhi görmek {Onlar öyle kullardır ki, görüldükleri zemân Allâhü Teâlâ zikr edilir, hâtırlanır!} kelâmının muktezâsınca zikrin f â ’idesi müridin kalbinde peydâ olur. Onlarla sohbet de {Onlar, Allâh’ın celîsleridir y a ‘nî Allâhü Teâlâ’nın meclisinde olanlardır.} Hadîs-i Şerifi mûcebince zikr edilen hakikate kavuşturur. ”",
-          "“Ey Allâhü Teâlâ’nın rızâsına kavuşturan yolun yolcusu! Sana lâzım olan, kâmil ve mükemmil bir mürşidin şerefli sûretini hayâlinin hazînesinde ezberleyip o şerefli sureti gözünün önüne getirerek ve o suretin sâhibinin nurlarla dolu ve nârlarla dolduran kalbine teveccüh etmen, her bir zerreni ona çevirmendir! Böylelikle gaybet, feııâ ve kendinden geçmek hâlleri hâsıl olsun! Eğer terakkiden geri kaldıysan ya'nî terakkiye mazhar olamadıysan, şeyhin sûretini sağ omuzunda farz edip omuzundan kalbe doğru mevhûm, hayâli bir çizgi farz ederek şeyhinin sûretini o çizgi üzerinde kalbine indir ve o sûreti kalbinde muhâfaza et! Böylece gaybet, kendinden geçmek ve kendinde olmamak hâllerine kavuşman kuvvetle ümîd edilir.” Tahkîkî îmâna kavuşanların sultânı, son devr muhakkik âlimlerin gözbebeği Abdülganî-i Nâblüsî “Tâciyye' risâlesinde “Kün Şerhi”nde böylece beyân buyurmuşlardır.",
-          "Ey sâlik! Bu devlet, çok çalışmanın ve çok gayret etmenin meyvesi olarak ele geçer. Bu büyük devleti boşu boşuna vermezler. Ve’n-Necmi Sûresi’nde, me’âlen {İnsân için kendi sa‘yinden, çalışmasından başka bir şey yoktur.} buyurulmuştur. Hanbelî Mezhebi’nin en büyük imâmlarından Abdülkâdir-i Cîlî, tesavvuf büyüklerine intisâb eden mürîdler için bu büyüklere yapılan kalbi râbıtayı şerh etmiştir. İşte bu râbıta sebebiyle müridin, bâtınî yolla evliyâdan fâ’idelere, feyzlere kavuşmasının muhakkak olduğunu; zâhirde Allâhü Teâlâ’nın velîlerinin iltifâtına mazhar olamamakta bir be’s bulunmadığını; Allâhü Teâlâ’nın velîleriyle bu çeşit râbıtası olmayanların"
+          "olmuş olan kâmile râbıtadır. Zîrâ bu sıfatla muttasıf olan şeyh-i kâmili görmek ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "الَّذِينَ إِذَا رُؤُوا ذُكِرَ اللَّهُ"
+          },
+          " kelâmının muktezâsınca fâ’ide-i zikri kalb-i mürîdde peydâ eder. Onun sohbeti dahi ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "هُمْ جُلَسَاءُ اللَّهِ"
+          },
+          " hadîs-i şerîfinin mûcebince zikr-i hakîkatin sıhhatini intâc eder.",
+          "Ey sâlik-i râh-ı Hudâ! Sana lâzım olan şeyh-i kâmil ve mükemmilin sûret-i şerîfesini hazîne-i hayâlinde hıfz edip evvelce kalb-i sanavberîke müteveccih olasın tâ ki gaybet ve fenâ ve bî-hûdluk hâsıl ola. Eğer terakkîden geri kalırsan, ya‘nî mazhar-ı terakkî olamadınsa, sûret-i şeyhîyi sağ omuzunda farz edip omuzundan kalbe doğru bir emr-i mümted, ya‘nî hat-ı mevhûm farz ider, sûret-i şeyhîyi ol hat üzerinden kalbe indirir ve kalbinde muhâfaza edersin. Gaybet ve fenâ ve bî-hûdluk husûlü kuvvetli olur me’mûldür. Böylece sana kudvetü’l-muhakkikîn, zübdetü’l-müte’ahhirîn Abdülganî en-Nâblusî Tâciyye nâm risâlenin üzerindeki şerhinde beyân buyurmuşlardır: Ey sâlik, bunun husûlü sa‘y u gayret meyvesidir. Bu devleti boş boşuna vermezler. ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "وَلَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى"
+          },
+          "E’imme-i Hanâbile’den İmâm-ı efham Abdülkâdir-i Cîlî sâdât-ı sûfiyyeye intisâb eden mürîdâne evliyâya râbıta-i kalbiyyeyi şart kılmışdır. İşbu râbıta vesîlesiyle evliyâ-yı kirâmdan bâtınen istifâde edebilmesi derkârdır. Zâhirde cânib-i evliyâdan mazhar-ı iltifât olunmamasında be’s yokdur. Hazerât-ı evliyâ ile bu nev‘ râbıtası olmayan yabancılar ise"
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 38–39 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 680–681."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 38–39."
       }
     },
     {
@@ -1670,26 +1811,33 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "evliyânın bâtınından fâ’idelenemediklerinden, zâhirdeki iltifâtlanna meftûn olup dâ’imâ kendilerine iltifât olunmasını beklediklerini İmâm-i Sühreverdî “A vârif’ kitâbının “Şeyh İle Müridin Sohbetlerinin Âdabı” faslında ifâde buyurmuşlardır.",
-          "Yine Hanbelî Mezhebi imâmlarından Şemsüddîn İbnü’n-Nu‘aym “Rûh” adlı kitâbında diyor ki: “Ruhun bedenin işlerinden ve hâllerinden bambaşka hâlleri ve işleri vardır ki, dâ’imâ refîk-ı aiâda bulunur; ölünün bedenine muttesıldır, bitişiktir. Şöyle ki, o ruhun sâhibine selâm verilse, refik-ı a i âda olan o rûh, bulunduğu mekânından o selâmı alır ve selâma cevâb verir.”",
-          "İbnü’I-Kayyım’ın bu kelâmı İmâm-i Süyûtî’nin “El-Müncelî Fî Tetavvurii-VelT kitâbında zikr edilmiştir.",
-          "Bu ma‘nâya dâ’ir evliyânın nasslan, delilleri buraya kadar yazılanlardan çoktur. Allâhü Teâlâ’nın velîlerinin âhirete irtihâl etmelerinden sonra bir çeşit tesarrufa mâlik oldukları da evliyânın nasslanndan, delîllerindendir. Tahkiki îmân mertebesine kavuşmuş âlimlerin pek çoğu bu gâyet vâzıh meslekler ya‘nî apaçık yollar hakkında risâleler te’lîf ettiklerinden, Allâhü Teâlâ’nın tevfîkıyle ve lutfuyla ledünnî ma‘rifetlere kavuşmuş kâmil ve mükemmil mürşidlerin marifetler harmanından kırıntılar hâlinde de olsa toplanıp yazılan sayısız eserler olduğundan kalbin ma‘nevî helâki demek olan Allâhü Teâlâ’mn velî kullarının hâllerini, şânlarım inkâr etmekten şiddetle ictinâb etmeyi, onları inkâr etmekten, onlara dil uzatmaktan çok sakınmayı ihtâr etmişlerdir.",
-          "îmâm-i Süyûtî Hazretleri, aynı kitâbında Mâliki Mezhebi’nin en büyük imâmlarından olup da meşhûr “Muhtesar” kitâbını te’lîf eden Şeyh Halil’in, bu bâbda herbir kelimesi birer mücevher, birer inci hükmünde olarak şöyle yazdığını bildirmektedir: “Velî olanlar, velâyet makâmlarımn hakikatlerine lıakku ’l-yakîn mertebesinden kavuştuklarında rûhâniyyet yoluyla tesavvurları, çeşîtli sûretlere girmeleri y a ‘nî kendilerine Allâhü Teâlâ’nın indinden çeşîtli sûretlere ve şekllere girmek kudreti ihsân edilir. Bu, emr-i mümkindir ya ‘nî muhâl değildir. Zîrâ muhtelif ve müte ‘addid sûretlerde zuhur etmek, rûhâniyyetle alâkalıdır; cismânî değildir. Rûhâniyyetde de müzâhame ya ‘nî zahmet, darlık, izdiham, meşakkat yoktur.”",
+          "bil‘akis cihet-i bâtından fâide-mend olamadıklarından ancak zâhirdeki iltifâta meftûn kalırlar, deyü ta‘lîm-fermân-ı kulûb-ı râbıta-âşinâyân buyurmuş oldukları İmâm Sühreverdî’nin Avârif’inde şeyh ile mürîdin âdâbını hâvî olan bâbda nakş-ı sahîfe-i ifâde buyurmuşlardır.",
+          "Eimme-i Hanâbile’den allâme-i zamân Şemsüddîn İbnü’l-Kayyim Kitâbü’r-Rûh’unda der ki: Şân-ı bedenden başka olarak rûh içün bir şân-ı âhar vardır ki dâimâ refîk-i a‘lâda bulunur ve beden-i meyyite muttasıldır. Şöyle ki bir kimse ol rûhun sâhibine selâm verse refîk-i a‘lâda olan rûh bulunduğu mekândan redd-i selâm eder.",
+          "Bu kelâm İmâm Süyûtî’nin Kitâbü’l-Müncelî’sinde zikr edilmişdir. Bu ma‘nâya dâir nusûs-ı evliyâ bâlâda zikr edilen akvâlden çokdur. Bunlardan birisi hazerât-ı evliyâ irtihâl-i dâr-ı bekā etdiklerinden sonra bir nev‘ tasarrufa mâlik olduklarını tasrîh etmişlerdir.",
+          "Muhakkikîn-i kirâmdan pek çok zevât-ı pâkîze-sıfât mesâlik-i vâzıha üzerine resâil te’lîf buyurmuş olmaları sebebiyle hûşe-çîn-i hırmen-i tevfîk-i İlâhî olanların mehâlik-i ma‘neviyyeden olan inkâr-ı mesâlik-i evliyâ ve cühûd-i usûl-i sâdât-ı asfiyâdan hazer eylemeleri ihtâr etmişlerdir.",
+          "Eimme-i Mâlikiyye’den sâhib-i muhtasar-ı meşhûr İmâm-ı Celîl Şeyh Halîl bu bâbda şu vechile nâsir-i cevâhir-i güftâr oluyorlar ki: Velî olan velâyetinde mütehakkık olunca rûhâniyet yüzünden tasavvuru mümkindir. Ya‘nî kendüsüne min indillâh suver-i adîde ile musavver olmasına kudret veriliyor. Bu da bir emr-i mümkindir, muhâl değildir. Zîrâ suver-i müteaddidede zuhûr eden rûhâniyetdir, cismâniyet değildir. Rûhâniyetde ise müzâhame yokdur.",
           {
             "kind": "break",
             "text": "Matbu s. 41"
           },
-          "Yine İmâm-i Süyûtî “El- Müncelî Fî Tetavvuri’l-V eir risâlesinde Mâliki Mezhebi’nin en büyük imâmlarından Ebu’l-Abbâs-i M ürsî’den ve Ahmed bin Atâ’ullâh-i İskenderî’den bu tafsile yakın nakller îrâd etmiştir.",
-          "Buraya kadar yazılan mücevher hükmündeki nakller, nârlarını akllara saçınca, bu kadar çok allâmenin, âlimin, tesavvuf büyüklerinin gâyet açık, sarih olarak bildirdikleri bu hakikatleri inkâr etmenin Şer‘an ve aklen kâbil ve câ’iz olmadığı meydâna çıkmış olur.",
-          "Binâ’en aleyh, gerek bu mes’elede ve gerekse diğer mes’elelerde aşk şerâbından serhöş olan, İlâhî muhabbetin bâdesinden her ân içen evliyâya dil uzatmaktan, ta‘n etmekten, i‘tirâzı uzatmaktan hazer etmeli, çok sakınmalıdır. Hakk ehli ile bâtıl ehlinin arasını fark ve temyiz etmek, ayırmak tarîkatin şartıdır. Bu da ilmlerin en gâmızı, müşkili, en girifti; ma‘lûmâtın da en zorudur. Zîrâ bâtıl ehli Hakk ehline o kadar çok benzemiştir ki, farkı ancak basiretin, kalb gözünün nûruyla keşf olunur. Basireti demir gibi sağlam, keskin olmayanlar, zâhir-perestlere ya‘nî dâ’imâ başgözüyle gördükleriyle iktifâ edip bâtınî hakikatlere vukûfiyyeti olmayanlara çâbucak meftûn olurlar, bağlanırlar.",
-          "Ey Rabbimiz! Bize hakkı hakk olarak göster ve ona ittibâ‘a etmek nkmetiyle, tâbi‘ olmak rızkıyla nzklandır! Bâtılı da bâtıl olarak görmek ve ondan ictinâb etmek ni‘metiyle bizi nzklandır! Bu devlet, herkese nasîb olmaz. Fârisî mısrâ‘:",
-          "în devletîst kenûn tâ gerâ dehend!",
-          "[Bu büyük devleti bugün kime verirler!]",
-          "Allâhü Teâlâ’nın muhiblerinin İlâhî muhabbeti “şerâb”a benzettikleri ciğerleri aşk âteşiyle ve hakîkî muhabbetle yanmış, kavrulmuş velâyet ehlinin, evliyânın ittifâkıyla sübût derecesine varmıştır. Benzetmek yönü de şerâbın, vücûdun bütün kuvvetlerini, zâhirî ve bâtınî cevherlerini ta‘tîl etmesi, âtıl, hareketsiz bırakmasıdır. Kâmil ve mükemmil mürşidin kalbi, şerâbın kadehine benzetilmiştir. Allâhü Teâlâ’nın muhabbeti, derd ve muhabbet ehlinin kalbindedir. Kâmil ve mükemmil şeyhin vücûdu, şerâbın büyük şişesine"
+          "İmâm-ı Celîl Süyûtî Kitâbü’l-Müncelî’de zikr ediyor ki yine kitâb-ı mezkûrda eimme-i Mâlikiyye’den el-imâmeyn el-hümâmeyn Ebü’l-Abbâs el-Mürsî ve Ahmed İbn Atâillâh el-İskenderî’den bu tafsîle karîb nakller îrâd edilmişdir.",
+          "Bu cevâhir-i kavl fürûğ-bahş-ı ukūl olunca bu kadar ulemâ-yı a‘lâm ve evliyâ-yı kirâm hazerâtının tasrîh buyurmuş oldukları mesâili inkâr etmeğe hiçbir mesâğ-ı aklî ve şer‘î olmadığını anlarlar. Binâenaleyh gerek bu mes’elede ve gerek mesâil-i sâirede ser-mest-i sahbâ-yı aşk ve dürd-keşân-ı telh-bâde-i muhabbet-i İlâhiyye olan evliyâya lisân-ı ta‘n ve i‘tirâzı kûtâh eylemek gerek.",
+          "Şu kadar var ki muhikk ile mubtilin arasını fark ve temyîz eylemek şart-ı tarîkdir. Bu da ağmaz-ı ulûm ve as‘ab-ı ma‘lûmâtdandır. Zîrâ mubtil o kadar şebîh-i muhikk olmuşdur ki nûr-ı basar-ı basîret ancak keşf eder. Basîreti hadîde olmayan zâhir-perestlere tîz meftûn olur.",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "[ربنا أرنا الحق حقا وارزقنا اتباعه وأرنا الباطل باطلا وارزقنا اجتنابه]"
+          },
+          "Bu devlet herkese nasîb olmaz.",
+          {
+            "kind": "script",
+            "lang": "fa",
+            "text": "این دولتیست کنون تا کرا دهند"
+          },
+          "Ciger-sûhte-i âteş-i aşk ve muhabbet-i hakîkî olan ehl-i velâyetin ittifâkıyla derece-i sübûta varmışdır. Tâife-i muhibbîn muhabbet-i İlâhiyyeyi şarâba teşbîh buyurmuşlardır. Vech-i müşâbehet ta‘tîl-i kuvâ ve cevârih-i zâhiriyye ve bâtıniyyedir. Kalb-i kâmil şarâbın kadehine teşbîh edilmişdir. Muhabbetullâh ehl-i derd ve muhabbetin kalbindedir. Şeyh-i kâmilin vücûdu şarâbın büyük şîşesine"
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 40–41 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 681–682."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 40–41."
       }
     },
     {
@@ -1732,29 +1880,41 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "benzetilmiştir ki, baştan başa muhabbettir. Ma‘rifet ehli âşığın her uzvunda, her kemiğinde, her damarında muhabbet âteşinin harâreti, kıvılcımları zâhir olur. Ârif-i billâh olan zâtın yüce sîmâsı ve tecellî nûrlannın parladığı mübârek yüzü, içinde hangi çeşit şerâbın olduğunu gösteren şerâb şişesinin ağzındaki kırmızı mühre benzetilmiştir. Binâ’enaleyh, ma‘rifet ehli âşığın iç uzvları ma‘nevî muhabbetin âteşiyle yanmış, kavrulmuş; âdetâ muhabbetde mahv olmuştur. Allâhü Teâlâ’nın velîleri arasında “Âşıkların Sultânı” diye meşhûr Mâliki Mezhebi’nden ve Kâdirî Tarîkati’nden Ömer İbn-i Fâriz’in pek ma‘rûf “Dîvân”ındaki “Hamriyye Kasidesi”nin bu hakîkî ma‘nevî şerâbı tâm bir fesâhatle ve belâgatle tavsif ve ta‘rîf ettiği pek latif beyti şudur:",
-          "Ve lev nezara’n-nüdmânü hatme inâ’i-hâ",
-          "Le-eskera-hüm min dûni-hâ zâlike’l-hatmü",
-          "Me’âlinin hulâsası şudur: “Bizim şerâbınuz öyle bir şerâbdır ki, eğer meclis ehli yalnız onun zarfının üzerindeki mühre nazar etseler, şerâbı içmeksizin serhöş olurlar. İşte yalnız bu mühre y a ‘nî Hakk’a yakınlık derecelerinde terakki edip de vücûdu temâmen Allâhü Teâlâ’nın muhabbeti ile dolu kâmil ve mükemmil mürşidin se'âdetli sîmâsına nazar etseler, aşkda ve muhabbetde şerâbı bizzat içmeksizin hakîkî maksûd olan istiğrâka, İlâhi muhabbet ummânında gark olmaya nâ’il olurlar.” Bu şerefli râbıtayı inkâr edenlere, yolumuzun âdâbı îcâbı mücâdele ve münâzara etmeyerek, işte bu şerefli nakilleri ıttılâ‘ nazarlarına arz edilir. Kaderinde velâyet ehlinin muhabbetinden ve aşkından ezel gününde bir yudum nasibi olanlar, ânında insâf nazarıyla nazar ederler ve bu şerefli râbıtanın hakikatlerini teslim etmekten, bu şerefli hakikatlere teslim olmaktan gayri mecâlleri",
+          "teşbîh edilmişdir ki serâser muhabbetdir. Ârif-i âşıkın her uzvunda, her azmında, her ırkında iltihâb-ı nâre-i muhabbet zâhir olur. Ârif-i billâh olan zâtın sîmâ-yı aliyye ve tal‘at-ı behiyyesi şarâb şişesinin ağzındaki kırmızı mühre teşbîh edilmişdir ki şişede şarâb olduğuna ve şarâbın katı nev‘inden olduğuna alâmetler vardır.",
+          "Binâenaleyh ahşâ-yı bâtıniyyesi âteş-i ma‘nevî-i muhabbetle yanmış, kavrulmuş, âdetâ muhabbetde mahv u nâ-bûd olmuş, beyne’l-evliyâ Sultânü’l-âşıkîn diye kesb-i iştihâr etmiş, tarîkı Kādirî ve mezhebi Mâlikî olan Ömer İbn Fârız, dîvân-ı ma‘rûfundan Hamriyye nâm kasîde-i ma‘rûfesinde bu şarâb-ı ma‘nevî-i hakîkîyi tavsîf ve ta‘rîf ederken fıkarât-ı tavsîfiyyesinden birisi kemâl-i fesâhat ve belâgatle îrâd etdiği şu beyt-i latîfdir:",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "ولو نظر الندمان ختم إنائها\nلأسكرهم من دونها ذلك الختم"
+          },
+          "Hulâsa-i meâli: Bizim şarâbımız öyle bir şarâbdır ki eğer nedmân, ya‘nî ehl-i meclis yalnız anın zarfının üzerindeki mühre nazar etseler, şarâbı içmeksizin sekrân olurlar. İşte yalnız bu mühre, medâric-i kurb-i ilâhîye terakkî edip vücûdu tamâmıyla hubb-i ilâhî ile memlû olan mürşid-i kâmil-i mükemmilin sîmâ-yı saâdet-nümâsına nazar etseler, aşk ve muhabbetde şarâbı bi’z-zât içmeksizin maksûd-ı hakîkî olan istiğrâka nâil olurlar demekdir.",
+          "Bu râbıta-i şerîfeyi inkâr eden zevâta, tarîkatimizin âdâbı vechiyle mücâdele ve münâzara etmeyerek işbu nukūl-i şerîfe bir kerre nazar-ı ıttılâına arz ediliyor. Kaderinde ehl-i velâyetin hubb ve aşkından rûz-ı ezelde bir cür‘a nasîbi olanlar ânında nazar-ı insâf ile bakarlar, teslîmden gayrı mecâlleri",
           {
             "kind": "break",
             "text": "Matbu s. 43"
           },
-          "kalmaz. Şâyed ezellerin ezelinde mahrumluk, nasîbsizlik damgasıyla kalbleri damgalanmış ise, bu delillerin îrâd edilmesinin, ortaya konulmasının hiçbir fâ’idesi olmaz. Bu kelâmlar, yalnız tezkîr ve tenbîhdir! Mevlânâ Câmî, bunlar hakkında muhtesar bir rubâ‘î söylemiştir. Burada yazılması pek muvâfıkdır:",
-          "Kâsırî ger koned în tâ’ife-râ ta‘n-i kusûr",
-          "Hâşe li’llâh, ne ber-ârem be-zebân în gelle-râ",
-          "Heme şîrân-i cihan beste-i în Silsile-end",
-          "Rûbe ez-hîle çi sân be-gosled în Silsile-râ1391 0",
-          "Ya‘nî “Aklı, fikri, zekâsı, idrâki, nazarı kısa olan kimse, bu yüce taifeye ya'nî Nakş-bendî Tarikat-i Aliyyesi’ne ta‘n ederse; onlarda kusûr görürse, hâşâ ki ben bu şikâyeti ağzıma alayım! Zîrâ cihânın bütün arslanları bu Silsile’ye, bu zencîre bağlıdırlar. Tilki, bu zencîri dişleriyle kırmaya çalışır ise de, ancak dişlerinin kırıldığıyla kalır.”",
-          "Fârisî beyit ve tercemesi:",
-          "Çerâgî-râ ki îzid ber-fürûzed",
-          "Her ân kes bef koned rîşeş ki sûzed1411",
-          "Ya‘nî, “Cenâb-i Hakk’ın yaktığı çırâyı üfürmeye, söndürmeye çalışanın ancak sakâlları tutuşur!”",
-          "Yâ Allâh! Bizi senin muhabbetinin, senin sevdiklerinin ve senin nzâna kavuşturucu amellerin muhabbetinin rızkıyla nzklandır! Âlemlerin efendisine, müttekîlerin senedine, rasûllerin hüccetine; O’nun Ehl-i Beyti’nin ve Ashâb-i Kirâmı’nın hepsine salât ve selâm ederim!"
+          "kalmaz. Ve illâ ezelü’l-âzâlde dâğ-ı hırmânla muttasım olmuş ise îrâd-ı delâil fâide-mend olmaz. Bu kelâmlar yalnız tezkîr ve tenbîhdir. Mevlânâ Câmî bunların hakkında muhtasar bir rubâî söylemişdir, pek muvâfıkdır:",
+          {
+            "kind": "script",
+            "lang": "fa",
+            "text": "همه شیران جهان بسته این سلسله را\nروبه از حیله چه‌سان بگسلد این سلسله را\nقاصری گر کند این طایفه را طعن و قصور\nحاش لله که برآرم به زبان این گله را"
+          },
+          "Ya‘nî kûteh-endîş-i kāsır-nazar eğer bu tâife-i aliyyeye ta‘n eder ve anlarda kusûr görürler ise hâşâ ki ben bu şikâyeti ağzıma da almam. Zîrâ cümle cihân arslanları bu silsile ve zencîre bağlıdır. Tilki ise bu zencîri dişleriyle kırmaya koşar ise dişleri kırılmasından mâadâ bir fâide görmez.",
+          {
+            "kind": "script",
+            "lang": "fa",
+            "text": "چراغی را که ایزد برفروزد\nهر آن کسی پف کند ریشش بسوزد"
+          },
+          "Ya‘nî Cenâb-ı Hakk’ın yakdığı çerâğı üfürerek söndürmek isteyenin ancak sakalları tutuşur.",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "اللهم ارزقنا حبك وحب من يحبك وحب عمل يقربنا إليك، وصلى الله تعالى على سيد العالمين وسند المتقين وحجة المرسلين وعلى آله وصحبه أجمعين."
+          }
         ],
-        "status": "edition-draft",
-        "note": "Basılı s. 42–43 taramalarla karşılaştırıldı; belirgin OCR/aktarım hataları düzeltiliyor, bütünüyle kaynak edisyon olarak onaylanmış değildir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 682–683."
+        "note": "42. sayfadaki şarabın nev‘ini bildiren kelime harf izlerine göre “katı” okundu.",
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 42–43."
       }
     },
     {
@@ -2074,28 +2234,27 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "-i Celâl ve Kelime-i Tevhîd’in lisân ile telâffuzu ânında kalb, onların medlûl ve müsemmâlarından fâriğ ve gâfil ise bu zikr lağv olur, ya‘nî zikr değildir. Zikre tevakkuf eden sevâb ve fazîlete nâil olmaz. Kelâm-ı nâim olanın konuşmasına benzer. Fahr-i Âlem sallallâhü teâlâ aleyhi ve sellem Hazret-i Haydar’a radıyallâhu anh bu zikri, ya‘nî kalb ile berâber dilin zikrini ta‘lîm buyurmuşlardır. O’nun tarîkında bulunan Kâdirî, Şâzelî, Kübrevî, Mevlevî bu tarîki, ya‘nî bu zikri ihtiyâr buyurmuşlardır. Bu zikr ile kalbin tasfiyesi ağırdır; meşakkatli riyâzatlara ve sayısız mücâhedelere bağlıdır.",
-          "Zikr’in üçüncü kısmı yalnız lisânî zikirdir; ya‘nî dil ile yapılan zikirdir. Bu da zikre delâlet eden İsm-i Celâl’in, ya‘nî “Allâh” şerefli isminin ve Kelime-i Tevhîd’in dil ile söylenmesiyle olur ki avâm ancak bu zikri yapabilir. Bu zikr, turuk-ı aliyyenin, ya‘nî yüce tarîkatlerin esâslarında kıymetsizdir. Bu zemânda hakîkatten uzak kimseler, himmetleri noksân olduğundan bu zikr ile iktifâ etmişler ve “Tarîkat-ı aliyede yapılan zikr ancak budur!” diyerek avâmı iğfâl etmiş, halkı şübhe ve tereddüdde bırakmışlardır. Allahü Teâlâ onları ıslâh etsin!",
-          "“Allâh” şerefli isminin künhü ve hakîkati, nûrânî ve zulmânî perdelerin ötesinde bulunan, keyf ve keyfiyyetten, hâtıra, hayâle, akla, idrâke, vehme ve fehme dâhil olmaktan münezzeh bir Zât-ı Akdes’ten ibârettir.",
+          "Celâl ve Kelime-i Tevhîd'in lisân ile telaffuzu ânında kalb onların medlûl ve müsemmâlarından fâriğ ve gâfil ise bu zikr lağv olur; ya‘nî zikr değildir. Zikre tevakkuf eden sevâb ve fazîlete nâil olmaz. Kelâm-ı nâimin lağv olduğuna müşâbihdir.",
+          "Fahr-i Âlem sallallâhu teâlâ aleyhi ve sellem Hazret-i Haydar'a bu zikri ta‘lîm buyurmuşlardır. Anın tarîkinde bulunan Kâdirî, Şâzelî, Kübrevî, Mevlevî bu tarîki, ya‘nî bu zikri ihtiyâr buyurmuşlardır. Bu zikr ile tasfiye-i kalb, riyâzât-ı şâkka ve mücâhedât-ı kesîreye mütevakkıfdır.",
+          "Zikrin bir kısmı dahî yalnız zikr-i lisânîdir ki bu da zikre delâlet eden ism-i Celâl ve Kelime-i Tevhîd'in lisânen tekellümü ile olur ki avâm ancak bu nev‘i zikr edebilir. Bu ise esâsât-ı turuk-ı aliyye'de kıymetsizdir. Bu zemânda hakîkatden dûr olan kimselerin himmetleri noksân olduğundan bununla iktifâ etmişlerdir. Ve turuk-ı aliyye'de zikr ancak budur diye avâmı iğfâl ve halkı şübhe ve tereddüde bırakmışlardır. Aslahahumullâhu Teâlâ!",
+          "İsm-i Celâl (Allâh) künh ve hakîkati, nûrânî ve zulmânî hicâbların ötesinde bulunan ve keyf ve keyfiyyetden münezzeh, hâtıra ve hayâl ve akl ve derk ve vehm ve fehme dâhil olmayan bir Zât-ı Akdes'den ibâretdir.",
           {
             "kind": "script",
-            "text": "إن الله سبعين ألف حجاب إلى أمره فهو وراء الوراء ثم وراء الوراء ثم وراء الوراء وكلما خطر ببالك فإنه غير ذلك",
-            "lang": "ar"
+            "lang": "ar",
+            "text": "«إن الله سبعين ألف حجاب إلى أمره فهو وراء الوراء ثم وراء الوراء ثم وراء الوراء وكلما خطر ببالك فإنه غير ذلك»"
           },
-          "Bu kelâmlarla işâret buyurulmuştur. Bu bâbda kelimât-ı sûfiyye çoktur. Zikr, Zât’ı hâtırlamaktır. Belki Zât’dan başka her şeyi unutmaktır. Şu kadar var ki yolun başındaki mürîd, müsemmâyı isimsiz tehattur edemez, hâtırlayamaz. Âyet-i kerîmelerin, hadîs-i şerîflerin, Selef-i",
+          "Kelâmlarıyla işâret buyurmuşlardır. Bu bâbda kelimât-ı sûfiyye çokdur. Zikr, zâtı hâtırlamakdır; belki mâ-sivâyı unutmakdır. Şu kadar var ki mürîd-i mübtedî müsemmâyı isimsiz tahayyül edemez. Âyât-ı kerîme ve ehâdîs-i şerîfe ve Selef-i",
           {
             "kind": "break",
             "text": "Matbu s. 51"
           },
-          "Sâlihîn’in mergûbu olan zikr, Zât-ı Baht’tir; ya‘nî cemî‘ esmâ, sıfât, şuûn ve i‘tibârâtdan muarrâ bir Zât’ı tasavvur etmektir. Ve cümle kuyûd, hattâ kayd-ı ıtlâk dahî tasavvur edilmemelidir.",
-          "Buna binâen, bir ismin müsemmâsı olması dahî bir kayd olduğundan, zikrde tasavvur ve mülâhaza edilmeyecek ve edilmemek lâzımdır. Bu hâl, yolun ortalarında olan sâlikin hâlidir. Ma‘lûmdur ki o Zât, avâm, ya‘nî yolun daha başındaki sâlik için kâbil olmayan bir zikirdir. Binâenaleyh yolun başındaki sâlikin bir unvân ile o Zât’ı hâtırlaması lâzım gelir. O Zât bir cinsin envâ‘ ve efrâdından olmadığından herhangi bir hadd ve resm ile tasavvur edilemeyen Mutlak Vâhid Ferd’dir. Ferd’in ta‘rîfi de kâbil olmadığından hissî işâretlerle te‘ayyün etmesi lâzım gelir.",
-          "Meşhûd ve mahsûs dahî olmadığından hissî işâretlerle de ta‘yîn olunamaz. “Allâh” Celâl ismi o Zât’a delâlet ettiğinden evlâ ve lâzım olan, bu isim vâsıtasıyla yâd etmektir. Yolun başındaki sâlik Zât-ı Mutlak’ı çok kerre bu isim vâsıtasıyla hâtırladığı hâlde, tedrîcî olarak Zât-ı Akdes’i öylece mütesavver, ya‘nî melhûz ve mezkûr eder ki âdetâ ismi müsemmânın yabancısı olarak anlar.",
-          "Elbette ismin lafzı ve nakşı, hattâ kalbde hutûru hâdistir, ya‘nî yok iken sonradan yaratılmıştır. Müsemmâ, ya‘nî isimlendirilen ise kadîm ve ezelîdir. İsim ile müsemmânın arasındaki münâsebet ancak delâlet etmek ve delâlet edilmekten ibâret kalır. İsim Zât’ın aynısı olmadığından, isimleri zikredilen Zât’ın mugâyiri, başkası diye düşünmez ki Allâh’dan gayrisini tasavvur etmiş olsun da küfür olsun.",
-          "Bu tafsîlâtın tâm olarak îzâhı, ancak zevk ile hâsıl olması hasebiyle"
+          "Sâlihîn'in mergûbu olan zikr, Zât-ı Baht, ya‘nî cemî‘ esmâ ve sıfât ve şuûn ve i‘tibârâtdan muarrâ olan bir zât tasavvur edilecektir. Ve cemî‘ kuyûd, hattâ kayd-ı ıtlâk dahî tasavvur edilmeyecektir.",
+          "Binâenaleyh bir ismin müsemmâsı olması dahî bir kayd olduğundan zikrde tasavvur ve mülâhaza edilmeyecek ve edilmemek lâzımdır. Bu hâl sâlik-i mutavassıtın hâlidir. Ma‘lûmdur ki bu zât avâm, ya‘nî sâlik-i mübtedî için gayr-i kâbil-i zikrdir. Binâenaleyh mübtedînin bir unvân ile o zâtı hâtırlaması lâzım gelir. O zât bir cinsin envâ‘ ve efrâdından olmadığından hadd ve resm ile tasavvur edilemez. Bir ferd-i vâhid-i mutlaktır. Ferdin ta‘rîfi kâbil olmadığından işâret-i hissiyye ile ta‘yîni lâzım gelir.",
+          "Meşhûd ve mahsûs dahî olmadığından işâret-i hissiyye ile de ta‘yîn olunamaz. İsm-i Celîlullâh o zâta delâlet etdiğinden evlâ ve lâzım olan bu ism vâsıtasıyla yâd etmekdir. Sâlik-i mübtedî Zât-ı Mutlak'ı kesret ile bu ism vâsıtasıyla hâtırladığı hâlde tedrîcen tedrîcen Zât-ı Akdes öylece mütesavveri, ya‘nî melhûzu ve mezkûru olur ki âdetâ ismi müsemmânın yâbancısı olarak anlar. Elbette ismin lafzı ve nakşı ve hattâ kalbde hutûru hâdisdir. Müsemmâ ise kadîm ve ezelîdir. İsm ile müsemmâ arasındaki münâsebet ancak delâlet ve medlûliyyetde kalır. İsm ayn-ı zât olmadığından ismi zikr olunan zâtın mugâyiri diye düşünmez ki gayrullâhı tasavvur etmiş olsun da küfr olsun.",
+          "Bu tafsîlâtın tâm îzâhı ancak zevk ile hâsıl olması hasebiyle"
         ],
-        "status": "edition-draft",
-        "note": "Basılı s.50’deki Arapça alıntı taramadan geri kondu. Metnin kalanında neşir transliterasyonu ve yazım seçimleri bütünüyle yeniden kurulmadığı için taslak statüsündedir; Osmanlıca OCR gözden geçirilmemiştir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 687–688."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 50–51."
       }
     },
     {
@@ -2173,38 +2332,60 @@ window.ARVASI = {
           "Zevk erbâbının",
           {
             "kind": "script",
-            "text": "وَيَضِيقُ صَدْرِي وَلَا يَنْطَلِقُ لِسَانِي",
-            "lang": "ar"
+            "lang": "ar",
+            "text": "(يضيق صدري ولا ينطلق لساني)"
           },
-          "muktezâsıyla tahrîr ve takrîrleri, erbâb-ı ilme göre murâdı ifâdeden kâsır görülür. Kâdî Beydâvî’nin",
+          "muktezâsıyla tahrîr ve takrîrleri erbâb-ı ilme göre murâdı ifâdeden kâsır görülür. Kâdî Beydâvî'nin",
           {
             "kind": "script",
-            "text": "والاسم إن أريد به اللفظ فغير المسمى لأنه يتألف من أصوات مقطعة غير قارة ويختلف باختلاف الأمم والأعصار ويتعدد تارة ويتحد أخرى والمسمى لا يكون كذلك وإن أريد به ذات الشيء فهو المسمى لكن لم يشتهر بهذا اللفظ وإن أريد به الصفة كما هو عند الأشعري انقسم انقسام الصفة عنده إلى ما هو نفس المسمى وإلى ما هو غيره وإلى ما ليس هو ولا غيره",
-            "lang": "ar"
+            "lang": "ar",
+            "text": "[والاسم إن أريد به اللفظ فغير المسمى لأنه يتألف من أصوات مقطعة غير قارة ويختلف باختلاف الأمم والأعصار ويتعدد تارة ويتحد أخرى والمسمى لا يكون كذلك وإن أريد به ذات الشيء فهو المسمى لكن لم يشتهر بهذا اللفظ وإن أريد به الصفة كما هو عند الأشعري انقسم انقسام الصفة عنده إلى ما هو نفس المسمى وإلى ما هو غيره وإلى ما ليس هو ولا غيره]"
           },
-          "ibâresi mütâla‘a buyurulursa, bu mes’ele ilmen de hall edilmiş olur.",
-          "“Şerh-i Fusûs”un “Fass-ı İdrîs”inde bu mes’eleye azıcık temas eden şu ibâreyi tasavvur buyurunuz: “Esmâ-i İlâhiyye’den her bir isim, o ismin müştakkun minhî olan masdarı ile mukayyed ve mevsûf bir zât murâd olunur. O zât ise cümle evsâf-ı kâmile ve esmâ-i İlâhiyye ile mevsûf ve muttasıftır. Zâta delâlet ettiği haysiyyetiyle cümle evsâfa delâlet eder. Bu evsâfın temâyüzü ve tebâyünü ile Rabb, Hâlık, Musavvir gibi mütehayyiz ve münferid olur. Binâenaleyh isim, min haysü’z-zât ayn-ı müsemmâ ve min haysü’l-evsâf gayridir.”",
-          "Celâl ismi olan “Allâh” kelimesi, Kelime-i Tevhîd olan [لا إله إلا الله] ve Allâhü Teâlâ’nın diğer isimleri, velev ki kalben, rûhan ve sırran yâd edilse dahî, zikr olmayıp zikrin âletidirler. Zîrâ bunlar isim ve zikr edilen isimlerin delâlet ettiği müsemmâ olacaktır. “İsim, müsemmâdan gayrı değildir.” ibâresi, zâhirî mânâsı üzere mülâhaza edilirse kâğıda yazılmış, lisânda söylenmiş, kalbde hâtırlanmış olan kelimelerin “Allâh” olması lâzım gelir. Bunu ise değil âkıllar, çocuklar ve mecnûnlar bile kabûl etmez. Elbette müdhiş bir hayrete düşer. Şu kadar var ki lafızların iki vasfı vardır. Birisi lafzın",
+          "ibâresi mütâlaa buyurulursa bu mes’ele ilmen de hall edilmiş olur.",
+          "Şerh-i Fusûs'un Fass-ı İdrîs'inde bu mes’eleye azıcık temâs eden şu ibâreyi tasavvur buyurunuz. Esmâ-i İlâhiyye'den her bir ism, o ismin müştakkun minh olan masdarı ile mukayyed ve mevsûf bir zât murâd olunur. O zât ise cemî‘ evsâf-ı kâmile ve esmâ-i İlâhiyye ile mevsûf ve muttasıfdır. Zâta delâlet ettiği haysiyyetiyle cemî‘ evsâfa delâlet eder. Bu evsâfın temâyüz ve tebâyünü ile Rabb, Hâlık, Musavvir gibi mütehayyiz ve münferid olur. Binâenaleyh ism,",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "«من حيث الذات عين المسمى ومن حيث الصفات غير» — انتهى"
+          },
+          "İsm-i Celâl ve Kelime-i Tevhîd olan",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "[لا إله إلا الله]"
+          },
+          "ve esmâ-i sâire-i İlâhiyye, velev ki kalben ve rûhan ve sırran yâd edilse dahî zikr değildir; âlet-i zikrdir. Zîrâ bunlar ism ve mezkûr olan ismlerin medlûlü bulunan müsemmâ olacaktır.",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "«ليس الاسم غير المسمى»"
+          },
+          "ibâresi ma‘nâ-yı zâhirîsi üzere mülâhaza edilir ise kâğıdda ve menkûş, lisânen ve kalbde mezkûr olan kelimelerin Allâh olması lâzım gelir. Bunu ise âkıl değil, etfâl ve mecânîn kabul etmez. Elbette müdhiş bir hayrete düşer. Şu kadar var ki elfâzın iki vasfı vardır. Birisi lafzın",
           {
             "kind": "break",
             "text": "Matbu s. 53"
           },
-          "kendi nefsine mevzû olması, konulmasıdır ki Nahv ilminde “bu lafzın te’vîli” ta‘bîr olunur. O vakit isim müsemmânın aynısı denilebilir. Bu mes’ele Kelâm ilmiyle alâkalı bir mes’ele olduğundan, hasmı ilzâm için îrâd edilmiş bir delilin netîcesi olmak i‘tibârıyla bizim mevzû-ı bahsimiz değildir. Allâhü Teâlâ’ya kavuşturan yolların en yakını, en kolayı, en sağlamı, en kâmili ve en fazîletlisi olan Nakşibendiyye Tarîkat-ı Aliyyesi’nin ser-firâzları tâlîm-i tarîkatte mürîd-i mübtedîye şöyle tâlîm buyururlar: “İbtidâda zikr gerektir. Çâre yoktur. Kalbine teveccüh edip oturacaksın ve Allâh ismini, mübârek lafzını kalbin üzerinde hayâl tarîkiyle gezdireceksin. O vakit kasden hiçbir uzvunu tahrîk etmeyesin! Maksûd olan kalbe teveccüh etmendir. Kalbin sûretini tasavvur etmek değildir. Allâh lafz-ı mübâreğinin mânâsını, medlûlünü ve müsemmâsını keyfiyetten, kemmiyetten, nasıllıktan ve nicelikten ayrı olarak mülâhaza edip hiçbir sıfatı Allâh lafz-ı mübâreğine ilâve etmeyesin. Hâzır ve nâzır olmasını dahî mülâhaza etmeyesin.”",
-          "Nasıllığın ve niceliğin ötesindeki hakîkî basîti, kesret mülâhazasının hâricinde talep eylemek gerekir. Eğer zikr vaktinde mürşidin sûreti tekellüfsüz zâhir olursa, o sûreti dahî kalbde hıfz ederek Allâh kelime-i mübârekiyle meşgûl olmak gerekir. ",
+          "kendi nefsine mevzû‘ olması ki Nahv ilminde",
           {
             "kind": "script",
-            "text": "إِذَا رُؤُوا ذُكِرَ اللَّهُ",
-            "lang": "ar"
+            "lang": "ar",
+            "text": "«تأويل هذا اللفظ»"
           },
-          "hakîkatinin îcâb ettirdiği üzere zikrde başka bir tatlılık ve başka bir te’sîr hâsıl olur. Bu tafsîlât, yüksek mütâla‘alarınızdan geçerse zann ederim ki müşkiliniz hall olur. Bu esnâda havânın te’sîriyle mizâcım azıcık inhırâf ettiğinden cevâbın te’hîrini ma‘zûr görürsünüz, Efendim Hazretleri!",
+          "ta‘bîr olunur. O vakt ism müsemmânın aynıdır denilebilir. Bu mes’ele bir mes’ele-i kelâmiyye olduğundan, ilzâm-ı hasm için îrâd edilmiş bir delîlin netîcesi olmak i‘tibâriyle bizim mevzû‘-ı bahsimiz dâhil değildir. Allâhü Teâlâ'ya kavuşturan en akreb ve eshel ve akvâ ve ekmel ve efdal olan Tarîk-i Nakşbendiyye'nin ser-firâzları ta‘lîm-i tarîkatde mübtedîye şu vech ile ta‘lîm ederler: İbtidâda zikr gerekir; çâre bu kadar. Kalbine müteveccih olup oturursun ve Allâh ism-i mübârekini o kalb üzerinde tarîk-i hayâl ile gezdireceksin. Ya‘nî edersin. O vakit kasden hiçbir uzvunu tahrîk etmeyesin. Maksûd olan kalbe teveccühdür; kalbin sûretini tasavvur değildir. Allâh lafz-ı mübâreğinin ma‘nâ, medlûl ve müsemmâsını keyfiyet ve kemmiyyetden münezzeh mülâhaza edip hiçbir sıfatı ana zam eylemeyesin. Hâzır ve nâzır olmasını dahî mülâhaza etmeyesin. Zîrâ her ne ki mir’ât-ı kevnde zuhûr eder ise kevndir; kevnde olup basît-i hakîkîyi mülâhaza-i kesretden hâric taleb etmek gerekir.",
+          "Eğer zikr vaktinde sûret-i pîr bilâ-tekellüf zâhir olur ise o sûreti dahî kalbde hıfz ederek Allâh kelime-i mübârekesiyle meşgûl olmak gerekir.",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "[إذا رؤوا ذكر الله]"
+          },
+          "muktezâsıyla zikrde başka bir halâvet ve başka bir te’sîr hâsıl olur. Bu tafsîlât mütâlaa-i âliyelerinden geçerse müşkil hall olur zann ederim. Bu esnâda havânın te’sîriyle azıcık inhırâf-ı mizâc hâsıl olduğundan cevâbın te’hîrini ma‘zûr görürsünüz, Efendim Hazretleri!",
           {
             "kind": "signature",
-            "text": "Du‘âcıları es-Seyyid Abdülhakîm"
+            "text": "ed-Dâ‘î es-Seyyid Abdülhakîm"
           }
         ],
-        "status": "edition-draft",
-        "note": "Basılı s.52’deki iki Arapça alıntı ve s.53’teki [إذا ذكر الله] parçası taramadan geri kondu. Osmanlıca OCR bütün sayfalar için ayrıca kontrol edilmedi; bu Latin metin taslak statüsündedir.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 688–689."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 52–53."
       }
     },
     {
@@ -2274,40 +2455,34 @@ window.ARVASI = {
         ]
       },
       "latince": {
-        "status": "edition-draft",
-        "note": "54–55. sayfaların geçişi ve iki âyet baskıya göre düzeltildi.",
         "text": [
           {
             "kind": "title",
-            "text": "Şeyh Mazhar Cân-ı Cânân’ın mektûbâtından on birinci mektûb"
+            "text": "Şeyh Mazhar Cân-ı Cânân'ın Mektûbâtından on birinci mektûb: Zikr-i cehr ile zikr-i hafînin beyânındadır."
           },
-          "Zikr-i cehr ile zikr-i hafînin beyânındadır.",
-          "Hamdden ve salevâtdan sonra: Gizli değildir ki, Hanefî Mezhebi Fıkhı âlimlerinden bir tâ’ife “zikr-i cehri”yi inkâr etmekte gulüvv derecesine, ifrât mertebesine varmışlar ve “zikr-i cehri”nin harâm olduğuna fetvâ vermişlerdir.",
-          "Hadîs-i Şerif ve Usûl-i Hadîs-i Şerif âlimleri olan muhaddislerden ba'zısı “cehri zikrim Şer‘-i Şerife muvâfık olduğunu isbât edip “hafi zikr”den dahâ faziletli olduğu fikrini ta‘kîb etmişlerdir.",
-          "Bu her iki fırka da ifrât ve tefrit yoluna düşmüşler ve bu bahsde insâflıca söz söylememişlerdir. Bu mevzû‘un bir tenkîha ve muhâkemeye ihtiyâcı vardır.",
-          "Ma‘lûm olsun ki, “hâtırlamak” ma‘nâsından ibâret olan “zikri üç kısma taksim edilmiştir:",
-          "“Zikr”in bir kısmı, “kalb uyanık olmadığı hâlde yalnız dil ile yapılanı”dır. Bu ma‘nâ ise, i ‘tibârdan düşmüş olup gafletin kısmlarma dâhildir.",
-          "“Zikr”in ikinci kısmı, “dili hareket ettirmeksizin yalnız kalb ile yapılanı”dır. Bu ise sofilerin ıstılâhında “zikr-i hafi” ya‘nî “gizli zikir” ile ta‘bîr olunur. Sofi tâ’ifesinin murakabeleri bu “kalbî zikr” üzerinde binâ edilmiştir. Allâhü Teâlâ’nın rızâsına kavuşturan yüce tarîkatlerin hepsinde yapılagelen “zikr” budur. Bu kalbî zikrin dahî iki vechi vardır: Bir vechi, zikr edilen Zât-ı Baht’in ya‘nî Allâhü Teâlâ’nın hiçbir sıfât ile mülâhaza edilmeksizin sâlikin huzûr hâlidir. Veyâhûd sıfâtları mülâhaza ile berâber zikr edilenin kalbde hâzır olmasıdır, huzûrudur. Her iki vech dahî bu âyet-i kerîmeden me’hûzdur:",
+          "Ba‘de’l-hamd ve’s-salât: Mahfî değildir ki fukahâ-yı Hanefiyye'den bir tâife zikr-i cehrin inkârında gulüv etmişler ve hurmetine fetvâ vermişlerdir. Muhaddisînden ba‘zısı zikr-i cehrin meşrû‘iyyetini isbât edip zikr-i hafîye efdaliyyeti fikrini ta‘kîb etmişlerdir. Bu her iki ferîk ifrât ve tefrîte düşmüşlerdir. Ve insâfâne bu bahsde söz söylenmemişdir. Bu makam tenkîh ister, muhâkeme taleb eder.",
+          "Ma‘lûm olsun ki lafz-ı zikrin ma‘nâsı hâtırlamakdan ibâretdir; üç kısma münkasimdir. Birincisi, âgâhî-i kalbin zamîmesi olmaksızın yalnız zikr-i lisânîdir. Bu ma‘nâ i‘tibârdan sâkıtdır, aksâm-ı gafletdendir. İkincisi, hareket-i lisâniyye olmaksızın zikr-i kalbîdir. Bu ise ıstılâh-ı sûfiyyede zikr-i hafî ile ta‘bîr olunur. Tâife-i sûfiyyenin murâkabâtı bu zikr-i kalbî üzerine binâ edilir. Turuk-ı aliyyenin kâffesinden ma‘mûlün bih olan da budur. Bu zikrin dahî iki vechi üzeredir: Bir vechi, mezkûr olan Zât-ı Baht'ı hiçbir sıfat ile mülâhaza etmeyerek kalb-i sâlikde huzûrudur. Veyâhud mülâhaza-i sıfât ile beraber mezkûrun kalbde huzûrudur. Her iki vech dahî bu âyet-i kerîmeden me’hûzdur:",
           {
             "kind": "script",
             "lang": "ar",
-            "text": "وَاذْكُرْ رَبَّكَ فِي نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ الْجَهْرِ مِنَ الْقَوْلِ بِالْغُدُوِّ وَالْآصَالِ"
+            "text": "[وَاذْكُرْ رَبَّكَ فِي نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ الْجَهْرِ مِنَ الْقَوْلِ بِالْغُدُوِّ وَالْآصَالِ]"
           },
-          "İkinci vech, mezkûrun âlâ ve na‘mâsından olan mensûbâtın mülâhazasıyla berâber istihzârıdır. Bu ise eserden müessire istidlâl",
+          "İkinci vech, mezkûrun âlâ ve ni‘amâsından olan mensûbâtın mülâhazasıyla beraber istihzârdır. Bu ise eserden müessire istidlâl",
           {
             "kind": "break",
             "text": "Matbu s. 55"
           },
-          "tarîkidir. Bu ma‘nâ lisân-ı şer‘de fikr ile mu‘abberdir. Yakînin ziyâdesini müfîddir. Kitâb ve sünnet, ya‘nî Kur’ân ve hadîs, bu nev‘ zikrin fezâiliyle memlûdur.",
-          "Zikrin aksâm-ı selâsesinden üçüncü kısım zikr-i kalbî ile berâber olan zikr-i lisânîdir. Bu kısım aksâm-ı zikrin ekmelidir. Bu dahî iki vech üzeredir. Bir vechi zâkirin yalnız kendi nefsine ismâa iktifâsıdır. Ya‘nî zâkirin yalnız kendisi işidebilecek kadar ref‘-i savt etmesidir. Lisân-ı şer‘de zikr-i hafî ancak bu kısımdır.",
+          "tarîkdir. Bu ma‘nâ lisân-ı şer‘de tefekkür ile mu‘abberdir. Yakînin ziyâdesine müfîddir. Kitâb ve Sünnet, ya‘nî Kur’ân ve hadîs, bu nev‘ zikrin fezâiliyle memlûdür.",
+          "Zikrin aksâm-ı selâsesinden üçüncü kısım, zikr-i kalbî ile beraber zikr-i lisânîdir. Bu kısım aksâm-ı zikrin ekmelidir. Bu dahî iki vech üzeredir. Bir vechi zâkirin yalnız kendi nefsine ismâ‘a iktifâsıdır. Ya‘nî zâkirin yalnız kendisi işidebilecek kadar ref‘-i savt etmesidir. Lisân-ı şer‘de zikr-i hafî ancak bu kısımdır.",
           {
             "kind": "script",
             "lang": "ar",
-            "text": "ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً إِنَّهُ لَا يُحِبُّ الْمُعْتَدِينَ"
+            "text": "[ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً] [إِنَّهُ لَا يُحِبُّ الْمُعْتَدِينَ]"
           },
-          "âyât-ı kerîmesinden me’hûzdur. “Hem kalble ve hem de dil ile berâber yapılan zikr''in diğer vechi, “Kendinden gayrı başkasına da duyurulan zikr”dir. Buna Şer‘-i Şerif dilinde “zikr-i cehrT' ta‘bîr olunmuştur Ba‘zı husûsî mevkilerde “zikr-i hajT'den dahâ faziletli ise de, mutlakâ her mevki‘de “zikr-i hafT’den dahâ faziletli değildir. Bu çeşit “zikr-i cehrî”nin câ'iz kabûl edilmesinin hikmeti, ezân-i şerîfde ve cehri nemâzlarda fâtiha-i şerîfenin ve zamm-i sûrenin uyuyanları uyandırmak ve gâfilleri gafletden tenbîh etmek için cehri olarak kırâ’et edilmesine bağlı olarak Şer‘-i Şerife muvâfık kabûl edilmiş olmasıdır. Manzûr olan, beklenen de budur. Ancak “zikr-i hajT'deki hikmet, amelin kabûl edilmesine mâni‘ olan riyânın ve süm‘anın ya‘nî görsünler ve duysunlar diye niyyet etmek fesâdından amelini ve zikrini selâmetde bulundurmaktır. “Zikr-i hajT'nin “zikr-i cehri”ye fazlı, üstünlüğü ya‘nî mutlakâ dahâ faziletli olması Kitâb ve Sünnet ile sâbitdir. Mutlakâ ya‘nî gerek “tesavvufî zikr-i hajT' ve gerekse zikr edenin yalnızca kendisinin işitebileceği kadar bir sesle yapılan “lisânî zikr” olan “Şer‘î zikr-i hafi”dır."
+          "Âyât-ı kerîmesinden me’hûzdur. İkinci vech: nefsinden mâ‘adâ gayriye dahî ismâ‘ iden zikrdir. Bu da lisân-ı şer‘de zikr-i cehrî ta‘bîr olunmuştur. Mevâki‘-i mahsûsada zikr-i hafîden efdal ise de mutlakâ, ya‘nî her mevki‘de zikr-i hafîden efdal değildir. Bu nev‘ zikr-i cehrînin tecvîzi bir hikmete müsteniddir ki ezân ve cehrî olan namazlarda Fâtiha ve zamm-ı sûrenin kırâ’ati ikāz-ı nâimîn ve tenbîh-i gâfilîn için teşrî‘ edilmişdir. Manzûr da budur. Ammâ zikr-i hafîdeki hikmet mâni‘-i kabul-i amel olan riyâ ve süm‘anın fesâdından amelini ve zikrini selâmetde bulundurmasıdır. Zikr-i hafînin zikr-i cehrîye fazlı, ya‘nî mutlakâ efdal olması Kitâb ve Sünnet ile sâbitdir. Mutlakâ, ya‘nî gerek zikr-i hafî-i tasavvufî ki zikr-i kalbîdir ve gerek zikr-i hafî-i şer‘î ki bi’l-kelâm zâkirin kendisinin işidebileceği kadar"
         ],
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 689–690."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 54–55."
       }
     },
     {
@@ -2369,32 +2544,30 @@ window.ARVASI = {
         ]
       },
       "latince": {
-        "status": "edition-draft",
-        "note": "56–57. sayfa geçişi, hadîs, bölüm sonundaki Arapça ibare ve başlık baskıya göre düzeltildi.",
         "text": [
-          "zikr-i lisânîdir. Belki «إِنَّكُمْ لَا تَدْعُونَ أَصَمَّ وَلَا غَائِبًا» hadîs-i şerîfinde zikr-i cehrin memnûiyyeti münfehim olur.",
-          "Son asrlarda revâc kazanan mahsûs keyfiyyetlerle “cehri zikr” ve yapılagelen “murâkabe”ler, Kitâb ve Sünnet’den alınmamıştır. Belki tesavvuf yolunun büyükleri Feyyâz olan Allâhü Teâlâ’nın i‘lâmıyla ve ilhâmıyla almışlardır. Şer‘-i Şerif, bunda sâkitdir, suskundur. Bunlar, Şer‘-i Şerif ir. mübâhlar dâ’iresine dâhildir. Bunların inkârı Şef-i Şerife göre zarûrî olmayıp, fâ’ideleri mütehakkıkdır. Kitâb ve Sünnet ile sâbit olan zikrin, Kitâb ve Sünne: ile sâbit olmayan ancak mübâh ve fâ’ide verici olan zikrden dahâ fazileti: olduğu gâyet açık ve meydândadır.",
-          "Şeddâd bin Evs’in rivâyet ettiği Hadîs-i Şerif ile sâbit olan zikrde Allâhü Teâlâ’nin rasûllerinin ekmelinin “sallallâhü teâlâ aleyhi ve sellerrf Hazret-i Alî bin Ebî Tâlib’e “radıyallâhü teâlâ anh” ta Tim buyurdukları \"cehri zikr”, “cehr-i mutavassıt'la. ya‘nî orta bir sesle yapılan “cehrî zikr” olmak gerektir. Bu “cehri zikr” de, bahs mevzû‘u olan “cehri zikr” değildir. Zîrâ, bu Hadîs-i Şerîf in başında Fahr-i Âlem “Sallallâhü Teâlâ Aleyhi Ve Sellem” kapıyı bağlamayı, sıkıca kapatmayı emr edip ondan sonra zikri ta‘lîm buyurduğu ya‘nî Hazret-i Alî’ye “radıyallâhü anh” öğrettiği yazılıdır. Bu hâl ise, bu mes’elede zikrin ihfâsım, gizlenmesi ma‘nâsını ifâde etmektedir. Bizim buradaki bahis mevzû‘umuz câ’iz olup olmaması değil, birinin diğerinden dahâ faziletli olduğudur. Bundan dolayı “cehri zikr”in mutlakâ “hafi zikr”den dahâ faziletli olduğunu iddi‘â etmek, nassları inkâr etmektir. Zikrin bütün kısmlannı inkâr etmek de böyledir. Zîrâ ”cehrî zikr”, ba‘zı yerlerde “hafi zikr” gibi Şer‘-i Şerife uygundur. Yapılmakta olan “murâkabe’’ler ile ”zikr-i hafi'nin Sünnet olması ya‘nî Kitâb’dan ve Sünnet’den alınmış",
+          "zikr-i lisânîdir. Belki [إنكم لا تدعون أصم ولا غائباً] hadîs-i şerîfinde zikr-i cehrin memnûiyyeti münfehim olur.",
+          "Kurûn-ı müteahhirede kesb-i revâc eden keyfiyyât-ı mahsûsasıyla zikr-i cehr ve etvâr-ı ma‘mûlesiyle murâkabât Kitâb ve Sünnet’den me’hûz değildir. Belki hazerât-ı meşâyih mebde-i Feyyâz’dan i‘lâm ve ilhâm tarîkiyle ahz etmişlerdir. Şer‘ bundan sâkitdir. Dâire-i ibâhada dâhildir. Anlarda fâide mütehakkık, bunların inkârı şer‘an zarûrî değildir. Kitâb ve Sünnet ile sâbit olan zikr, Kitâb ve Sünnet ile sâbit olmayıp mübâh ve müfîd olan zikrden efdal olması zâhirdir.",
+          "Şeddâd bin Evs’in hadîsiyle sâbit olan Hazret-i Alî İbn Ebî Tâlib radıyallâhu teâlâ anh’a Hazret-i Ekmelü’r-rüsül sallallâhu teâlâ aleyhi ve sellemin zikr-i cehri ta‘lîmi cehr-i mutavassıt olmak gerekdir. Bu sûret-i mütehaddesedeki zikr-i cehr değildir. Zîrâ bu hadîsin ibtidâsında Fahr-i Âlem sallallâhu teâlâ aleyhi ve sellem kapuyu bağlamayı emr buyurup andan sonra zikri ta‘lîm buyurduğu mezkûrdur. Bu hâl fi’l-cümle ihfâ-yı zikri müş‘irdir.",
+          "Güft ü gû ya‘nî mâ nahnü fîh cevâz ve adem-i cevâzda değil, belki birinin diğerine efdal olmasındadır. Binâenaleyh mutlakā zikr-i cehrin zikr-i hafîden efdal olmasını iddiâ inkâr-ı nusûsdur. Zikrin cemî‘ aksâmını inkâr dahî böyledir. Zîrâ ki cehr ba‘zı mevâzı‘da zikr-i hafî gibi meşrûdur. Murâkabât-ı ma‘mûle ile zikr-i hafînin sünnet olması ya‘nî Kitâb ve Sünnet’den me’hûz",
           {
             "kind": "break",
             "text": "Matbu s. 57"
           },
-          "olması ve bunun gibi son asrlardaki şeyhlerin revâc verdiği, yaygınlaştırdığı “cehri zikr”in Şer‘-i Şerîf e muvâfık olduğunu isbâta çalışmak, fuzûlîdir. Nerede kaldı ki ' zikr-i hafî'den dahâ faziletli olduğu isbât edilsin! Ba’zı kimselerin kibrlenmeleri, inâdcılıkları cihetinden makbûl değildir. İfrât ve tefrit kabîh, çirkin ve i‘tidâl güzel görülmüştür.",
+          "olması ve kezâlik müteahhirîn-i meşâyihin revâc verdiği zikr-i cehrin meşrûiyyetini isbât fuzûlîdir. İsbât-ı efdaliyyet nerede kalır. Ba‘zı ebnâ-yı beşerin mükâbere etdiği cihetden makbûl değildir. İfrât ve tefrît müstakbahdır. İ‘tidâl müstahsendir.",
           {
             "kind": "script",
             "lang": "ar",
-            "text": "خير الكلام ما قل ودل، والسلام على من اتبع الهدى والتزم متابعة المصطفى عليه التحية."
+            "text": "خير الكلام ما قل ودل والسلام على من اتبع الهدى والتزم متابعة المصطفى عليه التحية"
           },
           {
             "kind": "title",
             "text": "Kur’ân, Şerîat, Dîn, Millet"
           },
-          "Şerî‘at: Zât-i Akdes-i İlâhî’nin tâm bir ta‘zîm ve Cibrîl-i Emîn vâsıtasıyla bütün insânların dünyevî ve uhrevî se‘âdetlerini câmi‘ hükmlerini şâmil olarak Habîb-i Ekrem’ine inzâl buyurduğu bir şeydir. Şerîat, faziletlerin ve üstünlüklerin hepsini kendinde toplamıştır. Şerîat, bütün kemâlâtı kendinde cem‘ etmiştir. Muhammedi Şerîat, hakk olan sûrî ve ma’nevî şerîatlerin hepsini toplamış, bütün menfa‘atleri ve bütün se‘âdetleri cem‘ etmiştir. Şerîat, selim aklların kabûl ettiği ahkâmdan ve ahlâktan ibâretdir.",
-          "Selim tabî‘at sâhibleri şerî‘atden nefret etmezler ve şerîati redd etmezler. Şerî‘at, beldelerin ta‘mîrini ve Allâhü Teâlâ’nın kullarının terfihini te’kîden emr eder. Allâhü Teâlâ’nın emrini ta‘zîm etmeyi ve Allâhü Teâlâ’nın kullarına şefkatli olmayı emr ve İlâhî haddlere tecâvüz etmekten nehy eder.",
-          "Şefkat, Allâhü Teâlâ’nın kullarının haklarını hakikatiyle muhâfaza etmeyi tekeffül ve bütün mahlûkâta karşı mes’ûliyyeti tezammün etmiştir. Ahlâkın tehzîbini ya‘nî güzel ahlâk sâhibi olmayı şiddetle emr eder. Şefkat, ahlâk-ı zemîmeden ya‘nî zemm ettiği, kötü kabûl ettiği ahlâktan ahlâk-ı hamîdeyi ya‘nî güzel ahlâkı fark ve temyize kâfidir.",
-          "Hakikati hasebiyle şerîat, kulun güzel ahlâk ile ahlâklanmasından ve kötü ahlâktan temizlenmesinden ibâretdir ya‘nî ahlâk-ı hamide ile ahlâklanmayı şiddetle emr edici ve ahlâk-ı zemîmeden şiddetle nefret ettiricidir. Şerîat, tâm sıhhatli olmaya hizmet eder. Her cihetden iffeti emr eder. Servetin kazanılmasına icbâr eder."
+          "Şerîat Zât-ı Akdes-i İlâhî tarafından kemâl-i ta‘zîm ile Cibrîl-i Emîn vâsıtasıyla Habîb-i Ekrem’ine, umûm insanların saâdet-i dünyeviyye ve uhreviyyesini câmi‘ ahkâmı şâmil olarak inzâl buyurduğu bir şeydir. Câmi‘-i cemî‘-i fezâil ve fevâzıldır. Câmi‘-i cemî‘-i kemâlâtdır. Sûrî ve ma‘nevî câmi‘-i cemî‘-i şerâyi‘-i hakkadır. Câmi‘-i cemî‘-i saâdât ve menâfi‘dir. Ukūl-i selîmenin kabûl etdiği ahkâm ve ahlâkdan ibâretdir. Tabâyi‘-i selîme anı redd ve tenfîr etmez.",
+          "Ta‘mîr-i bilâdı ve terfîh-i ibâdı te’kîden âmirdir. Emr-i İlâhîyi ta‘zîm ve halkullâha şefkat ile âmirdir. Hudûd-ı İlâhiyyeyi tecâvüzden nâhîdir. Hukūk-ı ibâdın kemâ hüve’l-hakk muhâfazasına mütekeffildir. Kâffe-i mahlûkāta karşı mes’ûliyyeti mutazammındır. Tehzîb-i ahlâka şiddetle âmirdir. Ahlâk-ı zemîmeyi ahlâk-ı hamîdeden fark ve temyîze kâfîdir. Bi-hasebi’l-hakîka ahlâk-ı hasene ile ittisâf ve ahlâk-ı rediyyeden teberrîden ibâretdir. Ya‘nî ahlâk-ı hamîde ile ittisâfa âmirdir, ahlâk-ı zemîmeyi şiddetle redd ve tenfîr eder. Kemâl-i sıhhate hâdimdir. Her cihetden iffeti âmirdir. Servetin iktisâbına mücbirdir."
         ],
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 690–691."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 56–57."
       }
     },
     {
@@ -2443,23 +2616,24 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Atâleti ve batâleti, ya‘nî tembelliği ve uyuşukluğu redd ve inkâr ile mâlâya‘nî ile iştigâlden men‘ eder. Zirâ‘at, ticâret, hirfet ve san‘at ile meşgûl olmayı emr-i kat‘î ile emr eder. Meşgûliyyetleri kemâlâtın, halâl mâl kazanmanın, hakkların ve haddlerin muhâfaza edilmesine hasr eder. Yardımlaşmayı, hizmet etmeyi ciddî bir sûretle emr eder. İlm talebini emr ederek ilmlere ve fennlere lâyık veçhile ehemmiyyet verir.",
-          "Şerî’at, dîn düşmânlarının korkutulmasına kâfî gelecek kadar tedârüklü ve hâzırlıklı bulunmayı emr eder. Herkesin haklarının muhâfaza edilmesine ehemmiyyet verir. Aynı dînden ve aynı milletten olmayanların da canlarını, mâllarını, ırzlarını, nâmûslarını muhâfaza ve müdâfe’a etmeyi {Ene hacîcetün} Hadîs-i Şerîfı ile icbâr ve aksini işlemekten tehdîdle men‘ eder. Düşmâna karşı dahî Enfâl Sûresi’nde, me’âlen {Ve onlara karşı gücünüzün yettiği her kuvvetten ve cihâd için beslenen ba‘zı atlardan hâzırlık yapınız!...} Âyet-i Kerîmesi’yle şiddetli olmamayı, ancak hâzırlıklı olmayı emr eder.",
-          "Şerî‘at, lüzûmsuz işleri kabûl etmez. Şerî’at Allâhü Teâlâ’ya, Allâhü Teâlâ’nın peygamberlerine, Allâhü Teâlâ’nın meleklerine ve Allâhü Teâlâ’nın kitâblanna hulûs-ı kalb ile îmân etmeyi ve bunlar için nasîhat etmeyi emr eder. İnsânı âmirine, insânların havâssına, avâmmına, te‘allükâtına, komşusuna, ahbâbına, kendisine yabancı olanlara karşı mertebelerine göre nasihatler etmeyi, hepsinin hulûslarını, iyiliklerini ârzû etmekle mes’ûl olduğunu emr eder.",
-          "Şerî‘at, nefsin zâhirî tasfiyesini ve bâtınî tezkiyesini emr eder. Çocukların ve âilenin hakklannı, onların ahlâklarını güzelleştirmeyi, ev işlerini çekip çevirmeyi, yaşanılan şehrlerin ta‘mîrini, güzelleştirilmesini, siyâsetini emr eder. Her mahlûkun şâmna lâyık bir sûretde hakkını taşır. Dirilere, ölülere, öncekilere, sonrakilere karşı bir hakkı hâ’izdir. Şerî‘at, dünyevî ve uhrevî bütün se’âdeti kendinde toplamıştır. Şeyh M a‘sûm ’un “Mektûbât”ının Üçüncü Cildi’nin 91. Sahîfesi’ndeki 162.",
-          "Mektûb-i Şerîfi’nin Bir Kısmının Tercemesidir:",
-          "Bu fakîrin bu Yüce Nakş-bendî Ta’ifesi’nin tavrlanna hîçbir cihetden müşâhedem ve Sünnet-i Seniyye’den kıl ucu kadar dahî olsa ayrılmamakla ulaşılan",
+          "Atâlet ve batâleti redd ve inkâr ve mâlâyânî ile iştigāli men‘ eder. Zirâat, ticâret, hirfet ve san‘atı emr-i kat‘î ile emr eder. İştigālâtı kesb-i kemâl, kesb-i mâl-i helâl ve muhâfaza-i hukūk ve hudûda hasr eder. Muâvenet ve hizmeti ciddî bir sûretle emr eder. Taleb-i ilmi âmirdir. Ulûm ve fünûna lâyıkı veçhile ehemmiyet verir.",
+          "A‘dânın terhîb ve tahvîfine kâfî olarak tedârükde bulunmayı emr eder. Herkesin hukūkunu muhâfazaya ehemmiyet verir. Hem-dîn ve hem-tîn olmayan milel-i sâirenin cân ve mâl ve ırz ve nâmûsunu muhâfaza ve müdâfaaya [أنا حجيجه] hadîs-i şerîfiyle icbâr ve aksini irtikâbdan tehdîd eder. Düşmana karşı dahî [وأعدوا لهم] âyet-i kerîmesiyle adem-i şeddi âmirdir.",
+          "Umûr-ı lâ-tâili kabûl etmez. Allâhü Teâlâ’ya ve rüsül-i kirâmına ve melâike-i izâmına ve kütüb-i celîlelerine hulûs-ı kalb ile îmâna ve nushuna âmirdir. İnsânı âmirine ve insanların havâss ve avâmına ve taallukātına, cârına, ahbâbına, ecânibine karşı alâ merâtibihim nush ve hulûsuna, iyiliklerini ârzûya âmirdir. Aksinin mes’ûliyetini hâizdir. Nefsin tasfiye-i zâhiriyye ve tezkiye-i bâtıniyyesini âmirdir. Evlâd ve âile hukūku ve onların tehzîb-i ahlâkı, tedbîr-i menzili, siyâsetü’l-medîneyi âmirdir. Her mahlûkun şânına lâyık bir sûretde bir hakkı taşıyor. Ahyâya, emvâta, eslâfa, ahlâfa karşı bir hakkı hâizdir. Saâdet-i dâreyni câmi‘dir.",
+          "Şeyh Ma‘sûm’un Mektûbâtı’nın cild-i sâlisinin nısf-ı ahîridir. Sahîfe 91, mektûb 162.",
+          "Bu tâife-i aliyyenin etvârına kendimde hiçbir gûne münâsebet meşhûd",
           {
             "kind": "break",
             "text": "Matbu s. 59"
           },
-          "yüce mertebelere kavuşmuş kâmil ve mükemmil mürşidler ordusunun sırlarına hîçbir sûrette ortaklığım yoktur. Bununla berâber, yakınlardan ve uzaklardan gelen bu yolun tâlibleri, isti‘dâdlan kadar bu yüce yolun feyzlerinden nasîbleniyorlar; böylelikle kemâl derecelerine kavuşuyorlar ve kavuşturuluyorlar. Bu hâllerin temâmı bu yolun büyüklerinin bereketlerindendir ve nefis nefeslerindendir. Bu miskîn ise arada mevcûd değildir.",
-          "Bir Fâ’ide:",
-          "Allâhü Teâlâ’nın peygamberlerinin “aleyhimüssalâtü vesselâm” zuhûruna bâ‘is olan Server-i Âlem’in “sallallâhü aleyhi ve sellem” bekâ sarâyını teşrîf buyurdukları ciğerleri yakıp kavuran günden şu zemâna gelinceye değin zuhûr eden yüzlerce mülhid, Muhammedî Dîn’in Allâhü Teâlâ’nın sıyânet ettiği, koruduğu kopmaz, koparılamaz akîdeleri ve Şer‘-i Şerîf-i Ahmedî’nin “sallallâhü aleyhi ve sellem” mes’eleleri aleyhinde bulundular. Her çeşît fedâkârlıklara teşebbüs ve birtakım medreseler te’sîsiyle mezhebler ve tarîkatler îcâd ederek birçok kitâblar te’lîf etmekle Ehl-i Sünnet’e ve Muhammedî Dîn’e tâbi‘ olanları iğfâl ile i'tikâdlanna halel getirmeye ve Sünnet-i Seniyye-i Mustafavî’nin ahkâmını bütün makamlarıyla, mansıblanyla, mâllarıyla, servetleriyle, ^bârlarıyla, ilmleriyle ve fennleriyle değiştirmeye ve bozmaya çalıştılar. Lâkin {zikri biz indirdik ve onu elbette biz koruyacağız!}} me’âlindeki Âyet-i Kerîme’nin >üce delâletiyle Hakk Sübhânehû Ve Teâlâ, aslî tînetlerinde ve fıtrî fıtratlarında gizli îmân ve iz‘ân kuvvetiyle mü’minlerin sağlam ve sarsılmaz îmânlarını ve Ehl-i Sünnet Akîdesi’ni her çeşît halelden, bozuk ve bozguncu yollara sapmaktan hıfz etmek ve korumak için her asrda ve her zemânda bâtınî bir kuvvet ve ma‘nevî tesarruf sâhiblerinden bir zâtın gizli himmetleri vâsıtasıyla cidden ve cedîden Şer‘-i Şerîfin gizli hikmetlerine ve İslâmî akidelerine rûh verir gibi yeniden halk ederdi ve yeniden aslî hâliyle sapasağlam olarak ortaya koyardı."
+          "ve bu mertebe-i seniyyenin esrârında müşâreket mevcûd değildir. Etrâf ve eknâfdan gelen tâlibler isti‘dâdları kadar behre-yâb olurlar ve kemâl ve ikmâle varırlar. Bu ahvâlin kâffesi berekât-ı büzürgândan ve enfâs-ı nefîse-i îşândandır. Bu miskîn ise der-miyân değildir.",
+          {
+            "kind": "title",
+            "text": "Bir Fâide"
+          },
+          "Bâis-i zuhûr-ı enbiyâ aleyhimü’s-salâtü ve’s-selâmın serây-ı bekāyı teşrîf buyurdukları rûz-ı ciger-sûzdan şu zamâna gelinceye değin yüzlerle mülhidler zuhûr edip akāid-i rasîne-i dîn-i Muhammedî ve şer‘-i şerîf-i Ahmedî’nin mesâili aleyhinde bulundular. Her nev‘ fedâkârlıklara teşebbüs etdiler. Ve bir takım medâris te’sîs ve mezâhib ve tarâik îcâd ve birçok kitâblar te’lîfiyle ehl-i sünneti ve tebaa-i dîn-i Muhammedî’yi bi’l-iğfâl ihlâl ve sünnet-i seniyye-i Mustafaviyye ahkâmını tağyîr ve tebdîl etmeğe câh ve mansıb ve mâl ve menâl ve vak‘ ve i‘tibâr ve ulûm ve fünûn ile çalışdılar. Lâkin (وإنا له لحافظون) âyet-i kerîmesinin medlûl-i âlîsiyle Hak Sübhânehû ve Teâlâ tıynet-i asliyye ve hilkat-i fıtriyyelerinde muhtefî olan îmân ve iz‘ân kuvvetiyle mü’minînin îmân-ı rasînü’l-erkân akîdesini vehn ü halel tatarrukundan hıfz u vikāye içün her asr ve zamânda bir kuvve-i bâtıniyye ve tasarruf-ı ma‘neviyye ashâbından bir zâtın himmât-ı hafiyyesi vâsıtasıyla cidden ve cedîden şer‘-i şerîfin hikem-i hafâyâsına ve akîde-i İslâmiyyelerine rûh verir gibi yeni halk ve müceddeden ibrâz ederdi."
         ],
-        "status": "edition-draft",
-        "note": "P58’deki emir ve p59’daki muhafaza ayeti okunuşu baskıyla düzeltildi; “Bir Fâide” paragrafı kısmen taslak durumunda.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 691–693."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 58–59."
       }
     },
     {
@@ -2508,19 +2682,23 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Şer‘î hükmlerin tahrîfinin ve tefsirinin kâbil olmadığına delâlet eden apaçık hâllerdendir ki, dalâlet fırkalarının dehâlarının ihtimâmla meydâna koydukları bâtıl akideler, kabûl görülür re’yler makâmında olamayıp az bir zemân içinde şereften ve i'tibârdan düştü. Ve bu bâtıl akidelere tâbi' olan büyük bir cemâ'atin ifsâd edici akideleri fırka-i nâciyyenin ya'nî kurtuluşa kavuşturucu yegâne fırka olan Ehl-i Sünnet Fırkası’nın imâmlarının ictihâdlarının feyzleriyle ve gece-gündüz çalışmalarının nârlarıyla takviye ve ıslâh edilegelmiştir. Se'âdet asrından zemân olarak uzaklaşıldıkça ba'zı zındîklar ve mülhidler ağırlıklarını, otoritelerini ortaya koyup Allâhü Teâlâ’nın kullarının kalblerine ilhâd tohmlannı ekmek istediler ve birçok kimseleri münafıklıklarının verdiği kolaylıklarla Şer'-i Şerîfin iftihâr edilecek dâ’iresinden çıkardılar ise de, bunların ekserisi büyük bir hüsrâna ve kahr edici bir ziyâna uğrayıp az bir zemân içinde yok oldular. Ba'zıları da Peygamberi ‘‘sallallâhü teâlâ aleyhi ve sellem” kudsî tesarruflarıyla Hakk’ın metîn, sapasağlam dîninin himâye edicileri ve muhâfızlan olan dîn imâmlarının ve dosdoğru yegâne yol olan Ehl-i Sünnet i‘tikâdı’ndan kıl ucu kadar dahî ayrılmayan ma'nâ sultânları olan ledünnî ma'rifetlerde kâmil ve mükemmil mürşidlerin rûhâniyyetlerinin imdâdıyla, kalbleri ve aklları uyanarak Hakk yola rücû' etmişler; inâdlannda ısrâr edenler de hakîkî intikâm sâhibi Müntekîm Allâh’ın “Kahhâr” şerefli isminin mazharı olarak kahr ve perîşân olmuşlardır.",
-          "Ma'nevî kuvvetleriyle metîn, sapasağlam İslâm Dîni’ne zemân zemân imdâd edenlerden hâtırda kalanlar: Sıddîk-ı A‘zam “Radıyallâhü Anh”, Cüneyd-i Bağdadî, Seyyid Yahyâ-i Âsinî, Seyyid Ebu’l-Vefâ-i Bağdâdî, Ebu’l-Hasen Alî, Seyyid Abdülkâdir-i Cîlî, Abdülkâhir-i Sühreverdî “Kaddesellâhü Te‘âlâ Esrârahümü’l-‘Azîz” ve emsâli gibi..",
+          "Ahkâm-ı şer‘iyyenin kābil-i tefsîr ve tahrîf olmadığına delâlet eden ahvâl-i vâzıhadandır ki fırak-ı dâlle dehâtının bi’l-ihtimâm meydâna koydukları akāid-i bâtıla mevki‘-i ârâ-yı kabûl olamayıp az bir zamân içinde şeref ve i‘tibârdan sâkıt oldu. Ve bu akāidde tebe‘iyyet eden cemm-i gafîrin akāid-i fâsidesi fırka-i nâciye eimmesinin akākīr-i feyz-i ictihâd ve istitâatiyle takviye ve ıslâh oluna gelmişdir.",
+          "Asr-ı saâdet uzadıkça ba‘zı zenâdıka ve mülhidîn sükalâ-yı vücûd olup kulûb-ı halâyıka ilkā-yı tohm-i ilhâd etmek istediler ve bir çok kimseleri tesvîlât-ı münâfıkāneleriyle dâire-i fâhire-i şerîatden çıkardılar ise de ekserîsi hâib ve hâsir olup az bir zamân içinde mahv u nâ-yâb, ve ba‘zıları tasarrufât-ı kudsiyye-i Peygamberî sallallâhu teâlâ aleyhi ve sellem ve dîn-i metîn-i Hakk’ın hâmî ve muhâfızı bulunan eimme-i dîn ve pîşvâ-yı râh-ı güzîn olan erbâb-ı ma‘nânın imdâd-ı rûhânîleri ile müntebih olup tarîk-i Hakk’a rücû‘ etmiş ve temerrüd edenler intikām-ı müntekim-i hakîkî ile Kahhâr ism-i celîlinin mazharı olmuşlardır.",
+          "Zamân zamân kuvve-i ma‘neviyyeleriyle dîn-i metîne imdâd-res olanların hâtırda kalanları: Sıddîk-ı A‘zam radıyallâhu anh, Cüneyd-i Bağdâdî, Seyyid Yahyâ el-Âsinî, Seyyid Ebü’l-Vefâ, Ebü’l-Hasan Alî, Abdülkādir-i Cîlî, Abdülkāhir-i Sühreverdî, kaddesallâhu Teâlâ esrârehümü’l-azîz, ve emsâli gibi.",
           {
             "kind": "break",
             "text": "Matbu s. 61"
           },
-          "Kayyûm-i Rabbânî Şeyh Muhammed-i Ma‘sûm Hazretleri’nin Keremli Halîfelerinden Mekke-i Mükerreme Halkı’nın Temâmının Mutlak Mürşidi Şeyh Ahmed-i Yek-dest-i Cûryânî’nin Halîfesi Şeyh Muhammed Murâd-i Ozbekî’nin Risâlesi’nin İlk Kısmından Şerefüddîn Efendi Tarafından Tercüme Edilmiştir:",
-          "“Allâhü Teâlâ’nın, mahlûkâtını yoktan var etmesinin ve yaratmasının esâs gâyesi îmânın, islâmın ve ihsânın kemâli ile hakîkatlenmek, o hakikatlere kavuşmaktır. “İhsân”, istihlâk yoluyla ya‘nî insânın fânî nefsini bâkî olan Allâhü Teâlâ’da helâk etmesiyle, yok etmesiyle Allâhü Teâlâ’ya kulluğunun devâmının hakikatlerine kavuşması demek olan \"hakku’l-yakîn” ile ta‘bîr ve îzâh edilmiştir. Bunun cemâlinin kemâli, bu hâl ile hakîkatlenenlerin kalb aynalarından kendileriyle berâber bulunanlara ve kendileriyle irtibâtı olanlara ıstıfâ ve ictibâ yoluyla ve muhabbet, sohbet ve tâm tâbi ‘ olmak suretiyle aks eder. Hakîkatde bu güzel hâller, kalb aynalarından etrâfındakilere aks etmek ve onları da kendi boyasıyla boyamak süreriyle sirâyet etmiştir. Sûfiyye tâ’ifesi umûmiyyetle bu hakîkatlenme ile tehallî etmişler, süslenmişlerdir. Allâhü Teâlâ, ezellerin ezelinde takdir ettiği yardımlarıyla kendi zâtî muhabbetinin cezbesini bu tâ ’ifenin sıddîklarına ziyâdeyle tahsis ve bunları temyiz eylemiştir.",
-          "Allâhü Teâlâ’nın zâti muhabbetinin cezbesinin nihâyeti, Nakş-bendî Tarîkati’nin dahâ bidâyetinde dere edilmiştir. Allâhü Teâlâ’nın rızâsına kavuşturucu tarîkatlerden bilhâssa Nakş-bendî Tâ’ifesi bu tehakkuk ile ya ‘nî bu hakikatlere kavuşmakla hâlis kılındılar. Bunlar, bu güzel hâlleri Sünnet-i Seniyye’ye tâm bağlılıkla ve ruhsatlan terk edip azimetlerle amel etmekle süslediler; ruhsatlardan ve bid'atlerden ictinâb ederek zahirlerini ve bâtınlarını temizlediler. Bu yolun yolcuları, kâmil ve mükemmil rehberlerinin mübârek kalblerinde tecellî eden Allâhü Teâlâ’nın zâti muhabbetinin cezbesinin kendi kalblerinde aks etmesi için devâmlı kalb huzuruyla ve rehberlerine tâm tâbi ‘ olmakla nefslerini durdurdular. Bu yolun yolcuları, tâm bir ikbâl ve teveccüh suretiyle kalb aynalarından mâsivâ kirlerini yok etmek zevkini yudum yudum içerek kâmil ve mükemmil miirşidlerinin boyasıyla boyanmak için i ‘tikâfı ihtiyâr ettiler. Zâhirlerini Şer‘-i Şerifin"
+          {
+            "kind": "title",
+            "text": "Kayyûm-i Rabbânî Şeyh Muhammed Ma‘sûm Hazretleri’nin hulefâ-yı kirâmından Mekke-i Mükerreme’nin mürşid-i âm-i mutlakı bulunan Şeyh Ahmed Yek-dest Cûryânî’nin halîfesi Şeyh Muhammed Murâd Özbekî’nin risâlesinin matlaından alınmışdır"
+          },
+          "Sırr-ı hilkat ve îcâdın gāye-i kusvâsı kemâl-i îmân, kemâl-i İslâm ve kemâl-i ihsân ile tahakkukdur. İhsân tarîk-i istihlâk üzere devâm-ı ubûdiyyetin tahakkuku demek olan hakkü’l-yakîn ile ta‘bîr ve îzâh edilmişdir.",
+          "Bunun kemâl-i cemâli bu hâl ile mütehakkık olanların meclâlarından kendileriyle berâber bulunanlara ve kendilerine mürâbıt olanlara ıstıfâ ve ictibâ tarîkiyle ve hubb ve muhabbet ve ittibâ‘ sûretiyle in‘ikâs eyler. Fi’l-hakîka bu hâlât-ı hasene meclâlarından etrâfındakilere in‘ikâs ve insıbâğ sûretiyle sereyân eylemişdir. Bu tahakkuk ile tâife-i sûfiyye ale’l-umûm tehallî etmişdir. Bu tâifenin sıddîklarını sâbıka-i inâyet-i ilâhiyye bu bâbda cezbe-i muhabbet-i zâtiyyenin tezâyüdüyle tahsîs ve temyîz eyledi. Bu cezbe-i muhabbet-i zâtiyyenin nihâyeti bidâyetinde mündericdir.",
+          "Bu tahakkuk ile bi’l-hâssa tâife-i Nakşbendiyye ihtisâs eylediler. Onlar bu hâlât-ı haseneyi sünnet ve azîmet üzere amel ile tezyîn etdiler, ruhsat ve bid‘atdan ictinâb ile tathîr eylediler. Onun in‘ikâsı için devâm-ı huzûr ve kemâl-i ittibâ‘ ile vakf-ı nefs etdiler. Tâm ikbâl ve teveccüh sûretiyle meclâlarından zevk-i intikāyı tecerru‘ ederek insıbâğ için ihtiyâr-ı i‘tikâf etdiler."
         ],
-        "status": "edition-draft",
-        "note": "P60–61’de açık OCR bozulmaları ve “Nakşbendî Tarîkati’nin bidâyeti” okuması düzeltildi; uzun alıntı taslak durumunda.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 693–694."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 60–61."
       }
     },
     {
@@ -2569,21 +2747,45 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "hakikatleriyle hakîkatlenmek sabâhati ile tezyin ve bâtınlarını Şer‘-i Şerifin melâhati ile tehallî ettiler, süslediler. Bu urve-i vüskâ ya ‘nî kopmaz bir kulb olan Şer‘-i Şerife sımsıkı yapışanlara, Şer‘- i Şerife sımsıkı sarılanlara ne mutlu!”",
-          "Şeyh Muhammed Murâd-i Özbekî “Kuddise Sirruh” bundan sonra şöyle diyor:",
-          "“Bil ki, Nakş-bendiyye Tarîkati “kaddesallâhü esrârahâ ileyhe’s-seniyye”, hiçbir ziyâde ve hiçbir noksân olmaksızın Sahâbe-i Kirâm “Radıyallâhü Anhüm” Hazretleri’nin tarîkatidir, yoludur. Bu tarikat, sünneti ve azimeti tâm lüzumlu kabûl etmekle Allâhü Teâlâ’ya kulluğun devâmından; âdetlerde, ibâdetlerde ve mu ‘âmelâta âid bütün hareketlerde ve sükûnet hâllerinde bid ‘atlerden tâm ictinâb etmekten, fâni olan nefsi bâkî olan Allâhü Teâlâ ’da yok etmek, nefsi helâk etmek suretiyle dâ ’imî olarak Allâhü Teâlâ ’nııı huzurunda bulunmaktan ibâret bir tarîkatdir. Bu tarikat, nefsin örtülü hastalıklarını mücâhede ile tedaviye cidden tâm bir irtibât süreriyle kâmil ve mükemmil mürşidin kalbinden müridin kalbine feyzlerin akıtılması ve kâmil ve mükemmil mürşidin boyasıyla müridin boyanması tarîkatidir. Bu tarîkatde kâmil ve mükemmil mürşidin feyzleriyle feyzlenmekte ihtiyârlar ve çocuklar müsâvî olduğu gibi, müridleri feyzlendirmekte dünyâ hayâtıyla hayâtta olan kâmil ve mükemmil mürşidle dünyâ hayâtıyla hayâtda olmayan kâmil ve mükemmil mürşid arasında hiçbir fark yoktur. Bu şerefli tarikatın nihâyeti. hidâyetinde dere edilmiş olup diğer tarîkatlerin nihâyetinde kavuşulabilen Allâhü Teâlâ’nın zâtî muhabbetinin cezb ediciliğinin zevkine, nisbet vâsıtası olan Sıddîk-ı Ekber’e “radıyallâhü anh” ifdâl edilen Allâhü Teâlâ’nın zâti muhabbetinin cezb ediciliğinin zevkiyle bu yolun dahâ başlangıcında kavuşulur. Aslın aslına kavuşturan Nakş-bendî Tarîkati’nin iki esâsı vardır. Bu iki esâstan nasîbli olan kişiye bu iki esâsın nasîb edilmesiyle her şey ikrâm edilmiş demektir. Gâyet açık ve meydânda olan bu iki esâsın birisi, “Server-i Kâ’iııât’in ‘Sallallâhü Teâlâ Aleyhi Ve Sellem’ Sünnet-i Seniyyesi’ne tâm tâbV olmak\" ve diğeri de ‘‘kâmil ve mükemmil şeyhe muhabbet etmek”tir. Fakat bu muhabbeti tekellüf ile, zorlamakla elde etmek mümkin değildir. Belki bunda tekellüf, zındîklık alâmetidir. Bu iki esâs, Allâhü Teâlâ’nın bahş ettiği iki büyük ni‘metdir. Zât-i Zul-Celâl, bu iki atâsıyla kullarından dilediğini imtinâna, kendisine minnet etmeye düşürür. Bütün şartlarıyla bu iki sağlam esâsa tâm ri ‘âyet etmekten başka, kâmil ve mükemmil mürşidin sohbetine yakîn olmak şerefli n i‘metine kavuşulursa, kâmil ve mükemmil mürşidin kalbinden müridin kalbine feyzlerin aks etmesi ve müridin kâmil ve mükemmil mürşidinin boyasıyla boyanması ni‘meti elde edilmiş olur.\"",
+          "Ve tahakkukun sabâhati onlara tecellî eyledi, onun melâhati ile tehallî eylediler. Bu ‘urve-i vüskâ ile istimsâk edenlere ne mutlu!",
+          "Şeyh Muhammed Murâd Özbekî kuddise sirruh bir ibâreden sonra şöyle buyurur: Bil ki, Tarîkat-i Nakşbendiyye,",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "قدس الله أسرارها العلية"
+          },
+          " hiç ziyâde ve noksân olmamak şartıyla ashâb-ı kirâm ",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "رضي الله عنهم"
+          },
+          " hazerâtının tarîkatidir. Bu tarîkat sünnet ve azîmeti kemâl-i iltizâm ile, devâm-ı ubûdiyyetden, âdât ve ibâdât ve mu‘âmelâta âid kâffe-i harekât ve sekenâtda bid‘atdan ictinâb, tamâmen fenâ ve istihlâk sûretiyle devâm-ı huzûr billâhdan ibâretdir.",
+          "Bu tarîkat mücâhede-i zekiyye-i mestûrede cidden kemâl-i irtibât sûretiyle istifâza, in‘ikâs ve insıbâğ tarîkatidir. Bundan istifâdede şüyûh ve sıbyân müsâvî olduğu gibi, bunu ifâzada hayy ve meyyit dahî müsâvîdir. Bu tarîkat-i şerîfenin intihâsı ibtidâsında münderic olup ibtidâsında ise vâsıta-i nisbeti olan Sıddîk-ı Ekber hazretlerine ifâza buyurulan incizâb-ı muhabbet-i zâtiyyeden onda mevcûd olan zevkde diğer intihâsı mündericdir.",
+          "Bu tarîkatde iki esâsa müstenid ve asıl-ı asîl vardır ki bu iki esâsdan nasîbedâr olan kişiye her şey ikrâm edilmiş demekdir. O iki esâsın birincisi kemâl-i ittibâ‘-ı Nebî aleyhi’s-salâtü ve’s-selâm ve muhabbet-i şeyh-i kâmildir. Fakat bu muhabbet tekellüf ile elde edilmek mümkün değildir. Belki bunda tekellüf emâre-i zındîkadır. Bu esâs bahşâyiş-i ilâhîdir. Zât-ı Zü’l-Celâl bu ‘atâsı ile kullarından dilediğini imtinâna düşürür. Bu iki esâs-ı resîne kâffe-i şerâit ile muhabbet mukārin olursa in‘ikâs ve insıbâğın husûlü te’mîn edilmiş olur.",
+          {
+            "kind": "signature",
+            "text": "Mütercimi Şerefüddin"
+          },
           {
             "kind": "break",
             "text": "Matbu s. 63"
           },
-          "Şeyh Abdullâh-i Dehlevî’nin Kitâbından [Farsça “Makâmât-i Mazheriyye”]",
-          "Tercüme Edilmiştir:",
-          "Şeyh Mazher-i Cân-ı Cânân, buyuruyorlar ki: “Bir defa rü’yâda Server-i Kâ’inât’ın ‘sallallâhü teâlâ aleyhi ve sellem’ cihânı nûrlandıran mübârek cemâllerini görmek şerefiyle şereflendim. Gûyâ ki O Hazret’in ‘sallallâhü aleyhi ve sellem' yakınında bir yerde gâyet râhat oturmuş idim. Bu esnâda mübârek nefesleri bana erişiyordu. Serhend şehrinin şeyhinin oğulları da o meclisde hâzır idiler. Allâhü Teâlâ’nın rasûllerinin şâhı ‘sallallâhü teâlâ aleyhi ve sellem’ bunlardan birine su getirmesini fermân buyurdular. Şöyle arz ettim: ‘Yâ Rasûlallâh! Bunlar benim şeyhimin evlâdlarıdır. ’ Buyurdular ki: Onlar benim emrime imtisâl ederler!’ Bunun üzerine onlardan bir aziz, su getirdi. Ben de kana kana içtim. Şöyle arz ettim: ‘Yâ Rasûlallâh! Hazretiniz, Müceddid-i Elf-i Sânî Hazretleri hakkında ne fermân buyurursunuz?’ Şöyle buyurdular: ‘Benim ümmetimde O’nun gibi bir başkası var mıdır?’ Şöyle arz ettim: ‘Yâ Rasûlallâh! O Hazret’in ‘Mektûbât’ı mübârek nazarlarınızdan geçmiş midir?’ Şöyle buyurdular: Eğer o kitâbdan hâtırında bir şey varsa, okuyun!’ O Hazret’in ba‘zı mektûblarındaki ‘Muhakkak Allâhü Teâlâ, ötelerin ötesinin ötelerinin ötesidir!’ ibâresini okudum. Pek çok beğendiler ve pek çok ferahlandılar. Bu ibâreyi tekrâr okumamı emr ettiler. Ben de tekrâr okudum. Dahâ çok beğendiler. Bu hâller böyle devâmla uzadı. Sabâh erken, mübârek hocamın azız evlâdlarından biri yanıma geldi ve ‘Bu gece sizin güzel bir rü ’yâ gördüğünüzü gördüm ve o rü ’yayınızı sizden dinlemeye geldim! ’ dedi. Allâhü Teâlâ’nın bu fakir kulu da bu rü’yâmı O ’na anlattım. Pek çok te‘accüb etti.\"",
-          "Şeyh Mazher-i Cân-ı Cânân, şöyle buyurmuşlardır: “Risâlet-penâh Hazretleri’nin mübârek nefeslerinin ve şerefli sohbetlerinin te’sîriyle ben baştan ayağa kadar nûra ve huzûra kendimi gark etmiştim ve uyanıklık hâline"
+          {
+            "kind": "title",
+            "text": "Şeyh Abdullah-ı Dehlevî’nin kitâbından tercüme edilmiştir:"
+          },
+          "Şeyh Mazhar Cân-ı Cânân buyururlar ki: Bir def‘a cemâl-i cihân-ârâ-yı Server-i Kâinât aleyhi’s-salâtü ve’s-selâm ile menâmımda müşerref oldum. Güya ki ol Hazretin yakınında rahat oturur idim; bu esnada nefes-i mübârekleri bana erişiyordu. Serhend pîrzâdeleri dahî ol meclisde hâzır idiler. Ol Şâh-ı Rusül aleyhi’s-salâtü ve’s-selâm bunlardan birine su getirmesi için fermân buyurdu. Arz eyledim: Yâ Resûlallâh, bunlar pîrzâdelerdir. Buyurdular: Onlar benim emrime imtisâl ederler. Bunun üzerine onlardan bir azîz su getirdi ve ben doya doya içdim. Arz eyledim: Yâ Resûlallâh, Hazretiniz Müceddid-i Elf-i Sânî hazretleri hakkında ne fermân buyurursunuz? Buyurdular: Benim ümmetimde onun gibi bir diğeri kimdir, yani var mıdır? Arz eyledim: Yâ Resûlallâh, ol Hazretin Mektûbât’ı nazar-ı mübâreklerinizden geçmiş midir? Buyurdular: Eğer bir şey hâtırında ise okuyunuz.",
+          "Ol Hazretin ba‘zı mektûbâtında olan ibâreyi okudum.",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "إنه تعالى وراء الوراء ثم وراء الوراء"
+          },
+          "Pek çok beğendiler ve pek çok ferahlandılar. Emr buyurdular, o ibâreyi tekrar okudum; daha ziyâde tahsîn eylediler. Bu hâlet imtidâd eyledi. Sabâh olunca azîzlerden biri erken geldi ve bu gece rüyada sizin güzel bir rüya gördüğünüzü gördüm, diye sordu. Abd-i fakîr bu rüyâyı ona söyledim. Çok müte‘accib oldu. Buyurdular ki: Ol Hazret-i Risâlet-penâhın nefes-i mübârek ve sohbet-i şerîflerinin te’sîriyle ben serâpâ nûr ve huzûra müstağrak olmuşdum ve hâl-i bîdârîye"
         ],
-        "status": "edition-draft",
-        "note": "P62–63’teki Şeyh Muhammed Murâd Özbekî alıntısı ve rüya anlatısı taramaya göre gözden geçirildi; uzun anlatı taslak durumundadır.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 694–695."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 62–63."
       }
     },
     {
@@ -2632,25 +2834,37 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "tercih edilen bu uykunun keyfiyyetinden birkaç gün hiç susuzluk ve acıkmak iştihâsı hiss etmedim ",
+          "Müraccah olan bu rü’yânın keyfiyetinden birkaç gün hiç susuzluk ve iştihâ his eylemedim.",
           {
             "kind": "title",
-            "text": "İcâzet"
+            "text": "İcâze"
           },
-          "Bu tarîkatde huzûrun devâmı, kalbin fenâ makâmına vusûlü, ahlâkı güzelleştirmek ve Server-i Kâ’inât’ın “sallallâhü teâlâ aleyhi ve sellem” sünnet-i seniyyesine tâm tâbi‘ olmak istikâmeti hâsıl olmayınca, icâzet kâbil olmaz. Bunların husûlüyle icâzetin en aşağı mertebesine erişmek mümkin olur. îcâzetin vasat mertebesi, nefsin latîfelerinin fenâsıyla husûle gelir. Sâlik, o mertebede bir insânın genç iken nefsinin iştihâsına, şehvetlerine sarıldığı gibi Şer‘-i Şerîf’e öylece sarılır. Ma‘sıyyeti ya‘nî günâhı ancak nefsinin cebriyle işler ve hattâ yapamaz. Nefsin fenâ mertebesi budur. “Ben” kelimesinin mevzû‘unu bulamaz ki “ben” desin ve “ben” kelimesini o mevzû'a ıtlâk edebilsin. Böyle bir sâlikin rûhunda nisbet nûrlan temevvüc eder; dalga dalga coşar. İcâzetin en yüce mertebesi, nefsin ve kalbin fenâsıyla ve bekâsıyla ya‘nî insâniyyetin vahdâniyyet hey’etine ânz olan tâm bir fenâya ve ekmel bir bekâya vâsıl olmakla hâsıl olur. O vakt taleb âteşi söner fakat kalb mutme’in olmakla huzûr hâsıl olur. Bu mertebeye vâsıl olunca dünyâda rü’yet-i Cemâl-i lâ-yezâl-i İlâhî’den âciz kalır. Fakat {Sizden biriniz nefsinin hevâsını benim getirdiğim Şer‘-i Şerîf’e tâbi‘ etmedikçe hakîkî ma‘nâda îmân etmiş olmaz!} me’âlindeki Hadîs-i Şerifin mantûkunca hevâ ve hevesini Kur’ân’ın hükmlerine tâbi‘ ve muvâfık bulur. İşte bu hâlde icâzetin en a‘lâ mertebesiyle icâzetli olur. Bu üç mertebenin husûlünden evvel icâzet verilirse, hem icâzet verileni mağrûr etmek ve hem de istifâde etmek isteyenleri istifâdeden mahrûm etmek tehlükesine düşülür.",
+          "Bu tarîkatde devâm-ı huzûr, fenâ-yı kalbe vusûl, tehzîb-i ahlâk ve ittibâ‘-ı Peygamberîde istikâmet hâsıl olmayınca icâzet kâbil olmaz. Bunların husûlü ile icâzetin ednâ mertebesine erişmek mümkün olur. Evsat mertebesi latîfe-i nefsin fenâsıyla husûle gelir. Ol mertebede sâlik, bir insanın genç iken iştihâ-yı nefsine atıldığı gibi, muktezâ-yı şer‘-i şerîfe öylece atılır. Ma‘siyetini ancak cebr-i nefs ile yapar; hattâ yapamaz. Fenâ-yı nefs budur: “Enâ” kelimesinin mevzû‘unu bulamaz ki “ben” söylesin ve “enâ” kelimesini o mevzû‘a ıtlâk edebilsin. Öyle bir sâlikin rûhunda envâr-ı nisbet temevvüc eder.",
+          "İcâzetin mertebe-i a‘lâsı nefs ve kalbin fenâ ve bekāsı ile, ya‘nî hey’et-i vahdâniyye-i insâniyye’ye ârız olan fenâ-yı etem ve bekā-yı ekmele vusûl ile hâsıl olur. Ol vakit âteş-i taleb söner, fakat itmi’nân hâsıl olur. Bu mertebeye vâsıl olunca dîdâr-ı cemâl-i lâyezâlden âciz kalır. Fakat",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "حتى يكون هواه تابعًا لما جئت به"
+          },
+          "hadîs-i şerîfi mûcibince o hevâ ve hevesi ahkâm-ı Kur’âniyye’ye tâbi‘ ve muvâfık bulunur. İşte bu hâlde icâzetin a‘lâ mertebesiyle me’zûn olur. Bu merâtib-i selâsenin husûlünden evvel icâzet verilir ise hem mücâzı mağrûr etmek ve hem müstefîdânı istifâdeden mahrum kılmak vartalarına düşülür.",
           {
             "kind": "break",
             "text": "Matbu s. 65"
           },
-          "Nakş-bendî Tarîkati’ne Âid Bir İcmal: Ya‘nî Nakş-bendîlik Yoluyla Hakk",
-          "Celle Ve Alâ Hazretleri’ne Vusulün Husûl Keyfiyyeti:",
-          "Nakş-bendî Tâ’ife-i Aliyyesi’nin bâtınî nisbetinin feyzlerinin ve teveccühlerinin üslûbu şöyledir:",
-          "Sâlik, bu yolda meşgûl olmak ârzûsunda bulunduğu zemân, evvelâ bu tarikat nisbetini onun kalbine ifâza buyuran, kalbinden onun kalbine akıtan zâtın sûretini tarikat büyüklerinin indinde ma‘hûd olan keyfiyyetin ve harâretin eseri zâhir oluncaya kadar hayâlinde durdurur, tutar. Ondan sonra, zikr edilen râbıta ile zâhirî hâssesiyle ve bütün kuvvetleriyle berâber kalbine teveccüh eder. Burada kalb kelimesinden murâd, insâniyyeti toplayan hakîkatdir.",
-          "Ulvîsiyle ve süflisiyle berâber bütün kâ’inât, o hakikati tafsil etmektedir. İnsâniyyeti cem‘ eden hakikat bir şeye hulûlden, bir şeyin içine girip de orada bulunmaktan münezzeh ise de, onunla kalb-i sanevberînin ya‘nî yürek denilen et parçasının arasındaki nisbetden dolayı zâhirî ve bâtınî kuvvetlerle o et parçasına teveccüh etmek şübhesiz lâzımdır. Bu teveccühden. yönelişten velev ki bir lahza dahî gâfıl olmadığı takdirde bir gaybet ve bîhûdluk ya‘nî kendinden geçmek keyfiyyeti zâhir olmaya başlar. Bu gaybet ve bîhûdluk. bu kavmin ya‘nî Nakş-bendî Tarîkati büyüklerinin “şerefli bir hâF' buyurdukları bir ıstılâhdır. Bu keyfiyyeti bir yol farz edip, o yolu ta‘kîb ve kalbe gelen hâtıraları kalbi hakikatlere teveccühle nefy etmek, yok etmek lâzımdır. Müridin, cüz’î olan hâtırayı külli nefy ile ya‘nî tâm bir yok etmekle yok eden kalbine teveccühle meşgûl olması şübhesiz lâzımdır. Bu sûretle cüz’î olan hâtıra ıntifâ etmezse ya‘nî yok olmaya yüz tutmazsa, râbıtanın sûretine ilticâ ve ~ıa'hûd tarîkat nisbeti hâsıl"
+          {
+            "kind": "title",
+            "text": "Tarîkat-i Nakşbendiyye’ye ‘âid bir icmâl"
+          },
+          {
+            "kind": "title",
+            "text": "Ya‘nî Nakşbendîlerin bu yolla Hakk Celle ve ‘Alâ Hazretlerine vusûlünün keyfiyyet ve husûlü"
+          },
+          "Tâ’ife-i ‘aliyye-i Nakşbendiyye nisbet-i bâtıniyyesinin feyzânı ve teveccühlerinin üslûbu şöyledir ki, sâlik bu yolda meşgûl olmak arzûsunda bulunduğu zaman evvelâ bu nisbeti ona ifâza buyuran zâtın sûretini, anların indinde ma‘hûd olan keyfiyyet ve harâretin eseri zâhir oluncaya kadar hayâlinde tutar. Ondan sonra mezbûr râbıta ile havâss-ı zâhire ve cemî‘-i kuvâsıyla beraber kalbe müteveccih olur.",
+          "Burada kalb kelimesinden murâd hakîkat-i câmi‘a-i insâniyyedir. Mecmû‘-ı kâinât, ‘ulvîsi ve süflîsi, ol hakîkatin müfaddelidir. Hakîkat-i câmi‘a-i mezbûre bir şeyde hulûlden münezzeh ise de anın kalb-i sanûberî ıtlâk olunan kıt‘a-i lahmin arasındaki nisbetden dolayı kuvâ-yı zâhire ve bâtıniyye ile o kıt‘aya müteveccih olmak lâzım ve lâbüddür.",
+          "Bu teveccühden velev bir lahza dahî olsa gâfil olunduğu takdîrde bir gaybet ve bî-hûdluk keyfiyeti zâhir olmaya başlar. Bu gaybet ve bî-hûdluk, bir hâl-i şerîfeye ıtlâk buyurulan fikrî bir ıstılâhdır. Bu keyfiyeti bir yol farz edip onu ta‘kîb ve vârid olan havâtırı hakîkat-i kalbiyeye teveccühle nefy etmek lâzımdır. Cüz’î olan hâtırayı küllî olan kalbe teveccühle meşgûl olmak lâbüddür. Bu sûretle cüz’î olan hâtıra intifâya yüz tutmazsa, sûret-i râbıta ile ilticâ ve nisbet-i ma‘hûde hâsıl"
         ],
-        "status": "edition-draft",
-        "note": "İcâzet başlığı ayrıldı ve p64’teki “rü’yet-i Cemâl-i lâ-yezâl” okuması baskıyla düzeltildi; kalan bölüm taslak durumunda.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 695–697."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 64–65."
       }
     },
     {
@@ -2716,34 +2930,52 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "oluncaya kadar hayâlde bulundurmak yoluyla nefy eder. Bu yolla dahî temizlenmediği takdîrde, râbıtanın sûreti zevâle teveccüh eder. Kalbine teveccüh eden sâlik, bu esnâda kuvvetli bir azm ile rabıtanın sûretini zevâlden korumakla ve hayâlinde sâbitlemekle hâtırayı def etmeye çok çalışır ve çok ihtimâm eder.",
-          "Bu sûretle kuvvetli gelen hâtıraları ya‘nî düşünceleri ve vesveseleri def etmek için, ma‘nâsını düşünerek birkaç defa “Yâ Fe‘âl” İsm-i Celîli’yle meşgûl olur. Bununla dahî kaldırılıp def edilemezse, “Lâ ilâhe illallâh” Kelime-i Tayyibe’sini “Lâ mevcûde fi’l-hakîkati illallâh” ya‘nî “Hakîkatde Allâh’dan başka mevcûd yoktur” ma‘nâsıyla hayâlinde birkaç kez tesavvur eder. Kalbini teşviş eden, karıştıran vesveseler ve hâtıralar her ne çeşit olursa olsun, zihnî mevcûdâttan bir mevcûd, zihnî varlıklardan bir varlıktır. Hakîkatde onu Hakk Sübhânehû Ve Teâlâ ile kâ’im görürse, şübhe yoktur ki, bu te’emmül ile bir şevk hâsıl olur.",
-          "Hâcegân’ın ya‘nî Nakş-bendî Tarîkati büyüklerinin nisbeti bu sûretle kuvvet bulursa, hâtıra ve vesvese zevâle ma‘rûz olup ya‘nî yok olmaya başlayıp bunu bîhûdluk ya‘nî kendinden geçmek hakikatine teveccüh etmek hâli ta‘kîb eder.",
-          "Su’âl: Bâtıl olan bir hâtıranın, düşüncenin Hakk Sübhânehû Ve Teâlâ ile kâ’im olması ne demektir?",
-          "Cevâb: Biz “Bâtıl şeylerin de hakk şeyler gibi Hakk Sübhânehû Ve Teâlâ’nın ba'zı zuhûrâtından olduğunu tasrîh buyurmuşlardır.” kelâmının hakikatini, bu kelâmın sâhiblerine havâle ederiz. İlmimiz ve aklımız bu sözün halline kâfi ve kâfil değildir.",
-          "Kalbi bu sûretle de huzûr bulmayan sâlik, Kelime-i Tevhîd’i yüksek sesle birkaç kerre ve “Allâh” lafzına bir medd verip ya‘nî “lâm” harfini dahâ da uzatıp tevhîdin ma‘nâsını kalbinde isbât eder. Sâlik zikrinden bıkkınlık, tenbellik usanmak müşâhede ettiğinde, zikri terk eder, bırakır.",
-          "Gaybet ve bî-hûdî terakkîde iken hakāyık",
+          "Oluncaya kadar hayâlinde bulundurmakla nefy eder. Bununla dahî müntakî olmadığını takdîrde sûret-i râbıta zevâle müteveccih olur. Bu esnada sâlik, müteveccih-i kavî bir azm ile sûret-i râbıtayı zevâlden hıfz ve hayâlinde tesbîtle hâtırayı def‘a sa‘y ve ihtimâm eder.",
+          "Bu sûretle kuvvetli vârid olan havâtır ve vesveseyi def‘ için birkaç def‘a, hasbe’l-ma‘nâ,",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "يا فعال"
+          },
+          "İsm-i Celîliyle meşgûl olur. Bununla dahî ref‘ ve def‘ olmaz ise birkaç def‘a Kelime-i Tayyibe",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "لا إله إلا الله"
+          },
+          "yi,",
+          {
+            "kind": "script",
+            "lang": "ar",
+            "text": "لا موجود في الحقيقة إلا الله"
+          },
+          "ma‘nâsıyla tasavvur eyleye.",
+          "Kendisine teşvîş veren vesâvis ve havâtır her ne nev‘den olursa olsun mevcûdât-ı zihniyyeden bir mevcûddur. Hakîkatde onu Hakk Sübhânehû ve Teâlâ ile kāim görürse şekk yokdur ki bu te’emmül ile bir şevk hâsıl olur.",
+          "Hâcegân nisbeti bu sûretle kuvvet bulursa hâtıra ve vesvese zevâle ma‘rûz olup yokluk hakîkatine müteveccih olur; anı ta‘kîb eder.",
+          "Su’âl: Bâtıl olan bir hâtıranın Hakk Sübhânehû ve Teâlâ ile kāim olması ne demek olur?",
+          "Cevâb: Umûr-ı bâtıla dahî eşyâ-yı Hakk’dan, Hakk Sübhânehû ve Teâlâ’nın ba‘zı zuhûrâtından olduğunu tasrîh buyurmuşlardır. Bu kelâmın hakîkatini anlara havâle ederiz. İlmimiz ve aklımız anın halline kâfî ve kâfil değildir.",
+          "Bu sûretle kalb huzûr bulmaz ise birkaç kere Kelime-i Tevhîd’i cehr-i âlî ile ve Allâh lafzına bir medd verip, ya‘nî lâm harfini uzatarak, ma‘nâ-yı tevhîdi kalbinde isbât eder. Allâh’a zikrinden melâl ve kesel hâsıl olduğunu müşâhede ettiği takdîrde zikri terk eder, bırakır. Gaybet ve bî-hûdî terakkîde iken hakāyık ve",
           {
             "kind": "break",
             "text": "Matbu s. 67"
           },
-          "ve eşyâyı tefekkür ve cüz’iyyâta, parçalara teveccüh etmenin ne derece şenî‘, çirkin olduğu bu mısrâ‘lardan ma‘lûmdur:",
+          "eşyâyı tefekkür ve cüz’iyyâta teveccühün derece-i şenî‘ olduğunu bu mısrâ‘lardan ma‘lûm olur:",
           {
             "kind": "script",
             "lang": "fa",
             "text": "با خودی کفر، بی‌خودی دین است"
           },
-          "Sâlik, bu hâlde Allâhü Teâlâ’nın zâtının muhabbetinden başkasını, hattâ Allâhü Teâlâ’nın ismlerini ve sıfâtlarını dahî tefekkür ve tesavvur etmeyecektir. Eğer ârız olursa, nefy edecek ya‘nî kalbinden temizleyecektir. Bu sûretle Hakk’ı nefy etmek olmayıp Hakk’ı, ya‘nî sâbit olan sıfâtı Hakk için, Zât için nefy etmek câ’iz olur. Hâce-i Nakş-bend şöyle buyurmuşlardır:",
-          "“Hakk’ın zikri ve fikri sırf ve hâlis olursa, nefy ettikçe tezâyüd eder, ziyâdeleşir. Zîrâ müntefi olan, yok edilen hâdis olandır. Hakk, kimsenin nefy etmesiyle nefy edilmez. Sırf hakk olmazsa, nefy etmekle yok edilmiş olur. Bu yüce tâ ’ifenin en a ‘lâ, en yüce istekleri, yokluğa teveccühdür. Bu da en parlak, en hâlis nurların tecellî ettiği makâmlardan olan hayret vâdîsinin serhaddidir. Bu makâmda vücûd ya'nî varlık kalmaz. Bu makâmda şübhe yoktur. Bu makâmda Akdes Zât Hakk Celle ve Alâ, ismlerin ve sıfâtların verâsında. ötesindedir. Sâlikde bu yüce tarîkatin nisbetinin kuvveti o derece olmalıdır ki. sâlik çârşıda-pâzârda, alış-verişte, halk ile konuşmada, yemede-içmede ve bütün muamelelerinde, bütün hâllerinde kendi hakîkat-i câmi‘asından gâfil olmaya! Zâhirde mâsivâ ile y a ‘nî Allâhü Teâlâ’dan başka her şeyle meşgul olursa da, hakîkatde gönül gözünün o cânibe, hakîkat-i câmi‘ası tarafına bakması elzemdir.",
+          "Bu hâlde Zât-ı baht-ı İlâhîden mâ‘adâ, hattâ esmâ ve sıfâtı dahî tefekkür ve tasavvur etmeyecektir. Eğer ‘ârız olursa nefy edecektir. Bu sûretle Hakk’ı nefy etmek olmayıp, hattâ ya‘nî sâbit olan sıfâtı Hakk içün, Zât içün nefy etmek câiz olur.",
+          "Hâce-i Nakşbend buyurmuş: Fikr ve zikr-i Hakk sâfî ve hâlis olur ise nefy itdikçe tezâyüd eder. Zîrâ müntefî olan hâdisdir. Hakk kimsenin nefy’iyle münfî olmaz. Hakk sâfî olmaz ise nefy itmekle münfî olur. Bu tâ’ife-i ‘aliyye’nin matlab-ı a‘lâları bû-küllîye teveccühdür ki bu yüce ... vâdî-i hayretin serhaddidir. Bu makâmda vücûd kalmaz ve şekk yokdur. Bu makâmda Zât-ı Akdes Hakk Celle ve ‘Alâ esmâ ve sıfâtın verâsındadır. Bu nisbet-i ‘aliyye’nin kuvveti o derece olmalı ki;",
+          "Çârşû ve bâzârda bey‘ ve şirâda, halk ile söyleşmede, ekl u şürbde ve bilcümle ahvâl ve mu‘âmelâtında kendi hakîkat-i câmi‘asından gâfil olmaya. Zâhirde mâsivâ ile meşgûl olursa da hakîkatde gönül gözü ol cânibe nâzır olmak elzemdir.",
           {
             "kind": "script",
             "lang": "fa",
             "text": "دائم همه جا با همه کس در همه کار\nمیدان نهان گوشهٔ چشم جانب یار\nاز درون شو آشنا و ز بیرون بیگانه‌وش\nاینچنین زیباروی کم می‌بود اندر جهان"
           }
         ],
-        "status": "edition-draft",
-        "note": "P66’daki “Yâ Fe‘âl” ve Kelime-i Tevhîd okunuşları düzeltildi; kaynakta bulunmayan köşeli Türkçe açıklama çıkarıldı.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 697–698."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 66–67."
       }
     },
     {
@@ -2878,25 +3110,37 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "tuzlu şeylerden hoşlanılmaz. “Nübüvvet Yolu” olan “Sıddîkî Yolu”nda ya‘nî “Nakş-bendî Yolu”nda tahsil edilen Allâhü Teâlâ’nın zâtının muhabbeti, afyon sarhoşluğuna, afyon sarhoşluğunun sükûnuna ve sükûnetine, o sükûnetten hazz alınmasına benzetilmiştir. Bu serhöşlukta kargaşadan, gürültüden, şi‘irden, tegannîden, hengâmeden lezzet alınmaz, sükûnetten lezzet alınır. “Velâyet Yolu” olan “Alevî Yolu”nun Çeştiyye kolunda şerâbdan hâsıl olan serhöşluğun ve neş’enin benzeri serhöşluk ve neş’e vardır. Çeştiyye’de gürültüden, patırtıdan, şûr u nağamâtdan hazz almak, lezzetlenmek keyfiyyeti vardır. “Sıddîkî Yol” ile “Velâyet Yolu” arasındaki bu ihtilâfın menşe’i, zevk ve tabî‘atdir; dîn ve şerî‘at değildir. Netekim Şer‘-i Ahmedî, bütün şerî‘atleri kendinde cem‘ ettiği gibi, “Nübüvvet Yolu” olan “Nakş-bendî Tarîkati” de, bütün tarîkatleri kendinde toplamıştır. Nakş-bendî-Müceddidî İmâm-ı Rabbânî Hazretleri’nin şu beyti, burada pek münâsib görülmüştür:",
-          "Ez-ân afyon ki sâkî der-mey üftâd",
-          "Harîfân-râ ne ser-mâned ne destâr!14",
-          "Ya‘nî “Sâkînin şu afyondan karıştırdığı şerâbdan içen heriflerin ne bâşı kaldı ne de sarığı!..”",
-          "Turuk-ı Aliyye’nin hepsinin büyükleri dîne ve millete tâbi‘dir; hevâ ve tabî‘ate tâbi‘ değildir. Tarikat büyüklerinin hepsi mübâh olmayan işlerden sakınmakta ittifâk hâlindedirler. “Semâ‘” mes’elesinde gerek câhil dîn adamlarının ve gerekse câhil sofilerin arasındaki ihtilâfların ise hiçbir i‘tibârı, kıymeti yoktur. Bu mes’elelerin tafsilâtlı yazıldığı mu‘teber kitâblardan bilhâssa İmâm-i Gazâlî’nin “İhyâ” kitâbında ve Şeyh Sühreverdî’nin “‘Avârifü’l-Me‘ârif” kitâbında “semâ mes’elesi tafsilâtlı zikr olunmuştur.",
-          "Şeyh Mazher-i Cân-ı Cânân buyururlar ki: “El-hamdü lillâh! Bu fakir,",
+          "Tuzlu şeylerden hoşlanmazlar. Tarîkat-i Sıddîkiyye’den mütehassıl hubb-i zâtî afyon sekrine müşâbih bir hâl-i sekûnet ve rübûdegî hâsıl eder. Sekûndan hazzlanırlar. Şûr ve hengâmeden mütelezziz olmazlar. Şûriş ve neğamât istemezler.",
+          "Tarîkat-i ‘Aliyye’den ‘alâ-husûs Çiştiyye’de şarâbdan hâsıl olan sekr ve neş’e, hamr u şarâbın neş’esine müşâbeheti vardır ki şûriş ve neğamâtdan mütelezziz olurlar ve şûr u hengâmeden hazz alırlar.",
+          "Bu ihtilâfın menşe’i zevk u tabî‘atdir, din ve şer‘ değildir. Nitekim, Şer‘-i Ahmedî câmi‘-i şerâyi‘ olduğu gibi, câmi‘u’t-tarâik olan Tarîkat-i Nakşbendiyye-i Müceddidiyye’den İmâm-ı Rabbânî hazretlerinin şu beyti pek münâsib görülmüşdür:",
+          {
+            "kind": "script",
+            "lang": "fa",
+            "text": "ازان افیون که ساقی در می افتاد\nحریفان را نه سر ماند و نه دستار"
+          },
+          "Ya‘nî: Şol afyondan ki sâkî meye karışdı, harîflerin ne başı kaldı ne de sarığı.",
+          "Turuk-ı aliyyenin kâffesinin ekâbiri din ve millete tâbi‘dir. Hevâ ve tabî‘ata tâbi‘ değildir. Hepsi gayr-i mübâhın ictinâbında müttefikdir. Her iki taraf cühelâsının ihtilâfları hayz-i i‘tibârdan sâkıtdır. Kutub-ı mebsûtede husûsen İmâm Gazâlî’nin İhyâ’sında ve Şeyh Sühreverdî’nin ‘Avârifü’l-Ma‘ârif’inde bu mes’ele mufassalan zikr olunmuşdur.",
+          "Şeyh Mazhar Cân-ı Cânân buyururlar ki: [Elhamdülillâh bu fakîr semâ‘-ı gayr-i",
           {
             "kind": "break",
             "text": "Matbu s. 71"
           },
-          "mübâh olmayan semâ ‘ı yapmadığım gibi mübâh olan semâ ‘ı dahî yapmamaktayım. Bu semâ ‘ın mübâh olup olmamasındaki i ‘tikâdım, Kitâb ’a ve Sünnet’e tâbi ‘ olmaktır; zevk ve vicdâna tâbi ‘ olmak değildir.”",
-          "Bundan ziyâde tafsilâta hâcet yoktur. Sahih hâllere ve yüksek makâmlara kavuşan tarikat büyüklerinden niceleri mübâh olan semâ‘dan cân vermişlerdir.",
-          "Hulâsa; zâhirî ilmlerde âlim olanlardan ve tesavvufî ma‘rifetlerde yüksek makâmlara kavuşan sofilerden selim akl ve sahih zevk sâhibi kimseler, bu yazdıklarımı takdir ederler. İnsâf edersek, “semâ‘”m ne mutlakâ harâm olduğunu ve ne de mutlakâ mübâh olduğunu söyleyenlere tâbi‘ olmayız.",
-          "Kur’ân-ı Azîmü’ş-Şân’m Hakk Tilâveti:",
-          "Hakk tilâvet Arabi ilmlere, edebî ilmlere ve fennlere ya‘nî belâgatin üç fennine tâm bir vukûfiyyetle ve ri‘âyetle ve tecvîd kâ'idelerine de tâm vâkıf olarak, mu‘teber tefsîr-i şeriflerin ve Kur’ân-ı Kerîm ilmlerinin hepsine tâm muttali‘ olup da rüsûh derecesine ulaştıktan sonra dilini Şer‘-i Şerîf’in kötü, pis saydığı sözlerden, kalbini Allâhü Teâlâ’nın rızâsından başka her şeyden tahliye ettiği; zâhirini Şer‘-i Şerifin hilyesiyle süslediği hâlde tâm bir kalb huzûru ile okumaktır. Kur’ân-ı Kerîm’in enirlerinde haşyetle, nehylerinden ictinâbla. kıssalarından ve mesellerinden ibretle, va‘dinde ferahla ve sürûrla, va‘îdinde korku ve gözyaşıyla; ya‘nî emrlerle alâkalı Ayet-i Kerîmeleri’ne sımsıkı sarılmakla berâber bunları kemâliyle ifâ edemeyeceğinden haşyet üzere bulunmak; nehyle alâkalı Âyet-i Kerîmeler’i okurken kemâliyle ictinâb etmek ve bundan sonraki zemânlannda ictinâb etmeye azm etmek; kıssaların ve mesellerin bildirildiği Ayet-i Kerîmeler’i okurken"
+          "mübâhdan tâib ve semâ‘-ı mübâhı dahî terk eyledim. Bu semâ‘ın ibâha ve gayr-i ibâhasında i‘tikâdım Kitâb ve Sünnet’e tâbi‘dir. Zevk u vicdâna tâbi‘ değildir.",
+          "Bundan ziyâde tafsîle hâcet yokdur. Erbâb-ı ahvâl-i sahîha ve makâmât-ı ‘aliyye’den mübâhın semâ‘ında cân verenler dahî vardır.]",
+          {
+            "kind": "title",
+            "text": "Hülâsa"
+          },
+          "Ezvâk-ı ‘ulemâ ve sûfiyye’ye vâkıf, ‘akl-ı selîm ve zevk-i sahîh sahibi olan kimseler tahrîr ve takdîr ederler. İnsâf edersek ne mutlak harâmdır ve ne de mutlak mübâhdır; diyânete tâbi‘ olmaz.",
+          {
+            "kind": "title",
+            "text": "Kur’ân-ı Azîmü’ş-şân’ın hak tilâveti"
+          },
+          "Hak tilâvet; ‘ulûm-ı Arabiyye ve fünûn-ı edebiyye, ya‘nî fünûn-ı selâse-i belâgate kemâl-i vukûf ve ri‘âyetle, tecvîde ‘âid kavâ‘id dahî kezâlik vâkıf ve murâ‘î olduğu hâlde, tefâsîr-i şerîfe ve kâffe-i ‘ulûm-ı Kur’âniyye’ye kesb-i ıttılâ‘ ve rusûh ettikden sonra, âfât-ı lisândan muhâfaza, kalbini mâsivâallâhdan tahliye ve zâhirini hilye-i şerî‘at-i mutahhara ile tahliye ve huzûr-ı kalb ile okumakdır.",
+          "Evâmirde haşyet, i’timâr ve nevâhide intihâ, kıssa ve emsâlde i‘tibâr, va‘dde ferah u sürûr, va‘îdde havf u bükâ; ya‘nî emre müte‘allik olan âyât-ı kerîmede emre imtisâl ile beraber kemâliyle îfâ edemeyeceğinden kuvvet ve haşyet üzere bulunup, nehy olunan umûrda ânında nehy olunan fi‘lden intizâ‘ ile beraber şimdiden sonra ictinâba ‘âzim olmak ve kıssa ve emsâlde"
         ],
-        "status": "edition-draft",
-        "note": "P70–71’de açık yazım/segmentasyon bozulmaları düzeltildi; uzun “Hak Tilâvet” bölümü taslak durumdadır.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 699–700."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 70–71."
       }
     },
     {
@@ -2945,18 +3189,22 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "tâm bir basiretle ve ibretle nazar edip kıssadan hisse almanın ne olduğunu fehm etmek; lutf ve kerem va‘d edilen Ayet-i Kerîmeler’i okurken Hakk Sübhânehû Ve Teâlâ’nın lutf ve ihsânlarından ümîdli olmakla sevinmek, mesrûr olmak; azâb ve ukûbet Ayet-i Kerîmeleri’ni okurken korkmaya ve ağlamaya ri‘âyet etmektir. Kur’ân-ı Azîmüşşân’ı okuyan, bâtınındaki safâsı nisbetinde Şer‘-i Şerif ve müstekîm akl dâ’iresinde, esrâr-ı hafiyye-i zâtiyye ve envâ‘-ı mükâşefât-ı rûhiyye ile mütehallî olur. Zâhirî bütün uzuvları Mûsâ Aleyhisselâm'ın ağacı gibi Kur’ân-ı Kerîm’in tilâvetiyle gûyâ olur, dolar. Kur’ân-ı Azîmüşşân’ın harflerinin her biri uçsuz bucaksız bir ummân ve nihâyetsiz bir okyânûs olup, okuyanın her bir zerresinde zâti bir sırr inkişâf eder.",
-          "Bu hâl, ancak zevk yoluyla ve Kur’ân-ı Azîmüşşân’ın hakikatlerine gark olmakla hâsıl olur. Bunlar yoksa, yoktur. Kur’ân-ı Azîmüşşân’ın gece gündüz tilâvet edilmesinden ve dinlenilmesinden usanılmaz. Avâm, ya‘nî velâyet derecesine terakkî etmeyen bir kârînin kırâ’ati elfâzdan ibâretdir. Havâssın ya‘nî âlimlerin ve velâyetin ilk mertebelerinde bulunan velîlerin kırâ’eti, ma‘nâlarının tedebbürü, tefekkürüdür. Rasûl-i Ekrem’in “sallallâhü teâlâ aleyhi ve sellem” Sünnet-i Seniyyesi’ne kılucu kadar dahî olsu ayrılmadan tâm tâbi‘ olan velâyet derecelerinin en yükseklerine kavuşmuş havâssın en hâsslannın kırâ’eti, Allâhü Teâlâ’nın feyzlerini intizâr etmek olup, bunların kalbleri, tecellî nârlarının feyzlerine mazhar olduğundan, isti‘dâdlan nisbetinde Kur’ân-ı Azîmüşşân’ın feyzlerinden feyzlenirler. İlâhî murâdlannı ve yüce ma‘nâlarını kalbinin üzerinden icrâ ederek Kur’ân-ı Azîmüşşân’ı dinleyen bir kimse, dinlediğinin Allâhü Teâlâ’nın kelâmı olduğunu zarûrî bir ilmle anlar. Zîrâ o kelâmdaki azamet ve üzerindeki satvet ancak Îlâhî satvetdir ve Rubûbiyyetin azametidir. Akili kişi dinlediği her kelâmdan, o kelâmın sâhibinin ne ve kim olduğunu bir derece anlar.",
+          "tâm bir basîret ve ibret ile nazar edip kıssadan hisse ne olduğunu fehm etmek ve lutf ve kerem va‘d olunan yerlerde Hak Sübhânehû ve Teâlâ’nın lutf ve ihsânından ümîdvârlık ile mesrûr olmak ve azâb ve ikāb zikr olunduğu yerde havf ve bükâ ile mürâât edebiliyor.",
+          "Kāri’in bâtınındaki safâsı nisbetinde şer‘-i şerîf ve akl-ı müstakīm dâiresinde esrâr-ı hubbiyye-i zâtiyye ve envâ‘-ı mükâşefât-ı rûhiyye ile mütehallî olur. Cemî‘ eczâ ve cevârih-i zâhiriyyesi şecere-i Mûsâ gibi tilâvet-i Kur’ân ile gûyâ olur. Hurûf-ı Kur’âniyye’nin her bir harfi pâyânsız bir deryâ ve nihâyetsiz bir bahr-i mevvâc olup her bir zirvesinde bir sırr-ı zâtî münkeşif olur.",
+          "Bu hâl ancak zevk ve tahakkuk ile hâsıl olur. «وَدُونَهُ خَرْطُ الْقَتَادِ» Gece ve gündüz istimâ‘ ve tilâvetinden doyulmaz.",
+          "Avâm, ya‘nî derece-i velâyete irtikā etmeyen kāri’in kırâati elfâzdır. Kırâat-i havâs ki ulemâdır ve velâyetin ilk merâtibinde bulunan evliyâdır, tedebbür-i ma‘nâdır.",
+          "Kırâat-i ehass-ı havâs ki tabakāt-ı aliyyeye irtikā eden kümmel-i tâbi‘ân-ı Resûl-i Ekmel sallallâhu Teâlâ aleyhi ve sellem, intizâr-ı feyz-i ilâhîdir. Kalbi füyûzât ve tecelliyâta mazhariyyet-i isti‘dâdı nisbetinde feyezân eder. Meânî-i âliye ve mürâdât-ı ilâhiyyesini kalbin üzerinden icrâ ederek Kur’ân-ı Azîmüşşân’ı istimâ‘ eden kimse bir ilm-i zarûrî ile anlar ki Kelâmullâh’dır. Zîrâ ki o kelâmda azamet ve üzerindeki satvet ancak azamet-i rubûbiyyet ve satvet-i ulûhiyyetdir. Âkıl kişi her istimâ‘ etdiği kelâmdan mütekellimin ne olduğunu bir derece anlar.",
           {
             "kind": "break",
             "text": "Matbu s. 73"
           },
-          "Sahâbe-i Kirâm, Kur’ân-ı Azîmüşşân’ı dinlediklerinde Hakk Celle Şânühû’yü bilirler; rubûbiyyete müstahak olanın ancak Allâhü Teâlâ olduğunu anlarlardı. Kur’ân’ı dinlemek onlara kat‘î ilm ifâde ederdi. Kur’ân’ı dinlemekle hâsıl olan kat‘î ilm, mu‘âyene ve müşâhede makâmında kâ’im olurdu. Hattâ Hakk Sübhânehû Ve Teâlâ’nın meclisine celîs olurlar, O’nun meclisinde otururlardı. Bu şerefli mecliste oturmak, kimseye gizli değildir. Hakk Sübhânehû Ve Teâlâ’nın kelâmı, birkaç emr ile bilinir: Birisi, bu kelâmın her cihetden beşerin tavkının ya‘nî insânın tâkatinin hâricinde olduğudur. Zîrâ kelâm, o kelâmın sâhibinin ilmi, kazâsı ve hükmü nisbetindedir. Kur’ân-ı Azîmüşşân’ın delâlet ettiği ilm, kazâ ve hükm her şeyi ihâta eder. Bu kadar ihâta edici bir ilm ve her şeyi nüfûz edici bir kazâ, ancak Cenâb-i Hakk’a mahsûstur. Hâdisin ya‘nî yok iken sonradan yaratılmış olanın her şeyi ihâta eden böyle bir ilme, her şeye nüfûz eden bir kazâya mâlik olmadığı gâyet açıktır. Hâdis, ancak başkasının elindeki kendisi gibi hâdis ilme ve âciz hükme muvâfık söz söyler. Hâdis, söz söylerken kelâmının hîçbir şey’e mâlik olmadığını kendisi de anlar.",
-          "Hakk Sübhânehû Ve Teâlâ’nın kelâmının bilinmesinin başka bir yolu, Hakk Celle ve Alâ’nın kelâmında, başkasının kelâmında mevcûd olmayan bir nefsin bulunmasıdır. Zîrâ kelâm, o kelâmın sâhibinin zâtının hâllerine tâbi’dir. Kadîm olan ya‘nî öncesi olmayan, sonradan yaratılmamış olan zâtın ya‘nî Allâhü Teâlâ’nın kelâmı, hâdis olan ya‘nî yok iken sonradan yaratılmış olan insânın ağzından dahî çıksa, Rubûbiyyetin satvetine ve Ülûhiyyetin izzetine sâhibdir. Bundandır ki, Kur’ân-ı Azîmüşşân’ın Âyetleri va‘d ve va‘îdle müjdelemekle, korkutmakla memzûcdur, biraradadır. Kur’ân-ı Azîmüşşân, mütekelliminin ya‘nî Allâhü Teâlâ’nın İlâhlığının izzetini ve satvetini andırır. Kur’ân-ı Kerîm’in mütekelliminin Allâhü Celle Celâlühû olduğu kâfi değil midir ki mülk, O’nun mülküdür; beldeler, O’nun beldeleridir; kullar, O’nun kullandır; arz, O’nun arzıdır;"
+          "Sahâbe-i kirâm Kur’ân’ın istimâından Hakk’ı celle şânühûyu bilirler ve sıfâtına ârif olurlardı ve rubûbiyyetin istihkākını anlarlardı. İstimâ‘-ı Kur’ân anlara ilm-i kat‘î ifâde ederdi. İstimâ‘-ı Kur’ân ilm-i kat‘î ifâdesinde muâyene ve müşâhede makāmında kāim olur idi. Hattâ Hak Sübhânehû ve Teâlâ’ya celîs olurlardı. Celîs-i ilâhî kimseye mahfî değildi.",
+          "Hak Sübhânehû ve Teâlâ’nın kelâmı birkaç emr ile bilinir. Birisi bu kelâmın min külli’l-vücûh tavk-ı beşerden hâric olmasıdır. Zîrâ kelâm mütekellimin ilm ve kazâ ve hükmü nisbetindedir. Kur’ân-ı Azîmüşşân’ın delâlet etdiği ilm ve kazâ ve hükmün muhît olmasından haber verir. Bu kadar muhît bir ilm ve nâfiz bir kazâ ancak Cenâb-ı Hakk’a muhtasdır. Hâdisin böyle bir ilm-i muhît ve kazâ-i nâfize mâlik olmadığı bedîhîdir.",
+          "Hâdis ancak gayrı elinde bulunduğu ilm-i hâdis ve hükm-i âcize muvâfık söz söyler. Hâdis tekellüm ederken kendisi de kelâmının hakîkatinden anlar ki hiç bir şey’e mâlik değildir. Birisi dahî Hak celle ve alânın kelâmında gayrın kelâmında mevcûd olmayan bir nefes mevcûddur. Zîrâ kelâm zât-ı mütekellimin ahvâline tâbi‘dir. Kadîm olan zâtın kelâmı efvâh-ı beşerden dahî sudûr etse satvet-i rubûbiyyeti ve izzet-i ulûhiyyeti müstashibdir. Bundandır ki va‘d ve vaîd ile, tebşîr ve tahvîf ile memzûcdur.",
+          "Kur’ân-ı Azîmüşşân da izzet ve satvet-i ulûhiyyeti andırır. Bu kadar kâfî değil midir? Bunun mütekellimi bulunan Allah celle celâlehû, mülk onun mülkü, bilâd onun bilâdı, ibâd onun ibâdı, arz onun arzı,"
         ],
-        "status": "edition-draft",
-        "note": "Görünen OCR bozulmaları ve “nefs” okuması düzeltildi; satır satır tam karşılaştırma sürüyor.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 700–701."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 72–73."
       }
     },
     {
@@ -3005,16 +3253,23 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "gök, O’nun göğüdür; mahlûkât, O’nun mahlûkâtıdır! Bunların hiçbirisinde O’nun ortağı, münâziri olmadığı hâlde Kur’ân-ı Azîmüşşân’ın mütekellimidir. Başkasının kelâmında, bunların hiçbirisi yoktur. Allâhü Sübhânehû ve Teâlâ, azîzdir; O’nun kelâmı dahî azizdir. Hakk Sübhânehû Ve Teâlâ’nın kelâmının bilinmesinin başka bir yolu, kadîm olan kelâmdan, hâdis olan harfler izâle edilse, silinse bile kadîm ma‘nâlarının hâli üzere bâkî kalmasıdır. Allâhü Sübhânehû ve Teâlâ’nın lutfuyla ve keremiyle basireti açılan bir insan, kadîm ma‘nâlarına tâm bir dikkat nazarıyla nazar ederse, nihâyetsiz olduğunu görür. Sonra, zâ’il olan harflere nazar ederse, kadîm ma‘nâlarını kendisinde setr eden, örten bir sûrete benzer bir sûret görür. Bu sûreti de izâle ettiği zemân, örtülü olan kadîm ma‘nâlarının nihâyetsiz olduğunu görür. İşte, Kur’ân’ın bâtını budur. Sûreti bulunan harflere nazar ederse, iki cildin arasında mahsûr gibi olduğunu görür. İşte, Kur’ân’ın zâhiri de budur. Kur’ân-ı Azîmüşşân’ın kırâ’etini sükût üzere işitirse, kadîm ma‘nâlarını lafızlarının gölgelerinde görür. Bu ma‘nâları, insanın hâsseleriyle hiss ettiklerinden gizli olmadığı gibi, kadîm ma‘nâları da insanın bâtınî idrâkinden gizli değildir. Kelâm, mütekelliminin ya‘nî sâhibinin sıfâtlarının tecellî ettiği aynasıdır. Selîm akla, müstekîm tabî‘ate, ilme ve kalb uyanıklığına mâlik olan insan, zihni temâmen boş ve temîz olduğu ve sükût üzere bulunduğu hâlde Kur’ân’ı dinleyip, sonra da bu sûretle ve hâlle Kur’ân’ın kırâ’etinin gayrisini dinlerse, elbette farkı idrâk eder. Esâsı, sırf keşfe bağlı olan farkı yazmaya lüzûm görmedim. Zîrâ bu fark, aklın verâsındadır.",
+          "semâ onun semâsı, mahlûkāt onun mahlûku. Bunların hiç birisinde onun münâzi‘ ve şerîki olmadığı hâlde ânı mütekellimdir. Gayrın kelâmında bunların hiç birisi yokdur. Allah Sübhânehû ve Teâlâ azîzdir, onun kelâmı dahî azîzdir.",
+          "Birisi dahî budur ki kadîm olan kelâmdan hurûf-ı hâdise izâle edilir ise meânî-i kadîme hâli üzere bâkī kalır. Allah Sübhânehû ve Teâlâ’nın lutf ve keremiyle basîreti açılan bir insân meânî-i kadîmesine im‘ân-ı nazarla nazar ederse nihâyetsiz bulur.",
+          "Andan sonra zâil olan hurûfa nazar eder ise meânî-i kadîmeyi kendisinde setr eden bir sûrete müşâbih bulur. Bu sûreti izâle etdiği zamân mestûr olan meânî-i kadîmesini nihâyetsiz görür. İşte bâtın-ı Kur’ân budur. Sûrı bulunan hurûfa nazar ederse iki cildin arasında mahsûr gibidir. İşte zâhir-i Kur’ân da budur.",
+          "Kırâat-i Kur’ân’ı sâkit olarak işidir ise meânî-i kadîmeyi elfâzın zılâlinde görür. Mahsûsât hâsse-i basardan mahfî olmadığı gibi meânî-i kadîme idrâk-i bâtından mahfî kalmaz. Kelâm mir’ât ve meclâ-yı sıfât-ı mütekellimdir.",
+          "Akl-ı selîm ve tab‘-ı müstakīm ve ilm ve yakazaya mâlik olan insân hâlî’z-zihn ve sâkit olarak istimâ‘-ı Kur’ân eder ve sonra kırâatin gayrısını bu sûretle dinlerse lâ-mahâle farkı idrâk eder.",
+          "Mebnâsı mahz-ı keşf olan farkı dermiyân etmeye lüzûm görmedim. Zîrâ bu fark aklın verâsındadır.",
           {
             "kind": "break",
             "text": "Matbu s. 75"
           },
-          "Rasûl-i Ekrem’in rasûllük zâtında sâkin, râkid ya‘nî durgun İlâhî bir nûr vardı. Bu nûr, hîçbir vakt gâ’ib olmazdı. Zîrâ, Allâhü Sübhânehû ve Teâlâ O’nun şerefli zâtına kendi zâtının nûrlarıyla imdâd etmişti. Güneşin cirmi, hiss edilen nûrlarla nûrlandırdığı ve Güneşin nûru, Güneşin zâtından ayrılmadığı gibi, İlâhî nûr da şerefli zâtından kesilmez, ayrılmazdı. Bu hâl, kendisinde tabî'î bir hâldi. Ba‘zan bunun üstünde bir nûr şerefli zâtını ihâta ederdi. Bu ihâtadan husûsî bir müşâhede hâsıl olurdu. Bu, dâ’imî müşâhedesinin üstünde bir müşâhede idi. Bunun nûruyla ihâta edildiği zemân, Hakk’ın kelâmını işitir yâhûd vahy meleği nâzil olur, Allâhü Teâlâ’nın kelâmını mübârek kalbine ilkâ ederdi. İşte bu hâlinde nâzil olanı öğrenip de söylediği kelâm, “Kur’ân”dır. Eğer bu hâlinde Hakk’dan işitmediyse ve vahy meleği de nâzil olmadıysa, tekellüm buyurduğu kelâm, “Hadîs-i Kudsî”dir. Eğer aslî hâlinde tekellüm buyurdu ise, “Hadîs-i Nebevî”dir. El-hâsıl, dâ’imî olarak ihâta olunduğu nûra sâhib olduğu hâlde söz söylerse, o söz, Kur’ân’dan anladığı Allâhü Teâlâ’nın murâdıdır ve “Hadîs” olur. Eğer bundan gayrı başka bir husûsî nûr ile ihâta edildiği hâlde söz söylerse, Allâhü Teâlâ’ya niyâbetle ya‘nî Allâhü Teâlâ’nın nâ’ibi olarak söyler ki, bu da “Hadîs-i Kudsî”dır. Bu ikinci nûr ile ihâta olunmuşken keyfiyyetsiz ya‘nî nasıllığı ve niceliği bilinmediği hâlde Allâhü Teâlâ’nın kelâmını işitirse veyâ vahy meleği teblîğ ederse, “Kur’ân”dır."
+          "Resûl-i Ekrem’in zât-ı risâletinde sâkin, râkid bir nûr-ı ilâhî var idi. Bu nûr hiç bir vakit gāib olmaz idi. Zîrâ Allah Sübhânehû ve Teâlâ anın zât-ı şerîfini envâr-ı zâtiyyesi ile imdâd etmiş idi. Cirm-i şemsi envâr-ı mahsûse ile nûrlandırdığı nûr-ı şems şemsden müfârakat etmediği gibi nûr-ı ilâhî zât-ı şerîfinden infikâk etmez idi.",
+          "Bu hâl kendisinde bir hâl-i tabîî idi. Ba‘zan bunun fevkınde bir nûr zât-ı peygamberîyi ihâta eder idi. Bu ihâtadan bir müşâhede-i hâssa hâsıl olur. Bu, müşâhede-i dâimesinin fevkınde idi. Bu nûr ile muhât olduğu zamân kelâm-ı Hakk’ı istimâ‘ eder veyahut melek-i vahy nâzil olur, kelâmı ilkā ederdi. İşte bu hâlde nâzil olan ve tekellüm etdiği kelâm Kur’ân’dır.",
+          "Eğer bu hâlde Hak’dan istimâ‘ etmedi ve melek nâzil olmadı, tekellüm buyurduğu kelâm hadîs-i kudsîdir. Eğer hâl-i aslîsinde olarak tekellüm buyurur ise hadîs-i nebevîdir.",
+          "El-hâsıl dâimî olarak muhât olduğu nûr ile müstashib olduğu hâlde söz söylerse o söz Kur’ân’dan anladığı murâd-ı ilâhîdir ve hadîs olur. Eğer bundan gayrı başka bir nûr-ı husûsî ile muhât olarak söz söyler ise niyâbeten anillâh söyler ki bu da hadîs-i kudsîdir. Bu ikinci nûr ile muhât iken bî-keyf olarak istimâ‘-ı kelâm-ı ilâhî veyahut melek-i vahy teblîğ eder ise Kur’ân’dır."
         ],
-        "status": "edition-draft",
-        "note": "Açık transliterasyon OCR kusurları düzeltildi; s. 74 sonundaki fazladan açıklama çıkarıldı.",
-        "credit": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 701–702."
+        "status": "proofread",
+        "credit": "Matbu nüsha, s. 74–75."
       }
     },
     {
@@ -3244,18 +3499,6 @@ window.ARVASI = {
         "status": "proofread",
         "credit": "Matbu nüsha, s. 80."
       }
-    },
-    {
-      "id": "43",
-      "label": "Arka kapak",
-      "chapter": "kapak",
-      "scan": "nusha/43.webp",
-      "physical": 43,
-      "startMode": "nusha",
-      "size": [
-        1254,
-        1860
-      ]
     }
   ],
   "notes": [
@@ -3312,8 +3555,8 @@ window.ARVASI = {
     {
       "title": "Metinlerin hazırlanışı",
       "body": [
-        "Giriş mektubunda İbrâhim Baz’ın neşri ile matbu nüsha karşılaştırıldı. Risâlede matbu nüshadan çevriyazısı tamamlanmamış sayfalarda Arvâs–Er neşrinin Latin harfli metni bulunur. Bu neşir yer yer sadeleştirme, tercüme ve açıklama içerir. Osmanlıca OCR metninin sürdüğü bölümler ve basılı nüshada okunamayan ibareler sayfada işaretlidir.",
-        "Sayfa numaraları 1342 baskısına aittir. Taramadaki karşılıklı sayfalar aynı ekranda yer alır. Nüshanın açılış ve kapanışındaki numarasız kapaklar da sayfa seçicisinden açılabilir."
+        "Latin harfli metin 1342 baskısından çevrildi. Tereddütlü yerlerde İbrâhim Baz’ın neşri, Arvâs ve Er’in metni ve sadeleştirilmiş tercüme karşılaştırma için kullanıldı. […] okunamayan ibareyi, [?] veya soru işaretli köşeli ayraç tereddütlü okumayı gösterir.",
+        "Sayfa numaraları 1342 baskısına aittir. Taramadaki karşılıklı sayfalar aynı ekranda yer alır."
       ],
       "citation": "İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 221–228. Arvâs ve Er, s. 659–705."
     }

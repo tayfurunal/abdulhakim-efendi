@@ -9,7 +9,6 @@ const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
 const scanViewer = window.createArvasiScanViewer();
 const scanPages = data.pages.flatMap(leavesFor);
-const defaultPage = "9";
 let current;
 let toastTimeout;
 
@@ -21,7 +20,7 @@ function element(tag, text, className) {
 }
 
 function address(id, mode) {
-  return "?" + new URLSearchParams({ sayfa: id, tip: mode });
+  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) : "?";
 }
 
 function readerLink(label, id, mode, className) {
@@ -33,17 +32,14 @@ function readerLink(label, id, mode, className) {
 
 function stateFromUrl() {
   const query = new URLSearchParams(location.search);
-  const requestedPage = query.get("sayfa");
-  const id = pageById.has(requestedPage) ? requestedPage : defaultPage;
-  const page = pageById.get(id);
+  const page = pageById.get(query.get("sayfa")) ?? null;
   const requestedMode = query.get("tip");
-  const initialMode = page.startMode || "latince";
-  const mode = Object.hasOwn(modes, requestedMode) ? requestedMode : initialMode;
+  const mode = page && Object.hasOwn(modes, requestedMode) ? requestedMode : "latince";
   return { page, mode };
 }
 
 function setLocation(id, mode, scroll = "none") {
-  const changed = current?.page.id !== id || current?.mode !== mode;
+  const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode);
   if (!changed) {
     if (scroll === "page") scrollToReader();
     return;
@@ -58,11 +54,10 @@ function scrollToReader() {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
-function chapterMode(chapter) {
-  return chapter.id === "kapak" ? "nusha" : current.mode;
-}
-
 function renderContents() {
+  const overviewLink = $("overview-link");
+  if (current.page) overviewLink.removeAttribute("aria-current");
+  else overviewLink.setAttribute("aria-current", "page");
   const groups = new Map();
   for (const chapter of data.chapters) {
     if (!groups.has(chapter.group)) {
@@ -70,10 +65,10 @@ function renderContents() {
       group.append(element("h3", chapter.group));
       groups.set(chapter.group, group);
     }
-    const link = readerLink(chapter.label, chapter.start, chapterMode(chapter), "chapter-link");
+    const link = readerLink(chapter.label, chapter.start, current.mode, "chapter-link");
     link.dataset.chapter = chapter.id;
     if (chapter.margin) link.append(element("small", chapter.margin));
-    if (current.page.chapter === chapter.id) link.setAttribute("aria-current", "page");
+    if (current.page?.chapter === chapter.id) link.setAttribute("aria-current", "page");
     groups.get(chapter.group).append(link);
   }
   $("chapter-list").replaceChildren(...groups.values());
@@ -119,17 +114,17 @@ function formatParagraph(line, isOttoman) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
-    credit: "source-credit", break: "transcript-break", script: "script-quote",
+    break: "transcript-break", script: "script-quote",
     epigraph: "epigraph", verse: "verse"
   }[source.kind] : "";
   const paragraph = element("p", "", style);
   const script = source.lang || languageFor(source.text);
   if (source.lang) paragraph.lang = source.lang;
-  if (source.kind === "break" || source.kind === "credit") {
+  if (source.kind === "break") {
     paragraph.dir = "ltr";
     paragraph.lang = "tr";
   }
-  if (script && !isOttoman && source.kind !== "break" && source.kind !== "credit") {
+  if (script && !isOttoman && source.kind !== "break") {
     paragraph.lang = script;
     paragraph.dir = "rtl";
     paragraph.classList.add("rtl-line");
@@ -167,9 +162,6 @@ function textView(mode) {
     block.dir = "rtl";
   }
   for (const line of text) block.append(formatParagraph(line, isOttoman));
-  if (!isOttoman && page[mode].credit) {
-    block.append(formatParagraph({ kind: "credit", text: page[mode].credit }, isOttoman));
-  }
   return block;
 }
 
@@ -215,26 +207,6 @@ function comparisonView() {
   return pair;
 }
 
-function renderNotice() {
-  const notice = $("notice");
-  const { page, mode } = current;
-  const notes = new Set();
-  if ((mode === "osmanlica" || mode === "karsilastir") && page.osmanlica) {
-    const { note, status } = page.osmanlica;
-    if (note) notes.add(note);
-    else if (status === "ocr") notes.add("Osmanlıca metin OCR’den alınmıştır. Okumayı basılı nüshadan denetleyebilirsiniz.");
-  }
-  if ((mode === "latince" || mode === "karsilastir") && page.latince) {
-    const { note, status } = page.latince;
-    if (status === "edition-draft") {
-      notes.add("Bu sayfanın Latin harfli metni Arvâs–Er neşrinden. Matbu nüshaya bağlı çevriyazısı henüz tamamlanmadı.");
-    }
-    if (note) notes.add(note);
-  }
-  notice.replaceChildren([...notes].join(" "));
-  notice.hidden = notes.size === 0;
-}
-
 function renderPagination() {
   const { page, mode } = current;
   const select = $("page-select");
@@ -262,6 +234,13 @@ function renderPagination() {
 function render() {
   current = stateFromUrl();
   const { page, mode } = current;
+  $("overview").hidden = Boolean(page);
+  $("reader-body").hidden = !page;
+  renderContents();
+  if (!page) {
+    document.title = "Risâle ve Mektuplar · Seyyid Abdülhakîm-i Arvâsî";
+    return;
+  }
   const chapter = chapterById.get(page.chapter);
   $("author").textContent = chapter.author;
   $("title").textContent = chapter.title;
@@ -269,9 +248,7 @@ function render() {
   $("page-label").textContent = page.label;
   $("silsile-open").hidden = chapter.id !== "hatm";
   document.title = chapter.title + " · Risâle ve Mektuplar";
-  renderContents();
   renderToolbar();
-  renderNotice();
   const content = mode === "karsilastir" ? comparisonView()
     : mode === "nusha" ? scanView() : textView(mode);
   $("reading").replaceChildren(content);
@@ -289,7 +266,10 @@ function renderNotes(page, noteId) {
     if (page.osmanlica?.credit && page.osmanlica.credit !== page.latince?.credit) {
       fragment.append(element("p", page.osmanlica.credit, "citation"));
     }
-    if (page.osmanlica?.status === "ocr") fragment.append(element("p", page.osmanlica.note || "Osmanlı harfli dizgi, yüklenen PDF’nin OCR katmanından. Harf hataları için tıpkıbasımı esas alın.", "citation"));
+    const readings = new Set([page.latince?.note, page.osmanlica?.status === "ocr" ? "Osmanlıca dizgi · OCR" : page.osmanlica?.note]);
+    for (const note of readings) {
+      if (note) fragment.append(element("p", note, "citation"));
+    }
   }
   const notes = noteId ? data.notes.filter((note) => note.id === noteId) : data.notes;
   for (const note of notes) {
@@ -425,7 +405,6 @@ document.addEventListener("click", (event) => {
   setLocation(id, mode, sameTextView ? "none" : "page");
 });
 
-$("cover-link").dataset.reader = "";
 $("contents-toggle").addEventListener("click", (event) => {
   const button = event.currentTarget;
   button.setAttribute("aria-expanded", button.getAttribute("aria-expanded") === "false" ? "true" : "false");
@@ -446,7 +425,7 @@ $("settings-dialog").addEventListener("input", () => {
 });
 $("copy-link").addEventListener("click", async () => {
   try {
-    const link = new URL(address(current.page.id, current.mode), location.href);
+    const link = new URL(address(current.page?.id, current.mode), location.href);
     await navigator.clipboard.writeText(link.href);
     announce("Sayfa bağlantısı kopyalandı.");
   } catch {
