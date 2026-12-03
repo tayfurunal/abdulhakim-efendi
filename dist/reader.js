@@ -119,24 +119,26 @@ function formatParagraph(line, isOttoman) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
-    credit: "source-credit", break: "transcript-break", script: "script-quote", epigraph: "epigraph"
+    credit: "source-credit", break: "transcript-break", script: "script-quote",
+    epigraph: "epigraph", verse: "verse"
   }[source.kind] : "";
   const paragraph = element("p", "", style);
   const script = source.lang || languageFor(source.text);
-  if (source.kind === "break") {
+  if (source.lang) paragraph.lang = source.lang;
+  if (source.kind === "break" || source.kind === "credit") {
     paragraph.dir = "ltr";
     paragraph.lang = "tr";
   }
-  if (script && !isOttoman && source.kind !== "break") {
+  if (script && !isOttoman && source.kind !== "break" && source.kind !== "credit") {
     paragraph.lang = script;
     paragraph.dir = "rtl";
     paragraph.classList.add("rtl-line");
   }
-  if (source.kind === "epigraph") {
+  if (source.kind === "epigraph" && source.text.includes("\n")) {
     const [intro, ...verse] = source.text.split("\n");
     paragraph.append(intro, element("br"), element("span", verse.join("\n"), "rubric"));
   } else if (isOttoman) {
-    const parts = source.text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?:فويل للقاسية|حسنات الأبرار)[^\]]+\])/u);
+    const parts = source.text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?=\p{L})\p{Script=Arabic}[^\[\]]+\])/u);
     for (const [index, part] of parts.entries()) {
       if (index % 2) paragraph.append(element("span", part, "rubric"));
       else paragraph.append(part);
@@ -165,7 +167,9 @@ function textView(mode) {
     block.dir = "rtl";
   }
   for (const line of text) block.append(formatParagraph(line, isOttoman));
-  if (page[mode].credit) block.append(formatParagraph({ kind: "credit", text: page[mode].credit }, isOttoman));
+  if (!isOttoman && page[mode].credit) {
+    block.append(formatParagraph({ kind: "credit", text: page[mode].credit }, isOttoman));
+  }
   return block;
 }
 
@@ -214,15 +218,21 @@ function comparisonView() {
 function renderNotice() {
   const notice = $("notice");
   const { page, mode } = current;
-  const notes = [];
-  if ((mode === "osmanlica" || mode === "karsilastir") && page.osmanlica?.status === "ocr") {
-    notes.push(page.osmanlica.note || "Osmanlıca metin OCR’den alınmıştır. Okumayı basılı nüshadan denetleyebilirsiniz.");
+  const notes = new Set();
+  if ((mode === "osmanlica" || mode === "karsilastir") && page.osmanlica) {
+    const { note, status } = page.osmanlica;
+    if (note) notes.add(note);
+    else if (status === "ocr") notes.add("Osmanlıca metin OCR’den alınmıştır. Okumayı basılı nüshadan denetleyebilirsiniz.");
   }
-  if ((mode === "latince" || mode === "karsilastir") && page.latince?.status === "edition-draft") {
-    notes.push("Bu sayfanın Latin harfli metni Arvâs–Er neşrinden. Matbu nüshaya bağlı çevriyazısı henüz tamamlanmadı.");
+  if ((mode === "latince" || mode === "karsilastir") && page.latince) {
+    const { note, status } = page.latince;
+    if (status === "edition-draft") {
+      notes.add("Bu sayfanın Latin harfli metni Arvâs–Er neşrinden. Matbu nüshaya bağlı çevriyazısı henüz tamamlanmadı.");
+    }
+    if (note) notes.add(note);
   }
-  notice.replaceChildren(notes.join(" "));
-  notice.hidden = notes.length === 0;
+  notice.replaceChildren([...notes].join(" "));
+  notice.hidden = notes.size === 0;
 }
 
 function renderPagination() {
@@ -276,7 +286,10 @@ function renderNotes(page, noteId) {
     fragment.append(element("p", page.source || data.imprint));
     if (page.scan) fragment.append(readerLink("Bu sayfanın basılı nüshası", page.id, "nusha"));
     if (page.latince?.credit) fragment.append(element("p", page.latince.credit, "citation"));
-    if (page.osmanlica?.status === "ocr") fragment.append(element("p", "Osmanlı harfli dizgi, yüklenen PDF’nin OCR katmanından. Harf hataları için tıpkıbasımı esas alın.", "citation"));
+    if (page.osmanlica?.credit && page.osmanlica.credit !== page.latince?.credit) {
+      fragment.append(element("p", page.osmanlica.credit, "citation"));
+    }
+    if (page.osmanlica?.status === "ocr") fragment.append(element("p", page.osmanlica.note || "Osmanlı harfli dizgi, yüklenen PDF’nin OCR katmanından. Harf hataları için tıpkıbasımı esas alın.", "citation"));
   }
   const notes = noteId ? data.notes.filter((note) => note.id === noteId) : data.notes;
   for (const note of notes) {

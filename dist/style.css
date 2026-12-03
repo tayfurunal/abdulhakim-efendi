@@ -291,8 +291,9 @@ h1 {
   margin-bottom: .72em;
 }
 .reading-text.ottoman .epigraph { font-size: 1em; }
-.reading-text .script-quote { font: 1.18em/1.75 var(--arabic); text-align: start; }
+.reading-text .script-quote { font: 1.18em/1.75 var(--arabic); text-align: start; white-space: pre-line; }
 .reading-text.ottoman .script-quote { font-size: 1em; }
+.reading-text p.verse { color: var(--rubric); white-space: pre-line; text-align: start; text-align-last: auto; }
 .reading-text .signature { text-align: end; text-align-last: end; }
 .reading-text .source-credit {
   margin-top: 1.35rem;
