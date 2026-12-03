@@ -7,6 +7,8 @@ const latinAlphabet = "tr";
 const readingOrder = data.pages.map((entry) => entry.id);
 const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
+const scanViewer = window.createArvasiScanViewer();
+const scanPages = data.pages.flatMap(leavesFor);
 const defaultPage = "9";
 let current;
 let toastTimeout;
@@ -36,8 +38,7 @@ function stateFromUrl() {
   const page = pageById.get(id);
   const requestedMode = query.get("tip");
   const initialMode = page.startMode || "latince";
-  const mode = Object.hasOwn(modes, requestedMode) && (!page.latinOnly || requestedMode === "latince")
-    ? requestedMode : initialMode;
+  const mode = Object.hasOwn(modes, requestedMode) ? requestedMode : initialMode;
   return { page, mode };
 }
 
@@ -58,9 +59,7 @@ function scrollToReader() {
 }
 
 function chapterMode(chapter) {
-  if (chapter.id === "mekki") return "latince";
-  if (chapter.id === "kapak") return "nusha";
-  return current.page.latinOnly ? "latince" : current.mode;
+  return chapter.id === "kapak" ? "nusha" : current.mode;
 }
 
 function renderContents() {
@@ -84,7 +83,6 @@ function renderToolbar() {
   for (const link of $("modes").querySelectorAll("[data-mode]")) {
     const mode = link.dataset.mode;
     link.href = address(current.page.id, mode);
-    link.hidden = !!current.page.latinOnly && mode !== "latince";
     link.toggleAttribute("data-reader", true);
     if (mode === current.mode) link.setAttribute("aria-current", "true");
     else link.removeAttribute("aria-current");
@@ -121,7 +119,7 @@ function formatParagraph(line, isOttoman) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
-    credit: "source-credit", break: "transcript-break", script: "script-quote"
+    credit: "source-credit", break: "transcript-break", script: "script-quote", epigraph: "epigraph"
   }[source.kind] : "";
   const paragraph = element("p", "", style);
   const script = source.lang || languageFor(source.text);
@@ -134,8 +132,20 @@ function formatParagraph(line, isOttoman) {
     paragraph.dir = "rtl";
     paragraph.classList.add("rtl-line");
   }
-  if (!isOttoman && !script) insertText(paragraph, source.text);
-  else paragraph.textContent = source.text;
+  if (source.kind === "epigraph") {
+    const [intro, ...verse] = source.text.split("\n");
+    paragraph.append(intro, element("br"), element("span", verse.join("\n"), "rubric"));
+  } else if (isOttoman) {
+    const parts = source.text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?:فويل للقاسية|حسنات الأبرار)[^\]]+\])/u);
+    for (const [index, part] of parts.entries()) {
+      if (index % 2) paragraph.append(element("span", part, "rubric"));
+      else paragraph.append(part);
+    }
+  } else if (!script) {
+    insertText(paragraph, source.text);
+  } else {
+    paragraph.textContent = source.text;
+  }
   return paragraph;
 }
 
@@ -159,30 +169,36 @@ function textView(mode) {
   return block;
 }
 
+function leavesFor(page) {
+  return page.leaves || [{ id: page.id, ownerId: page.id, label: page.label, scan: page.scan, size: page.size }];
+}
+
+function navigateScan(leaf) {
+  setLocation(leaf.ownerId, "nusha");
+  const leafOnPage = $("reading").querySelector(`[data-facsimile-page="${CSS.escape(leaf.id)}"]`);
+  leafOnPage?.scrollIntoView({ block: "start", behavior: "instant" });
+}
+
 function scanView() {
   const page = current.page;
-  const figure = element("figure", "", "scan-box");
-  if (!page.scan) return element("p", "Bu metnin taraması bu derlemede yer almıyor.", "empty");
-  const open = element("a");
-  open.href = page.scan;
-  open.target = "_blank";
-  open.rel = "noopener";
-  open.setAttribute("aria-label", page.label + " taramasını tam boy aç");
-  const img = new Image();
-  img.src = page.scan;
-  img.alt = page.label + " · Osmanlı harfli basılı nüsha";
-  if (page.size) [img.width, img.height] = page.size;
-  open.append(img);
-  const caption = element("figcaption", "Tam boy görüntü için taramayı açın.");
-  if (page.spread) {
-    const spread = element("a", "Karşılıklı iki sayfa");
-    spread.href = page.spread;
-    spread.target = "_blank";
-    spread.rel = "noopener";
-    caption.append(" · ", spread);
+  const leaves = leavesFor(page);
+  const container = element("div", "", "scan-pages");
+  for (const leaf of leaves) {
+    const section = element("section");
+    section.dataset.facsimilePage = leaf.id;
+    if (leaves.length > 1) section.append(element("p", leaf.label, "scan-folio"));
+    section.append(scanViewer.createPreview(leaf, () => scanViewer.open(scanPages, leaf.id, navigateScan)));
+    container.append(section);
   }
-  figure.append(open, caption);
-  return figure;
+  if (page.spread) {
+    const spread = element("button", "Karşılıklı iki sayfa", "text-button scan-spread-link");
+    spread.type = "button";
+    spread.addEventListener("click", () => {
+      scanViewer.open([{ id: page.id, label: "Matbu s. 10–11", scan: page.spread, size: [2420, 1695] }], page.id);
+    });
+    container.append(spread);
+  }
+  return container;
 }
 
 function comparisonView() {
@@ -212,10 +228,7 @@ function renderNotice() {
 function renderPagination() {
   const { page, mode } = current;
   const select = $("page-select");
-  const printable = data.pages.filter((entry) => !entry.latinOnly);
-  $("pagination").hidden = !!page.latinOnly;
-  if (page.latinOnly) return;
-  select.replaceChildren(...printable.map((entry) => {
+  select.replaceChildren(...data.pages.map((entry) => {
     const option = element("option", entry.label);
     option.value = entry.id;
     return option;
@@ -225,8 +238,7 @@ function renderPagination() {
   for (const [buttonId, offset] of [["previous", -1], ["next", 1]]) {
     const button = $(buttonId);
     const id = readingOrder[index + offset];
-    const enabled = id && !pageById.get(id).latinOnly;
-    if (enabled) {
+    if (id) {
       button.href = address(id, mode);
       button.dataset.reader = "";
       button.removeAttribute("aria-disabled");
@@ -245,6 +257,7 @@ function render() {
   $("title").textContent = chapter.title;
   $("subtitle").textContent = chapter.subtitle;
   $("page-label").textContent = page.label;
+  $("silsile-open").hidden = chapter.id !== "hatm";
   document.title = chapter.title + " · Risâle ve Mektuplar";
   renderContents();
   renderToolbar();
@@ -255,7 +268,7 @@ function render() {
   renderPagination();
 }
 
-function renderNotes(page) {
+function renderNotes(page, noteId) {
   const content = $("sources-content");
   const fragment = document.createDocumentFragment();
   if (page) {
@@ -265,21 +278,32 @@ function renderNotes(page) {
     if (page.latince?.credit) fragment.append(element("p", page.latince.credit, "citation"));
     if (page.osmanlica?.status === "ocr") fragment.append(element("p", "Osmanlı harfli dizgi, yüklenen PDF’nin OCR katmanından. Harf hataları için tıpkıbasımı esas alın.", "citation"));
   }
-  for (const note of data.notes) {
+  const notes = noteId ? data.notes.filter((note) => note.id === noteId) : data.notes;
+  for (const note of notes) {
     fragment.append(element("h3", note.title));
     for (const item of note.body) fragment.append(element("p", item));
+    if (note.quote) fragment.append(element("blockquote", note.quote));
     if (note.citation) fragment.append(element("p", note.citation, "citation"));
-    if (note.scan) {
+    const scans = (note.scans || []).map((scan) => ({ id: scan.src, label: scan.caption, scan: scan.src, alt: scan.alt }));
+    for (const scan of scans) {
       const figure = element("figure");
+      const preview = element("button", "", "note-image");
+      preview.type = "button";
+      preview.setAttribute("aria-label", scan.label + " görselini büyüt");
+      preview.addEventListener("click", () => scanViewer.open(scans, scan.id));
       const img = new Image();
-      img.src = note.scan.src;
-      img.alt = note.scan.alt;
-      figure.append(img, element("figcaption", note.scan.caption));
+      img.src = scan.scan;
+      img.alt = scan.alt;
+      img.loading = "lazy";
+      preview.append(img);
+      figure.append(preview, element("figcaption", scan.label));
       fragment.append(figure);
     }
   }
   content.replaceChildren(fragment);
-  $("sources-dialog").showModal();
+  const dialog = $("sources-dialog");
+  dialog.showModal();
+  dialog.scrollTop = 0;
 }
 
 function normalized(value) {
@@ -384,11 +408,11 @@ document.addEventListener("click", (event) => {
   const isMode = !!link.dataset.mode;
   document.querySelector("dialog[open]")?.close();
   if (!isMode) $("contents-toggle").setAttribute("aria-expanded", "false");
-  setLocation(id, mode, isMode ? "none" : "page");
+  const sameTextView = isMode && current.mode !== "nusha" && mode !== "nusha";
+  setLocation(id, mode, sameTextView ? "none" : "page");
 });
 
 $("cover-link").dataset.reader = "";
-$("cover").src = "nusha/kapak.webp";
 $("contents-toggle").addEventListener("click", (event) => {
   const button = event.currentTarget;
   button.setAttribute("aria-expanded", button.getAttribute("aria-expanded") === "false" ? "true" : "false");
@@ -396,6 +420,7 @@ $("contents-toggle").addEventListener("click", (event) => {
 $("page-select").addEventListener("change", (event) => setLocation(event.target.value, current.mode, "page"));
 $("source-open").addEventListener("click", () => renderNotes());
 $("page-source").addEventListener("click", () => renderNotes(current.page));
+$("silsile-open").addEventListener("click", () => renderNotes(null, "silsile"));
 $("search-open").addEventListener("click", () => {
   $("search-dialog").showModal();
   $("query").focus();

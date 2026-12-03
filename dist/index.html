@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#193f35">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Seyyid Abdülhakîm-i Arvâsî’nin Râbıta-i Şerîfe Risâlesi ve mektupları. Latin harfli metin, Osmanlı Türkçesi ve basılı nüsha.">
   <title>Risâle ve Mektuplar · Seyyid Abdülhakîm-i Arvâsî</title>
   <link rel="icon" href="muhur.png">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="scan-viewer.css">
   <script src="corpus.js" defer></script>
+  <script src="scan-viewer.js" defer></script>
   <script src="reader.js" defer></script>
 </head>
 <body>
@@ -16,8 +18,7 @@
   <header class="masthead">
     <div class="masthead-inner">
       <a class="brand" href="?" aria-label="Risâle ve Mektuplar, ana sayfa">
-        <span class="seal" aria-hidden="true">ع</span>
-        <span>Risâle ve Mektuplar</span>
+        Risâle ve Mektuplar
       </a>
       <nav class="mast-actions" aria-label="Site araçları">
         <button id="source-open" type="button" class="mast-link">Nüsha notları</button>
@@ -36,8 +37,7 @@
           <div id="chapter-list"></div>
           <div class="sidebar-source">
             <a id="cover-link" class="cover-link" href="?sayfa=8&amp;tip=nusha">
-              <img id="cover" src="nusha/08.webp" width="560" height="830" alt="Râbıta-i Şerîfe Risâlesi’nin Osmanlı harfli kapağı">
-              <span>Necm-i İstikbâl Matbaası<small>İstanbul · 1342</small></span>
+              Necm-i İstikbâl Matbaası<small>İstanbul · 1342</small>
             </a>
           </div>
         </nav>
@@ -57,6 +57,7 @@
           <a data-mode="karsilastir" href="?sayfa=9&amp;tip=karsilastir" class="compare-tab">Yan yana</a>
         </nav>
         <div class="tools" aria-label="Okuma araçları">
+          <label class="page-select" for="page-select"><span class="sr-only">Sayfaya git</span><select id="page-select"></select></label>
           <button type="button" class="tool-button" id="settings-open" aria-label="Okuma ayarları" title="Okuma ayarları">Aa</button>
           <button type="button" class="tool-button" id="copy-link" aria-label="Sayfa bağlantısını kopyala" title="Sayfa bağlantısını kopyala"><span class="link-icon" aria-hidden="true"></span></button>
         </div>
@@ -64,18 +65,19 @@
       <article class="folio" aria-labelledby="title">
         <header class="folio-head">
           <p id="page-label"></p>
-          <button id="page-source" class="text-button" type="button">Kaynak bilgisi</button>
+          <div class="folio-links">
+            <button id="silsile-open" class="text-button" type="button" hidden>Silsile kaydı</button>
+            <button id="page-source" class="text-button" type="button">Kaynak bilgisi</button>
+          </div>
         </header>
         <div id="notice" class="notice" hidden></div>
         <div id="reading"></div>
-        <noscript><p class="no-script">Okuma görünümleri için JavaScript gerekir. <a href="nusha/09.webp">Basılı nüshanın ilk sayfasını aç</a>.</p></noscript>
+        <noscript><p class="no-script">Okuma görünümleri için JavaScript gerekir. <a href="nusha/09-r.webp">Basılı nüshanın ilk sayfasını aç</a>.</p></noscript>
         <footer class="folio-footer" id="pagination" aria-label="Nüsha sayfaları">
           <a id="previous" class="page-action" rel="prev">Önceki</a>
-          <label class="page-select" for="page-select"><span class="sr-only">Sayfaya git</span><select id="page-select"></select></label>
           <a id="next" class="page-action" rel="next">Sonraki</a>
         </footer>
       </article>
-      <p class="reader-footer">Seyyid Abdülhakîm-i Arvâsî · Risâle ve Mektuplar</p>
     </main>
   </div>
   <div class="toast" id="toast" role="status" hidden></div>
