@@ -7,6 +7,7 @@ const latinAlphabet = "tr";
 const readingOrder = data.pages.map((entry) => entry.id);
 const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
+const sectionByHash = new Map(data.sections.map((entry) => ["#" + entry.id, entry]));
 const scanViewer = window.createArvasiScanViewer();
 const scanPages = data.pages.flatMap(leavesFor);
 let current;
@@ -19,13 +20,13 @@ function element(tag, text, className) {
   return node;
 }
 
-function address(id, mode) {
-  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) : "?";
+function address(id, mode, section) {
+  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) + (section ? "#" + section.id : "") : "?";
 }
 
-function readerLink(label, id, mode, className) {
+function readerLink(label, id, mode, className, section) {
   const link = element("a", label, className);
-  link.href = address(id, mode);
+  link.href = address(id, mode, section);
   link.dataset.reader = "";
   return link;
 }
@@ -35,17 +36,17 @@ function stateFromUrl() {
   const page = pageById.get(query.get("sayfa")) ?? null;
   const requestedMode = query.get("tip");
   const mode = page && Object.hasOwn(modes, requestedMode) ? requestedMode : "latince";
-  return { page, mode };
+  const section = sectionByHash.get(location.hash);
+  return { page, mode, section: section?.page === page?.id ? section : undefined };
 }
 
-function setLocation(id, mode, scroll = "none") {
-  const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode);
-  if (!changed) {
-    if (scroll === "page") scrollToReader();
-    return;
+function setLocation(id, mode, scroll = "none", section) {
+  const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode) || current.section !== section;
+  if (changed) {
+    history.pushState({}, "", address(id, mode, section));
+    render();
   }
-  history.pushState({}, "", address(id, mode));
-  render();
+  if (section && scrollToSection(true)) return;
   if (scroll === "page") scrollToReader();
 }
 
@@ -54,10 +55,32 @@ function scrollToReader() {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
+function scrollToSection(focus = false) {
+  const target = current.section && $(current.section.id);
+  if (!target) return false;
+  if (focus) target.focus({ preventScroll: true });
+  target.scrollIntoView({ block: "start", behavior: "instant" });
+  return true;
+}
+
+function sectionLinks(mode) {
+  const list = element("ol", "", "section-links");
+  for (const section of data.sections) {
+    const item = element("li");
+    const link = readerLink("", section.page, mode, "section-link", section);
+    link.append(element("span", section.title), element("small", "s. " + section.folio));
+    if (current.section === section) link.setAttribute("aria-current", "location");
+    item.append(link);
+    list.append(item);
+  }
+  return list;
+}
+
 function renderContents() {
   const overviewLink = $("overview-link");
   if (current.page) overviewLink.removeAttribute("aria-current");
   else overviewLink.setAttribute("aria-current", "page");
+  const previousIndex = $("sidebar-sections");
   const groups = new Map();
   for (const chapter of data.chapters) {
     if (!groups.has(chapter.group)) {
@@ -68,16 +91,32 @@ function renderContents() {
     const link = readerLink(chapter.label, chapter.start, current.mode, "chapter-link");
     link.dataset.chapter = chapter.id;
     if (chapter.margin) link.append(element("small", chapter.margin));
+    if (chapter.byline) link.append(element("small", chapter.byline));
     if (current.page?.chapter === chapter.id) link.setAttribute("aria-current", "page");
     groups.get(chapter.group).append(link);
+    if (chapter.id === "rabita") {
+      const index = element("details", "", "section-index");
+      index.id = "sidebar-sections";
+      const readingRisale = current.page?.chapter === chapter.id;
+      index.open = current.section || previousIndex?.dataset.active !== String(readingRisale) ? readingRisale : previousIndex.open;
+      index.dataset.active = String(readingRisale);
+      index.append(element("summary", "Risâlenin bölümleri"), sectionLinks(current.mode));
+      groups.get(chapter.group).append(index);
+    }
   }
   $("chapter-list").replaceChildren(...groups.values());
+  const active = $("sidebar-sections").querySelector('[aria-current="location"]');
+  if (active) {
+    const list = active.closest("ol");
+    const obscured = active.getBoundingClientRect().bottom - list.getBoundingClientRect().bottom;
+    if (obscured > 0) list.scrollTop += Math.ceil(obscured);
+  }
 }
 
 function renderToolbar() {
   for (const link of $("modes").querySelectorAll("[data-mode]")) {
     const mode = link.dataset.mode;
-    link.href = address(current.page.id, mode);
+    link.href = address(current.page.id, mode, current.section);
     link.toggleAttribute("data-reader", true);
     if (mode === current.mode) link.setAttribute("aria-current", "true");
     else link.removeAttribute("aria-current");
@@ -161,8 +200,22 @@ function textView(mode) {
     block.lang = "ota-Arab";
     block.dir = "rtl";
   }
-  for (const line of text) block.append(formatParagraph(line, isOttoman));
+  const section = current.section;
+  for (const [index, line] of text.entries()) {
+    const paragraph = formatParagraph(line, isOttoman);
+    if (section && (!isOttoman ? index === section.paragraph :
+      current.mode === "osmanlica" && line.kind === "break" && line.text === "Matbu s. " + section.folio)) {
+      setSectionTarget(paragraph, section);
+    }
+    block.append(paragraph);
+  }
   return block;
+}
+
+function setSectionTarget(node, section) {
+  node.id = section.id;
+  node.tabIndex = -1;
+  node.classList.add("section-target");
 }
 
 function leavesFor(page) {
@@ -182,6 +235,7 @@ function scanView() {
   for (const leaf of leaves) {
     const section = element("section");
     section.dataset.facsimilePage = leaf.id;
+    if (current.section && leaf.label === "Matbu s. " + current.section.folio) setSectionTarget(section, current.section);
     if (leaves.length > 1) section.append(element("p", leaf.label, "scan-folio"));
     section.append(scanViewer.createPreview(leaf, () => scanViewer.open(scanPages, leaf.id, navigateScan)));
     container.append(section);
@@ -239,12 +293,27 @@ function render() {
   renderContents();
   if (!page) {
     document.title = "Risâle ve Mektuplar · Seyyid Abdülhakîm-i Arvâsî";
+    const overviewIndex = $("overview-sections");
+    if (overviewIndex.hidden) {
+      overviewIndex.append(sectionLinks("latince"));
+      overviewIndex.hidden = false;
+    }
+    const editionCover = $("edition-cover");
+    if (editionCover.hidden) {
+      const cover = data.cover;
+      const titlePages = [cover, ...leavesFor(pageById.get("2")), ...leavesFor(pageById.get("8"))];
+      editionCover.append(scanViewer.createPreview(cover, () => scanViewer.open(titlePages, cover.id)));
+      editionCover.hidden = false;
+    }
     return;
   }
   const chapter = chapterById.get(page.chapter);
-  $("author").textContent = chapter.author;
+  $("author").textContent = chapter.author || "";
+  $("author").hidden = !chapter.author;
   $("title").textContent = chapter.title;
   $("subtitle").textContent = chapter.subtitle;
+  $("reply-byline").textContent = chapter.byline || "";
+  $("reply-byline").hidden = !chapter.byline;
   $("page-label").textContent = page.label;
   $("silsile-open").hidden = chapter.id !== "hatm";
   document.title = chapter.title + " · Risâle ve Mektuplar";
@@ -398,11 +467,12 @@ document.addEventListener("click", (event) => {
   const next = new URL(link.href);
   const id = next.searchParams.get("sayfa");
   const mode = next.searchParams.get("tip");
+  const section = sectionByHash.get(next.hash);
   const isMode = !!link.dataset.mode;
   document.querySelector("dialog[open]")?.close();
   if (!isMode) $("contents-toggle").setAttribute("aria-expanded", "false");
   const sameTextView = isMode && current.mode !== "nusha" && mode !== "nusha";
-  setLocation(id, mode, sameTextView ? "none" : "page");
+  setLocation(id, mode, sameTextView && !section ? "none" : "page", section);
 });
 
 $("contents-toggle").addEventListener("click", (event) => {
@@ -425,13 +495,18 @@ $("settings-dialog").addEventListener("input", () => {
 });
 $("copy-link").addEventListener("click", async () => {
   try {
-    const link = new URL(address(current.page?.id, current.mode), location.href);
+    const link = new URL(address(current.page?.id, current.mode, current.section), location.href);
     await navigator.clipboard.writeText(link.href);
     announce("Sayfa bağlantısı kopyalandı.");
   } catch {
     announce("Bağlantıyı adres çubuğundan kopyalayabilirsiniz.");
   }
 });
-window.addEventListener("popstate", render);
+function restoreLocation() {
+  render();
+  if (current.section) requestAnimationFrame(() => scrollToSection());
+}
+
+window.addEventListener("popstate", restoreLocation);
 applyPreferences(getPreferences(), false);
-render();
+restoreLocation();

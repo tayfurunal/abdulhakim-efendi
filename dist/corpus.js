@@ -3,12 +3,12 @@ window.ARVASI = {
     {
       "id": "mektup",
       "start": "3",
-      "label": "Tarîkat Âdâbına Dair Mektup",
-      "title": "Tarîkat Âdâbına Dair Mektup",
+      "label": "Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektûb",
+      "title": "Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektûb",
       "margin": "31 Mayıs 1339",
       "group": "1342 baskısı",
       "author": "Seyyid Abdülhakîm-i Arvâsî",
-      "subtitle": "Mübtedîler için kaleme alınan mektup"
+      "subtitle": "Mübtedîler (Dahâ Yolun Başında Olanlar) İçin Tarîkat-ı Aliyye-i Nakşıbendiyye’nin Âdâbını Beyân Eden Bir Mektub"
     },
     {
       "id": "cevap",
@@ -17,7 +17,7 @@ window.ARVASI = {
       "title": "Ehıbbâdan bir zâtın bu mektûba cevâbı",
       "margin": "10 Haziran 1339",
       "group": "1342 baskısı",
-      "author": "Abdüküm Se‘îd",
+      "byline": "Said Efendi",
       "subtitle": "10 Haziran 1339"
     },
     {
@@ -41,6 +41,137 @@ window.ARVASI = {
       "subtitle": "Âdâb ve silsile"
     }
   ],
+  "sections": [
+    {
+      "id": "rabita-tarifi",
+      "page": "9",
+      "folio": 14,
+      "title": "Râbıta",
+      "paragraph": 2
+    },
+    {
+      "id": "rabitanin-kisimlari",
+      "page": "11",
+      "folio": 18,
+      "title": "Râbıta-i müteârefenin kısımları",
+      "paragraph": 3
+    },
+    {
+      "id": "mezarata-rabita",
+      "page": "12",
+      "folio": 20,
+      "title": "Mezârât-ı emvâta râbıta",
+      "paragraph": 1
+    },
+    {
+      "id": "rabitanin-adabi",
+      "page": "13",
+      "folio": 22,
+      "title": "Râbıtanın âdâbı",
+      "paragraph": 3
+    },
+    {
+      "id": "mevlana-halidin-mektubu",
+      "page": "14",
+      "folio": 25,
+      "title": "Mevlânâ Hâlid’in mektûbu",
+      "paragraph": 4
+    },
+    {
+      "id": "tekmile",
+      "page": "16",
+      "folio": 29,
+      "title": "Tekmile",
+      "paragraph": 10
+    },
+    {
+      "id": "suleyman-efendiye-mektup",
+      "page": "24",
+      "folio": 44,
+      "title": "Cirânzâde Süleymân Efendi’ye mektûb",
+      "paragraph": 0
+    },
+    {
+      "id": "zikrin-mahiyeti",
+      "page": "26",
+      "folio": 48,
+      "title": "Zikrin mâhiyetine dâir mektûb",
+      "paragraph": 0
+    },
+    {
+      "id": "zikr-i-cehr-ve-hafi",
+      "page": "29",
+      "folio": 54,
+      "title": "Zikr-i cehr ile zikr-i hafî",
+      "paragraph": 0
+    },
+    {
+      "id": "kuran-seriat-din-millet",
+      "page": "30",
+      "folio": 57,
+      "title": "Kur’ân, Şerîat, Dîn, Millet",
+      "paragraph": 7
+    },
+    {
+      "id": "bir-faide",
+      "page": "31",
+      "folio": 59,
+      "title": "Bir Fâide",
+      "paragraph": 7
+    },
+    {
+      "id": "murad-ozbeki",
+      "page": "32",
+      "folio": 61,
+      "title": "Şeyh Muhammed Murâd Özbekî’nin risâlesinden",
+      "paragraph": 4
+    },
+    {
+      "id": "abdullah-dehlevi",
+      "page": "33",
+      "folio": 63,
+      "title": "Şeyh Abdullah-ı Dehlevî’den nakil",
+      "paragraph": 10
+    },
+    {
+      "id": "icazet",
+      "page": "34",
+      "folio": 64,
+      "title": "İcâzet",
+      "paragraph": 1
+    },
+    {
+      "id": "naksbendiyye-icmal",
+      "page": "34",
+      "folio": 65,
+      "title": "Tarîkat-i Nakşbendiyye’ye dâir bir icmâl",
+      "paragraph": 7
+    },
+    {
+      "id": "sema",
+      "page": "36",
+      "folio": 68,
+      "title": "Semâ‘",
+      "paragraph": 3
+    },
+    {
+      "id": "kuranin-hak-tilaveti",
+      "page": "37",
+      "folio": 71,
+      "title": "Kur’ân-ı Azîmü’ş-şân’ın hak tilâveti",
+      "paragraph": 12
+    }
+  ],
+  "cover": {
+    "id": "dis-kapak",
+    "label": "1342 baskısının dış kapağı",
+    "scan": "nusha/01.webp",
+    "size": [
+      2198,
+      3259
+    ],
+    "alt": "Râbıta-i Şerîfe Risâlesi’nin bezemeli kahverengi kapağı"
+  },
   "pages": [
     {
       "id": "2",
@@ -49,8 +180,8 @@ window.ARVASI = {
       "scan": "nusha/02.webp",
       "physical": 2,
       "size": [
-        1254,
-        1860
+        2198,
+        3259
       ],
       "osmanlica": {
         "text": [
@@ -558,8 +689,8 @@ window.ARVASI = {
       "scan": "nusha/08.webp",
       "physical": 8,
       "size": [
-        2420,
-        1695
+        4653,
+        3259
       ],
       "leaves": [
         {
@@ -568,8 +699,8 @@ window.ARVASI = {
           "label": "Risâlenin unvan sayfası",
           "scan": "nusha/kapak.webp",
           "size": [
-            1210,
-            1695
+            2326,
+            3259
           ]
         }
       ],
@@ -3515,9 +3646,10 @@ window.ARVASI = {
       "title": "Muhteva ve kaynaklar",
       "body": [
         "Âdâb mektubu zikrin kısımlarını, râbıta usûlünü ve tarîkata intisâbı ele alır. Risâle râbıtanın tarifini, keyfiyetini ve dayanaklarını işler. Sonunda Hatm-i Hâcegân âdâbı ile silsile yer alır.",
-        "Arvâs ve Er, risâlenin nakillerini yazma nüshalarla karşılaştırır. Bunlar arasında Ahmed el-Hamevî’nin Nefehâtü’l-kurb’u ile Süyûtî’nin Tenvîrü’l-halek’i de vardır. Ayrıca risâlenin 57. sayfasından sonraki metinlerin Keşkül’de bulunduğunu kaydederler."
+        "Arvâs ve Er, risâlenin nakillerini yazma nüshalarla karşılaştırır. Bunlar arasında Ahmed el-Hamevî’nin Nefehâtü’l-kurb’u ile Süyûtî’nin Tenvîrü’l-halek’i de vardır. Ayrıca risâlenin 57. sayfasından sonraki metinlerin Keşkül’de bulunduğunu kaydederler.",
+        "İçindekilerdeki bölüm adları matbu nüsha ve Arvâs–Er neşriyle karşılaştırıldı. Sayılar bölümlerin başladığı matbu sayfayı gösterir."
       ],
-      "citation": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 347, 350–360."
+      "citation": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 347, 350–360, 664–702."
     },
     {
       "id": "silsile",
