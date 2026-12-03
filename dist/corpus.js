@@ -22,12 +22,12 @@ window.ARVASI = {
     {
       "id": "cevap",
       "start": "cevap",
-      "label": "Se‘îd’in Cevâbı",
-      "title": "Se‘îd’in Cevâbı",
+      "label": "Ehıbbâdan bir zâtın bu mektûba cevâbı",
+      "title": "Ehıbbâdan bir zâtın bu mektûba cevâbı",
       "margin": "10 Haziran 1339",
       "group": "1342 baskısı",
       "author": "Abdüküm Se‘îd",
-      "subtitle": "Ehıbbâdan bir zâtın bu mektûba cevâbı"
+      "subtitle": "10 Haziran 1339"
     },
     {
       "id": "rabita",
