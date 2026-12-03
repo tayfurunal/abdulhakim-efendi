@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193f35">
+  <meta name="description" content="Seyyid Abdülhakîm-i Arvâsî’nin Râbıta-i Şerîfe Risâlesi ve mektupları. Latin harfli metin, Osmanlı Türkçesi ve basılı nüsha.">
+  <title>Risâle ve Mektuplar · Seyyid Abdülhakîm-i Arvâsî</title>
+  <link rel="icon" href="muhur.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="corpus.js" defer></script>
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#okur">Metne geç</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="?" aria-label="Risâle ve Mektuplar, ana sayfa">
+        <span class="seal" aria-hidden="true">ع</span>
+        <span>Risâle ve Mektuplar</span>
+      </a>
+      <nav class="mast-actions" aria-label="Site araçları">
+        <button id="source-open" type="button" class="mast-link">Nüsha notları</button>
+        <button id="search-open" type="button" class="mast-search"><span class="search-icon" aria-hidden="true"></span><span>Ara</span></button>
+      </nav>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <button id="contents-toggle" type="button" class="contents-toggle" aria-expanded="false" aria-controls="contents">
+          <span class="list-icon" aria-hidden="true"></span> İçindekiler <span class="disclosure" aria-hidden="true"></span>
+        </button>
+        <nav id="contents" class="contents" aria-label="İçindekiler">
+          <h2>İçindekiler</h2>
+          <div id="chapter-list"></div>
+          <div class="sidebar-source">
+            <a id="cover-link" class="cover-link" href="?sayfa=8&amp;tip=nusha">
+              <img id="cover" src="nusha/08.webp" width="560" height="830" alt="Râbıta-i Şerîfe Risâlesi’nin Osmanlı harfli kapağı">
+              <span>Necm-i İstikbâl Matbaası<small>İstanbul · 1342</small></span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </aside>
+    <main id="okur" class="reader" tabindex="-1">
+      <header class="reader-header">
+        <p class="eyebrow" id="author">Seyyid Abdülhakîm-i Arvâsî</p>
+        <h1 id="title">Râbıta-i Şerîfe Risâlesi</h1>
+        <p class="reader-subtitle" id="subtitle">Necm-i İstikbâl Matbaası · İstanbul, 1342</p>
+      </header>
+      <div class="reader-toolbar">
+        <nav id="modes" class="modes" aria-label="Okuma biçimi">
+          <a data-mode="latince" href="?sayfa=9&amp;tip=latince">Latin harfleri</a>
+          <a data-mode="osmanlica" href="?sayfa=9&amp;tip=osmanlica">Osmanlıca</a>
+          <a data-mode="nusha" href="?sayfa=9&amp;tip=nusha">Basılı nüsha</a>
+          <a data-mode="karsilastir" href="?sayfa=9&amp;tip=karsilastir" class="compare-tab">Yan yana</a>
+        </nav>
+        <div class="tools" aria-label="Okuma araçları">
+          <button type="button" class="tool-button" id="settings-open" aria-label="Okuma ayarları" title="Okuma ayarları">Aa</button>
+          <button type="button" class="tool-button" id="copy-link" aria-label="Sayfa bağlantısını kopyala" title="Sayfa bağlantısını kopyala"><span class="link-icon" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <article class="folio" aria-labelledby="title">
+        <header class="folio-head">
+          <p id="page-label"></p>
+          <button id="page-source" class="text-button" type="button">Kaynak bilgisi</button>
+        </header>
+        <div id="notice" class="notice" hidden></div>
+        <div id="reading"></div>
+        <noscript><p class="no-script">Okuma görünümleri için JavaScript gerekir. <a href="nusha/09.webp">Basılı nüshanın ilk sayfasını aç</a>.</p></noscript>
+        <footer class="folio-footer" id="pagination" aria-label="Nüsha sayfaları">
+          <a id="previous" class="page-action" rel="prev">Önceki</a>
+          <label class="page-select" for="page-select"><span class="sr-only">Sayfaya git</span><select id="page-select"></select></label>
+          <a id="next" class="page-action" rel="next">Sonraki</a>
+        </footer>
+      </article>
+      <p class="reader-footer">Seyyid Abdülhakîm-i Arvâsî · Risâle ve Mektuplar</p>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <header class="dialog-header"><h2 id="search-title">Metinlerde ara</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat">×</button></form></header>
+    <div class="dialog-body">
+      <label for="query" class="sr-only">Aranacak kelime veya ifade</label>
+      <input id="query" type="search" placeholder="Kelime veya ifade" autocomplete="off" autofocus>
+      <p class="search-summary" id="search-summary" role="status"></p>
+      <ol class="results" id="results"></ol>
+    </div>
+  </dialog>
+  <dialog id="sources-dialog" aria-labelledby="sources-title">
+    <header class="dialog-header"><h2 id="sources-title">Nüsha notları</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat">×</button></form></header>
+    <div class="dialog-body notes" id="sources-content"></div>
+  </dialog>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <header class="dialog-header"><h2 id="settings-title">Okuma ayarları</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat">×</button></form></header>
+    <div class="dialog-body">
+      <div class="field"><label for="font-size">Yazı boyutu</label><output id="font-size-value" for="font-size"></output></div>
+      <input id="font-size" type="range" min="16" max="32" value="21" step="1">
+      <div class="field setting-theme"><label for="theme-choice">Renk düzeni</label><select id="theme-choice"><option value="paper">Kâğıt</option><option value="night">Gece</option></select></div>
+    </div>
+  </dialog>
+</body>
+</html>
