@@ -8,7 +8,7 @@ window.ARVASI = {
       "margin": "31 Mayıs 1339",
       "group": "1342 baskısı",
       "author": "Seyyid Abdülhakîm-i Arvâsî",
-      "subtitle": "Mübtedîler (Dahâ Yolun Başında Olanlar) İçin Tarîkat-ı Aliyye-i Nakşıbendiyye’nin Âdâbını Beyân Eden Bir Mektub"
+      "subtitle": "Mübtedîler İçin Tarîkat-ı Aliyye-i Nakşıbendiyye’nin Âdâbını Beyân Eden Bir Mektub"
     },
     {
       "id": "cevap",

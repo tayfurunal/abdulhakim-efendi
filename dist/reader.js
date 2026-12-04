@@ -2,6 +2,8 @@
 
 const $ = (id) => document.getElementById(id);
 const data = window.ARVASI;
+const siteTitle = $("overview-title").textContent;
+const overviewTitle = document.title;
 const modes = { latince: "Latin harfleri", osmanlica: "Osmanlıca", nusha: "Basılı nüsha", karsilastir: "Yan yana" };
 const readingOrder = data.pages.map((entry) => entry.id);
 const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
@@ -491,18 +493,11 @@ function render() {
   renderContents();
   syncContents();
   if (!page) {
-    document.title = "Risâle ve Mektuplar · Seyyid Abdülhakîm-i Arvâsî";
+    document.title = overviewTitle;
     const overviewIndex = $("overview-sections");
     if (overviewIndex.hidden) {
       overviewIndex.append(sectionLinks("latince"));
       overviewIndex.hidden = false;
-    }
-    const editionCover = $("edition-cover");
-    if (editionCover.hidden) {
-      const cover = data.cover;
-      const titlePages = [cover, ...leavesFor(pageById.get("2")), ...leavesFor(pageById.get("8"))];
-      editionCover.append(scanViewer.createPreview(cover, () => scanViewer.open(titlePages, cover.id)));
-      editionCover.hidden = false;
     }
     renderResume();
     return;
@@ -516,7 +511,7 @@ function render() {
   $("reply-byline").hidden = !chapter.byline;
   $("page-label").textContent = page.label;
   $("silsile-open").hidden = chapter.id !== "hatm";
-  document.title = chapter.title + " · Risâle ve Mektuplar";
+  document.title = chapter.title === siteTitle ? overviewTitle : chapter.title + " · " + siteTitle;
   renderToolbar();
   const content = mode === "karsilastir" ? comparisonView()
     : mode === "nusha" ? scanView() : textView(mode);
@@ -543,10 +538,9 @@ function renderNotes(page, noteId) {
     }
     fragment.append(detail);
   }
-  const notes = noteId ? data.notes.filter((note) => note.id === noteId) : data.notes;
+  const notes = noteId ? data.notes.filter((note) => note.id === noteId) : [];
   for (const note of notes) {
     const section = element("section", "", "notes-section");
-    if (!noteId) section.append(element("h3", note.title));
     for (const item of note.body) section.append(element("p", item));
     if (note.quote) section.append(element("blockquote", note.quote));
     if (note.citation) section.append(element("p", note.citation, "citation"));
@@ -565,7 +559,7 @@ function renderNotes(page, noteId) {
   }
   content.replaceChildren(fragment);
   const dialog = $("sources-dialog");
-  $("sources-title").textContent = noteId ? notes[0].title : page ? "Kaynak bilgisi" : "Nüsha notları";
+  $("sources-title").textContent = notes[0]?.title || "Kaynak bilgisi";
   wordNotes.dismiss();
   dialog.showModal();
   dialog.scrollTop = 0;
@@ -791,8 +785,6 @@ document.querySelector(".arvasi-scan-dialog").addEventListener("close", () => {
   preview?.focus({ preventScroll: true });
   activeScanLeaf = undefined;
 });
-$("source-open").addEventListener("click", () => renderNotes());
-$("overview-source").addEventListener("click", () => renderNotes());
 $("page-source").addEventListener("click", () => renderNotes(current.page));
 $("silsile-open").addEventListener("click", () => renderNotes(null, "silsile"));
 

@@ -34,7 +34,6 @@
   --chosen: #f1e6dc;
   --rubric: #87372b;
   --on-rubric: #fffaf6;
-  --cover-field: #eae5d9;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
   --serif: "Source Serif", Georgia, serif;
   --arabic: Amiri, "Times New Roman", serif;
@@ -58,7 +57,6 @@
   --chosen: #40312a;
   --rubric: #eda995;
   --on-rubric: #2d1b16;
-  --cover-field: #2d3029;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -151,7 +149,7 @@ button:disabled, [aria-disabled="true"] { cursor: default; }
 :root:is([data-view="overview"], [data-focus="true"]) .layout { grid-template-columns: minmax(0, 1fr); }
 .sidebar { padding-block: 2.1rem; min-width: 0; }
 .sidebar-inner { position: sticky; top: 1.15rem; max-height: calc(100dvh - 2.3rem); overflow-y: auto; scrollbar-width: thin; padding: 3px; margin: -3px; }
-.contents h2, .contents h3, .eyebrow, .imprint {
+.contents h2, .contents h3, .eyebrow {
   color: var(--dim);
   font: 580 .875rem/1.4 var(--sans);
 }
@@ -194,20 +192,14 @@ h1 {
 .reader-header h1 { max-width: 27ch; }
 .reader-subtitle { margin: .55rem 0 0; color: var(--dim); font-size: .875rem; }
 .reply-byline { margin-top: .1rem; }
-.overview { max-width: 74rem; margin-inline: auto; }
+.overview { max-width: 46rem; margin-inline: auto; }
 :root[data-view="overview"] .reader { padding-top: 0; }
 .book-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(12rem, 31%);
-  align-items: center;
-  column-gap: clamp(2rem, 7vw, 6rem);
-  padding-block: clamp(2.3rem, 6vw, 5.4rem);
+  padding-block: clamp(2.15rem, 5.8vw, 4rem) clamp(1.65rem, 4vw, 2.25rem);
   border-bottom: 1px solid var(--rule);
 }
-.book-intro h1 { font-size: clamp(2.35rem, 5.2vw, 5rem); font-weight: 550; line-height: 1.04; text-wrap: initial; }
-.book-intro h1 span { display: block; }
-.book-intro .eyebrow { color: var(--rubric); margin-bottom: 1.05rem; }
-.overview-lead { font: 400 clamp(1.13rem, 1.8vw, 1.36rem)/1.55 var(--serif); max-width: 49ch; margin: 1.3rem 0 0; }
+.book-intro h1 { font-size: clamp(2.25rem, 5.8vw, 4.25rem); font-weight: 550; line-height: 1.08; text-wrap: pretty; }
+.book-intro .eyebrow { color: var(--rubric); margin-bottom: .8rem; }
 .book-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1.15rem; margin-top: 1.55rem; }
 .primary-action, .secondary-action {
   display: inline-flex;
@@ -223,18 +215,11 @@ h1 {
 .primary-action:hover { filter: brightness(.91); }
 .secondary-action { border: 1px solid var(--rule); }
 .secondary-action:hover { background: var(--muted-paper); }
-.edition-cover { align-self: stretch; display: grid; place-content: center; padding: clamp(1.25rem, 3vw, 2.4rem); background: var(--cover-field); border-radius: 3px; }
-.edition-cover .arvasi-scan-preview { width: clamp(9rem, 16vw, 13.2rem); }
-.edition-cover .arvasi-scan-preview-img { box-shadow: 2px 5px 13px #271e1738; }
-.edition-cover .arvasi-scan-preview-caption { color: var(--dim); font: .78rem/1.4 var(--sans); margin-top: .7rem; }
-.overview-body {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(15rem, 28%);
-  column-gap: clamp(2rem, 7vw, 6rem);
-  align-items: start;
-  padding-block: 2rem 1rem;
-}
-.overview-body h2 { margin: 0 0 .7rem; font: 610 clamp(1.35rem, 2.55vw, 1.85rem)/1.18 var(--serif); letter-spacing: -.025em; }
+.overview section { margin-block-start: clamp(1.65rem, 4vw, 2.5rem); }
+.overview h2 { margin: 0 0 .8rem; font: 610 clamp(1.45rem, 2.55vw, 1.85rem)/1.18 var(--serif); letter-spacing: -.025em; }
+.overview-note p { max-width: 63ch; margin: 0 0 .85em; font: 400 1.17rem/1.7 var(--serif); text-wrap: pretty; }
+.overview-references { list-style: none; padding: 0; margin: 1.1rem 0 0; color: var(--dim); font: .83rem/1.55 var(--sans); }
+.overview-references li + li { margin-block-start: .26rem; }
 .overview-index { margin: 0; }
 .overview-index > div { padding: .86rem 0; border-top: 1px solid var(--rule); }
 .overview-index dt { display: flex; align-items: first baseline; justify-content: space-between; gap: .6rem 1.2rem; font: 590 clamp(1.13rem, 1.85vw, 1.42rem)/1.3 var(--serif); }
@@ -243,10 +228,6 @@ h1 {
 .overview-index dt small { flex: none; color: var(--dim); font: .81rem/1.35 var(--sans); white-space: nowrap; }
 .overview-index dd { margin: .3rem 0 0; max-width: 59ch; color: var(--dim); font: 1.06rem/1.53 var(--serif); }
 .overview-index .section-index { margin-top: .3rem; color: var(--ink); }
-.overview-edition { font: 1.06rem/1.58 var(--serif); }
-.overview-edition p { margin: 0 0 .9rem; }
-.overview-edition .imprint { margin-bottom: .65rem; }
-.overview-edition .overview-citation { font: .83rem/1.5 var(--sans); color: var(--dim); }
 
 .reader-toolbar {
   display: flex;
@@ -573,14 +554,6 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .mast-actions { gap: .1rem; }
   .mast-actions .mast-search { min-width: 0; }
   .mast-actions button { padding-inline: .52rem; }
-  .mast-actions .mast-link { display: none; }
-  .book-intro { gap: 1.15rem; grid-template-columns: minmax(0, 1fr) minmax(6.5rem, 26%); }
-  .book-intro h1 { font-size: clamp(2rem, 6.6vw, 3.5rem); }
-  .edition-cover { padding: .65rem; align-self: center; place-content: stretch; }
-  .edition-cover .arvasi-scan-preview { width: 100%; }
-  .edition-cover .arvasi-scan-preview-caption { font-size: .73rem; }
-  .overview-body { display: block; }
-  .overview-edition { margin-top: 1.7rem; border-top: 1px solid var(--rule); padding-top: 1.2rem; max-width: 54ch; }
   .overview-index dt { flex-wrap: wrap; gap: .25rem .65rem; }
   .comparison { display: block; }
   .comparison-picker {
@@ -615,7 +588,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .mast-actions button { font-size: .82rem; }
   .book-intro { padding-block: 1.8rem; }
   .book-intro .eyebrow { font-size: .83rem; margin-bottom: .65rem; }
-  .overview-lead { margin-top: .9rem; font-size: 1.05rem; }
+  .overview-note p { font-size: 1.1rem; }
   .book-actions { margin-top: 1.1rem; }
   .dialog-body { padding-inline: 1rem; }
   .dialog-header { padding-inline: 1rem; }
@@ -624,8 +597,6 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .masthead-inner { gap: .25rem; }
   .mast-actions button { gap: .35rem; padding-inline: .35rem; }
   .brand { gap: .35rem; }
-  .book-intro { grid-template-columns: minmax(0, 1fr) minmax(5rem, 26%); gap: .8rem; }
-  .edition-cover .arvasi-scan-preview-caption { font-size: .71rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .modes a, .mast-actions button, .tool-button, .primary-action, .chapter-link { transition: background-color .12s ease, color .12s ease; }
