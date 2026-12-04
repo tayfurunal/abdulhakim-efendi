@@ -9,6 +9,7 @@ const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
 const sectionByHash = new Map(data.sections.map((entry) => ["#" + entry.id, entry]));
 const scanViewer = window.createArvasiScanViewer();
+const wordNotes = window.createReaderWordNotes($("reading"));
 const scanPages = data.pages.flatMap(leavesFor);
 let current;
 let toastTimeout;
@@ -128,18 +129,20 @@ function languageFor(text) {
     ? "ota-Arab" : "";
 }
 
-function insertText(node, text) {
+function insertText(node, text, notes) {
   const parts = text.split(/([\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff](?:[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\s]*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff])?)/gu);
+  let offset = 0;
   for (const [index, part] of parts.entries()) {
     if (!part) continue;
     if (!(index % 2)) {
-      node.append(part);
-      continue;
+      wordNotes.append(node, part, notes, offset);
+    } else {
+      const clause = element("bdi", part);
+      clause.lang = "ar";
+      clause.dir = "rtl";
+      node.append(clause);
     }
-    const clause = element("bdi", part);
-    clause.lang = "ar";
-    clause.dir = "rtl";
-    node.append(clause);
+    offset += part.length;
   }
 }
 
@@ -149,7 +152,7 @@ function paragraphs(value) {
   return value.split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean);
 }
 
-function formatParagraph(line, isOttoman) {
+function formatParagraph(line, isOttoman, notes) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
@@ -173,12 +176,19 @@ function formatParagraph(line, isOttoman) {
     paragraph.append(intro, element("br"), element("span", verse.join("\n"), "rubric"));
   } else if (isOttoman) {
     const parts = source.text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?=\p{L})\p{Script=Arabic}[^\[\]]+\])/u);
+    let offset = 0;
     for (const [index, part] of parts.entries()) {
-      if (index % 2) paragraph.append(element("span", part, "rubric"));
-      else paragraph.append(part);
+      if (index % 2) {
+        const quote = element("span", "", "rubric");
+        wordNotes.append(quote, part, notes, offset);
+        paragraph.append(quote);
+      } else {
+        wordNotes.append(paragraph, part, notes, offset);
+      }
+      offset += part.length;
     }
   } else if (!script) {
-    insertText(paragraph, source.text);
+    insertText(paragraph, source.text, notes);
   } else {
     paragraph.textContent = source.text;
   }
@@ -202,13 +212,14 @@ function textView(mode) {
   }
   const section = current.section;
   for (const [index, line] of text.entries()) {
-    const paragraph = formatParagraph(line, isOttoman);
+    const paragraph = formatParagraph(line, isOttoman, wordNotes.notesFor(page.id, mode, index));
     if (section && (!isOttoman ? index === section.paragraph :
       current.mode === "osmanlica" && line.kind === "break" && line.text === "Matbu s. " + section.folio)) {
       setSectionTarget(paragraph, section);
     }
     block.append(paragraph);
   }
+  wordNotes.enable(block);
   return block;
 }
 
@@ -286,6 +297,7 @@ function renderPagination() {
 }
 
 function render() {
+  wordNotes.dismiss();
   current = stateFromUrl();
   const { page, mode } = current;
   $("overview").hidden = Boolean(page);

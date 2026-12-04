@@ -1,0 +1,369 @@
+"""Run after updating dist/corpus.js: python3 tools/word-notes.py.
+
+The glossary has a headword, a Turkish explanation, and optional | separated forms.
+The generated ranges include their source text so cached editions cannot mark the wrong word.
+"""
+
+import argparse
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from functools import lru_cache
+import json
+from pathlib import Path
+import re
+import unicodedata
+
+
+ROOT = Path(__file__).resolve().parents[1]
+ARABIC_LETTER = "\u0620-\u063f\u0641-\u064a\u066e-\u066f\u0671-\u06d3\u06fa-\u06fc\u0750-\u077f\u08a0-\u08c9\ufb50-\ufdff\ufe80-\ufefc"
+ARABIC_WORD = rf"[{ARABIC_LETTER}][{ARABIC_LETTER}\u0640\u064b-\u065f\u0670\u200c\u200d]*"
+LATIN_LETTER = "A-Za-zÀ-ÖØ-öø-žḀ-ỿ"
+LATIN_WORD = rf"[{LATIN_LETTER}]+(?:[’'‘ʼ\-][{LATIN_LETTER}]+)*[‘’]?"
+WORDS = re.compile(rf"{ARABIC_WORD}|{LATIN_WORD}")
+PLAIN_LATIN = re.compile(LATIN_WORD)
+ARABIC_START = re.compile(rf"^[{ARABIC_LETTER}]")
+TURKISH = str.maketrans("âîûêôāīū‘’ʼ‐‑", "aiueoaiu'''--")
+ARABIC_KEY = str.maketrans("کڪیيىېۀەةأإآٱ", "ككييييهههاااا")
+CONSONANTS = {
+    **dict.fromkeys("حخه", "h"), **dict.fromkeys("صسث", "s"), **dict.fromkeys("ظذز", "z"),
+    **dict.fromkeys("تط", "t"), **dict.fromkeys("كق", "k"), **dict.fromkeys("غگ", "g"),
+    "ب": "b", "پ": "p", "ف": "f", "ج": "c", "چ": "ç", "ژ": "j", "ش": "ş", "ض": "d",
+    "د": "d", "ر": "r", "ل": "l", "م": "m", "ن": "n", "ڭ": "n", "و": "v", "ي": "y",
+}
+FREQUENT = {
+    "و": {"ve", "u", "ü", "vü", "vu"}, "بر": {"bir"}, "بو": {"bu"}, "اول": {"ol"},
+    "كه": {"ki"}, "كه‌": {"ki"}, "نه": {"ne"}, "يا": {"ya", "yâ"}, "ايله": {"ile"},
+    "برابر": {"beraber"}, "ايسه": {"ise"}, "ده": {"de", "da"}, "بله": {"bile"},
+    "ايچون": {"içün", "için"}, "دخي": {"dahi"}, "هر": {"her"}, "بويله": {"böyle"},
+    "صكره": {"sonra"}, "صونره": {"sonra"}, "صوڭره": {"sonra"}, "چوق": {"çok"},
+    "آنك": {"anın"}, "اونك": {"onun"}, "آنه": {"ana", "aña"}, "اونه": {"ona"},
+    "دكلدر": {"değildir"}, "دكل": {"değil"}, "انجق": {"ancak"}, "يوقدر": {"yokdur", "yoktur"},
+    "يوق": {"yok"}, "بودر": {"budur"}, "ايمك": {"imek"},
+    "رابطه": {"rabıta"}, "الله": {"allah", "allahu"}, "ذكر": {"zikr", "zikir"},
+    "نعنى": {"yani"}, "يعنى": {"yani"}, "كبى": {"gibi"}, "كبي": {"gibi"},
+    "وجود": {"vücud", "vücut"}, "اولان": {"olan"}, "اولور": {"olur"}, "حق": {"hak", "hakk"},
+    "ائمه": {"eimme", "e'imme"}, "ختم": {"hatm", "hatim"}, "خواجگان": {"hacegan", "hvacegan"},
+}
+SUFFIXES = (
+    "lerinden", "larından", "lerine", "larına", "lerinin", "larının", "lerden", "lardan",
+    "lerin", "ların", "leri", "ları", "lere", "lara", "lerde", "larda", "ler", "lar",
+    "sinden", "sından", "sine", "sına", "sinin", "sının", "inden", "ından", "undan", "ünden",
+    "ini", "ını", "unu", "ünü", "ine", "ına", "una", "üne", "den", "dan", "ten", "tan",
+    "dir", "dır", "dur", "dür", "tir", "tır", "tur", "tür", "nin", "nın", "nun", "nün",
+    "in", "ın", "un", "ün", "nde", "nda", "ne", "na", "de", "da", "te", "ta",
+    "si", "sı", "su", "sü", "yi", "yı", "yu", "yü", "le", "la", "i", "ı", "u", "ü", "a", "e",
+)
+
+
+def latin_key(word):
+    return unicodedata.normalize("NFC", word).replace("I", "ı").replace("İ", "i").lower().translate(TURKISH).strip("'")
+
+
+def arabic_key(word):
+    return "".join(c for c in unicodedata.normalize("NFKC", word).translate(ARABIC_KEY)
+                   if c.isalpha() and c != "ـ")
+
+
+def repeated_letters(key):
+    return re.sub(r"(.)\1+", r"\1", key)
+
+
+@lru_cache(maxsize=None)
+def latin_skeleton(word):
+    key = latin_key(word).translate(str.maketrans("qğñx", "kgnx"))
+    return "".join(c for c in repeated_letters(key) if c not in "aeıioöuü'-").replace("x", "ks")
+
+
+@lru_cache(maxsize=None)
+def arabic_skeletons(word):
+    result = {""}
+    spelling = repeated_letters(word)
+    for index, char in enumerate(spelling):
+        sound = CONSONANTS.get(char, "")
+        silent = char in "وي" or (char == "ه" and index >= len(spelling) - 3)
+        choices = ("", sound) if silent else (sound,)
+        result = {prefix + tail for prefix in result for tail in choices}
+    return result | {s[:-1] + "n" for s in result if s.endswith("k")}
+
+
+FREQUENT = {arabic_key(key): {latin_key(value) for value in values} for key, values in FREQUENT.items()}
+
+
+@dataclass
+class Word:
+    line: int
+    start: int
+    end: int
+    surface: str
+    key: str
+    arabic: bool
+    quoted: bool = False
+    suffix: str = ""
+
+
+def paragraph_text(line):
+    return line if isinstance(line, str) else line["text"]
+
+
+def text_words(lines, ottoman):
+    words = []
+    for index, line in enumerate(lines):
+        text = paragraph_text(line)
+        kind = line.get("kind") if isinstance(line, dict) else None
+        if kind == "break":
+            continue
+        # Recorded positions are also JavaScript string positions for this corpus.
+        assert not any(ord(c) > 0xffff for c in text)
+        quote_ranges = [m.span() for m in re.finditer(r"\[[^\]]+\]|﴿[^﴾]+﴾|«[^»]+»", text)
+                        if re.search(ARABIC_WORD, m.group()) and not re.search(PLAIN_LATIN, m.group())]
+        for match in WORDS.finditer(text):
+            value = match.group()
+            is_arabic = bool(ARABIC_START.match(value))
+            if is_arabic:
+                quoted = kind in {"basmala", "epigraph", "script"} and (not isinstance(line, dict) or line.get("lang") != "ota-Arab")
+                quoted = quoted or any(begin < match.start() < end for begin, end in quote_ranges)
+                words.append(Word(index, match.start(), match.end(), value, arabic_key(value), True, quoted))
+            elif not ottoman:
+                for part in value.split("-"):
+                    if part in {"i", "ı", "u", "ü", "yi", "yı", "yu", "yü"} and words and part != value.split("-")[0]:
+                        words[-1].suffix += "-" + part
+                    else:
+                        words.append(Word(index, match.start(), match.end(), part, latin_key(part), False))
+    return words
+
+
+def one_edit(first, second):
+    if abs(len(first) - len(second)) > 1:
+        return False
+    if len(first) > len(second):
+        first, second = second, first
+    for i, pair in enumerate(zip(first, second)):
+        if pair[0] != pair[1]:
+            return first[i + (len(first) == len(second)):] == second[i + 1:]
+    return True
+
+
+@lru_cache(maxsize=160_000)
+def similarity(ottoman, latin, latin_is_arabic):
+    if latin_is_arabic:
+        return 6 if ottoman == latin else -4
+    if latin in FREQUENT.get(ottoman, ()):
+        return 7
+    key = latin_skeleton(latin)
+    variants = arabic_skeletons(ottoman)
+    if key in variants:
+        return 5 if len(key) >= 3 else 3.6 if len(key) == 2 else 1.1 if key else -4
+    if len(key) >= 4 and any(s[:2] == key[:2] and s[-1] == key[-1] and one_edit(s, key) for s in variants):
+        return 1.5
+    return -4
+
+
+def joined(words, i):
+    if i < 1 or words[i].line != words[i - 1].line or words[i].quoted or words[i - 1].quoted:
+        return ""
+    return words[i - 1].key + words[i].key
+
+
+def align(ottoman, latin):
+    """A monotone alignment lets skipped OCR fragments and editorial additions fall into gaps."""
+    width = len(latin) + 1
+    trace = [bytearray(width) for _ in range(len(ottoman) + 1)]
+    latin_forms = [latin_skeleton(w.key) if not w.arabic else "" for w in latin]
+    latin_pairs = [latin_skeleton(joined(latin, j)) if j and latin_forms[j - 1] and latin_forms[j] and w.start != latin[j - 1].start else ""
+                   for j, w in enumerate(latin)]
+    gap = 1.65
+    earlier = None
+    previous = [-gap * j for j in range(width)]
+    for i, source in enumerate(ottoman, 1):
+        row = [-gap * i] + [0.0] * (width - 1)
+        source_forms = arabic_skeletons(source.key)
+        after_conjunction = arabic_skeletons(source.key[1:]) if source.key.startswith("و") and len(source.key) > 2 else ()
+        merged = joined(ottoman, i - 1)
+        past_forms = arabic_skeletons(ottoman[i - 2].key) if merged else set()
+        merged_forms = arabic_skeletons(merged) - source_forms - past_forms if len(merged) >= 4 else ()
+        for j, target in enumerate(latin, 1):
+            diagonal = previous[j - 1] + similarity(source.key, target.key, target.arabic)
+            up = previous[j] - gap
+            left = row[j - 1] - gap
+            best, step = (diagonal, 1) if diagonal >= max(up, left) else (up, 2) if up >= left else (left, 3)
+            pair = latin_pairs[j - 1]
+            if (pair and after_conjunction and not source.quoted
+                and latin[j - 2].key in {"ve", "u", "ü", "vü", "vu"} and latin_forms[j - 1] in after_conjunction):
+                alternative = previous[j - 2] + 6
+                if alternative > best:
+                    best, step = alternative, 4
+            elif (len(pair) >= 4 and pair in source_forms and not source.quoted
+                  and latin_forms[j - 2] not in source_forms and latin_forms[j - 1] not in source_forms):
+                alternative = previous[j - 2] + 4.5
+                if alternative > best:
+                    best, step = alternative, 4
+            if merged_forms and not target.arabic:
+                target_form = latin_forms[j - 1]
+                if len(target_form) >= 4 and target_form in merged_forms:
+                    alternative = earlier[j - 1] + 4.5
+                    if alternative > best:
+                        best, step = alternative, 5
+            row[j], trace[i][j] = best, step
+        earlier, previous = previous, row
+    matches = []
+    i, j = len(ottoman), len(latin)
+    while i and j:
+        step = trace[i][j]
+        if step == 1:
+            value = similarity(ottoman[i - 1].key, latin[j - 1].key, latin[j - 1].arabic)
+            if value > 0:
+                matches.append((i - 1, i, j - 1, j, value))
+            i, j = i - 1, j - 1
+        elif step == 2:
+            i -= 1
+        elif step == 3:
+            j -= 1
+        elif step == 4:
+            matches.append((i - 1, i, j - 2, j, 4.5))
+            i, j = i - 1, j - 2
+        else:
+            matches.append((i - 2, i, j - 1, j, 4.5))
+            i, j = i - 2, j - 1
+    return matches[::-1]
+
+
+def supported(matches, index):
+    i, end_i, j, end_j, score = matches[index]
+    if score >= 5:
+        return True
+    before = matches[max(0, index - 3):index]
+    after = matches[index + 1:index + 4]
+    left = any(s >= 3.6 and i - ei <= 3 and j - ej <= 3 for _, ei, _, ej, s in before)
+    right = any(s >= 3.6 and si - end_i <= 3 and sj - end_j <= 3 for si, _, sj, _, s in after)
+    return (left or right) if score >= 3.6 else (left and right)
+
+
+def load_glossary(paths):
+    glossary = {}
+    aliases_by_key = {}
+    for path in paths:
+        for row in path.read_text().splitlines():
+            if not row.strip() or row.startswith("#"):
+                continue
+            lemma, meaning, *aliases = row.split("\t")
+            if not lemma.strip() or not meaning.strip() or len(aliases) > 1:
+                raise ValueError(f"Geçersiz sözlük satırı ({path.name}): {row}")
+            key = tuple(latin_key(w.group()) for w in PLAIN_LATIN.finditer(lemma))
+            glossary.setdefault(key, (lemma, meaning))
+            for alias in filter(str.strip, aliases[0].split("|") if aliases else ()):
+                key = tuple(latin_key(w.group()) for w in PLAIN_LATIN.finditer(alias))
+                if key:
+                    aliases_by_key.setdefault(key, (lemma, meaning))
+    return {**aliases_by_key, **glossary}, len(glossary)
+
+
+def glosses(text, glossary, max_words):
+    words = list(PLAIN_LATIN.finditer(text))
+    keys = [latin_key(w.group()) for w in words]
+    start = 0
+    while start < len(words):
+        end = start + 1
+        while end < min(start + max_words, len(words)) and text[words[end - 1].end():words[end].start()].isspace():
+            end += 1
+        for past in range(end, start, -1):
+            key = tuple(keys[start:past])
+            note = glossary.get(key)
+            if not note:
+                final = key[-1]
+                for suffix in SUFFIXES:
+                    if len(final) >= len(suffix) + 4 and final.endswith(suffix):
+                        note = glossary.get((*key[:-1], final[:-len(suffix)].rstrip("'")))
+                        if note:
+                            break
+            if note:
+                begin, stop = words[start].start(), words[past - 1].end()
+                yield begin, text[begin:stop], note
+                break
+        start = past if note else start + 1
+
+
+def build(glossary_paths, review_path):
+    corpus = json.loads((ROOT / "dist/corpus.js").read_text().removeprefix("window.ARVASI = ").strip().removesuffix(";"))
+    glossary, count = load_glossary(glossary_paths)
+    max_words = max((len(key) for key in glossary), default=1)
+    entries = {}
+    records = {}
+    observations = defaultdict(Counter)
+    candidates = {}
+    review = []
+
+    def record(mode, page, line, start, text, note):
+        entry = entries.setdefault(note, len(entries))
+        records.setdefault(page, {}).setdefault(mode, {}).setdefault(line, []).append([start, text, entry])
+
+    for page in corpus["pages"]:
+        page_id = page["id"]
+        original = page["osmanlica"]["text"]
+        modern = page["latince"]["text"]
+        ottoman = text_words(original, True)
+        latin = text_words(modern, False)
+        matches = align(ottoman, latin)
+        source_is_ocr = page["osmanlica"]["status"] == "ocr"
+        covered = set()
+        untranscribed = set()
+        candidates[page_id] = (ottoman, covered, untranscribed)
+        for index, (begin, end, latin_start, latin_end, score) in enumerate(matches):
+            source = ottoman[begin:end]
+            target = latin[latin_start:latin_end]
+            if any(w.arabic for w in target):
+                untranscribed.update(range(begin, end))
+                continue
+            if any(w.quoted for w in source) or (source_is_ocr and score < 3.6) or not supported(matches, index):
+                continue
+            line = source[0].line
+            left, right = source[0].start, source[-1].end
+            surface = paragraph_text(original[line])[left:right]
+            if len(source) > 1 and not all(c.isspace() for c in paragraph_text(original[line])[source[0].end:source[-1].start]):
+                continue
+            reading = " ".join(w.surface + w.suffix for w in target).rstrip("’")
+            record("osmanlica", page_id, line, left, surface, (reading,))
+            covered.update(range(begin, end))
+            if len(source) == len(target) == 1 and score >= 5:
+                observations[source[0].key][reading] += 1
+            review.append(f"{page_id}\t{line}\t{surface}\t{reading}\t{score}")
+
+        for i, line in enumerate(modern):
+            if isinstance(line, dict) and line.get("kind") in {"break", "epigraph", "basmala", "script"}:
+                continue
+            for start, surface, note in glosses(paragraph_text(line), glossary, max_words):
+                record("latince", page_id, i, start, surface, note)
+
+    known = {}
+    for key, evidence in observations.items():
+        if len({latin_key(reading) for reading in evidence}) == 1 and sum(evidence.values()) >= 3:
+            known[key] = evidence.most_common(1)[0][0]
+
+    for page_id, (words, covered, untranscribed) in candidates.items():
+        for i, word in enumerate(words):
+            if i in covered or i in untranscribed or word.quoted or word.key not in known or len(word.key) < 3:
+                continue
+            if not ({i - 1, i + 1} & covered):
+                continue
+            reading = known[word.key]
+            record("osmanlica", page_id, word.line, word.start, word.surface, (reading,))
+            review.append(f"{page_id}\t{word.line}\t{word.surface}\t{reading}\tkayıtlı")
+
+    for variants in records.values():
+        for lines in variants.values():
+            for notes in lines.values():
+                notes.sort()
+    result = {"entries": list(entries), "pages": records}
+    (ROOT / "dist/word-notes.js").write_text("window.ARVASI_WORD_NOTES = " + json.dumps(result, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    print(f"{count} sözlük maddesi, {len(entries)} açıklama ve okunuş.")
+    for mode in ("osmanlica", "latince"):
+        print(mode, len([p for p in records.values() if p.get(mode)]), sum(len(notes) for p in records.values() for notes in p.get(mode, {}).values()))
+    if review_path:
+        review_path.write_text("\n".join(review) + "\n")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("glossaries", nargs="*", type=Path, default=[ROOT / "tools/glossary.tsv"])
+    parser.add_argument("--review", type=Path)
+    options = parser.parse_args()
+    build(options.glossaries, options.review)

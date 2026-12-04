@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="scan-viewer.css">
   <script src="corpus.js" defer></script>
+  <script src="word-notes.js" defer></script>
+  <script src="word-reader.js" defer></script>
   <script src="scan-viewer.js" defer></script>
   <script src="reader.js" defer></script>
 </head>
@@ -120,6 +122,7 @@
     </main>
   </div>
   <div class="toast" id="toast" role="status" hidden></div>
+  <div id="word-note" class="word-note" role="tooltip" lang="tr" dir="ltr" hidden><strong></strong><span></span></div>
   <dialog id="search-dialog" aria-labelledby="search-title">
     <header class="dialog-header"><h2 id="search-title">Metinlerde ara</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat">×</button></form></header>
     <div class="dialog-body">

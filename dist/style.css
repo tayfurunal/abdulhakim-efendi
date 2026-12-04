@@ -170,6 +170,37 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .section-link[aria-current] { color: var(--rubric); font-weight: 650; }
 .section-target { scroll-margin-top: 4.75rem; }
 .section-target:focus { outline: none; }
+.word-mark {
+  border-radius: .13em;
+  cursor: help;
+}
+.reading-text:not(.ottoman) .word-mark {
+  text-decoration: underline dotted var(--dim);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .19em;
+}
+.word-mark-active, .word-mark:focus-visible {
+  background: var(--muted-paper);
+  color: var(--rubric);
+}
+.word-mark:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
+.word-note {
+  position: fixed;
+  z-index: 10;
+  inset: 0 auto auto 0;
+  width: max-content;
+  max-width: min(20rem, calc(100vw - 20px));
+  padding: .48rem .68rem;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--rubric);
+  box-shadow: 0 3px 12px #0002;
+  background: var(--paper);
+  color: var(--ink);
+  font: .9rem/1.4 var(--sans);
+  overflow-wrap: anywhere;
+}
+.word-note strong { font-weight: 680; }
+.word-note span { display: block; margin-top: .16rem; }
 .contents-toggle { display: none; }
 .reader { min-width: 0; width: 100%; padding: 2rem 0 2.5rem; }
 .reader:focus { outline: 0; }
@@ -495,4 +526,6 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #17191fad; }
   .masthead, .sidebar, .reader-toolbar, .folio-footer, .text-button, dialog { display: none !important; }
   .layout { display: block; padding: 0; }
   .reader { padding: 0; }
+  .word-note { display: none !important; }
+  .reading-text:not(.ottoman) .word-mark { text-decoration: none; }
 }

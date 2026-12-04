@@ -1,0 +1,166 @@
+"use strict";
+
+window.createReaderWordNotes = function createReaderWordNotes(reading) {
+  const data = window.ARVASI_WORD_NOTES || { entries: [], pages: {} };
+  const tooltip = document.getElementById("word-note");
+  const label = tooltip.querySelector("strong");
+  const explanation = tooltip.querySelector("span");
+  const wordSelector = ".word-mark";
+  let active = null;
+  let pinned = false;
+  let hideTimer;
+
+  function dismiss() {
+    clearTimeout(hideTimer);
+    active?.removeAttribute("aria-describedby");
+    active?.classList.remove("word-mark-active");
+    tooltip.hidden = true;
+    active = null;
+    pinned = false;
+  }
+
+  function place() {
+    if (!active) return;
+    const word = active.getBoundingClientRect();
+    const width = document.documentElement.clientWidth;
+    const height = document.documentElement.clientHeight;
+    const margin = 10;
+    const gap = 6;
+    if (word.bottom < 0 || word.top > height) {
+      dismiss();
+      return;
+    }
+    const box = tooltip.getBoundingClientRect();
+    const center = (word.left + word.right - box.width) / 2;
+    const left = Math.max(margin, Math.min(width - box.width - margin, center));
+    const above = word.top - box.height - gap;
+    const top = above >= margin ? above : Math.min(word.bottom + gap, height - box.height - margin);
+    tooltip.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
+  }
+
+  function show(word, pin = false) {
+    clearTimeout(hideTimer);
+    if (active !== word) {
+      dismiss();
+      const entry = data.entries[Number(word.dataset.wordNote)];
+      if (!entry) return;
+      active = word;
+      label.textContent = entry[0];
+      explanation.textContent = entry[1] || "";
+      explanation.hidden = !entry[1];
+      active.setAttribute("aria-describedby", tooltip.id);
+      active.classList.add("word-mark-active");
+      tooltip.hidden = false;
+    }
+    pinned = pin;
+    place();
+  }
+
+  function later() {
+    clearTimeout(hideTimer);
+    if (!pinned) hideTimer = setTimeout(dismiss, 150);
+  }
+
+  function wordAt(target) {
+    return target instanceof Element ? target.closest(wordSelector) : null;
+  }
+
+  function toggle(word) {
+    if (word === active && pinned) dismiss();
+    else show(word, true);
+  }
+
+  function focusWord(word) {
+    const pane = word.closest(".reading-text");
+    const previous = pane.querySelector(`${wordSelector}[tabindex="0"]`);
+    if (previous) previous.tabIndex = -1;
+    word.tabIndex = 0;
+    word.focus({ preventScroll: true });
+  }
+
+  reading.addEventListener("pointerover", (event) => {
+    const word = wordAt(event.target);
+    if (word && event.pointerType === "mouse" && (!pinned || word === active)) show(word, pinned);
+  });
+  reading.addEventListener("pointerout", (event) => {
+    if (wordAt(event.target) === active && wordAt(event.relatedTarget) !== active) later();
+  });
+  tooltip.addEventListener("pointerover", () => clearTimeout(hideTimer));
+  tooltip.addEventListener("pointerout", (event) => {
+    if (!tooltip.contains(event.relatedTarget)) later();
+  });
+  reading.addEventListener("focusin", (event) => {
+    const word = wordAt(event.target);
+    if (word && word !== active) show(word);
+  });
+  reading.addEventListener("focusout", (event) => {
+    if (wordAt(event.target) === active) dismiss();
+  });
+  reading.addEventListener("click", (event) => {
+    const word = wordAt(event.target);
+    if (word && (window.getSelection()?.isCollapsed ?? true)) {
+      const wasPinned = word === active && pinned;
+      focusWord(word);
+      if (wasPinned) dismiss();
+      else show(word, true);
+    }
+  });
+  reading.addEventListener("keydown", (event) => {
+    const word = wordAt(event.target);
+    if (!word) return;
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggle(word);
+    }
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      const pane = word.closest(".reading-text");
+      const words = [...pane.querySelectorAll(wordSelector)];
+      const forward = event.key === (pane.dir === "rtl" ? "ArrowLeft" : "ArrowRight");
+      const next = words[words.indexOf(word) + (forward ? 1 : -1)];
+      if (next) {
+        event.preventDefault();
+        next.scrollIntoView({ block: "nearest" });
+        focusWord(next);
+        show(next);
+      }
+    }
+  });
+  document.addEventListener("pointerdown", (event) => {
+    if (!wordAt(event.target) && !tooltip.contains(event.target)) dismiss();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && active) dismiss();
+  });
+  window.addEventListener("resize", place);
+  document.addEventListener("scroll", place, { passive: true, capture: true });
+
+  function append(node, text, notes, offset = 0) {
+    let used = 0;
+    for (const [start, surface, entry] of notes) {
+      const local = start - offset;
+      if (local < used || !text.startsWith(surface, local)) continue;
+      node.append(text.slice(used, local));
+      const marker = document.createElement("span");
+      marker.className = "word-mark";
+      marker.dataset.wordNote = entry;
+      marker.setAttribute("role", "button");
+      marker.tabIndex = -1;
+      marker.textContent = surface;
+      node.append(marker);
+      used = local + surface.length;
+    }
+    node.append(text.slice(used));
+  }
+
+  return {
+    append,
+    dismiss,
+    notesFor(page, mode, line) {
+      return data.pages[page]?.[mode]?.[line] || [];
+    },
+    enable(pane) {
+      const initialWord = pane.querySelector(wordSelector);
+      if (initialWord) initialWord.tabIndex = 0;
+    }
+  };
+};
