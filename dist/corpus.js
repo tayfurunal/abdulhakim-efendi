@@ -491,12 +491,12 @@ window.ARVASI = {
           "قلبه ميل ايتديرر. كوزلرنى يومار، يعنى قاپار. زيرا كوز قلبك دليلى و قلاوزى ديمكدر. كوز نه ايله مشغول اولور ايسه قلب دحى آنكله مشغول اولور. بنا عليه حواس ظاهريه‌سى معطل اولمق لازمدر.",
           "وجودنك هيچ بر عضوى اختيارى ايله حركت ايتميه‌جكدر. دوداقلرنى بر برينه ياپشدرور، لسانى داماغنه الصاق ايدر. كلمه جليله الله‌ى خيال طريقيله اول قوه نورانيه اوزرنده اجرا ايدر. يعنى لسان خيال ايله كمال ذوق، كمال شوق، كمال حرمت، كمال توقير و كمال تعظيم ايله، معناسى [لَيْسَ كَمِثْلِهِ شَيْءٌ] آيت جليله‌سينه توفيقاً هيچ بر شيءه مشابه اولميان و هيچ بر شينك اوڭا مشابه اولماديغى بر ذاتك اسم جليلى بولنان الله، الله، الله ديه ويلر. برابر هيچ بر صفتى تصور ايتمز. حتى حاضر و ناظر ديه تخيل ايتمز.",
           "تسبيحنى آلوب صاغ اليدك باش بارمقلرى ايله الله، الله، الله ديه‌رك تسبيح دانلرينى آتار. قلبه بر خاطره‌نك خطوره‌نه ميدان ويرمه‌مك صورتيله كنديسنه قولاي كوردگى تقديرده كمال سرعتله وياخود يواش يواش ذكر ايدر. ذكر هر حالده قلبك حواليسنده اولمق كركدر.",
+          "ذكرك ورد يوميه‌سينك اقللى بش بيك اولملدر. فقط بوقدرى آزدر. رمضان شريفه مخصوص اولمق اوزره اون بش بيك. رمضان خارجنده ايشى اولديغى تقديرده يدى بيك، اولماديغى تقديرده يينه اون بش بيك اولمسى اولى و احرادر.",
+          "ذكرك بوندن زياده تقرير و تحريرى امكان خارجيدر. كثره ذكر ايله ذكرك كيفيتى معلوم اولور. فارسى‌ده ديمشلر در:",
           {
             "kind": "break",
             "text": "Matbu s. 9"
           },
-          "ذكرك ورد يوميه‌سينك اقللى بش بيك اولملدر. فقط بوقدرى آزدر. رمضان شريفه مخصوص اولمق اوزره اون بش بيك. رمضان خارجنده ايشى اولديغى تقديرده يدى بيك، اولماديغى تقديرده يينه اون بش بيك اولمسى اولى و احرادر.",
-          "ذكرك بوندن زياده تقريرى امكان خارجى در. كثره ذكر ايله ذكرك كيفيتى معلوم اولور. فارسى‌ده ديمشلر در:",
           {
             "kind": "epigraph",
             "text": "خوب کردن از پر کردن است"
@@ -524,15 +524,15 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Ve başını ve vücûdunu azıcık kalbe meylettirir. Gözlerini yumar, yani kapar. Zîrâ göz kalbin delili ve kılavuzu demektir. Göz ne ile meşgûl olur ise kalb dahî onunla meşgûl olur. Binâenaleyh havâss-ı zâhiriyyesi muattal olmak lâzımdır.",
+          "Kalbe meyl ettirir. Gözlerini yumar, yani kapar. Zîrâ göz kalbin delili ve kılavuzu demektir. Göz ne ile meşgûl olur ise kalb dahî onunla meşgûl olur. Binâenaleyh havâss-ı zâhiriyyesi muattal olmak lâzımdır.",
           "Vücûdunun hiçbir uzvu ihtiyârıyla hareket etmeyecektir. Dudaklarını birbirine yapıştırır, lisânını damağına ilsâk eder. Kelime-i celîle “Allah”ı hayâl tarîkiyle ol kuvve-i nûrâniyye üzerinde icrâ eder. Yani lisân-ı hayâl ile kemâl-i zevk, kemâl-i şevk, kemâl-i hürmet, kemâl-i tevkîr ve kemâl-i ta‘zîm ile [ليس كمثله شيء] âyet-i celîlesine tevfîkan hiçbir şeye müşâbih olmayan ve hiçbir şeyin ona müşâbih olmadığı bir Zât’ın ism-i celîli bulunan “Allah, Allah, Allah” diye söyler. Berâber hiçbir sıfatı tasavvur etmez. Hattâ hâzır ve nâzır diye tahayyül etmez.",
           "Tesbihini alıp sağ elinin baş parmaklarıyla “Allah, Allah, Allah” diyerek tesbih tanelerini atar. Kalbe bir hâtıranın hutûruna meydan vermemek sûretiyle kendisine kolay gördüğü takdirde kemâl-i sür‘atle veyâhud yavaş yavaş zikr eder. Zikir her hâlde kalbin havâlisinde olmak gerektir.",
+          "Zikrin vird-i yevmiyesinin ekalli beş bin olmalıdır. Fakat bu kadarı azdır. Ramazân-ı Şerîfe mahsus olmak üzere on beş bin, Ramazan hâricinde işi olduğu takdirde yedi bin, olmadığı takdirde yine on beş bin olması evlâ ve ahrâdır.",
+          "Zikrin bundan ziyâde takrîr ve tahrîri imkân hâricidir. Kesret-i zikr ile zikrin keyfiyeti ma‘lûm olur. Fârisî’de demişlerdir:",
           {
             "kind": "break",
             "text": "Matbu s. 9"
           },
-          "Zikrin vird-i yevmiyesinin ekalli beş bin olmalıdır. Fakat bu kadarı azdır. Ramazân-ı Şerîfe mahsus olmak üzere on beş bin, Ramazan hâricinde işi olduğu takdirde yedi bin, olmadığı takdirde yine on beş bin olması evlâ ve ahrâdır.",
-          "Zikrin bundan ziyâde takrîri imkân hâricidir. Kesret-i zikr ile zikrin keyfiyeti ma‘lûm olur. Fârisî’de demişlerdir:",
           {
             "kind": "epigraph",
             "text": "Hûb kardan ez pür kardan est."
@@ -2865,7 +2865,7 @@ window.ARVASI = {
             "kind": "break",
             "text": "Matbu s. 63"
           },
-          "٦٣\nشيخ عبد الله دهلوينك كتابندن ترجمه ايد لمشدر :\nشيخ مظهر جان جانان بیورو لر که بر دفعه جمال جهان آرای سرور\nكائنات عليه الصلوة والسلام ايله منامده مشرف اولدم . كويا كه اول حضرتك\nیقیننده راحت او طور مشایدم بوانناده نفس مبارکاری بکا ایریشیوردی\nسرهند پیرزاده لری دخی اول مجلسده حاضر ایدیلر اول شاه رسل صلى الله\nتعالى عليه وسلم بونلردن برينه صوکتیر مکی فرمان بیوردی عرض ایلدم یا\nرسول الله صلى عليه وسلم بنم پيرزاده لرمدر . بیوردیلر اونلر بنم امريمه امتثال\nايدرلر بونك اوزرینه او نلردن بر عزيز صو كتيردي وبن طويه رق ايجدم\nعرض ایلدم يا رسول الله حضرتكز مجدد الف ثانی ثانى حضرتلرى حقنده نه فرمان\nبیورر سكز بيورديلر اونك كبي بنم امتمده بر دیگری کیمدر یعنی\nوارمیدر ؟ عرض ایلدم يارسول الله اول حضرتك ( مكتوبات ) ى\nنظر مبارککزدن کچمش پدر ؟ بیوردیلر ا کر برشی خاطر کده ایسه\nاو قويكز . اول حضرتك بعض مكتوباتنده کی ) انه تعالى وراء الوراء ثم\nوراء الوراء ) عباره سنى او قودم بك جوق بكنديلر وبك فرحلنديلر\nامر ايتديلر او عباره يى تكرار اوقودم دها زياده تحسين ايلديلر وبو\nحالت امتداد ایلدی صباح اولنجه عزیز لردن بری ایر کن کلدی\nو بوكيجه رؤیاده سزك كوزل بر منام رؤيت ایتدیککزی کوردم\nدیدی اورؤيا قنغيسيدر دیه صوردی عبد فقیر بورویایی اوكا سويلدم\nچوق متعجب اولدی بیوردیلر که او حضرت رسالتپناهك نفس مبارك\nو صحبتى تأثيريله بن سراپا نور و حضوره مستغرق اولمشدم و حال بیداری یه"
+          "٦٣\nشيخ عبد الله دهلوينك كتابندن ترجمه ايد لمشدر :\nشيخ مظهر جان جانان بیورو لر که بر دفعه جمال جهان آرای سرور\nكائنات عليه الصلوة والسلام ايله منامده مشرف اولدم . كويا كه اول حضرتك\nیقیننده راحت او طور مشایدم بوانناده نفس مبارکاری بکا ایریشیوردی\nسرهند پیرزاده لری دخی اول مجلسده حاضر ایدیلر اول شاه رسل صلى الله\nتعالى عليه وسلم بونلردن برينه صوکتیر مکی فرمان بیوردی عرض ایلدم یا\nرسول الله صلى عليه وسلم بنم پيرزاده‌لرمدر. بیوردیلر اونلر بنم امريمه امتثال\nايدرلر بونك اوزرینه او نلردن بر عزيز صو كتيردي وبن طويه رق ايجدم\nعرض ایلدم يا رسول الله حضرتكز مجدد الف ثانی ثانى حضرتلرى حقنده نه فرمان\nبیورر سكز بيورديلر اونك كبي بنم امتمده بر دیگری کیمدر یعنی\nوارمیدر ؟ عرض ایلدم يارسول الله اول حضرتك ( مكتوبات ) ى\nنظر مبارککزدن کچمش پدر ؟ بیوردیلر ا کر برشی خاطر کده ایسه\nاو قويكز . اول حضرتك بعض مكتوباتنده کی ) انه تعالى وراء الوراء ثم\nوراء الوراء ) عباره سنى او قودم بك جوق بكنديلر وبك فرحلنديلر\nامر ايتديلر او عباره يى تكرار اوقودم دها زياده تحسين ايلديلر وبو\nحالت امتداد ایلدی صباح اولنجه عزیز لردن بری ایر کن کلدی\nو «بو كيجه رؤياده سزڭ كوزل بر منام رؤيت ايتديكڭزى كوردم» ديدى. «او رؤيا قنغيسيدر؟» ديه صوردى. عبد فقیر بورویایی اوكا سويلدم\nچوق متعجب اولدی بیوردیلر که او حضرت رسالتپناهك نفس مبارك\nو صحبتى تأثيريله بن سراپا نور و حضوره مستغرق اولمشدم و حال بیداری یه"
         ],
         "status": "ocr",
         "note": "Folyo 62–63 ayrımı baskıya göre eklendi; Osmanlıca gövde OCR taslağıdır."
@@ -2900,14 +2900,14 @@ window.ARVASI = {
             "kind": "title",
             "text": "Şeyh Abdullah-ı Dehlevî’nin kitâbından tercüme edilmiştir:"
           },
-          "Şeyh Mazhar Cân-ı Cânân buyururlar ki: Bir def‘a cemâl-i cihân-ârâ-yı Server-i Kâinât aleyhi’s-salâtü ve’s-selâm ile menâmımda müşerref oldum. Güya ki ol Hazretin yakınında rahat oturur idim; bu esnada nefes-i mübârekleri bana erişiyordu. Serhend pîrzâdeleri dahî ol meclisde hâzır idiler. Ol Şâh-ı Rusül aleyhi’s-salâtü ve’s-selâm bunlardan birine su getirmesi için fermân buyurdu. Arz eyledim: Yâ Resûlallâh, bunlar pîrzâdelerdir. Buyurdular: Onlar benim emrime imtisâl ederler. Bunun üzerine onlardan bir azîz su getirdi ve ben doya doya içdim. Arz eyledim: Yâ Resûlallâh, Hazretiniz Müceddid-i Elf-i Sânî hazretleri hakkında ne fermân buyurursunuz? Buyurdular: Benim ümmetimde onun gibi bir diğeri kimdir, yani var mıdır? Arz eyledim: Yâ Resûlallâh, ol Hazretin Mektûbât’ı nazar-ı mübâreklerinizden geçmiş midir? Buyurdular: Eğer bir şey hâtırında ise okuyunuz.",
+          "Şeyh Mazhar Cân-ı Cânân buyururlar ki: Bir def‘a cemâl-i cihân-ârâ-yı Server-i Kâinât aleyhi’s-salâtü ve’s-selâm ile menâmımda müşerref oldum. Güya ki ol Hazretin yakınında rahat oturur idim; bu esnada nefes-i mübârekleri bana erişiyordu. Serhend pîrzâdeleri dahî ol meclisde hâzır idiler. Ol Şâh-ı Rusül aleyhi’s-salâtü ve’s-selâm bunlardan birine su getirmesi için fermân buyurdu. Arz eyledim: Yâ Resûlallâh, benim pîrzâdelerimdir. Buyurdular: Onlar benim emrime imtisâl ederler. Bunun üzerine onlardan bir azîz su getirdi ve ben doya doya içdim. Arz eyledim: Yâ Resûlallâh, Hazretiniz Müceddid-i Elf-i Sânî hazretleri hakkında ne fermân buyurursunuz? Buyurdular: Benim ümmetimde onun gibi bir diğeri kimdir, yani var mıdır? Arz eyledim: Yâ Resûlallâh, ol Hazretin Mektûbât’ı nazar-ı mübâreklerinizden geçmiş midir? Buyurdular: Eğer bir şey hâtırında ise okuyunuz.",
           "Ol Hazretin ba‘zı mektûbâtında olan ibâreyi okudum.",
           {
             "kind": "script",
             "lang": "ar",
             "text": "إنه تعالى وراء الوراء ثم وراء الوراء"
           },
-          "Pek çok beğendiler ve pek çok ferahlandılar. Emr buyurdular, o ibâreyi tekrar okudum; daha ziyâde tahsîn eylediler. Bu hâlet imtidâd eyledi. Sabâh olunca azîzlerden biri erken geldi ve bu gece rüyada sizin güzel bir rüya gördüğünüzü gördüm, diye sordu. Abd-i fakîr bu rüyâyı ona söyledim. Çok müte‘accib oldu. Buyurdular ki: Ol Hazret-i Risâlet-penâhın nefes-i mübârek ve sohbet-i şerîflerinin te’sîriyle ben serâpâ nûr ve huzûra müstağrak olmuşdum ve hâl-i bîdârîye"
+          "Pek çok beğendiler ve pek çok ferahlandılar. Emr buyurdular, o ibâreyi tekrar okudum; daha ziyâde tahsîn eylediler. Bu hâlet imtidâd eyledi. Sabâh olunca azîzlerden biri erken geldi ve “Bu gece rü’yâda sizin güzel bir menâm rü’yet etdiğinizi gördüm,” dedi. “O rü’yâ kangısıdır?” diye sordu. Abd-i fakîr bu rüyâyı ona söyledim. Çok müte‘accib oldu. Buyurdular ki: Ol Hazret-i Risâlet-penâhın nefes-i mübârek ve sohbet-i şerîflerinin te’sîriyle ben serâpâ nûr ve huzûra müstağrak olmuşdum ve hâl-i bîdârîye"
         ],
         "status": "proofread",
         "credit": "Matbu nüsha, s. 62–63."
