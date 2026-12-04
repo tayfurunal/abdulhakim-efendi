@@ -381,12 +381,15 @@ h1 {
 .reading-text bdi[lang="ar"], .reading-text .rubric, .reading-text .script-quote { color: var(--rubric); }
 .reading-text:not(.ottoman) bdi[lang="ar"] { font-size: 1.1em; }
 .reading-text.ottoman {
-  font: 420 calc(var(--reading-size) * 1.5)/var(--ottoman-leading) var(--ottoman-face);
+  font: 400 calc(var(--reading-size) * 1.45)/var(--ottoman-leading) var(--ottoman-face);
+  color: color-mix(in srgb, var(--ink) 92%, var(--paper));
   direction: rtl;
   text-align: start;
   font-synthesis: none;
 }
+.reading-text.ottoman p { text-wrap: pretty; }
 .reading-text.ottoman p:not(:last-child) { margin-block-end: .74em; }
+.reading-text.ottoman .source-heading { font-weight: 590; }
 .reading-text.ottoman .transcript-break { font-family: var(--sans); }
 .reading-text .rtl-line { direction: rtl; text-align: center; }
 .reading-text .epigraph { font: 1.22em/1.75 var(--arabic); text-align: center; margin-bottom: .72em; }
@@ -606,7 +609,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .folio-head > p { font-size: .82rem; }
   .folio-links { column-gap: .62rem; }
   .folio-links .text-button { font-size: .82rem; }
-  .reading-text.ottoman { font-size: calc(var(--reading-size) * 1.43); }
+  .reading-text.ottoman { font-size: calc(var(--reading-size) * 1.4); }
   .scan-pages.is-spread { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .mast-actions button { font-size: .82rem; }
   .book-intro { padding-block: 1.8rem; }
