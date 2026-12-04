@@ -264,7 +264,7 @@ window.ARVASI = {
             "text": "مكتوب صورتى"
           },
           "دانا و آگاه اولونز كه سزك و كافهٔ ناسك سعادت دينيه و دنيويه‌سى، مولای حقيقى اولان ذات حق جل و علا‌نك اسم مباركنك ذكرى ايله اوقاتى معمور ايلمكله حاصل اولور.",
-          "شو قدر كه: يا بر مرشد كاملدن و يا خود مرشد كاملنك آداب طريقت و شريعت بدعتلر ايجاد ايتميين صحيح الانتساب مأذونلرندن اخذ تعليم ايتمكسزين ذكر ايله اشتغال اولنورسه فايده‌سى قليل و بلكه دحى عديم اولور. زيرا اذنلى ذكر عمل مقربين، اذنسز ذكر عمل ابراردر.",
+          "شو قدر كه: يا بر مرشد كاملدن و يا خود مرشد كاملنك آداب طريقت و شريعته بدعتلر ايجاد ايتميين صحيح الانتساب مأذونلرندن اخذ تعلم ايتمكسزين ذكر ايله اشتغال اولنورسه فايده‌سى قليل و بلكه دحى عديم اولور. زيرا اذنلى ذكر عمل مقربين، اذنسز ذكر عمل ابراردر.",
           {
             "kind": "epigraph",
             "text": "[حسنات الأبرار سيئات المقربين] آنك حقنده وارد اولمشدر."
@@ -292,7 +292,7 @@ window.ARVASI = {
             "text": "Mektûb Sûreti"
           },
           "Dânâ ve âgâh olunuz ki sizin ve kâffe-i nâsın saâdet-i dîniyye ve dünyeviyyesi, Mevlâ-yı Hakîkî olan Zât-ı Hak Celle ve Alâ’nın ism-i mübârekinin zikri ile evkātı ma‘mûr eylemekle hâsıl olur.",
-          "Şu kadar ki: yâ bir mürşid-i kâmilden ve yâhut mürşid-i kâmilin âdâb-ı tarîkat ve şerîata bid‘atlar îcâd etmeyen sahîhu’l-intisâb me’zûnlarından ahz-ı ta‘lîm etmeksizin zikr ile iştiğâl olunursa fâidesi kalîl ve belki de adîm olur. Zîrâ izinli zikr amel-i mukarrabîndir, izinsiz zikr amel-i ebrârdır.",
+          "Şu kadar ki: yâ bir mürşid-i kâmilden ve yâhut mürşid-i kâmilin âdâb-ı tarîkat ve şerîata bid‘atlar îcâd etmeyen sahîhu’l-intisâb me’zûnlarından ahz-ı ta‘allüm etmeksizin zikr ile iştiğâl olunursa fâidesi kalîl ve belki de adîm olur. Zîrâ izinli zikr amel-i mukarrabîndir, izinsiz zikr amel-i ebrârdır.",
           {
             "kind": "epigraph",
             "text": "[حسنات الأبرار سيئات المقربين] onun hakkında vârid olmuştur."
@@ -419,14 +419,18 @@ window.ARVASI = {
       "osmanlica": {
         "text": [
           "عليه‌سينه، يعنى ايكى قاشى آراسىنه باقار كبى اولورسكز.",
-          "كمال عزم و محبت ايله [وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ] آيت كريمه‌سينه امتثال آنك سيماى عليه‌سينى خزانه خيالڭزده ويا خود قلبڭزده خيال طريقيله طور دوررسڭز. بوڭا رابطه ديرلر. متعدد آيات كريمه و احاديث شريفه و آثار سلف صالحين ايله مثبتدر. طرق عليه‌نك كافه‌سنده و بالخصوص طريقه عليه نقشبنديه‌ده مهم بر ركن صلاح‌تدر. بونك اقل بر ربع ساعتدر. ده از اولورسه تأثيرى دحى آز اولور.",
-          "مقرر در كه رابطه‌سز ذكر موصل دكلدر، ذكرسيز رابطه موصلدر. رابطه هر امره پيشوادير. خصوصيله ذكره ممد و معاوندر. خلوة خانه خاص الهى اولان قلبى تلويثات نفسانيه و تلبيسات شيطانيه‌دن تطهير ايدر. سلطان مثابه‌سنده اولان ذكرنك ورودينه استعداد حاصل اولسون ايچون التزام ايدلمشدر.",
+          "كمال عزم و محبت ايله [وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ] آيت كريمه‌سينه امتثالاً آنك سيماى عليه‌سينى خزانه خيالڭزده ويا خود قلبڭزده خيال طريقيله طور دوررسڭز. بوڭا رابطه ديرلر. متعدد آيات كريمه و احاديث شريفه و آثار سلف صالحين ايله مثبتدر. طرق عليه‌نك كافه‌سنده و بالخصوص طريقه عليه نقشبنديه‌ده مهم بر ركن صلاح‌تدر. بونك اقلى بر ربع ساعتدر. ده از اولورسه تأثيرى دحى آز اولور.",
+          "مقرر در كه رابطه‌سز ذكر موصل دكلدر، ذكرسيز رابطه موصلدر. رابطه هر امرده پيشوادر. خصوصيله ذكرده ممد و معاوندر. خلوة خانه خاص الهى اولان قلبى تلويثات نفسانيه و تلبيسات شيطانيه‌دن تطهير ايدر. سلطان مثابه‌سنده اولان ذكرنك ورودينه استعداد حاصل اولسون ايچون التزام ايدلمشدر.",
           "رابطه اوچ قسمدر: برى‌سى پيرك صورتنى خزانه خيالنده تصور ايتمكدر. بو قسم ذكرك ابتدا‌سنده لازمدر.",
-          "٢ - پيرك صورتنى قلبنده تصور ايتمكدر. بو قسم ذكر اثناسنده بلااختيار ظهورنده قلبنده طور دورق ذكر ايتمكدر.",
-          "٢ - برى‌سى پيرك صورتنى قلبنده تصور ايتمكدر. بو قسم ذكر اثناسنده بلااختيار ظهورنده قلبنده طور دورق ذكر ايتمكدر.",
-          "٣ - پيرك قيافت و هيئتنده كنديسنى كورمك و تصور ايتمك. كانه عين پيردر، كنديسى دكلدر. بو قسم عبادته مخصوصدر. مثلا حافظك قرآن كريم استماع ايدرکن كوزلرينى قاپار و كندينى پيرك قيافتنده فرض ايدوب دينلر: كانه پيردر، او دكلدر. كذا قرآن كريم و دلائل الخيرات اوكوركن، درس و وعظ دينلرکن، نماز قلاركن كنديسنى مرشدك قيافت و هيئتنده فرض ايدوب قيام و قعود و قرائتى يابان كانه كنديسى دكل پيردر.",
-          "شويولده نماز و ذكر و عبادتك خلاوت و لذتى باشقه ايدر. كانه حضور الهى‌يه او حضوره لائق بر واسطه ايله كيريلور. [وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ] آيت كريمه‌سينه امتثال ايديلور.",
-          "رابطه‌نك خارجى باشقه بر قسمى وارددر. على الدوام كنديكزى پير ايله برابر بولندرمش اوليورسكز. بو، [كُونُوا مَعَ الصَّادِقِينَ] آيت كريمه‌سنى مقتضاى منيفنى ايفا ديمكدر. بو يولده عمل ايدن سالك چابوق ترقى ايدر و مدارج قرب الهى‌يه واصل اولور. بوڭا رابطه تلبسيه دحى ديرلر. شمسى مريد رابطه تلبسيه ايله متلبس اولديغى حالده قلبنه متوجه اولور.",
+          "٢ - پيرك صورتنى قلبنده تصور ايتمكدر. بو قسم ذكر اثناسنده بلااختيار ظهورنده قلبنده طوردوره‌رق ذكر ايتمكدر.",
+          "٣ - پيرك قيافت و هيئتنده كنديسنى كورمك و تصور ايتمك. كانه عين پيردر، كنديسى دكلدر. بو قسم عبادته مخصوصدر. مثلا حافظك قرآن كريم استماع ايدرکن كوزلرينى قاپار و كندينى پيرك",
+          {
+            "kind": "break",
+            "text": "Matbu s. 7"
+          },
+          "قيافتنده فرض ايدوب دينلر: كانه پيردر، او دكلدر. كذا قرآن كريم و دلائل الخيرات اوكوركن، درس و وعظ دينلرکن، نماز قلاركن كنديسنى مرشدك قيافت و هيئتنده فرض ايدوب قيام و قعود و قرائتى يابان كانه كنديسى دكل پيردر.",
+          "شويولده نماز و ذكر و عبادتك حلاوت و لذتى باشقه شئ‌در. كانه حضور الهى‌يه او حضوره لائق بر واسطه ايله كيريلور. [وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ] آيت كريمه‌سينه امتثال ايديلور.",
+          "رابطه‌نك خارجى باشقه بر قسمى واردر. على الدوام كنديكزى پير ايله برابر بولندرمش اوليورسكز. بو، [كُونُوا مَعَ الصَّادِقِينَ] آيت كريمه‌سنى مقتضاى منيفنى ايفا ديمكدر. بو يولده عمل ايدن سالك چابوق ترقى ايدر و مدارج قرب الهى‌يه واصل اولور. بوڭا رابطه تلبسيه دحى ديرلر. شمدى مريد رابطه تلبسيه ايله متلبس اولديغى حالده قلبنه متوجه اولور.",
           "قلب ايسه سول ممه‌نك آلتنده ايكى پارمق آشاغى اوچنجى پارمغك يرينده بر پارچه اته تعلق ايتمش بر قوه نورانيه‌در. او پارچه ات عادتا يومورطه‌يه مشابه‌در. سيورى باشى سول قابورغه‌نك آلتنه، قلڭ باشى اندرية دوغرى كيرمشدر. بوڭا قلب صنوبري ديرلر. قوه نورانيه‌يه قلب حقيقى ديرلر. قلب صنوبري قلب حقيقى‌يه حجره و يووا كيدير.",
           "ذاكر وجودنى اذيته و جفايه و آغريه بر اقامق صورتيله كمال ادبله نمازده اوتورور، كى اوتورور. و باشنى و وجودنى آزجق"
         ],
@@ -439,12 +443,13 @@ window.ARVASI = {
           "Kemâl-i azm ve muhabbet ile [وابتغوا إليه الوسيلة] âyet-i kerîmesine imtisâlen onun sîmâ-yı aliyyesini hazâin-i hayâlinizde veyâhud kalbinizde hayâl tarîkiyle durdurursunuz. Buna “râbıta” derler. Müteaddid âyât-ı kerîme ve ehâdîs-i şerîfe ve âsâr-ı selef-i sâlihîn ile müsbettir. Turuk-ı aliyyenin kâffesinde ve bâ-husûs Tarîkat-ı Aliyye-i Nakşibendiyye’de mühim bir rükn-i salâhtadır. Bunun ekalli bir rub‘ saattir. Daha az olursa te’sîri daha az olur.",
           "Mukarrerdir ki râbıtasız zikir muvassıl değildir, zikirsiz râbıta muvassıldır. Râbıta her emrde pîşvâdır. Husûsiyle zikirde mümid ve muâvindir. Halvethâne-i hâs-ı ilâhî olan kalbi telvîsât-ı nefsâniyye ve telbîsât-ı şeytâniyyeden tathîr eder. Sultân mesâbesinde olan zikrin vurûduna isti‘dâd hâsıl olsun için iltizâm edilmiştir.",
           "Râbıta üç kısımdır. Birisi pîrin sûretini hazâin-i hayâlinde tasavvur etmektir. Bu kısım zikrin ibtidâsında lâzımdır.",
+          "İkincisi pîrin sûretini kalbinde tasavvur etmektir. Bu kısım zikr esnâsında bilâ-ihtiyâr zuhûrunda kalbinde durdurarak zikr etmektir.",
+          "Üçüncüsü pîrin kıyâfet ve hey’etinde kendisini görmek ve tasavvur etmektir. Keennehû aynen pîrdir, kendisi değildir. Bu kısım ibâdete mahsustur. Meselâ hâfızasından Kur’ân-ı Kerîm istimâ‘ ederken gözlerini kapar ve kendini pîrin",
           {
             "kind": "break",
             "text": "Matbu s. 7"
           },
-          "İkincisi pîrin sûretini kalbinde tasavvur etmektir. Bu kısım zikr esnâsında bilâ-ihtiyâr zuhûrunda kalbinde durdurarak zikr etmektir.",
-          "Üçüncüsü pîrin kıyâfet ve hey’etinde kendisini görmek ve tasavvur etmektir. Keennehû aynen pîrdir, kendisi değildir. Bu kısım ibâdete mahsustur. Meselâ hâfızasından Kur’ân-ı Kerîm istimâ‘ ederken gözlerini kapar ve kendini pîrin kıyâfetinde farz edip dinler: Keennehû pîrdir, o değildir. Kezâ Kur’ân-ı Kerîm ve Delâilu’l-Hayrât okurken, ders ve vaaz dinlerken, namaz kılarken kendisini mürşidin kıyâfet ve hey’etinde farz edip kıyâm, ku‘ûd ve kırâati yapan keennehû kendisi değil pîridir.",
+          "kıyâfetinde farz edip dinler: Keennehû pîrdir, o değildir. Kezâ Kur’ân-ı Kerîm ve Delâilu’l-Hayrât okurken, ders ve vaaz dinlerken, namaz kılarken kendisini mürşidin kıyâfet ve hey’etinde farz edip kıyâm, ku‘ûd ve kırâati yapan keennehû kendisi değil pîridir.",
           "Şu yolda namaz ve zikir ve ibâdetin halâvet ve lezzeti başka şeydir. Keennehû huzûr-ı ilâhîye, o huzûra lâyık bir vâsıta ile girilir. [وابتغوا إليه الوسيلة] âyet-i kerîmesine imtisâl edilir.",
           "Râbıtanın hâricî başka bir kısmı vardır. Ale’d-devâm kendinizi pîr ile beraber bulundurmuş olursunuz. Bu, [كونوا مع الصادقين] âyet-i kerîmesinin muktezâ-yı münîfini îfâ demektir. Bu yolda amel eden sâlik çabuk terakkî eder ve medâric-i kurb-i ilâhîye vâsıl olur. Buna râbıta-i telebbüsiyye dahî derler. Şimdi mürîd râbıta-i telebbüsiyye ile mütelebbis olduğu halde kalbine müteveccih olur.",
           "Kalb ise sol memenin altında iki parmak aşağı üçüncü parmağın yerinde bir parça ete taalluk etmiş bir kuvve-i nûrâniyyedir. O parça et âdetâ yumurtaya müşâbihtir. Sivri başı sol kaburganın altına, kalın başı içeriye doğru girmiştir. Buna “kalb-i sanûberî” derler. Kuvve-i nûrâniyyeye “kalb-i hakîkî” derler. Kalb-i sanûberî kalb-i hakîkîye hücre ve yuva gibidir.",
@@ -489,10 +494,10 @@ window.ARVASI = {
       "osmanlica": {
         "text": [
           "قلبه ميل ايتديرر. كوزلرنى يومار، يعنى قاپار. زيرا كوز قلبك دليلى و قلاوزى ديمكدر. كوز نه ايله مشغول اولور ايسه قلب دحى آنكله مشغول اولور. بنا عليه حواس ظاهريه‌سى معطل اولمق لازمدر.",
-          "وجودنك هيچ بر عضوى اختيارى ايله حركت ايتميه‌جكدر. دوداقلرنى بر برينه ياپشدرور، لسانى داماغنه الصاق ايدر. كلمه جليله الله‌ى خيال طريقيله اول قوه نورانيه اوزرنده اجرا ايدر. يعنى لسان خيال ايله كمال ذوق، كمال شوق، كمال حرمت، كمال توقير و كمال تعظيم ايله، معناسى [لَيْسَ كَمِثْلِهِ شَيْءٌ] آيت جليله‌سينه توفيقاً هيچ بر شيءه مشابه اولميان و هيچ بر شينك اوڭا مشابه اولماديغى بر ذاتك اسم جليلى بولنان الله، الله، الله ديه ويلر. برابر هيچ بر صفتى تصور ايتمز. حتى حاضر و ناظر ديه تخيل ايتمز.",
+          "وجودنك هيچ بر عضوى اختيارى ايله حركت ايتميه‌جكدر. دوداقلرنى بر برينه ياپشدرور، لسانى داماغنه الصاق ايدر. كلمه جلاله الله‌ى خيال طريقيله اول قوه نورانيه اوزرنده اجرا ايدر. يعنى لسان خيال ايله كمال ذوق، كمال شوق، كمال حرمت، كمال توقير و كمال تعظيم ايله، معناسى [لَيْسَ كَمِثْلِهِ شَيْءٌ] آيت جليله‌سينه توفيقاً هيچ بر شيءه مشابه اولميان و هيچ بر شينك اوڭا مشابه اولماديغى بر ذاتك اسمنى اسم جليلى بولنان الله، الله، الله ديه سويلر. برابر هيچ بر صفتى تصور ايتمز. حتى حاضر و ناظر ديه تخيل ايتمز.",
           "تسبيحنى آلوب صاغ اليدك باش بارمقلرى ايله الله، الله، الله ديه‌رك تسبيح دانلرينى آتار. قلبه بر خاطره‌نك خطوره‌نه ميدان ويرمه‌مك صورتيله كنديسنه قولاي كوردگى تقديرده كمال سرعتله وياخود يواش يواش ذكر ايدر. ذكر هر حالده قلبك حواليسنده اولمق كركدر.",
-          "ذكرك ورد يوميه‌سينك اقللى بش بيك اولملدر. فقط بوقدرى آزدر. رمضان شريفه مخصوص اولمق اوزره اون بش بيك. رمضان خارجنده ايشى اولديغى تقديرده يدى بيك، اولماديغى تقديرده يينه اون بش بيك اولمسى اولى و احرادر.",
-          "ذكرك بوندن زياده تقرير و تحريرى امكان خارجيدر. كثره ذكر ايله ذكرك كيفيتى معلوم اولور. فارسى‌ده ديمشلر در:",
+          "ذكرك ورد يوميه‌سينك اقلى بش بيك اولمليدر. فقط بوقدرى آزدر. رمضان شريفه مخصوص اولمق اوزره اون بش بيك، رمضان خارجنده ايشك اولديغى تقديرده يدى بيك، اولماديغى تقديرده يينه اون بش بيك اولمسى اولى و احرادر.",
+          "ذكرك بوندن زياده تقرير و تحريرى امكان خارجيدر. كثرت ذكر ايله ذكرك كيفيتى معلوم اولور. فارسى‌ده ديمشلر در:",
           {
             "kind": "break",
             "text": "Matbu s. 9"
@@ -511,7 +516,7 @@ window.ARVASI = {
             "kind": "epigraph",
             "text": "هرچه جز ذكر خداى احسن است / گر شكر خوردن بود جان كندن است"
           },
-          "يعنى ذكر حق‌دن غير هرنه اولورسه جان چيقار مقدر. بحسب الحقيقه ذكر ايله قلب طاهر اولور. ذكر ايله محبت الهيه حاصل اولور. ذكر ايله عبادتك لذتى دويولور. ذكر الله عقيده اسلاميه‌يه قوت ويرور. ذكر ايله نمازه ذوق و شوق ايله كيريلور. ذكر الله احكام شرعيه‌يه يسر و سهولتله اجرا اولنور. ذكر ايله تقليدليك‌دن وجدانليغه ترقى ايديلور. [وَاذْكُرُوا اللَّهَ كَثِيرًا] بو حاله اشارتدر.",
+          "يعنى ذكر حق‌دن غيرى هر نه اولورسه اولسون جان چيقار مقدر. بحسب الحقيقه ذكر ايله قلب طاهر اولور. ذكر ايله محبت الهيه حاصل اولور. ذكر ايله عبادتك لذتى دويولور. ذكر ايله عقيده اسلاميه قوتلنور. ذكر ايله نمازه ذوق و شوق ايله كيريلور. ذكر ايله احكام شرعيه يسر و سهولتله اجرا اولنور. ذكر ايله تقليدليك‌دن وجدانليغه ترقى ايديلور. [وَاذْكُرُوا اللَّهَ كَثِيرًا] بو حاله اشارتدر.",
           {
             "kind": "epigraph",
             "text": "بس کنم بس زیرکان را این بس است / بانگ دو کردم اگر در ده کس است"
@@ -525,9 +530,9 @@ window.ARVASI = {
       "latince": {
         "text": [
           "Kalbe meyl ettirir. Gözlerini yumar, yani kapar. Zîrâ göz kalbin delili ve kılavuzu demektir. Göz ne ile meşgûl olur ise kalb dahî onunla meşgûl olur. Binâenaleyh havâss-ı zâhiriyyesi muattal olmak lâzımdır.",
-          "Vücûdunun hiçbir uzvu ihtiyârıyla hareket etmeyecektir. Dudaklarını birbirine yapıştırır, lisânını damağına ilsâk eder. Kelime-i celîle “Allah”ı hayâl tarîkiyle ol kuvve-i nûrâniyye üzerinde icrâ eder. Yani lisân-ı hayâl ile kemâl-i zevk, kemâl-i şevk, kemâl-i hürmet, kemâl-i tevkîr ve kemâl-i ta‘zîm ile [ليس كمثله شيء] âyet-i celîlesine tevfîkan hiçbir şeye müşâbih olmayan ve hiçbir şeyin ona müşâbih olmadığı bir Zât’ın ism-i celîli bulunan “Allah, Allah, Allah” diye söyler. Berâber hiçbir sıfatı tasavvur etmez. Hattâ hâzır ve nâzır diye tahayyül etmez.",
+          "Vücûdunun hiçbir uzvu ihtiyârıyla hareket etmeyecektir. Dudaklarını birbirine yapıştırır, lisânını damağına ilsâk eder. Kelime-i Celâle “Allah”ı hayâl tarîkiyle ol kuvve-i nûrâniyye üzerinde icrâ eder. Yani lisân-ı hayâl ile kemâl-i zevk, kemâl-i şevk, kemâl-i hürmet, kemâl-i tevkîr ve kemâl-i ta‘zîm ile, ma‘nâsı [ليس كمثله شيء] âyet-i celîlesine tevfîkan hiçbir şeye müşâbih olmayan ve hiçbir şeyin ona müşâbih olmadığı bir Zât’ın ismini, ism-i celîli bulunan “Allah, Allah, Allah” diye söyler. Berâber hiçbir sıfatı tasavvur etmez. Hattâ hâzır ve nâzır diye tahayyül etmez.",
           "Tesbihini alıp sağ elinin baş parmaklarıyla “Allah, Allah, Allah” diyerek tesbih tanelerini atar. Kalbe bir hâtıranın hutûruna meydan vermemek sûretiyle kendisine kolay gördüğü takdirde kemâl-i sür‘atle veyâhud yavaş yavaş zikr eder. Zikir her hâlde kalbin havâlisinde olmak gerektir.",
-          "Zikrin vird-i yevmiyesinin ekalli beş bin olmalıdır. Fakat bu kadarı azdır. Ramazân-ı Şerîfe mahsus olmak üzere on beş bin, Ramazan hâricinde işi olduğu takdirde yedi bin, olmadığı takdirde yine on beş bin olması evlâ ve ahrâdır.",
+          "Zikrin vird-i yevmiyesinin ekalli beş bin olmalıdır. Fakat bu kadarı azdır. Ramazân-ı Şerîfe mahsus olmak üzere on beş bin, Ramazan hâricinde işin olduğu takdirde yedi bin, olmadığı takdirde yine on beş bin olması evlâ ve ahrâdır.",
           "Zikrin bundan ziyâde takrîr ve tahrîri imkân hâricidir. Kesret-i zikr ile zikrin keyfiyeti ma‘lûm olur. Fârisî’de demişlerdir:",
           {
             "kind": "break",
@@ -547,7 +552,7 @@ window.ARVASI = {
             "kind": "epigraph",
             "text": "Herçi cüz-i zikr-i Hudâ-yı ahsenest / ger şeker horden buved cân kendenest."
           },
-          "Yâni zikr-i Hakk’tan gayrı her ne olursa olsun can çıkarmaktır. Bi-hasebi’l-hakîka zikir ile kalb tâhir olur. Zikir ile muhabbet-i ilâhiyye hâsıl olur. Zikir ile ibâdetin lezzeti duyulur. Zikir ile akîde-i İslâmiyye kuvvetlenir. Zikir ile namaza zevk ve şevk ile girilir. Zikrullâh ahkâm-ı şer‘iyye yesr ve suhûletle icrâ olunur. Zikir ile taklîdîlikten vicdânîliğe terakkî edilir. [واذكروا الله كثيراً] bu hâle işârettir.",
+          "Yâni zikr-i Hakk’tan gayrı her ne olursa olsun can çıkarmaktır. Bi-hasebi’l-hakîka zikir ile kalb tâhir olur. Zikir ile muhabbet-i ilâhiyye hâsıl olur. Zikir ile ibâdetin lezzeti duyulur. Zikir ile akîde-i İslâmiyye kuvvetlenir. Zikir ile namaza zevk ve şevk ile girilir. Zikir ile ahkâm-ı şer‘iyye yesr ve suhûletle icrâ olunur. Zikir ile taklîdîlikten vicdânîliğe terakkî edilir. [واذكروا الله كثيراً] bu hâle işârettir.",
           {
             "kind": "epigraph",
             "text": "Bes konem bes, zîrekânrâ în besest / bâng-i dû kerdem eger der deh kesest."
@@ -574,8 +579,8 @@ window.ARVASI = {
       "osmanlica": {
         "text": [
           "يعنى:",
-          "يا ربى! حين بلوغمدن بو آنه قدر ارتكاب ايتديگم معاصى‌دن ندامت ايتدم. پشيمان اولدم. و شمديدن صكره ان شاء الله تعالى معاصى‌ده بولونمامايه عزم و جزم ايتدم، درسڭز. تفصيل معاصيه حاجت يوقدر. زيرا طريقمزده توبه تدريجدر، دفعه‌تن دكلدر. تفصيلنى مرور ايامه برآقشلردر. آندن صكره على العاده بر غسل ايتمك لازمدر. بو ده اغسال مسنونه‌دندير.",
-          "بو طريقه عليه‌نك هر حال و شانى سنن سنيه پيغمبريه‌يه اتباع‌در. شريعتدن خارج و سنتدن فضله بر شى يوقدر. غسلك عقبينده بر كيجه استخاره ايلمك لازمدر. بو سنّ تدر. نيت ايتدم استخاره‌يه، دير كيجه ايكى ركعت سنت استخاره قيلارسكز. برنجى‌سينده قل يا ايها الكافرون، ايكنجى‌سينده قل هو الله احدى ضم سوره اولارق اوقورسكز. آندن صكره بهر كون بو تفصيل اوزره ذكر ايدرسڭز. الله تعالى موفق بورسون.",
+          "يا ربى! حين بلوغمدن بو آنه قدر ارتكاب ايتديگم معاصى‌دن ندامت ايتدم. پشيمان اولدم. و شمديدن صكره ان شاء الله تعالى معاصى‌ده بولونمامايه عزم و جزم ايتدم، درسڭز. تفصيل معاصيه حاجت يوقدر. زيرا طريقتمزده توبه تدريجيدر، دفعه‌تن دكلدر. تفصيلنى مرور ايامه برآقشلردر. آندن صكره على العاده بر غسل ايتمك لازمدر. بو ده اغسال مسنونه‌دندير.",
+          "بو طريقه عليه‌نك هر حال و شانى سنن سنيه پيغمبريه‌يه اتباع‌در. شريعتدن خارج و سنتدن فضله بر شى يوقدر. غسلك عقبينده بر كيجه استخاره ايتمك لازمدر. بو سنتدر. نيت ايتدم استخاره‌يه، دير كيجه ايكى ركعت سنت استخاره قيلارسكز. برنجى‌سينده قل يا ايها الكافرون، ايكنجى‌سينده قل هو الله احدى ضم سوره اولارق اوقورسكز. آندن صكره بهر كون بو تفصيل اوزره ذكر ايدرسڭز. الله تعالى موفق بيورسون.",
           "اوراده اوكونان ختم خواجگان تمامى تمامينه بزم طريقتمزك آدابنه موافق ايسه سز دخى اوتورورسكز. دكل ايسه اوتورمغه حاجت يوقدر. شبهه ايتديكڭز، يعنى آنلامادغڭز شيلر اولور ايسه بزه يازارسكز. جوابنى گوندريم. باقى توفيق حق جل و علا‌دندر. دعاى حسن خاتمه ديلرم، برادرم.",
           {
             "kind": "signature",
@@ -600,8 +605,8 @@ window.ARVASI = {
       "latince": {
         "text": [
           "Yâni:",
-          "“Yâ Rabbi! Hîn-i bulûğumdan bu âna kadar irtikâb ettiğim maâsîden nedâmet ettim. Pişmân oldum. Ve şimdiden sonra inşâallâhu teâlâ maâsîde bulunmamaya azm u cezm ettim.” dersiniz. Tafsîl-i maâsîye hâcet yoktur. Zîrâ tarîkımızda tevbe tedrîcîdir. Def‘aten değildir. Tafsîlini murûr-i eyyâma bırakmışlardır. Ondan sonra alelâde bir gusul etmek lâzımdır. Bu da iğsâl-i mesnûnedendir.",
-          "Bu tarîk-i aliyyenin her hâl ve şânı sünen-i seniyye-i peygamberiyyeye ittibâdır. Şeriattan hâriç ve sünnetten fazla bir şey yoktur. Guslun akabinde bir gece istihâre eylemek lâzımdır. Bu sünnettir. “Niyyet ettim istihâreye” der, gece iki rekat sünnet-i istihâre kılarsınız. Birincisinde “Kul yâ eyyühel Kâfirûn”, ikincisinde “Kul hüvallâhu ehad”ı zamm-ı sûre olarak okursunuz. Ondan sonra beher gün bu tafsîl üzere zikir edersiniz. Allah Teâlâ muvaffak buyursun.",
+          "“Yâ Rabbi! Hîn-i bulûğumdan bu âna kadar irtikâb ettiğim maâsîden nedâmet ettim. Pişmân oldum. Ve şimdiden sonra inşâallâhu teâlâ maâsîde bulunmamaya azm u cezm ettim.” dersiniz. Tafsîl-i maâsîye hâcet yoktur. Zîrâ tarîkatımızda tevbe tedrîcîdir. Def‘aten değildir. Tafsîlini murûr-i eyyâma bırakmışlardır. Ondan sonra alelâde bir gusul etmek lâzımdır. Bu da iğsâl-i mesnûnedendir.",
+          "Bu tarîk-i aliyyenin her hâl ve şânı sünen-i seniyye-i peygamberiyyeye ittibâdır. Şeriattan hâriç ve sünnetten fazla bir şey yoktur. Guslun akabinde bir gece istihâre etmek lâzımdır. Bu sünnettir. “Niyyet ettim istihâreye” der, gece iki rekat sünnet-i istihâre kılarsınız. Birincisinde “Kul yâ eyyühel Kâfirûn”, ikincisinde “Kul hüvallâhu ehad”ı zamm-ı sûre olarak okursunuz. Ondan sonra beher gün bu tafsîl üzere zikir edersiniz. Allah Teâlâ muvaffak buyursun.",
           "Orada okunan hatm-i hâcegân tamâmı tamâmına bizim tarîkatımızın âdâbına muvâfık ise siz dahî oturursunuz. Değil ise oturmaya hâcet yoktur. Şübhe ettiğiniz, yâni anlayamadığınız şeyler olur ise bize yazarsınız. Cevâbını gönderirim.",
           "Bâkî tevfîk Hak Celle ve Alâ’dandır.",
           "Duâ-yı hüsn-i hâtime dilerim, birâderim.",
@@ -644,7 +649,7 @@ window.ARVASI = {
             "text": "Ehıbbâdan Bir Zâtın Bu Mektûba Cevâbı Sûreti"
           },
           "Sertâcım, nûr-ı kalbim Efendim Hazretleri!",
-          "Mücerred himem ve imdâd-ı mürşidâneleriyle suhûletle okudum. Tamâmen yazdım. Güzel yazı ile bir nüshasının Efendimizin kütübhânesinde bulunup bi’l-âhare iktizâ ederse gönderilmesi akl-ı kâsırâneme muvâfık geliyor. Zîrâ bu mektûb-ı âlî kıymeti pek âlîdir. Pek uzun zamanlarda sâlik-i sâîlerin vâkıf olamadıkları esrârı câmi‘dir. Pek mücmel, ziyâde mufassaldır.",
+          "Mücerred himem ve imdâd-ı mürşidâneleriyle suhûletle okudum. Tamâmen yazdım. Güzel yazı ile bir nüshasının Efendimizin kütübhânesinde bulunması bi’l-âhare iktizâ ederse gönderilmesi akl-ı kâsırâneme muvâfık geliyor. Zîrâ bu mektûb-ı âlî kıymeti pek âlîdir. Pek uzun zamanlarda sâlik sâ‘îlerin vâkıf olamadıkları esrârı câmi‘dir. Pek mücmel, ziyâde mufassaldır.",
           "Kalbin hâricen iltiyâmı, dâhilen şifâsı tamâmıyla teşrîhan keşf olunarak çâre ve devâ-yı tâmmı zamanımızın hâline, lisânına, mizâcına göre el-hâsıl hakîkaten hakîmâne bir sûrette ta‘dâd ve irâe buyurulmuştur.",
           "Bu mektûb kimin yanında bulunursa minhâc-ı hakîkat bilsin. Bir mürîd-i âşık yâ bir murâd-ı ma‘şûk Efendimiz’i o kadar hırz-ı cân ile sevsin ki bütün kalb muhabbetiyle bel‘ etsin. Arz ve semâ ve mâ-beynehümâya bir zerre-i ıtrını dahî istişmâm ettirmemek kasdıyla kıskansın. Eğer öyle bir hünere mâlik olsa idim sevdiğimi Hudâ-yı Hâlik ve Kâdir-i Külli Şey’ Hazretleri’nden dahî kıskanırdım. Bununla berâber bilirim ki Allah’tan başka bu iktidâra kimse mâlik değildir. Çünkü [الْمُلْكُ لِلَّهِ الْوَاحِدُ الْقَهَّارُ] buyurmuş ve cevâbını vermiş, bitirmiştir.",
           {
@@ -666,7 +671,7 @@ window.ARVASI = {
             "text": "احبابدان بر ذاتك بو مكتوبه جوابى صورتى"
           },
           "سر تاجم، نور قلبم افندم حضرتلرى!",
-          "مجرد همم و امداد مرشدانه‌لريله سهولتله اوقودم. تماماً يازدم. كوزل يازى ايله بر نسخه‌سينك افنديمزك كتبخانه‌سينده بولونوب بالآخره اقتضا ايدرسه كوندريلمسى عقل قاصرانه‌مه موافق كيليور. زيرا بو مكتوب عالى قيمتى پك عاليدر. پك اوزون زمانلرده سالك سايلرك واقف اولاماديقلرى اسرارى جامعدر. پك مجمل زياده مفصلدر.",
+          "مجرد همم و امداد مرشدانه‌لريله سهولتله اوقودم. تماماً يازدم. كوزل يازى ايله بر نسخه‌سينك افنديمزك كتبخانه‌سينده بولنمسى بالآخره اقتضا ايدرسه كوندريلمسى عقل قاصرانه‌مه موافق كيليور. زيرا بو مكتوب عالى قيمتى پك عاليدر. پك اوزون زمانلرده سالك ساعيلرك واقف اولاماديقلرى اسرارى جامعدر. پك مجمل زياده مفصلدر.",
           "قلبك خارجاً التيامى، داخلاً شفاسى تماميله تشريحاً كشف اولونراق چاره و دواى تامى زمانمزك حالنه، لساننه، مزاجنه كوره، الحاصل حقيقتاً حكيمانه بر صورتده تعداد و ارائه بيورلمشدر.",
           "بو مكتوب كيمك ياننده بولنورسه منهاج حقيقت بيلسون. بر مريد عاشق يا بر مراد معشوق افنديمزى اولقدر حرز جان ايله سوسون كه بتون قلب محبتيله بلع ايتسون. ارض و سما و ما بينهمايه بر ذره عطرنى دخى استشمام ايتديرمه‌مك قصدييله قيصقانسون. اكر اويله بر هنره مالك اولسه ايدم سودگمى خداى خالق و قادر كل شىء حضرتلرندن دخى قيصقانيردم. بونكله برابر بيليرم كه الله‌دن باشقه بو اقتداره كيمسه مالك دكلدر. چونكه [الْمُلْكُ لِلَّهِ الْوَاحِدُ الْقَهَّارُ] بيورمش و جوابنى ويرمش، بيتمشدر.",
           {
@@ -2648,7 +2653,7 @@ window.ARVASI = {
         "text": [
           "ذكر لسانيدر. بلكه [إِنَّكُمْ لَا تَدْعُونَ أَصَمَّ وَلَا غَائِبًا] حديث شريفنده ذكر جهرڭ ممنوعيتى منفهم اولور.",
           "قرون متأخره. ده كسب رواج ايدن كيفيات مخصوصه سیله ذكر جهر واطوار معموله سیله مراقبات کتاب وسنتدن مأخوذ دكلدر . بلکه حضرات مشايخ مبدأ فياضدن اعلام والهام طريقيله اخذ ایتمشلر در شرع بوندن ساكتدر دائره اباحاته داخلدر . انلرده فائده متحقق بونلرك انكاری ًاشرع ضروری دکلدر . کتاب وسنت ایله ثابت اولان ذكر ، کتاب و سنت ایله ثابت اولما يوب مباح ومفيد اولان ذکر دن افضل اولمی ظاهر در .",
-          "شداد بن اوسك حديثيله ثابت اولان حضرت علی ابن ابی طالب رضى الله تعالى عنه حضرت اكمل الرسل صلى الله تعالى عليه وسلمك ذکر جهری تعلیمی جهر متوسط اولمق کر کدر بوصورت تحدثه ده کی ذکر جہر دكلدره زيرا بوحديثك ابتداسنده فخر عالم صلى الله تعالى عليه وسلم قبویی با غلامه بی امر بیوروب اندن صکره ذكرى تعليم بيورديغى مذكوردر . بوحال في الجمله اخفاء ذكرى مشعر در . گفت وكو يعنى مانحن فيه جواز و عدم جوازده دكل ، بلكه برينك ديكرينه",
+          "شداد بن اوسك حديثيله ثابت اولان حضرت علی ابن ابی طالب رضى الله تعالى عنه حضرت اكمل الرسل صلى الله تعالى عليه وسلمك ذکر جهری تعلیمی جهر متوسط اولمق کر کدر بو صورت متحدثه‌ده‌كى ذكر جهر دكلدر. زيرا بوحديثك ابتداسنده فخر عالم صلى الله تعالى عليه وسلم قاپويى باغلامه‌يى امر بیوروب اندن صکره ذكرى تعليم بيورديغى مذكوردر . بوحال في الجمله اخفاء ذكرى مشعر در . گفت وكو يعنى مانحن فيه جواز و عدم جوازده دكل ، بلكه برينك ديكرينه",
           "افضل اولمسنده در بناء عليه مطلقا ذكر جهرك ذكر خفيدن افضل اولمسنى ادعا انکار نصو صدر ذكرك جميع اقسامنى انکار دخی بویله در زیراکه جهر بعض مواضعده ذكر خفى كبى مشروعدر . مراقبات معموله ایله ذكر خفينك سنت اولمسي يعنى كتاب وسنتدن مأخوذ",
           {
             "kind": "break",

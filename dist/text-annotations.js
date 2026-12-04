@@ -103,14 +103,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Mâide Sûresi · 35. âyet"
           ]
         ],
-        "7": [
+        "8": [
           [
             135,
             "وابتغوا إليه الوسيلة",
             "Mâide Sûresi · 35. âyet"
           ]
         ],
-        "8": [
+        "9": [
           [
             107,
             "كونوا مع الصادقين",
@@ -126,16 +126,16 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Mâide Sûresi · 35. âyet"
           ]
         ],
-        "7": [
+        "8": [
           [
-            109,
+            110,
             "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
             "Mâide Sûresi · 35. âyet"
           ]
         ],
-        "8": [
+        "9": [
           [
-            96,
+            95,
             "كُونُوا مَعَ الصَّادِقِينَ",
             "Tevbe Sûresi · 119. âyet"
           ]
@@ -146,7 +146,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "1": [
           [
-            307,
+            316,
             "ليس كمثله شيء",
             "Şûrâ Sûresi · 11. âyet"
           ]
@@ -169,7 +169,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ],
         "11": [
           [
-            321,
+            322,
             "وَاذْكُرُوا اللَّهَ كَثِيرًا",
             "Enfâl Sûresi · 45. âyet / Cum‘a Sûresi · 10. âyet"
           ]
@@ -180,12 +180,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "2": [
           [
-            289,
+            287,
             "Kul yâ eyyühel Kâfirûn",
             "Kâfirûn Sûresi · 1. âyet"
           ],
           [
-            327,
+            325,
             "Kul hüvallâhu ehad",
             "İhlâs Sûresi · 1. âyet"
           ]
@@ -194,12 +194,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "2": [
           [
-            231,
+            229,
             "قل يا ايها الكافرون",
             "Kâfirûn Sûresi · 1. âyet"
           ],
           [
-            265,
+            263,
             "قل هو الله احد",
             "İhlâs Sûresi · 1. âyet"
           ]
