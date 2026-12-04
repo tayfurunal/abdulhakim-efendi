@@ -358,6 +358,11 @@ function renderNotes(page, noteId) {
     for (const item of note.body) fragment.append(element("p", item));
     if (note.quote) fragment.append(element("blockquote", note.quote));
     if (note.citation) fragment.append(element("p", note.citation, "citation"));
+    if (note.sourceLink) {
+      const link = element("a", note.sourceLink.label);
+      link.href = note.sourceLink.url;
+      fragment.append(link);
+    }
     const scans = (note.scans || []).map((scan) => ({ id: scan.src, label: scan.caption, scan: scan.src, alt: scan.alt }));
     for (const scan of scans) {
       const figure = element("figure");
