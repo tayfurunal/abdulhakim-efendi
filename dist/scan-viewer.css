@@ -4,32 +4,37 @@
   max-width: 100%;
   margin: 0;
   padding: 0;
+  color: var(--ink);
   text-align: start;
 }
 
 .arvasi-scan-preview-image {
+  position: relative;
   display: block;
   width: 100%;
   min-width: 0;
   padding: 0;
   overflow: hidden;
-  border: 1px solid #b9bfc5;
-  border-radius: 0;
-  background: #fff;
-  color: #111820;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--muted-paper);
+  color: var(--ink);
   line-height: 0;
   text-align: start;
   appearance: none;
+  cursor: zoom-in;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
 }
 
 .arvasi-scan-preview-image:hover {
-  border-color: #6f7983;
+  border-color: var(--rubric);
+  box-shadow: 0 2px 10px #0002;
 }
 
 .arvasi-scan-preview-image:focus-visible,
 .arvasi-scan-dialog button:focus-visible,
 .arvasi-scan-dialog input:focus-visible {
-  outline: 2px solid #e2e9f0;
+  outline: 2px solid var(--rubric);
   outline-offset: 3px;
 }
 
@@ -41,41 +46,44 @@
   max-width: 100%;
   margin: 0;
   border: 0;
-  border-radius: 0;
-  background: #fff;
+  border-radius: 2px;
+  background: var(--paper);
   image-rendering: auto;
 }
 
 .arvasi-scan-preview-expand {
   position: absolute;
-  top: .65rem;
-  right: .65rem;
+  inset-block-start: .55rem;
+  inset-inline-end: .55rem;
   display: grid;
-  width: 2.15rem;
-  height: 2.15rem;
+  width: 2.625rem;
+  height: 2.625rem;
   place-items: center;
-  padding: 0;
-  border: 1px solid #89939c;
-  border-radius: 0;
-  background: #111820e8;
-  color: #fff;
-  font: 1.28rem/1 system-ui, sans-serif;
-  cursor: pointer;
+  border: 1px solid var(--paper);
+  border-radius: 3px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 1.25rem/1 system-ui, sans-serif;
+  opacity: .88;
+  transition: background-color 120ms ease, opacity 120ms ease;
 }
 
-.arvasi-scan-preview-expand:hover {
-  background: #26313c;
+.arvasi-scan-preview-image:hover .arvasi-scan-preview-expand,
+.arvasi-scan-preview-image:focus-visible .arvasi-scan-preview-expand {
+  background: var(--rubric);
+  opacity: 1;
 }
 
 .arvasi-scan-preview-caption {
   margin: .45rem 0 0;
-  color: var(--quiet, #655f51);
-  font-size: .8rem;
+  color: var(--dim);
+  font-size: .82rem;
+  line-height: 1.4;
 }
 
 .arvasi-scan-missing {
   margin: 0;
-  color: var(--quiet, #655f51);
+  color: var(--dim);
 }
 
 .arvasi-scan-dialog:not([open]) {
@@ -95,16 +103,17 @@
   margin: auto;
   padding: 0;
   overflow: hidden;
-  border: 1px solid #36414c;
-  border-radius: 0;
-  background: #0b0f13;
-  color: #f0f3f6;
-  box-shadow: 0 18px 70px #000b;
+  border: 1px solid #3b424a;
+  border-radius: 7px;
+  background: #171a1e;
+  color: #eef1f4;
+  box-shadow: 0 22px 80px #000c;
   color-scheme: dark;
 }
 
 .arvasi-scan-dialog::backdrop {
-  background: #000b;
+  background: #050608d9;
+  backdrop-filter: blur(2px);
 }
 
 .arvasi-scan-header {
@@ -112,35 +121,35 @@
   flex: 0 0 auto;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  min-height: 3.9rem;
-  padding: .55rem .85rem .55rem 1.15rem;
-  border-bottom: 1px solid #303a44;
-  background: #10151a;
+  gap: .8rem;
+  min-height: 3.65rem;
+  padding: .45rem .7rem .45rem 1rem;
+  border-bottom: 1px solid #343b43;
+  background: #1b1f24;
 }
 
 .arvasi-scan-heading-wrap {
   display: flex;
   min-width: 0;
-  flex-wrap: wrap;
   align-items: baseline;
-  gap: .35rem .85rem;
+  gap: .35rem .75rem;
 }
 
 .arvasi-scan-title {
   overflow: hidden;
   margin: 0;
-  color: #f1f4f6;
-  font: 500 1rem/1.35 system-ui, sans-serif;
+  color: #f0f2f4;
+  font: 520 .98rem/1.35 system-ui, sans-serif;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .arvasi-scan-counter {
   flex: 0 0 auto;
-  color: #aeb8c1;
+  color: #b9c0c7;
   font: .78rem/1.3 system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
+  direction: ltr;
 }
 
 .arvasi-scan-close,
@@ -148,31 +157,35 @@
   display: inline-grid;
   flex: 0 0 auto;
   place-items: center;
-  min-width: 2.25rem;
-  height: 2.15rem;
-  padding: 0 .58rem;
-  border: 1px solid #45515c;
-  border-radius: 0;
-  background: #151b21;
-  color: #f1f4f6;
+  min-width: 2.625rem;
+  min-height: 2.625rem;
+  padding: 0 .55rem;
+  border: 1px solid #4b545e;
+  border-radius: 4px;
+  background: #262c32;
+  color: #f0f2f4;
   font: 500 .95rem/1 system-ui, sans-serif;
   cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
 }
 
 .arvasi-scan-close {
-  width: 2.25rem;
+  width: 2.75rem;
+  min-width: 2.75rem;
   padding: 0;
-  font-size: 1.45rem;
+  border-color: transparent;
+  background: transparent;
+  font-size: 1.5rem;
 }
 
 .arvasi-scan-close:hover,
 .arvasi-scan-control:hover:not(:disabled) {
-  border-color: #84909a;
-  background: #252e37;
+  border-color: #77828d;
+  background: #343c44;
 }
 
 .arvasi-scan-control:disabled {
-  opacity: .42;
+  opacity: .4;
   cursor: default;
 }
 
@@ -181,41 +194,42 @@
   flex: 0 0 auto;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: .5rem 1.15rem;
-  min-height: 3.65rem;
-  padding: .5rem .75rem;
-  border-bottom: 1px solid #303a44;
-  background: #10151a;
+  flex-wrap: nowrap;
+  gap: .35rem;
+  min-height: 3.5rem;
+  padding: .3rem .55rem;
+  border-bottom: 1px solid #343b43;
+  background: #1b1f24;
 }
 
 .arvasi-scan-nav,
 .arvasi-scan-zoom-controls {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
-  gap: .32rem;
+  gap: .25rem;
 }
 
 .arvasi-scan-page-button {
-  font-size: 1.55rem;
+  font-size: 1.65rem;
 }
 
 .arvasi-scan-zoom-reset {
-  min-width: 3.6rem;
-  font-size: .82rem;
+  min-width: 3.25rem;
+  font-size: .76rem;
   font-variant-numeric: tabular-nums;
 }
 
 .arvasi-scan-range {
-  width: clamp(6.5rem, 15vw, 11.5rem);
-  height: 1.25rem;
-  margin: 0 .15rem 0 .25rem;
-  accent-color: #e3e8ec;
+  width: clamp(6.25rem, 12vw, 9.5rem);
+  height: 2.625rem;
+  margin: 0 .1rem;
+  accent-color: #d4dbe1;
   cursor: pointer;
 }
 
 .arvasi-scan-contrast {
-  font-size: 1.15rem;
+  font-size: 1.1rem;
 }
 
 .arvasi-scan-stage {
@@ -223,9 +237,11 @@
   flex: 1 1 auto;
   min-height: 0;
   overflow: hidden;
-  background: #0b0f13;
+  background: #25292e;
+  overscroll-behavior: contain;
   touch-action: none;
   user-select: none;
+  cursor: zoom-in;
 }
 
 .arvasi-scan-stage.is-zoomed {
@@ -245,8 +261,9 @@
   max-height: none;
   margin: 0;
   border: 0;
-  border-radius: 0;
+  border-radius: 1px;
   background: #fff;
+  box-shadow: 0 0 0 1px #090b0e, 0 12px 38px #0008;
   object-fit: fill;
   transform: translate(calc(-50% + var(--scan-pan-x, 0px)), calc(-50% + var(--scan-pan-y, 0px))) scale(var(--scan-zoom, 1));
   transform-origin: center;
@@ -259,53 +276,85 @@
   filter: contrast(1.4);
 }
 
-.arvasi-scan-error {
+.arvasi-scan-status {
   position: absolute;
   top: 50%;
   left: 50%;
+  display: flex;
+  align-items: center;
+  gap: .65rem;
   margin: 0;
-  color: #d7dce1;
-  font: .95rem/1.4 system-ui, sans-serif;
+  color: #d5dbe0;
+  font: .92rem/1.4 system-ui, sans-serif;
   transform: translate(-50%, -50%);
+}
+
+.arvasi-scan-status::before {
+  width: .9rem;
+  height: .9rem;
+  border: 2px solid #74808a;
+  border-top-color: #edf1f4;
+  border-radius: 50%;
+  content: "";
+  animation: arvasi-scan-spin 800ms linear infinite;
+}
+
+.arvasi-scan-status.is-error::before {
+  display: none;
+}
+
+@keyframes arvasi-scan-spin {
+  to { transform: rotate(360deg); }
 }
 
 @media (max-width: 600px) {
   .arvasi-scan-dialog {
     width: 100vw;
     height: 100dvh;
-    border-right: 0;
-    border-left: 0;
+    border: 0;
+    border-radius: 0;
   }
 
   .arvasi-scan-header {
-    min-height: 3.45rem;
-    padding-left: .75rem;
+    min-height: 3.4rem;
+    padding-inline: .55rem .35rem;
+  }
+
+  .arvasi-scan-title {
+    font-size: .92rem;
   }
 
   .arvasi-scan-toolbar {
-    gap: .4rem .65rem;
-    min-height: 3.35rem;
-    padding: .42rem .4rem;
-  }
-
-  .arvasi-scan-control {
-    min-width: 2rem;
-    height: 2rem;
-    padding: 0 .42rem;
-  }
-
-  .arvasi-scan-zoom-reset {
-    min-width: 3.1rem;
+    min-height: 3.2rem;
+    gap: .35rem;
+    padding: .22rem .35rem;
   }
 
   .arvasi-scan-range {
-    width: 5.8rem;
+    width: 6rem;
   }
 
   .arvasi-scan-preview-expand {
-    top: .45rem;
-    right: .45rem;
-    width: 1.9rem;
-    height: 1.9rem;
+    inset-block-start: .4rem;
+    inset-inline-end: .4rem;
+  }
+}
+
+@media (max-width: 430px) {
+  .arvasi-scan-range {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arvasi-scan-preview-image,
+  .arvasi-scan-preview-expand,
+  .arvasi-scan-close,
+  .arvasi-scan-control {
+    transition: none;
+  }
+
+  .arvasi-scan-status::before {
+    animation: none;
   }
 }

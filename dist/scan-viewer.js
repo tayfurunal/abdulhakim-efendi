@@ -11,6 +11,11 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     const node = make("button", className, text);
     node.type = "button";
     node.setAttribute("aria-label", label);
+    if (text !== undefined) {
+      const icon = make("span", "arvasi-scan-button-icon", text);
+      icon.setAttribute("aria-hidden", "true");
+      node.replaceChildren(icon);
+    }
     return node;
   };
   const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
@@ -28,6 +33,8 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
   let pinch = null;
   let contrast = false;
   const pointers = new Map();
+  const pointerGestures = new Map();
+  let lastTouchTap = null;
 
   const dialog = make("dialog", "arvasi-scan-dialog");
   dialog.setAttribute("aria-labelledby", "arvasi-scan-title");
@@ -51,7 +58,8 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
   nav.append(previous, next);
   const zoomControls = make("div", "arvasi-scan-zoom-controls");
   const zoomOut = button("arvasi-scan-control", "Uzaklaştır", "−");
-  const zoomReset = button("arvasi-scan-control arvasi-scan-zoom-reset", "Yakınlaştırmayı sıfırla", "100%");
+  const zoomReset = button("arvasi-scan-control arvasi-scan-zoom-reset", "Görüntüyü sığdır", "100%");
+  const zoomValue = zoomReset.firstElementChild;
   const zoomIn = button("arvasi-scan-control", "Yakınlaştır", "+");
   const zoomRange = make("input", "arvasi-scan-range");
   zoomRange.type = "range";
@@ -70,10 +78,11 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
   stage.setAttribute("aria-label", "Tarama görüntüsü");
   const image = make("img", "arvasi-scan-image");
   image.draggable = false;
-  const error = make("p", "arvasi-scan-error", "Tarama yüklenemedi.");
-  error.setAttribute("role", "status");
-  error.hidden = true;
-  stage.append(image, error);
+  const status = make("p", "arvasi-scan-status", "Tarama yükleniyor…");
+  status.setAttribute("role", "status");
+  status.setAttribute("aria-live", "polite");
+  status.hidden = true;
+  stage.append(image, status);
 
   dialog.append(header, toolbar, stage);
   document.body.append(dialog);
@@ -91,7 +100,7 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     const availableHeight = stage.clientHeight;
     const dimensions = dimensionsForImage();
     if (!availableWidth || !availableHeight || !dimensions.width || !dimensions.height) return;
-    const ratio = Math.min(availableWidth / dimensions.width, availableHeight / dimensions.height);
+    const ratio = Math.min(availableWidth / dimensions.width, availableHeight / dimensions.height, 1);
     const nextWidth = Math.max(1, Math.round(dimensions.width * ratio));
     const nextHeight = Math.max(1, Math.round(dimensions.height * ratio));
     const panRatio = fitWidth ? nextWidth / fitWidth : 1;
@@ -123,7 +132,7 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     image.style.setProperty("--scan-pan-x", panX + "px");
     image.style.setProperty("--scan-pan-y", panY + "px");
     stage.classList.toggle("is-zoomed", zoom > 1);
-    zoomReset.textContent = Math.round(zoom * 100) + "%";
+    zoomValue.textContent = Math.round(zoom * 100) + "%";
     zoomRange.value = String(Math.round(zoom * 100));
   }
 
@@ -156,8 +165,10 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     panX = 0;
     panY = 0;
     pointers.clear();
+    pointerGestures.clear();
     dragging = null;
     pinch = null;
+    lastTouchTap = null;
     const page = pages[index];
     title.textContent = page.label;
     image.alt = page.alt || (page.label + " · tarama");
@@ -167,8 +178,11 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
       image.width = page.size[0];
       image.height = page.size[1];
     }
-    error.hidden = true;
-    image.hidden = false;
+    status.textContent = "Tarama yükleniyor…";
+    status.classList.remove("is-error");
+    status.hidden = false;
+    image.hidden = true;
+    stage.setAttribute("aria-busy", "true");
     image.src = page.scan;
     counter.textContent = (index + 1) + " / " + pages.length;
     previous.disabled = index === 0;
@@ -179,10 +193,19 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     if (notify && typeof onNavigate === "function") onNavigate(page);
   }
 
-  image.addEventListener("load", fitImage);
+  image.addEventListener("load", () => {
+    if (!image.naturalWidth || !image.naturalHeight) return;
+    image.hidden = false;
+    status.hidden = true;
+    stage.setAttribute("aria-busy", "false");
+    fitImage();
+  });
   image.addEventListener("error", () => {
     image.hidden = true;
-    error.hidden = false;
+    status.textContent = "Tarama yüklenemedi.";
+    status.classList.add("is-error");
+    status.hidden = false;
+    stage.setAttribute("aria-busy", "false");
   });
 
   previous.addEventListener("click", () => pageAt(index - 1, true));
@@ -211,6 +234,16 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     return { x: event.clientX - rect.left, y: event.clientY - rect.top };
   }
 
+  function quickZoomAt(point) {
+    const anchor = stageOffset(point);
+    zoomAround(zoom > 1 ? 1 : 2, anchor.x, anchor.y);
+  }
+
+  stage.addEventListener("dblclick", (event) => {
+    event.preventDefault();
+    quickZoomAt(pointerPosition(event));
+  });
+
   function stageOffset(point) {
     return { x: point.x - stage.clientWidth / 2, y: point.y - stage.clientHeight / 2 };
   }
@@ -223,11 +256,20 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     if (event.pointerType === "mouse" && event.button !== 0) return;
     const point = pointerPosition(event);
     pointers.set(event.pointerId, point);
+    pointerGestures.set(event.pointerId, {
+      x: point.x,
+      y: point.y,
+      moved: false
+    });
     if (event.pointerType !== "mouse" || zoom > 1) {
       try { stage.setPointerCapture(event.pointerId); } catch (_) {}
     }
 
     if (pointers.size >= 2) {
+      for (const pointerId of pointers.keys()) {
+        const gesture = pointerGestures.get(pointerId);
+        if (gesture) gesture.moved = true;
+      }
       const pair = [...pointers.entries()].slice(0, 2);
       const first = pair[0][1];
       const second = pair[1][1];
@@ -249,6 +291,8 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     if (!pointers.has(event.pointerId)) return;
     const point = pointerPosition(event);
     pointers.set(event.pointerId, point);
+    const gesture = pointerGestures.get(event.pointerId);
+    if (gesture && Math.hypot(point.x - gesture.x, point.y - gesture.y) > 10) gesture.moved = true;
     if (pinch && pinch.ids.every((id) => pointers.has(id))) {
       const first = pointers.get(pinch.ids[0]);
       const second = pointers.get(pinch.ids[1]);
@@ -275,6 +319,7 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
   });
 
   function endPointer(event) {
+    if (!pointers.has(event.pointerId)) return;
     pointers.delete(event.pointerId);
     if (pinch && pointers.size < 2) pinch = null;
     if (dragging?.pointerId === event.pointerId) dragging = null;
@@ -283,9 +328,29 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
       startDrag(pointerId, point);
     }
   }
-  stage.addEventListener("pointerup", endPointer);
-  stage.addEventListener("pointercancel", endPointer);
-  stage.addEventListener("lostpointercapture", endPointer);
+  stage.addEventListener("pointerup", (event) => {
+    const gesture = pointerGestures.get(event.pointerId);
+    const point = pointerPosition(event);
+    endPointer(event);
+    pointerGestures.delete(event.pointerId);
+    if (event.pointerType !== "touch" || !gesture || gesture.moved) return;
+    const now = event.timeStamp;
+    if (lastTouchTap && now - lastTouchTap.time < 340 && Math.hypot(point.x - lastTouchTap.x, point.y - lastTouchTap.y) < 28) {
+      lastTouchTap = null;
+      quickZoomAt(point);
+    } else {
+      lastTouchTap = { x: point.x, y: point.y, time: now };
+    }
+  });
+  stage.addEventListener("pointercancel", (event) => {
+    pointerGestures.delete(event.pointerId);
+    lastTouchTap = null;
+    endPointer(event);
+  });
+  stage.addEventListener("lostpointercapture", (event) => {
+    pointerGestures.delete(event.pointerId);
+    endPointer(event);
+  });
 
   dialog.addEventListener("keydown", (event) => {
     if (event.target === zoomRange && (event.key === "ArrowLeft" || event.key === "ArrowRight")) return;
@@ -309,8 +374,10 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
 
   dialog.addEventListener("close", () => {
     pointers.clear();
+    pointerGestures.clear();
     dragging = null;
     pinch = null;
+    lastTouchTap = null;
     if (opener?.isConnected && typeof opener.focus === "function") {
       try { opener.focus({ preventScroll: true }); } catch (_) { opener.focus(); }
     }
@@ -337,7 +404,10 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
     image.classList.remove("is-high-contrast");
     index = -1;
     pageAt(selectedIndex < 0 ? 0 : selectedIndex, false);
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) {
+      dialog.showModal();
+      try { close.focus({ preventScroll: true }); } catch (_) { close.focus(); }
+    }
     requestAnimationFrame(fitImage);
   }
 
@@ -351,21 +421,22 @@ window.createArvasiScanViewer = function createArvasiScanViewer() {
       if (typeof onOpen === "function") onOpen();
       else open([page], page.id);
     };
-    const imageButton = button("arvasi-scan-preview-image", page.label + " · taramayı büyüt", "");
+    const imageButton = button("arvasi-scan-preview-image", page.label + " · taramayı büyüt");
     const previewImage = make("img", "arvasi-scan-preview-img");
     previewImage.src = page.scan;
     previewImage.alt = page.alt || "";
     previewImage.decoding = "async";
+    previewImage.loading = "lazy";
     if (Array.isArray(page.size) && page.size[0] > 0 && page.size[1] > 0) {
       previewImage.width = page.size[0];
       previewImage.height = page.size[1];
     }
-    imageButton.append(previewImage);
+    const expandIcon = make("span", "arvasi-scan-preview-expand", "⤢");
+    expandIcon.setAttribute("aria-hidden", "true");
+    imageButton.append(previewImage, expandIcon);
     imageButton.addEventListener("click", openPreview);
-    const expandButton = button("arvasi-scan-preview-expand", "Taramayı büyüt", "⤢");
-    expandButton.addEventListener("click", openPreview);
     const caption = make("figcaption", "arvasi-scan-preview-caption", page.label);
-    figure.append(imageButton, expandButton, caption);
+    figure.append(imageButton, caption);
     return figure;
   }
 

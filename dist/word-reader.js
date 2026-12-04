@@ -5,6 +5,8 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   const tooltip = document.getElementById("word-note");
   const label = tooltip.querySelector("strong");
   const explanation = tooltip.querySelector("span");
+  const toolbar = document.querySelector(".reader-toolbar");
+  const viewport = window.visualViewport;
   const wordSelector = ".word-mark";
   let active = null;
   let pinned = false;
@@ -22,19 +24,25 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   function place() {
     if (!active) return;
     const word = active.getBoundingClientRect();
-    const width = document.documentElement.clientWidth;
-    const height = document.documentElement.clientHeight;
+    const width = viewport?.width || document.documentElement.clientWidth;
+    const height = viewport?.height || document.documentElement.clientHeight;
+    const originX = viewport?.offsetLeft || 0;
+    const originY = viewport?.offsetTop || 0;
     const margin = 10;
     const gap = 6;
-    if (word.bottom < 0 || word.top > height) {
+    const toolbarBottom = toolbar?.getBoundingClientRect().bottom || 0;
+    const topLimit = Math.max(originY, Math.min(toolbarBottom, originY + height / 3));
+    if (word.bottom <= topLimit || word.top >= originY + height) {
       dismiss();
       return;
     }
     const box = tooltip.getBoundingClientRect();
     const center = (word.left + word.right - box.width) / 2;
-    const left = Math.max(margin, Math.min(width - box.width - margin, center));
+    const left = Math.max(originX + margin, Math.min(originX + width - box.width - margin, center));
     const above = word.top - box.height - gap;
-    const top = above >= margin ? above : Math.min(word.bottom + gap, height - box.height - margin);
+    const below = word.bottom + gap;
+    const top = above >= topLimit + margin ? above
+      : Math.max(topLimit + margin, Math.min(below, originY + height - box.height - margin));
     tooltip.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
   }
 
@@ -132,6 +140,8 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     if (event.key === "Escape" && active) dismiss();
   });
   window.addEventListener("resize", place);
+  viewport?.addEventListener("resize", place);
+  viewport?.addEventListener("scroll", place);
   document.addEventListener("scroll", place, { passive: true, capture: true });
 
   function append(node, text, notes, offset = 0) {

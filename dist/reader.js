@@ -3,16 +3,22 @@
 const $ = (id) => document.getElementById(id);
 const data = window.ARVASI;
 const modes = { latince: "Latin harfleri", osmanlica: "Osmanlıca", nusha: "Basılı nüsha", karsilastir: "Yan yana" };
-const latinAlphabet = "tr";
 const readingOrder = data.pages.map((entry) => entry.id);
 const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
 const sectionByHash = new Map(data.sections.map((entry) => ["#" + entry.id, entry]));
+const narrowContents = matchMedia("(max-width: 900px)");
+const narrowComparison = matchMedia("(max-width: 710px)");
+const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 const scanViewer = window.createArvasiScanViewer();
 const wordNotes = window.createReaderWordNotes($("reading"));
 const scanPages = data.pages.flatMap(leavesFor);
 let current;
 let toastTimeout;
+let searchMode = "all";
+let comparisonMode = "latince";
+let preferences;
+let activeScanLeaf;
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -21,8 +27,9 @@ function element(tag, text, className) {
   return node;
 }
 
-function address(id, mode, section) {
-  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) + (section ? "#" + section.id : "") : "?";
+function address(id, mode, section, hit) {
+  const anchor = section?.id || hit;
+  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) + (anchor ? "#" + anchor : "") : "?";
 }
 
 function readerLink(label, id, mode, className, section) {
@@ -38,16 +45,27 @@ function stateFromUrl() {
   const requestedMode = query.get("tip");
   const mode = page && Object.hasOwn(modes, requestedMode) ? requestedMode : "latince";
   const section = sectionByHash.get(location.hash);
-  return { page, mode, section: section?.page === page?.id ? section : undefined };
+  const hit = new RegExp("^#(metin-" + mode + "-[0-9]+(?:-[0-9]+)?|matbu-[0-9]+)$").exec(location.hash)?.[1];
+  return { page, mode, section: section?.page === page?.id ? section : undefined, hit };
 }
 
-function setLocation(id, mode, scroll = "none", section) {
-  const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode) || current.section !== section;
+function setLocation(id, mode, scroll = "none", section, hit) {
+  const before = scroll === "preserve" && $("reading").getBoundingClientRect();
+  const line = before && $("reader-toolbar").getBoundingClientRect().bottom + 8;
+  const progress = before && before.height > 0 && before.top < line
+    ? Math.min(1, (line - before.top) / before.height) : 0;
+  const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode)
+    || current.section !== section || current.hit !== hit;
   if (changed) {
-    history.pushState({}, "", address(id, mode, section));
+    history.pushState({}, "", address(id, mode, section, hit));
     render();
   }
-  if (section && scrollToSection(true)) return;
+  if (progress > 0) {
+    const after = $("reading").getBoundingClientRect();
+    window.scrollBy({ top: after.top + progress * after.height - line, behavior: "instant" });
+    return;
+  }
+  if ((section || hit) && scrollToTarget(true)) return;
   if (scroll === "page") scrollToReader();
 }
 
@@ -56,12 +74,32 @@ function scrollToReader() {
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
-function scrollToSection(focus = false) {
-  const target = current.section && $(current.section.id);
+function scrollToTarget(focus = false) {
+  const id = current.hit || current.section?.id;
+  const anchor = id && $(id);
+  const target = anchor?.getClientRects().length ? anchor : id && $("page-label");
   if (!target) return false;
   if (focus) target.focus({ preventScroll: true });
   target.scrollIntoView({ block: "start", behavior: "instant" });
   return true;
+}
+
+function syncContents() {
+  const docked = Boolean(current.page) && !narrowContents.matches && !preferences.focus;
+  const dialog = $("contents-dialog");
+  const host = docked ? $("sidebar-inner") : $("contents-drawer");
+  const navigation = $("contents");
+  if (navigation.parentElement !== host) host.append(navigation);
+  if (docked && dialog.open) dialog.close();
+  $("sidebar").hidden = !docked;
+  $("contents-toggle").hidden = docked || (!current.page && !narrowContents.matches);
+  const selected = docked && navigation.querySelector('[aria-current="location"]');
+  if (selected) {
+    const item = selected.getBoundingClientRect();
+    const bounds = host.getBoundingClientRect();
+    if (item.bottom > bounds.bottom) host.scrollTop += item.bottom - bounds.bottom;
+    if (item.top < bounds.top) host.scrollTop += item.top - bounds.top;
+  }
 }
 
 function sectionLinks(mode) {
@@ -99,19 +137,13 @@ function renderContents() {
       const index = element("details", "", "section-index");
       index.id = "sidebar-sections";
       const readingRisale = current.page?.chapter === chapter.id;
-      index.open = current.section || previousIndex?.dataset.active !== String(readingRisale) ? readingRisale : previousIndex.open;
+      index.open = Boolean(current.section) || (readingRisale && previousIndex?.dataset.active === "true" && previousIndex.open);
       index.dataset.active = String(readingRisale);
       index.append(element("summary", "Risâlenin bölümleri"), sectionLinks(current.mode));
       groups.get(chapter.group).append(index);
     }
   }
   $("chapter-list").replaceChildren(...groups.values());
-  const active = $("sidebar-sections").querySelector('[aria-current="location"]');
-  if (active) {
-    const list = active.closest("ol");
-    const obscured = active.getBoundingClientRect().bottom - list.getBoundingClientRect().bottom;
-    if (obscured > 0) list.scrollTop += Math.ceil(obscured);
-  }
 }
 
 function renderToolbar() {
@@ -152,14 +184,15 @@ function paragraphs(value) {
   return value.split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean);
 }
 
-function formatParagraph(line, isOttoman, notes) {
+function formatParagraph(line, isOttoman, notes, startOffset = 0) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
     break: "transcript-break", script: "script-quote",
     epigraph: "epigraph", verse: "verse"
   }[source.kind] : "";
-  const paragraph = element("p", "", style);
+  const heading = current.mode === "karsilastir" ? "h3" : "h2";
+  const paragraph = element(source.kind === "title" ? heading : "p", "", style);
   const script = source.lang || languageFor(source.text);
   if (source.lang) paragraph.lang = source.lang;
   if (source.kind === "break") {
@@ -176,7 +209,7 @@ function formatParagraph(line, isOttoman, notes) {
     paragraph.append(intro, element("br"), element("span", verse.join("\n"), "rubric"));
   } else if (isOttoman) {
     const parts = source.text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?=\p{L})\p{Script=Arabic}[^\[\]]+\])/u);
-    let offset = 0;
+    let offset = startOffset;
     for (const [index, part] of parts.entries()) {
       if (index % 2) {
         const quote = element("span", "", "rubric");
@@ -195,6 +228,25 @@ function formatParagraph(line, isOttoman, notes) {
   return paragraph;
 }
 
+function ottomanParagraphs(line) {
+  if (typeof line !== "string" || line.length < 800) return [{ line, offset: 0 }];
+  const chunks = [];
+  let start = 0;
+  for (const boundary of line.matchAll(/[.!؟]\s+/gu)) {
+    const end = boundary.index + boundary[0].length;
+    if (end - start < 425 || line.length - end < 160) continue;
+    chunks.push({ line: line.slice(start, end), offset: start });
+    start = end;
+  }
+  chunks.push({ line: line.slice(start), offset: start });
+  return chunks;
+}
+
+function inlineQuotation(line, next) {
+  if (line.kind !== "script" || line.lang !== "ar" || line.text.includes("\n") || typeof next !== "string") return false;
+  return /^\s*(?:[’‘']|ile\s|cümlesinin\s|âyet-i\s)/u.test(next);
+}
+
 function textView(mode) {
   const page = current.page;
   const isOttoman = mode === "osmanlica";
@@ -211,13 +263,52 @@ function textView(mode) {
     block.dir = "rtl";
   }
   const section = current.section;
+  const hit = new RegExp("^metin-" + mode + "-([0-9]+)(?:-([0-9]+))?$").exec(current.hit || "");
+  let lastProse;
+  let inlineParagraph;
+
+  function markHit(node) {
+    node.id = current.hit;
+    node.tabIndex = -1;
+    node.classList.add("text-hit");
+  }
+
   for (const [index, line] of text.entries()) {
-    const paragraph = formatParagraph(line, isOttoman, wordNotes.notesFor(page.id, mode, index));
-    if (section && (!isOttoman ? index === section.paragraph :
-      current.mode === "osmanlica" && line.kind === "break" && line.text === "Matbu s. " + section.folio)) {
-      setSectionTarget(paragraph, section);
+    const notes = wordNotes.notesFor(page.id, mode, index);
+    const thisLine = hit && Number(hit[1]) === index;
+    if (!isOttoman && inlineQuotation(line, text[index + 1])) {
+      inlineParagraph = lastProse || element("p");
+      if (!lastProse) block.append(inlineParagraph);
+      const clause = element("bdi", line.text);
+      clause.dir = "rtl";
+      clause.lang = line.lang;
+      if (thisLine) markHit(clause);
+      inlineParagraph.append(clause);
+      continue;
     }
-    block.append(paragraph);
+    if (inlineParagraph && typeof line === "string") {
+      const tail = element("span");
+      insertText(tail, line, notes);
+      if (thisLine) markHit(tail);
+      inlineParagraph.append(tail);
+      lastProse = /\s$/u.test(line) ? inlineParagraph : undefined;
+      inlineParagraph = undefined;
+      continue;
+    }
+    const chunks = isOttoman ? ottomanParagraphs(line) : [{ line, offset: 0 }];
+    for (const chunk of chunks) {
+      const paragraph = formatParagraph(chunk.line, isOttoman, notes, chunk.offset);
+      const matchOffset = Number(hit?.[2] || 0);
+      if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
+          (line.kind === "break" && current.hit === "matbu-" + line.text.split(" ").at(-1))) {
+        markHit(paragraph);
+      } else if (section && (!isOttoman ? index === section.paragraph :
+        current.mode === "osmanlica" && line.kind === "break" && line.text === "Matbu s. " + section.folio)) {
+        setSectionTarget(paragraph, section);
+      }
+      block.append(paragraph);
+      lastProse = !isOttoman && typeof line === "string" && /\s$/u.test(line) ? paragraph : undefined;
+    }
   }
   wordNotes.enable(block);
   return block;
@@ -234,6 +325,7 @@ function leavesFor(page) {
 }
 
 function navigateScan(leaf) {
+  activeScanLeaf = leaf.id;
   setLocation(leaf.ownerId, "nusha");
   const leafOnPage = $("reading").querySelector(`[data-facsimile-page="${CSS.escape(leaf.id)}"]`);
   leafOnPage?.scrollIntoView({ block: "start", behavior: "instant" });
@@ -242,13 +334,20 @@ function navigateScan(leaf) {
 function scanView() {
   const page = current.page;
   const leaves = leavesFor(page);
-  const container = element("div", "", "scan-pages");
+  const container = element("div", "", leaves.length > 1 ? "scan-pages is-spread" : "scan-pages");
   for (const leaf of leaves) {
     const section = element("section");
     section.dataset.facsimilePage = leaf.id;
-    if (current.section && leaf.label === "Matbu s. " + current.section.folio) setSectionTarget(section, current.section);
-    if (leaves.length > 1) section.append(element("p", leaf.label, "scan-folio"));
-    section.append(scanViewer.createPreview(leaf, () => scanViewer.open(scanPages, leaf.id, navigateScan)));
+    const folio = /^Matbu s\. (\d+)$/.exec(leaf.label)?.[1];
+    if (current.section && folio === String(current.section.folio)) setSectionTarget(section, current.section);
+    else if (folio && current.hit === "matbu-" + folio) {
+      section.id = current.hit;
+      section.tabIndex = -1;
+    }
+    section.append(scanViewer.createPreview(leaf, () => {
+      activeScanLeaf = leaf.id;
+      scanViewer.open(scanPages, leaf.id, navigateScan);
+    }));
     container.append(section);
   }
   if (page.spread) {
@@ -264,45 +363,84 @@ function scanView() {
 
 function comparisonView() {
   const pair = element("div", "", "comparison");
+  const picker = element("div", "", "comparison-picker");
+  picker.setAttribute("role", "group");
+  picker.setAttribute("aria-label", "Karşılaştırılan yazı");
+  const options = [];
+  pair.append(picker);
   for (const mode of ["latince", "osmanlica"]) {
     const section = element("section");
-    section.append(element("h2", modes[mode]), textView(mode));
+    section.id = "comparison-" + mode;
+    const button = element("button", modes[mode]);
+    button.type = "button";
+    button.setAttribute("aria-controls", section.id);
+    picker.append(button);
+    section.append(element("h2", modes[mode], "comparison-label"), textView(mode));
     pair.append(section);
+    options.push({ mode, button, section });
+    button.addEventListener("click", () => {
+      if (mode === comparisonMode) return;
+      wordNotes.dismiss();
+      const at = picker.getBoundingClientRect().bottom + 6;
+      const previous = pair.querySelector(".is-visible").getBoundingClientRect();
+      const progress = previous.height ? Math.max(0, Math.min(1, (at - previous.top) / previous.height)) : 0;
+      comparisonMode = mode;
+      selectComparison();
+      if (progress) {
+        const box = section.getBoundingClientRect();
+        window.scrollBy({ top: box.top + progress * box.height - at, behavior: "instant" });
+      }
+    });
   }
+  function selectComparison() {
+    for (const { mode, button, section } of options) {
+      const selected = mode === comparisonMode;
+      button.setAttribute("aria-pressed", String(selected));
+      section.classList.toggle("is-visible", selected);
+    }
+  }
+  selectComparison();
   return pair;
 }
 
 function renderPagination() {
   const { page, mode } = current;
-  const select = $("page-select");
-  select.replaceChildren(...data.pages.map((entry) => {
-    const option = element("option", entry.label);
+  $("page-select").value = page.id;
+  const index = readingOrder.indexOf(page.id);
+  for (const [buttonId, offset] of [["previous", -1], ["next", 1]]) {
+    const adjacent = pageById.get(readingOrder[index + offset]);
+    for (const id of [buttonId, buttonId + "-quick"]) {
+      const link = $(id);
+      if (adjacent) {
+        link.href = address(adjacent.id, mode);
+        link.dataset.reader = "";
+        link.removeAttribute("aria-disabled");
+      } else {
+        link.removeAttribute("href");
+        link.setAttribute("aria-disabled", "true");
+      }
+    }
+    $(buttonId).querySelector("strong").textContent = adjacent?.label || "";
+  }
+}
+
+function initPageSelect() {
+  $("page-select").replaceChildren(...data.pages.map((entry) => {
+    const option = element("option", entry.label.replace("Matbu ", ""));
     option.value = entry.id;
     return option;
   }));
-  select.value = page.id;
-  const index = readingOrder.indexOf(page.id);
-  for (const [buttonId, offset] of [["previous", -1], ["next", 1]]) {
-    const button = $(buttonId);
-    const id = readingOrder[index + offset];
-    if (id) {
-      button.href = address(id, mode);
-      button.dataset.reader = "";
-      button.removeAttribute("aria-disabled");
-    } else {
-      button.removeAttribute("href");
-      button.setAttribute("aria-disabled", "true");
-    }
-  }
 }
 
 function render() {
   wordNotes.dismiss();
   current = stateFromUrl();
   const { page, mode } = current;
+  document.documentElement.dataset.view = page ? mode : "overview";
   $("overview").hidden = Boolean(page);
   $("reader-body").hidden = !page;
   renderContents();
+  syncContents();
   if (!page) {
     document.title = "Risâle ve Mektuplar · Seyyid Abdülhakîm-i Arvâsî";
     const overviewIndex = $("overview-sections");
@@ -317,6 +455,7 @@ function render() {
       editionCover.append(scanViewer.createPreview(cover, () => scanViewer.open(titlePages, cover.id)));
       editionCover.hidden = false;
     }
+    renderResume();
     return;
   }
   const chapter = chapterById.get(page.chapter);
@@ -334,138 +473,229 @@ function render() {
     : mode === "nusha" ? scanView() : textView(mode);
   $("reading").replaceChildren(content);
   renderPagination();
+  rememberReading();
 }
 
 function renderNotes(page, noteId) {
   const content = $("sources-content");
   const fragment = document.createDocumentFragment();
   if (page) {
-    fragment.append(element("h3", chapterById.get(page.chapter).label + " · " + page.label));
-    fragment.append(element("p", page.source || data.imprint));
-    if (page.scan) fragment.append(readerLink("Bu sayfanın basılı nüshası", page.id, "nusha"));
-    if (page.latince?.credit) fragment.append(element("p", page.latince.credit, "citation"));
+    const detail = element("section", "", "notes-section");
+    detail.append(element("h3", chapterById.get(page.chapter).label + " · " + page.label));
+    detail.append(element("p", page.source || data.imprint));
+    if (page.scan) detail.append(readerLink("Bu sayfanın basılı nüshası", page.id, "nusha"));
+    if (page.latince?.credit) detail.append(element("p", page.latince.credit, "citation"));
     if (page.osmanlica?.credit && page.osmanlica.credit !== page.latince?.credit) {
-      fragment.append(element("p", page.osmanlica.credit, "citation"));
+      detail.append(element("p", page.osmanlica.credit, "citation"));
     }
     const readings = new Set([page.latince?.note, page.osmanlica?.status === "ocr" ? "Osmanlıca dizgi · OCR" : page.osmanlica?.note]);
     for (const note of readings) {
-      if (note) fragment.append(element("p", note, "citation"));
+      if (note) detail.append(element("p", note, "citation"));
     }
+    fragment.append(detail);
   }
   const notes = noteId ? data.notes.filter((note) => note.id === noteId) : data.notes;
   for (const note of notes) {
-    fragment.append(element("h3", note.title));
-    for (const item of note.body) fragment.append(element("p", item));
-    if (note.quote) fragment.append(element("blockquote", note.quote));
-    if (note.citation) fragment.append(element("p", note.citation, "citation"));
+    const section = element("section", "", "notes-section");
+    if (!noteId) section.append(element("h3", note.title));
+    for (const item of note.body) section.append(element("p", item));
+    if (note.quote) section.append(element("blockquote", note.quote));
+    if (note.citation) section.append(element("p", note.citation, "citation"));
     if (note.sourceLink) {
       const link = element("a", note.sourceLink.label);
       link.href = note.sourceLink.url;
-      fragment.append(link);
+      section.append(link);
     }
     const scans = (note.scans || []).map((scan) => ({ id: scan.src, label: scan.caption, scan: scan.src, alt: scan.alt }));
     for (const scan of scans) {
-      const figure = element("figure");
-      const preview = element("button", "", "note-image");
-      preview.type = "button";
-      preview.setAttribute("aria-label", scan.label + " görselini büyüt");
-      preview.addEventListener("click", () => scanViewer.open(scans, scan.id));
-      const img = new Image();
-      img.src = scan.scan;
-      img.alt = scan.alt;
-      img.loading = "lazy";
-      preview.append(img);
-      figure.append(preview, element("figcaption", scan.label));
-      fragment.append(figure);
+      const preview = scanViewer.createPreview(scan, () => scanViewer.open(scans, scan.id));
+      preview.querySelector("img").loading = "lazy";
+      section.append(preview);
     }
+    fragment.append(section);
   }
   content.replaceChildren(fragment);
   const dialog = $("sources-dialog");
+  $("sources-title").textContent = noteId ? notes[0].title : page ? "Kaynak bilgisi" : "Nüsha notları";
+  wordNotes.dismiss();
   dialog.showModal();
   dialog.scrollTop = 0;
 }
 
-function normalized(value) {
-  return value.toLocaleLowerCase(latinAlphabet).normalize("NFKD")
+function searchKey(value) {
+  return value.normalize("NFC").toLocaleLowerCase("tr").normalize("NFKD")
     .replace(/[\p{M}\u0640\u200c-\u200f\u202a-\u202e’‘ʼ'ʻ]/gu, "")
     .replace(/[ىی]/g, "ي").replace(/ک/g, "ك").replace(/ı/g, "i")
-    .replace(/\s+/g, " ").trim();
+    .replace(/[٠-٩۰-۹]/g, (digit) => String(digit.codePointAt(0) & 15));
 }
 
-const searchIndex = data.pages.flatMap((page) => ["latince", "osmanlica"].flatMap((mode) => {
-  const lines = paragraphs(page[mode]?.text).filter((line) => line.kind !== "break")
-    .map((line) => typeof line === "string" ? line : line.text);
-  if (!lines.length) return [];
-  return [{
+function normalized(value) {
+  return searchKey(value).replace(/\s+/g, " ").trim();
+}
+
+let searchIndex;
+function searchableText() {
+  return searchIndex ||= data.pages.flatMap((page) => ["latince", "osmanlica"].map((mode) => ({
     page,
     mode,
-    lines: lines.map((line) => ({ text: line, key: normalized(line) })),
-    chapter: chapterById.get(page.chapter)
-  }];
-}));
+    chapter: chapterById.get(page.chapter),
+    lines: paragraphs(page[mode]?.text).flatMap((line, index) => {
+      if (line.kind === "break") return [];
+      const text = typeof line === "string" ? line : line.text;
+      return [{ index, text, key: normalized(text) }];
+    })
+  })));
+}
 
-function excerpt(text, match) {
-  if (text.length <= 145) return text;
-  const start = Math.max(0, match - 38);
-  return (start ? "…" : "") + text.slice(start, start + 135).trim() + (text.length > start + 135 ? "…" : "");
+function searchExcerpt(text, term) {
+  const preview = element("span");
+  let folded = "";
+  const offsets = [];
+  for (const part of text.matchAll(/\P{M}\p{M}*|\p{M}+/gu)) {
+    for (let character of searchKey(part[0])) {
+      if (/\s/u.test(character)) {
+        if (!folded || folded.endsWith(" ")) continue;
+        character = " ";
+      }
+      folded += character;
+      for (let slot = 0; slot < character.length; slot++) offsets.push(part);
+    }
+  }
+  const match = folded.indexOf(term);
+  if (match < 0) {
+    preview.textContent = text.slice(0, 140);
+    return { preview, start: 0 };
+  }
+  const start = offsets[match].index;
+  const last = offsets[match + term.length - 1];
+  const stop = last.index + last[0].length;
+  const left = Math.max(0, start - 37);
+  const right = Math.min(text.length, stop + 90);
+  preview.append(
+    (left ? "…" : "") + text.slice(left, start).trimStart(),
+    element("mark", text.slice(start, stop)),
+    text.slice(stop, right).trimEnd() + (right < text.length ? "…" : "")
+  );
+  return { preview, start };
+}
+
+function resultLink(page, mode, anchor, details, preview) {
+  const li = element("li");
+  const link = readerLink("", page.id, mode);
+  if (anchor) link.href = address(page.id, mode, undefined, anchor);
+  link.append(element("strong", chapterById.get(page.chapter).title), element("small", details));
+  if (preview) link.append(preview);
+  li.append(link);
+  return li;
+}
+
+function searchForPage(term) {
+  const match = /^(?:(?:s\.?|sayfa|sahife|س\.?)\s*)?(\d{1,2})$/.exec(term);
+  if (!match) return null;
+  const folio = Number(match[1]);
+  const label = "Matbu s. " + folio;
+  const page = data.pages.find((entry) => leavesFor(entry).some((leaf) => leaf.label === label));
+  if (!page) return [];
+  const choices = searchMode === "all" ? ["latince", "osmanlica", "nusha"] : [searchMode];
+  return choices.map((mode) => resultLink(page, mode, "matbu-" + folio, label + " · " + modes[mode]));
 }
 
 function runSearch() {
   const term = normalized($("query").value);
   const results = $("results");
   const summary = $("search-summary");
+  const pages = searchForPage(term);
+  if (pages !== null) {
+    results.replaceChildren(...pages);
+    summary.textContent = pages.length ? "Matbu sayfaya git" : "Bu numarada bir matbu sayfa yok.";
+    return;
+  }
   if (term.length < 2) {
     results.replaceChildren();
-    summary.textContent = "En az iki harf girin.";
+    summary.textContent = term ? "En az iki harf girin." : "";
     return;
   }
   const found = [];
-  for (const entry of searchIndex) {
-    const line = entry.lines.find((line) => line.key.includes(term));
-    const matchesTitle = entry.chapter.start === entry.page.id && normalized(entry.chapter.title).includes(term);
+  let count = 0;
+  for (const entry of searchableText()) {
+    if (searchMode !== "all" && entry.mode !== searchMode) continue;
+    const line = entry.lines.find((item) => item.key.includes(term));
+    const matchesTitle = entry.mode === "latince" && entry.chapter.start === entry.page.id
+      && normalized(entry.chapter.title).includes(term);
     if (!line && !matchesTitle) continue;
-    const li = element("li");
-    const link = readerLink("", entry.page.id, entry.mode);
-    link.append(element("strong", entry.chapter.title + " · " + entry.page.label + " · " + modes[entry.mode]));
-    if (line) {
-      const preview = element("span", excerpt(line.text, line.key.indexOf(term)));
-      if (entry.mode === "osmanlica") {
-        preview.dir = "rtl";
-        preview.lang = "ota-Arab";
-      }
-      link.append(preview);
+    count++;
+    if (found.length >= 40) continue;
+    const { preview, start } = line ? searchExcerpt(line.text, term) : {};
+    if (preview && (entry.mode === "osmanlica" || languageFor(line.text))) {
+      preview.dir = "rtl";
+      preview.lang = "ota-Arab";
     }
-    li.append(link);
-    found.push(li);
+    const anchor = line && "metin-" + entry.mode + "-" + line.index + (start ? "-" + start : "");
+    found.push(resultLink(entry.page, entry.mode, anchor, entry.page.label + " · " + modes[entry.mode], preview));
   }
-  results.replaceChildren(...found.slice(0, 40));
-  summary.textContent = found.length === 0 ? "Eşleşme bulunamadı."
-    : found.length > 40 ? found.length + " eşleşmeden ilk 40’ı gösteriliyor." : found.length + " eşleşme";
+  results.replaceChildren(...found);
+  summary.textContent = count === 0 ? "Eşleşme bulunamadı."
+    : count > 40 ? count + " eşleşmeden ilk 40’ı gösteriliyor." : count + " eşleşme";
+}
+
+function readLocal(key) {
+  try { return JSON.parse(localStorage.getItem(key)); } catch { return null; }
+}
+
+function saveLocal(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Okuma depolama olmadan da çalışır. */ }
+}
+
+function renderResume() {
+  const link = $("resume-reading");
+  const saved = readLocal("arvasi.son-sayfa");
+  if (!saved || !pageById.has(saved.id) || !Object.hasOwn(modes, saved.mode)) {
+    link.hidden = true;
+    return;
+  }
+  link.href = address(saved.id, saved.mode, sectionByHash.get(saved.hash));
+  link.title = pageById.get(saved.id).label + " · " + modes[saved.mode];
+  link.hidden = false;
+}
+
+function rememberReading() {
+  saveLocal("arvasi.son-sayfa", {
+    id: current.page.id,
+    mode: current.mode,
+    hash: current.section ? "#" + current.section.id : ""
+  });
 }
 
 function getPreferences() {
-  try {
-    const saved = JSON.parse(localStorage.getItem("arvasi.okuma-ayarlari"));
-    if (saved && Number.isInteger(saved.size) && saved.size >= 16 && saved.size <= 32) return saved;
-  } catch {
-    // Okur, tarayıcı depolaması olmadan da çalışır.
-  }
-  return { size: 21, theme: "paper" };
+  const saved = readLocal("arvasi.okuma-ayarlari");
+  return {
+    size: Number.isInteger(saved?.size) && saved.size >= 16 && saved.size <= 32 ? saved.size : 21,
+    theme: ["night", "system"].includes(saved?.theme) ? saved.theme : "paper",
+    leading: saved?.leading === "wide" ? "wide" : "normal",
+    marks: saved?.marks !== false,
+    focus: saved?.focus === true
+  };
 }
 
-function applyPreferences(preferences, save) {
-  document.documentElement.style.setProperty("--reading-size", preferences.size + "px");
-  document.documentElement.dataset.theme = preferences.theme === "night" ? "night" : "paper";
-  $("font-size").value = preferences.size;
-  $("font-size-value").textContent = preferences.size + " px";
-  $("theme-choice").value = document.documentElement.dataset.theme;
-  if (save) {
-    try {
-      localStorage.setItem("arvasi.okuma-ayarlari", JSON.stringify(preferences));
-    } catch {
-      // Ayarlar bu sayfa açıkken geçerli kalır.
-    }
-  }
+function applyPreferences(next, save) {
+  preferences = next;
+  const root = document.documentElement;
+  root.style.setProperty("--reading-size", next.size / 16 + "rem");
+  root.dataset.theme = next.theme;
+  root.dataset.leading = next.leading;
+  root.dataset.marks = String(next.marks);
+  root.dataset.focus = String(next.focus);
+  root.classList.toggle("is-dark", systemTheme.matches);
+  document.querySelector('meta[name="theme-color"]').content =
+    next.theme === "night" || (next.theme === "system" && systemTheme.matches) ? "#1e211e" : "#f9f8f4";
+  $("font-size").value = next.size;
+  $("font-size-value").textContent = next.size + " px";
+  $("theme-choice").value = next.theme;
+  $("leading-choice").value = next.leading;
+  $("word-marks").checked = next.marks;
+  $("focus-choice").checked = next.focus;
+  if (current) syncContents();
+  if (save) saveLocal("arvasi.okuma-ayarlari", next);
 }
 
 function announce(message) {
@@ -485,45 +715,117 @@ document.addEventListener("click", (event) => {
   const id = next.searchParams.get("sayfa");
   const mode = next.searchParams.get("tip");
   const section = sectionByHash.get(next.hash);
+  const hit = /^(?:#metin-(?:latince|osmanlica)-[0-9]+(?:-[0-9]+)?|#matbu-[0-9]+)$/.test(next.hash)
+    ? next.hash.slice(1) : undefined;
   const isMode = !!link.dataset.mode;
   document.querySelector("dialog[open]")?.close();
-  if (!isMode) $("contents-toggle").setAttribute("aria-expanded", "false");
   const sameTextView = isMode && current.mode !== "nusha" && mode !== "nusha";
-  setLocation(id, mode, sameTextView && !section ? "none" : "page", section);
+  if (mode === "karsilastir" && sameTextView && narrowComparison.matches && current.mode !== "karsilastir") {
+    comparisonMode = current.mode;
+  }
+  setLocation(id, mode, sameTextView ? "preserve" : "page", section, hit);
 });
 
-$("contents-toggle").addEventListener("click", (event) => {
-  const button = event.currentTarget;
-  button.setAttribute("aria-expanded", button.getAttribute("aria-expanded") === "false" ? "true" : "false");
+$("contents-toggle").addEventListener("click", () => {
+  wordNotes.dismiss();
+  $("contents-dialog").showModal();
+  const nav = $("contents");
+  const selected = nav.querySelector('[aria-current="location"]') || nav.querySelector('[aria-current="page"]');
+  selected?.scrollIntoView({ block: "nearest" });
 });
 $("page-select").addEventListener("change", (event) => setLocation(event.target.value, current.mode, "page"));
+document.querySelector(".arvasi-scan-dialog").addEventListener("close", () => {
+  if (!activeScanLeaf) return;
+  const preview = $("reading").querySelector(
+    `[data-facsimile-page="${CSS.escape(activeScanLeaf)}"] .arvasi-scan-preview-image`
+  );
+  preview?.focus({ preventScroll: true });
+  activeScanLeaf = undefined;
+});
 $("source-open").addEventListener("click", () => renderNotes());
+$("overview-source").addEventListener("click", () => renderNotes());
 $("page-source").addEventListener("click", () => renderNotes(current.page));
 $("silsile-open").addEventListener("click", () => renderNotes(null, "silsile"));
-$("search-open").addEventListener("click", () => {
-  $("search-dialog").showModal();
+
+function openSearch() {
+  const dialog = $("search-dialog");
+  if (!dialog.open) {
+    wordNotes.dismiss();
+    dialog.showModal();
+  }
   $("query").focus();
+  $("query").select();
   runSearch();
-});
+}
+$("search-open").addEventListener("click", openSearch);
 $("query").addEventListener("input", runSearch);
-$("settings-open").addEventListener("click", () => $("settings-dialog").showModal());
+$("query").addEventListener("keydown", (event) => {
+  if (event.isComposing || !["Enter", "ArrowDown"].includes(event.key)) return;
+  const first = $("results").querySelector("a");
+  if (!first) return;
+  event.preventDefault();
+  if (event.key === "Enter") first.click();
+  else first.focus();
+});
+$("search-dialog").querySelectorAll("[data-search-mode]").forEach((button, _, buttons) => {
+  button.addEventListener("click", () => {
+    searchMode = button.dataset.searchMode;
+    for (const option of buttons) option.setAttribute("aria-pressed", String(option === button));
+    runSearch();
+  });
+});
+document.addEventListener("keydown", (event) => {
+  if (event.defaultPrevented || event.isComposing) return;
+  const dialog = document.querySelector("dialog[open]");
+  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k" && !event.altKey
+      && (!dialog || dialog.id === "search-dialog")) {
+    event.preventDefault();
+    openSearch();
+    return;
+  }
+  if (dialog || !current.page || event.metaKey || event.ctrlKey || event.altKey
+      || event.target.closest?.("input, textarea, select, [contenteditable], .word-mark")) return;
+  if (event.key === "[" || event.key === "]") {
+    const adjacent = $(event.key === "[" ? "previous-quick" : "next-quick");
+    if (adjacent.hasAttribute("href")) {
+      event.preventDefault();
+      adjacent.click();
+    }
+  }
+});
+$("settings-open").addEventListener("click", () => {
+  wordNotes.dismiss();
+  $("settings-dialog").showModal();
+});
 $("settings-dialog").addEventListener("input", () => {
-  applyPreferences({ size: Number($("font-size").value), theme: $("theme-choice").value }, true);
+  applyPreferences({
+    size: Number($("font-size").value),
+    theme: $("theme-choice").value,
+    leading: $("leading-choice").value,
+    marks: $("word-marks").checked,
+    focus: $("focus-choice").checked
+  }, true);
 });
 $("copy-link").addEventListener("click", async () => {
   try {
-    const link = new URL(address(current.page?.id, current.mode, current.section), location.href);
+    const link = new URL(address(current.page?.id, current.mode, current.section, current.hit), location.href);
     await navigator.clipboard.writeText(link.href);
     announce("Sayfa bağlantısı kopyalandı.");
   } catch {
     announce("Bağlantıyı adres çubuğundan kopyalayabilirsiniz.");
   }
 });
-function restoreLocation() {
+function restoreLocation(event) {
   render();
-  if (current.section) requestAnimationFrame(() => scrollToSection());
+  if (!event && (current.section || current.hit)) requestAnimationFrame(() => scrollToTarget());
 }
 
 window.addEventListener("popstate", restoreLocation);
+narrowContents.addEventListener("change", syncContents);
+systemTheme.addEventListener("change", () => applyPreferences(preferences, false));
+initPageSelect();
 applyPreferences(getPreferences(), false);
 restoreLocation();
+new ResizeObserver(([{ target }]) => {
+  if (target.offsetHeight) document.documentElement.style.setProperty("--toolbar-height", target.offsetHeight + "px");
+}).observe($("reader-toolbar"));
