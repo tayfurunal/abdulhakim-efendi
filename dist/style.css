@@ -16,6 +16,13 @@
   src: url("fonts/amiri-arabic.woff2") format("woff2");
   font-display: swap;
 }
+@font-face {
+  font-family: Noto Naskh Arabic;
+  src: url("fonts/noto-naskh-arabic.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 700;
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC;
+}
 :root {
   color-scheme: light;
   --paper: #f9f8f4;
@@ -31,6 +38,7 @@
   --sans: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
   --serif: "Source Serif", Georgia, serif;
   --arabic: Amiri, "Times New Roman", serif;
+  --ottoman-face: "Noto Naskh Arabic", var(--arabic);
   --reading-size: 1.3125rem;
   --leading: 1.69;
   --ottoman-leading: 1.83;
@@ -373,16 +381,29 @@ h1 {
 .reading-text bdi[lang="ar"], .reading-text .rubric, .reading-text .script-quote { color: var(--rubric); }
 .reading-text:not(.ottoman) bdi[lang="ar"] { font-size: 1.1em; }
 .reading-text.ottoman {
-  font: 400 calc(var(--reading-size) * 1.44)/var(--ottoman-leading) var(--arabic);
+  font: 420 calc(var(--reading-size) * 1.5)/var(--ottoman-leading) var(--ottoman-face);
   direction: rtl;
   text-align: start;
+  font-synthesis: none;
 }
+.reading-text.ottoman p:not(:last-child) { margin-block-end: .74em; }
+.reading-text.ottoman .transcript-break { font-family: var(--sans); }
 .reading-text .rtl-line { direction: rtl; text-align: center; }
 .reading-text .epigraph { font: 1.22em/1.75 var(--arabic); text-align: center; margin-bottom: .72em; }
 .reading-text.ottoman .epigraph { font-size: 1em; }
 .reading-text .script-quote { font: 1.19em/1.76 var(--arabic); text-align: start; white-space: pre-line; }
 .reading-text.ottoman .script-quote { font-size: 1em; }
 .reading-text p.verse { color: var(--rubric); white-space: pre-line; text-align: start; }
+.reading-text p.poem-original { margin-block-end: .25em; text-align: center; }
+.reading-text .poem-original:not(.rtl-line) { font-family: var(--serif); color: var(--rubric); }
+.reading-text p.poem-translation {
+  max-width: 52ch;
+  margin: 0 auto 1.18em;
+  color: var(--dim);
+  font: italic .9em/1.6 var(--serif);
+  text-align: center;
+  text-wrap: pretty;
+}
 .reading-text .signature { text-align: end; }
 .reading-text .transcript-break {
   display: flex;
@@ -425,6 +446,12 @@ h1 {
 
 .word-mark { border-radius: .14em; cursor: help; }
 :root:not([data-marks="false"]) .reading-text:not(.ottoman) .word-mark { text-decoration: underline dotted var(--dim) 1px; text-underline-offset: .19em; }
+.reading-text .verse-reference {
+  color: var(--rubric);
+  text-decoration: underline dotted currentColor 1px;
+  text-underline-offset: .16em;
+}
+.reading-text .script-quote .verse-reference, .reading-text .epigraph .verse-reference { font-size: inherit; }
 .word-mark-active, .word-mark:focus-visible { background: var(--chosen); color: var(--rubric); }
 .word-mark:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
 .word-note {
@@ -498,7 +525,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
 .results strong { display: block; font: 625 1.045rem/1.3 var(--serif); }
 .results small { display: block; margin-top: .14rem; color: var(--rubric); font: .8rem/1.4 var(--sans); }
 .results span { display: block; margin-top: .31rem; color: var(--dim); font: 1.03rem/1.5 var(--serif); overflow-wrap: anywhere; }
-.results span[dir="rtl"] { font: 1.3rem/1.55 var(--arabic); }
+.results span[dir="rtl"] { font: 1.3rem/1.65 var(--ottoman-face); }
 .notes { font-size: .98rem; }
 .notes-section + .notes-section { border-top: 1px solid var(--rule); margin-top: 1.3rem; padding-top: 1.2rem; }
 .notes h3 { font: 620 1.32rem/1.22 var(--serif); margin: 0 0 .55rem; }
@@ -579,7 +606,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .folio-head > p { font-size: .82rem; }
   .folio-links { column-gap: .62rem; }
   .folio-links .text-button { font-size: .82rem; }
-  .reading-text.ottoman { font-size: calc(var(--reading-size) * 1.34); }
+  .reading-text.ottoman { font-size: calc(var(--reading-size) * 1.43); }
   .scan-pages.is-spread { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .mast-actions button { font-size: .82rem; }
   .book-intro { padding-block: 1.8rem; }

@@ -8,9 +8,11 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   const toolbar = document.querySelector(".reader-toolbar");
   const viewport = window.visualViewport;
   const wordSelector = ".word-mark";
+  const glossarySelector = ".word-mark:not(.verse-reference)";
   let active = null;
   let pinned = false;
   let hideTimer;
+  let pointerY;
 
   function dismiss() {
     clearTimeout(hideTimer);
@@ -19,11 +21,11 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     tooltip.hidden = true;
     active = null;
     pinned = false;
+    pointerY = undefined;
   }
 
   function place() {
     if (!active) return;
-    const word = active.getBoundingClientRect();
     const width = viewport?.width || document.documentElement.clientWidth;
     const height = viewport?.height || document.documentElement.clientHeight;
     const originX = viewport?.offsetLeft || 0;
@@ -32,7 +34,9 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     const gap = 6;
     const toolbarBottom = toolbar?.getBoundingClientRect().bottom || 0;
     const topLimit = Math.max(originY, Math.min(toolbarBottom, originY + height / 3));
-    if (word.bottom <= topLimit || word.top >= originY + height) {
+    const visible = [...active.getClientRects()].filter((box) => box.bottom > topLimit && box.top < originY + height);
+    const word = visible.find((box) => pointerY >= box.top && pointerY <= box.bottom) || visible[0];
+    if (!word) {
       dismiss();
       return;
     }
@@ -46,11 +50,12 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     tooltip.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
   }
 
-  function show(word, pin = false) {
+  function show(word, pin = false, y) {
     clearTimeout(hideTimer);
     if (active !== word) {
       dismiss();
-      const entry = data.entries[Number(word.dataset.wordNote)];
+      const reference = word.dataset.verseReference;
+      const entry = reference ? [reference] : data.entries[Number(word.dataset.wordNote)];
       if (!entry) return;
       active = word;
       label.textContent = entry[0];
@@ -60,6 +65,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
       active.classList.add("word-mark-active");
       tooltip.hidden = false;
     }
+    pointerY = y;
     pinned = pin;
     place();
   }
@@ -79,16 +85,20 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   }
 
   function focusWord(word) {
-    const pane = word.closest(".reading-text");
-    const previous = pane.querySelector(`${wordSelector}[tabindex="0"]`);
-    if (previous) previous.tabIndex = -1;
-    word.tabIndex = 0;
+    if (word.matches(glossarySelector)) {
+      const pane = word.closest(".reading-text");
+      const previous = pane.querySelector(`${glossarySelector}[tabindex="0"]`);
+      if (previous) previous.tabIndex = -1;
+      word.tabIndex = 0;
+    }
     word.focus({ preventScroll: true });
   }
 
   reading.addEventListener("pointerover", (event) => {
     const word = wordAt(event.target);
-    if (word && event.pointerType === "mouse" && (!pinned || word === active)) show(word, pinned);
+    if (word && event.pointerType === "mouse" && (!pinned || word === active || word.dataset.verseReference)) {
+      show(word, pinned && word === active, event.clientY);
+    }
   });
   reading.addEventListener("pointerout", (event) => {
     if (wordAt(event.target) === active && wordAt(event.relatedTarget) !== active) later();
@@ -110,7 +120,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
       const wasPinned = word === active && pinned;
       focusWord(word);
       if (wasPinned) dismiss();
-      else show(word, true);
+      else show(word, true, event.detail ? event.clientY : undefined);
     }
   });
   reading.addEventListener("keydown", (event) => {
@@ -144,18 +154,32 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   viewport?.addEventListener("scroll", place);
   document.addEventListener("scroll", place, { passive: true, capture: true });
 
+  function makeMarker(text) {
+    const marker = document.createElement("span");
+    marker.className = "word-mark";
+    marker.setAttribute("role", "button");
+    marker.tabIndex = -1;
+    marker.textContent = text;
+    return marker;
+  }
+
+  function appendReference(node, text, reference) {
+    const marker = makeMarker(text);
+    marker.classList.add("verse-reference");
+    marker.dataset.verseReference = reference;
+    marker.tabIndex = 0;
+    if (/\p{Script=Arabic}/u.test(text)) marker.lang = "ar";
+    node.append(marker);
+  }
+
   function append(node, text, notes, offset = 0) {
     let used = 0;
     for (const [start, surface, entry] of notes) {
       const local = start - offset;
       if (local < used || !text.startsWith(surface, local)) continue;
       node.append(text.slice(used, local));
-      const marker = document.createElement("span");
-      marker.className = "word-mark";
+      const marker = makeMarker(surface);
       marker.dataset.wordNote = entry;
-      marker.setAttribute("role", "button");
-      marker.tabIndex = -1;
-      marker.textContent = surface;
       node.append(marker);
       used = local + surface.length;
     }
@@ -164,12 +188,13 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
 
   return {
     append,
+    appendReference,
     dismiss,
     notesFor(page, mode, line) {
       return data.pages[page]?.[mode]?.[line] || [];
     },
     enable(pane) {
-      const initialWord = pane.querySelector(wordSelector);
+      const initialWord = pane.querySelector(glossarySelector);
       if (initialWord) initialWord.tabIndex = 0;
     }
   };

@@ -12,6 +12,7 @@ const narrowComparison = matchMedia("(max-width: 710px)");
 const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 const scanViewer = window.createArvasiScanViewer();
 const wordNotes = window.createReaderWordNotes($("reading"));
+const readingAnnotations = window.ARVASI_TEXT_ANNOTATIONS || { quran: {}, poems: {} };
 const scanPages = data.pages.flatMap(leavesFor);
 let current;
 let toastTimeout;
@@ -161,21 +162,53 @@ function languageFor(text) {
     ? "ota-Arab" : "";
 }
 
-function insertText(node, text, notes) {
+function insertText(node, text, notes, references, startOffset) {
   const parts = text.split(/([\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff](?:[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\s]*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff])?)/gu);
-  let offset = 0;
+  let offset = startOffset;
   for (const [index, part] of parts.entries()) {
     if (!part) continue;
     if (!(index % 2)) {
-      wordNotes.append(node, part, notes, offset);
+      annotatedText(node, part, notes, references, wordNotes.append, offset);
     } else {
-      const clause = element("bdi", part);
+      const clause = element("bdi");
       clause.lang = "ar";
       clause.dir = "rtl";
+      annotatedText(clause, part, notes, references, appendText, offset);
       node.append(clause);
     }
     offset += part.length;
   }
+}
+
+function appendText(node, text) {
+  node.append(text);
+}
+
+function insertOttoman(node, text, notes, startOffset) {
+  const parts = text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?=\p{L})\p{Script=Arabic}[^\[\]]+\])/u);
+  let offset = startOffset;
+  for (const [index, part] of parts.entries()) {
+    if (index % 2) {
+      const quote = element("span", "", "rubric");
+      wordNotes.append(quote, part, notes, offset);
+      node.append(quote);
+    } else {
+      wordNotes.append(node, part, notes, offset);
+    }
+    offset += part.length;
+  }
+}
+
+function annotatedText(node, text, notes, references, write, offset = 0) {
+  let used = 0;
+  for (const [start, surface, label] of references) {
+    const local = start - offset;
+    if (local < used || !text.startsWith(surface, local)) continue;
+    write(node, text.slice(used, local), notes, offset + used);
+    wordNotes.appendReference(node, surface, label);
+    used = local + surface.length;
+  }
+  write(node, text.slice(used), notes, offset + used);
 }
 
 function paragraphs(value) {
@@ -184,7 +217,7 @@ function paragraphs(value) {
   return value.split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean);
 }
 
-function formatParagraph(line, isOttoman, notes, startOffset = 0) {
+function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
@@ -204,37 +237,38 @@ function formatParagraph(line, isOttoman, notes, startOffset = 0) {
     paragraph.dir = "rtl";
     paragraph.classList.add("rtl-line");
   }
-  if (source.kind === "epigraph" && source.text.includes("\n")) {
-    const [intro, ...verse] = source.text.split("\n");
-    paragraph.append(intro, element("br"), element("span", verse.join("\n"), "rubric"));
-  } else if (isOttoman) {
-    const parts = source.text.split(/(﴿[^﴾]+﴾|«هم [^»]+»|\[(?=\p{L})\p{Script=Arabic}[^\[\]]+\])/u);
+  function writeText(node, text, offset) {
+    if (!isOttoman && !script) insertText(node, text, notes, references, offset);
+    else annotatedText(node, text, notes, references, isOttoman ? insertOttoman : appendText, offset);
+  }
+  const lineBreak = source.kind === "epigraph" ? source.text.indexOf("\n") : -1;
+  if (isPoem && source.text.includes(" / ")) {
     let offset = startOffset;
-    for (const [index, part] of parts.entries()) {
-      if (index % 2) {
-        const quote = element("span", "", "rubric");
-        wordNotes.append(quote, part, notes, offset);
-        paragraph.append(quote);
-      } else {
-        wordNotes.append(paragraph, part, notes, offset);
-      }
-      offset += part.length;
+    for (const [index, part] of source.text.split(" / ").entries()) {
+      if (index) paragraph.append(element("br"));
+      writeText(paragraph, part, offset);
+      offset += part.length + 3;
     }
-  } else if (!script) {
-    insertText(paragraph, source.text, notes);
+  } else if (lineBreak >= 0 && !references.some(([start, surface]) =>
+    start <= startOffset + lineBreak && start + surface.length > startOffset + lineBreak)) {
+    const rest = element("span", "", "rubric");
+    writeText(paragraph, source.text.slice(0, lineBreak), startOffset);
+    writeText(rest, source.text.slice(lineBreak + 1), startOffset + lineBreak + 1);
+    paragraph.append(element("br"), rest);
   } else {
-    paragraph.textContent = source.text;
+    writeText(paragraph, source.text, startOffset);
   }
   return paragraph;
 }
 
-function ottomanParagraphs(line) {
+function ottomanParagraphs(line, references) {
   if (typeof line !== "string" || line.length < 800) return [{ line, offset: 0 }];
   const chunks = [];
   let start = 0;
   for (const boundary of line.matchAll(/[.!؟]\s+/gu)) {
     const end = boundary.index + boundary[0].length;
-    if (end - start < 425 || line.length - end < 160) continue;
+    if (end - start < 425 || line.length - end < 160 ||
+        references.some(([offset, surface]) => end > offset && end < offset + surface.length)) continue;
     chunks.push({ line: line.slice(start, end), offset: start });
     start = end;
   }
@@ -263,6 +297,8 @@ function textView(mode) {
     block.dir = "rtl";
   }
   const section = current.section;
+  const verseLines = readingAnnotations.quran[page.id]?.[mode];
+  const poemLines = !isOttoman && readingAnnotations.poems[page.id];
   const hit = new RegExp("^metin-" + mode + "-([0-9]+)(?:-([0-9]+))?$").exec(current.hit || "");
   let lastProse;
   let inlineParagraph;
@@ -275,29 +311,35 @@ function textView(mode) {
 
   for (const [index, line] of text.entries()) {
     const notes = wordNotes.notesFor(page.id, mode, index);
+    const references = verseLines?.[index] || [];
+    const sourceText = typeof line === "string" ? line : line.text;
+    const poem = poemLines && poemLines[index];
+    const translation = poem?.[0] === sourceText ? poem[1] : "";
     const thisLine = hit && Number(hit[1]) === index;
-    if (!isOttoman && inlineQuotation(line, text[index + 1])) {
+    if (!isOttoman && !translation && inlineQuotation(line, text[index + 1])) {
       inlineParagraph = lastProse || element("p");
       if (!lastProse) block.append(inlineParagraph);
-      const clause = element("bdi", line.text);
+      const clause = element("bdi");
       clause.dir = "rtl";
       clause.lang = line.lang;
+      annotatedText(clause, line.text, notes, references, appendText);
       if (thisLine) markHit(clause);
       inlineParagraph.append(clause);
       continue;
     }
-    if (inlineParagraph && typeof line === "string") {
+    if (inlineParagraph && typeof line === "string" && !translation) {
       const tail = element("span");
-      insertText(tail, line, notes);
+      insertText(tail, line, notes, references, 0);
       if (thisLine) markHit(tail);
       inlineParagraph.append(tail);
       lastProse = /\s$/u.test(line) ? inlineParagraph : undefined;
       inlineParagraph = undefined;
       continue;
     }
-    const chunks = isOttoman ? ottomanParagraphs(line) : [{ line, offset: 0 }];
+    inlineParagraph = undefined;
+    const chunks = isOttoman ? ottomanParagraphs(line, references) : [{ line, offset: 0 }];
     for (const chunk of chunks) {
-      const paragraph = formatParagraph(chunk.line, isOttoman, notes, chunk.offset);
+      const paragraph = formatParagraph(chunk.line, isOttoman, notes, references, chunk.offset, Boolean(translation));
       const matchOffset = Number(hit?.[2] || 0);
       if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
           (line.kind === "break" && current.hit === "matbu-" + line.text.split(" ").at(-1))) {
@@ -307,6 +349,13 @@ function textView(mode) {
         setSectionTarget(paragraph, section);
       }
       block.append(paragraph);
+      if (translation) {
+        paragraph.classList.add("poem-original");
+        const rendering = element("p", "(" + translation + ")", "poem-translation");
+        rendering.lang = "tr";
+        rendering.dir = "ltr";
+        block.append(rendering);
+      }
       lastProse = !isOttoman && typeof line === "string" && /\s$/u.test(line) ? paragraph : undefined;
     }
   }
