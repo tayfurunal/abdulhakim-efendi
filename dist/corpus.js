@@ -3538,7 +3538,7 @@ window.ARVASI = {
           {
             "kind": "script",
             "lang": "ar",
-            "text": "وإلى روح القطب الرباني الغوث الصمداني الهيكل النوراني الشيخ أحمد الفاروقي السرهندي المعروف بالإمام الرباني مجدّد الألف الثاني قدّس الله تعالى أسراره العزيز، وإلى روح قطب دائرة الإرشاد غوث الثقلين على السداد السائر في الله الراكع الساجد المجاهد ذي الجناحين حضرت ضياء الدين مولانا الشيخ خالد قدّس الله تعالى أسراره العزيز، وإلى روح العلم ونور الظلام الهادي بين العشائر والأقوام حضرت سراج الدين من خلف سيد الأنام الشيخ السيد عبد الله قدّس الله تعالى أسراره العزيز، وإلى"
+            "text": "وإلى روح القطب الرباني الغوث الصمداني الهيكل النوراني الشيخ أحمد الفاروقي السرهندي المعروف بالإمام الرباني مجدّد الألف الثاني قدّس الله تعالى أسراره العزيز، وإلى روح قطب دائرة الإرشاد غوث الثقلين على السداد السائر في الله الراكع الساجد المجاهد ذي الجناحين حضرت ضياء الدين مولانا الشيخ خالد قدّس الله تعالى أسراره العزيز، وإلى روح الحلم ونور الظلام الهادي بين العشائر والأقوام حضرت سراج الدين من خلف سيد الأنام الشيخ السيد عبد الله قدّس الله تعالى أسراره العزيز، وإلى"
           }
         ],
         "status": "proofread",
@@ -3553,28 +3553,26 @@ window.ARVASI = {
           },
           {
             "kind": "basmala",
-            "lang": "ar",
-            "text": "بسم الله الرحمن الرحيم"
+            "text": "Bismillâhirrahmânirrahîm"
           },
-          {
-            "kind": "script",
-            "lang": "ar",
-            "text": "الحمد لله رب العالمين، الحمد لله حق حمده وثنائه، والصلاة والسلام على خير خلقه محمد وآله وصحبه أجمعين. بلّغ اللهم وأوصل وقدّم مثل ثواب هذه الختمة الشريفة المباركة بعد القبول منا بالفضل والكرم إلى روح منبع الصدق والصفا أشرف الورى سيدنا محمد المصطفى صلى الله تعالى عليه وسلم، وإلى أرواح كل من سادات السلسلة العلية النقشبندية والقادرية والسهروردية والكبروية والجشتية قدّس الله تعالى أسرارهم العزيز، وعلى الخصوص والخلوص إلى روح شيخنا وقدوتنا وإمامنا وإمام الطريقة وغوث الخليقة وشمس فلك الحقيقة ذي الفيض الجاري والنور الساري الشيخ بهاء الحق والحقيقة والدين الشيخ محمد الأويسي البخاري المعروف بشاه نقشبند قدّس الله تعالى أسراره"
-          },
+          "Elhamdü lillâhi rabbi’l-âlemîn. Elhamdü lillâhi hakka hamdihî ve senâ’ihî. Ve’s-salâtü ve’s-selâmü alâ hayri halkıhî Muhammedin ve âlihî ve sahbihî ecma‘în.",
+          "Belliğ Allâhümme ve evsıl ve kaddim misle sevâbi hâzihi’l-hatmeti’ş-şerîfeti’l-mübâreketi ba‘de’l-kabûli minnâ bi’l-fadli ve’l-keremi ilâ rûhi menba‘i’s-sıdki ve’s-safâ, eşrefi’l-verâ, Seyyidinâ Muhammedini’l-Mustafâ, sallallâhü teâlâ aleyhi ve sellem.",
+          "Ve ilâ ervâhi küllin min sâdâti’s-silsileti’l-aliyyeti’n-Nakşbendiyyeti ve’l-Kādiriyyeti ve’s-Sühreverdiyyeti ve’l-Kübreviyyeti ve’l-Çiştiyyeti, kaddesallâhü teâlâ esrârahümü’l-azîz.",
+          "Ve ale’l-husûsi ve’l-hulûsi ilâ rûhi şeyhinâ ve kudvetinâ ve imâminâ ve imâmi’t-tarîkati ve gavsi’l-halîkati ve şemsi feleki’l-hakîkati, zi’l-feyzi’l-cârî ve’n-nûri’s-sârî, eş-Şeyh Behâ’i’l-Hakki ve’l-Hakîkati ve’d-Dîn eş-Şeyh Muhammed el-Üveysî el-Buhârî el-ma‘rûf bi-Şâh-ı Nakşbend, kaddesallâhü teâlâ esrârahû",
           {
             "kind": "break",
             "text": "Matbu s. 79"
           },
-          {
-            "kind": "script",
-            "lang": "ar",
-            "text": "العزيز، وإلى روح سلطان الأولياء برهان الأصفياء نجل الحسنين نور الخافقين أبي محمد محيي الدين الغوث الأعظم الشيخ عبد القادر الجيلاني قدّس الله تعالى أسراره العزيز، وإلى روح منبع المعارف والكمال سيد السادات الشيخ السيد أمير كلال قدّس سره، وإلى روح المقبل عليك ولما سواك الناسي الشيخ محمد بابا السماسي قدّس سره، وإلى روح الواله في محبة مولاه الغني المعروف بحضرت عزيزان الشيخ خواجه علي الراميتني قدّس سره، وإلى روح المعرض عن المراد الدنيوي والأخروي الشيخ محمود الأنجير فغنوي قدّس سره، وإلى روح المتسلق عن الحجاب البشري الشيخ عارف الريوكري قدّس سره، وإلى روح المحبوب السبحاني شيخ المشايخ الشيخ عبد الخالق الغجدواني قدّس سره."
-          },
-          {
-            "kind": "script",
-            "lang": "ar",
-            "text": "وإلى روح القطب الرباني الغوث الصمداني الهيكل النوراني الشيخ أحمد الفاروقي السرهندي المعروف بالإمام الرباني مجدّد الألف الثاني قدّس الله تعالى أسراره العزيز، وإلى روح قطب دائرة الإرشاد غوث الثقلين على السداد السائر في الله الراكع الساجد المجاهد ذي الجناحين حضرت ضياء الدين مولانا الشيخ خالد قدّس الله تعالى أسراره العزيز، وإلى روح العلم ونور الظلام الهادي بين العشائر والأقوام حضرت سراج الدين من خلف سيد الأنام الشيخ السيد عبد الله قدّس الله تعالى أسراره العزيز، وإلى"
-          }
+          "el-azîz. Ve ilâ rûhi sultâni’l-evliyâ, bürhâni’l-asfiyâ, necli’l-Haseneyn, nûri’l-hâfikayn, Ebî Muhammed Muhyiddîn el-Gavsü’l-A‘zam eş-Şeyh Abdülkādir el-Cîlânî, kaddesallâhü teâlâ esrârahü’l-azîz.",
+          "Ve ilâ rûhi menba‘i’l-ma‘ârifi ve’l-kemâl, seyyidi’s-sâdât eş-Şeyh es-Seyyid Emîr Külâl, kuddise sirruhû.",
+          "Ve ilâ rûhi’l-mukbili aleyke ve limâ sivâke’n-nâsî eş-Şeyh Muhammed Baba es-Semmâsî, kuddise sirruhû.",
+          "Ve ilâ rûhi’l-vâlihi fî mahabbeti Mevlâhü’l-Ganî, el-ma‘rûf bi-Hazret-i Azîzân eş-Şeyh Hâce Ali er-Râmîtenî, kuddise sirruhû.",
+          "Ve ilâ rûhi’l-mu‘ridi ani’l-murâdi’d-dünyevî ve’l-uhrevî eş-Şeyh Mahmûd el-Encîrfağnevî, kuddise sirruhû.",
+          "Ve ilâ rûhi’l-müteselliki ani’l-hicâbi’l-beşerî eş-Şeyh Ârif er-Rîvgerî, kuddise sirruhû.",
+          "Ve ilâ rûhi’l-mahbûbi’s-sübhânî, şeyhi’l-meşâyih eş-Şeyh Abdülhâlik el-Gucdüvânî, kuddise sirruhû.",
+          "Ve ilâ rûhi’l-kutbi’r-rabbânî, el-gavsi’s-samedânî, el-heykeli’n-nûrânî, eş-Şeyh Ahmed el-Fârûkī es-Serhendî el-ma‘rûf bi’l-İmâmi’r-Rabbânî, Müceddidi’l-Elfi’s-Sânî, kaddesallâhü teâlâ esrârahü’l-azîz.",
+          "Ve ilâ rûhi kutbi dâ’ireti’l-irşâd, gavsi’s-sekaleyni ale’s-sedâd, es-sâyiri fillâh, er-râki‘i’s-sâcidi’l-mücâhid, zi’l-cenâhayn, Hazret-i Ziyâeddîn Mevlânâ eş-Şeyh Hâlid, kaddesallâhü teâlâ esrârahü’l-azîz.",
+          "Ve ilâ rûhi’l-hilmi ve nûri’z-zalâm, el-hâdî beyne’l-aşâiri ve’l-akvâm, Hazret-i Sirâceddîn, min halefi seyyidi’l-enâm, eş-Şeyh es-Seyyid Abdullâh, kaddesallâhü teâlâ esrârahü’l-azîz. Ve ilâ"
         ],
         "status": "proofread",
         "credit": "Matbu nüsha, s. 78–79."
@@ -3595,7 +3593,7 @@ window.ARVASI = {
           {
             "kind": "script",
             "lang": "ar",
-            "text": "روح شيخنا الغيور الذي به نتباهى مولانا الوقور قطب الإرشاد والمدار حضرت شهاب الدين الشيخ سيد طه قدّس الله تعالى أسراره العزيز، وإلى روح كهف المريدين شمس الواصلين ملاذ الغرباء وملجأ المساكين ذي الفيض الطافح والنور اللائح الناجي الفائز الفالح مولانا الشيخ السيد محمد صالح قدّس الله تعالى أسراره العزيز، وإلى روح شيخنا الولي الحليم مصدر الحضور والنسبة والفيض العميم مثل الصحابة في زمن جده النبي الرسول الكريم مولانا الشيخ السيد فهيم قدّس الله تعالى أسراره العزيز، وإلى أرواح كل من السادات والخلفاء والمريدين والمحبوبين والمنسوبين من هذه الطريقة العلية وسائر الطرق."
+            "text": "روح شيخنا الغيور الذي به نتباهى مولانا الوقور قطب الإرشاد والمدار حضرت شهاب الدين الشيخ سيد طه قدّس الله تعالى أسراره العزيز، وإلى روح كهف المريدين شمس الواصلين ملاذ الغرباء وملجأ المساكين ذي الفيض الطافح والنور اللائح الناجي الفائز الفالح مولانا الشيخ السيد محمد صالح قدّس الله تعالى أسراره العزيز، وإلى روح شيخنا الولي الحليم مصدر الحضور والنسبة والفيض العميم مثل الصحابة في زمن جده النبي الرسول الكريم مولانا الشيخ السيد فهيم قدّس الله تعالى أسراره العزيز، وإلى أرواح كل من السادات والخلفاء والمريدين والمحسوبين والمنسوبين من هذه الطريقة العلية وسائر الطرق."
           },
           {
             "kind": "script",
@@ -3609,16 +3607,12 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          {
-            "kind": "script",
-            "lang": "ar",
-            "text": "روح شيخنا الغيور الذي به نتباهى مولانا الوقور قطب الإرشاد والمدار حضرت شهاب الدين الشيخ سيد طه قدّس الله تعالى أسراره العزيز، وإلى روح كهف المريدين شمس الواصلين ملاذ الغرباء وملجأ المساكين ذي الفيض الطافح والنور اللائح الناجي الفائز الفالح مولانا الشيخ السيد محمد صالح قدّس الله تعالى أسراره العزيز، وإلى روح شيخنا الولي الحليم مصدر الحضور والنسبة والفيض العميم مثل الصحابة في زمن جده النبي الرسول الكريم مولانا الشيخ السيد فهيم قدّس الله تعالى أسراره العزيز، وإلى أرواح كل من السادات والخلفاء والمريدين والمحبوبين والمنسوبين من هذه الطريقة العلية وسائر الطرق."
-          },
-          {
-            "kind": "script",
-            "lang": "ar",
-            "text": "اللهم اجعل مثل ثوابها مكتوباً في صحيفة أعمال كل، وزدنا بها محبة عند جناب كل، وأفض علينا من بركات كل، وأتمم لنا سلوك هذه الطريقة ووفقنا لمرضات شيخنا وامتثال أوامره واجتناب نواهيه وارزقنا البقاء بك بعد الفناء فيك على قدم ساداتنا السالكين فيها. ربنا اغفر لنا ولآبائنا ولإخواننا نسباً وطريقةً ولمن وصينا ووصيناه بدعاء الخير أحياء منهم وأمواتاً ولكافة المسلمين. آمين والحمد لله رب العالمين."
-          },
+          "rûhi şeyhine’l-gayûri’llezî bihî netebâhâ, mevlâne’l-vakûr, kutbi’l-irşâdi ve’l-medâr, Hazret-i Şihâbeddîn eş-Şeyh Seyyid Tâhâ, kaddesallâhü teâlâ esrârahü’l-azîz.",
+          "Ve ilâ rûhi kehfi’l-mürîdîn, şemsi’l-vâsılîn, melâzi’l-gurabâ ve melce’i’l-mesâkîn, zi’l-feyzi’t-tâfih ve’n-nûri’l-lâ’ih, en-nâci’l-fâ’izi’l-fâlih, Mevlânâ eş-Şeyh es-Seyyid Muhammed Sâlih, kaddesallâhü teâlâ esrârahü’l-azîz.",
+          "Ve ilâ rûhi şeyhine’l-veliyyi’l-halîm, masdari’l-huzûri ve’n-nisbeti ve’l-feyzi’l-amîm, misli’s-sahâbeti fî zemeni ceddihi’n-nebiyyi’r-resûli’l-kerîm, Mevlânâ eş-Şeyh es-Seyyid Fehîm, kaddesallâhü teâlâ esrârahü’l-azîz.",
+          "Ve ilâ ervâhi küllin mine’s-sâdâti ve’l-hulefâi ve’l-mürîdîne ve’l-mahsûbîne ve’l-mensûbîne min hâzihi’t-tarîkati’l-aliyyeti ve sâiri’t-turuk.",
+          "Allâhümme’c‘al misle sevâbihâ mektûben fî sahîfeti a‘mâli küllin. Ve zidnâ bihâ mahabbeten inde cenâbi küllin ve efid aleynâ min berekâti küllin. Ve etmim lenâ sülûke hâzihi’t-tarîkati ve veffiknâ li-merzâti şeyhinâ ve imtisâli evâmirihî ve ictinâbi nevâhîhi ve’rzukne’l-bekāe bike ba‘de’l-fenâi fîke alâ kademi sâdâtine’s-sâlikîne fîhâ.",
+          "Rabbene’ğfir lenâ ve li-âbâinâ ve li-ihvâninâ neseben ve tarîkaten ve li-men vussînâ ve vassaynâhü bi-du‘âi’l-hayri, ahyâen minhüm ve emvâten ve li-kâffeti’l-müslimîn. Âmîn. Ve’l-hamdü lillâhi rabbi’l-âlemîn.",
           "Bundan sonra âyet-i rahmet ile nihâyet bulan muhtasar bir aşr-ı şerîf ile Hatm-i Hâcegân hitâm bulur. Hatm-i Hâcegân’ın menâfi‘i, fezâili had ve hesâba gelmez. Her gün ba‘de’l-asr okumak âdâbdandır. Her gün kâbil değilse haftada bir veyâ iki defa kâbil olduğu vakitte okumalıdır."
         ],
         "status": "proofread",

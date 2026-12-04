@@ -376,6 +376,7 @@ h1 {
   text-wrap: balance;
 }
 .reading-text p.basmala { margin: 0 auto .58em; color: var(--rubric); font: 1.33em/1.68 var(--arabic); text-align: center; }
+.reading-text:not(.ottoman) p.basmala:not(.rtl-line) { font-family: var(--serif); }
 .reading-text.ottoman p.basmala { font-size: 1.16em; }
 .reading-text [lang^="ota"], .reading-text [lang="ar"], .reading-text [lang="fa"] { font-family: var(--arabic); }
 .reading-text bdi[lang="ar"], .reading-text .rubric, .reading-text .script-quote { color: var(--rubric); }
