@@ -259,7 +259,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            712,
+            714,
             "نور على نور",
             "Nûr Sûresi · 35. âyet"
           ]
@@ -381,7 +381,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Tevbe Sûresi · 119. âyet"
           ],
           [
-            2267,
+            2263,
             "لولا ان رأى برهان ربه",
             "Yûsuf Sûresi · 24. âyet"
           ]
@@ -401,7 +401,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            2489,
+            2490,
             "فتمثل لها بشرا سويا",
             "Meryem Sûresi · 17. âyet"
           ]
@@ -421,7 +421,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            600,
+            603,
             "ليس للانسان الاماسعى",
             "Necm Sûresi · 39. âyet"
           ]
@@ -552,14 +552,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            522,
+            525,
             "واعدوا لهم",
             "Enfâl Sûresi · 60. âyet"
           ]
         ],
         "2": [
           [
-            747,
+            739,
             "وانا له لحا\nفظون",
             "Hicr Sûresi · 9. âyet"
           ]
@@ -628,7 +628,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     },
     "11": {
       "11": [
-        "هر كرا روی بهبودی نداشت\nديدن روی نبی سودی نداشت",
+        "مر كرا روی به بهبود نداشت\nديدن روی نبی سود نداشت",
         "Yüzünü iyiliğe çevirmeyene\nPeygamber’in yüzünü görmek de fayda vermez."
       ]
     },
