@@ -4,7 +4,8 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   const data = window.ARVASI_WORD_NOTES || { entries: [], pages: {} };
   const tooltip = document.getElementById("word-note");
   const label = tooltip.querySelector("strong");
-  const explanation = tooltip.querySelector("span");
+  const explanation = tooltip.querySelector(".word-note-meaning");
+  const revision = tooltip.querySelector(".word-note-errata");
   const toolbar = document.querySelector(".reader-toolbar");
   const viewport = window.visualViewport;
   const wordSelector = ".word-mark";
@@ -55,12 +56,15 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     if (active !== word) {
       dismiss();
       const reference = word.dataset.verseReference;
-      const entry = reference ? [reference] : data.entries[Number(word.dataset.wordNote)];
-      if (!entry) return;
+      const entry = reference ? [reference]
+        : data.entries[Number(word.dataset.wordNote)] || [word.dataset.revisionReading];
+      if (!entry[0]) return;
       active = word;
       label.textContent = entry[0];
       explanation.textContent = entry[1] || "";
       explanation.hidden = !entry[1];
+      revision.textContent = word.dataset.revision || "";
+      revision.hidden = !word.dataset.revision;
       active.setAttribute("aria-describedby", tooltip.id);
       active.classList.add("word-mark-active");
       tooltip.hidden = false;
@@ -163,12 +167,20 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     return marker;
   }
 
-  function appendReference(node, text, reference) {
+  function appendReference(node, text, reference, note, reading, gloss) {
     const marker = makeMarker(text);
-    marker.classList.add("verse-reference");
-    marker.dataset.verseReference = reference;
-    marker.tabIndex = 0;
-    if (/\p{Script=Arabic}/u.test(text)) marker.lang = "ar";
+    if (reference) {
+      marker.classList.add("verse-reference");
+      marker.dataset.verseReference = reference;
+      marker.tabIndex = 0;
+    }
+    if (note) {
+      marker.classList.add("errata-reference");
+      marker.dataset.revision = note;
+      if (reading) marker.dataset.revisionReading = reading;
+      if (gloss !== undefined) marker.dataset.wordNote = gloss;
+    }
+    if (reference && /\p{Script=Arabic}/u.test(text)) marker.lang = "ar";
     node.append(marker);
   }
 

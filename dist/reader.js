@@ -221,14 +221,27 @@ function insertOttoman(node, text, notes, startOffset) {
 
 function annotatedText(node, text, notes, references, write, offset = 0) {
   let used = 0;
-  for (const [start, surface, label] of references) {
+  for (const [start, surface, label, revision, reading] of references) {
     const local = start - offset;
     if (local < used || !text.startsWith(surface, local)) continue;
     write(node, text.slice(used, local), notes, offset + used);
-    wordNotes.appendReference(node, surface, label);
+    const gloss = revision && !label ? notes.find(([index, word]) => index === start && word === surface)?.[2] : undefined;
+    wordNotes.appendReference(node, surface, label, revision, reading, gloss);
     used = local + surface.length;
   }
   write(node, text.slice(used), notes, offset + used);
+}
+
+function combineReferences(verses, revisions) {
+  if (!revisions?.length) return verses;
+  const result = verses.map(reference => [...reference]);
+  for (const [start, surface, reading, note] of revisions) {
+    const verse = result.find(([position, quote, label]) =>
+      label && position < start + surface.length && start < position + quote.length);
+    if (verse) verse[3] = verse[3] ? `${verse[3]}\n${note}` : note;
+    else result.push([start, surface, null, note, reading]);
+  }
+  return result.sort(([a], [b]) => a - b);
 }
 
 function paragraphs(value) {
@@ -348,6 +361,7 @@ function textView(mode) {
   }
   const section = current.section;
   const verseLines = readingAnnotations.quran[page.id]?.[mode];
+  const revisionLines = readingAnnotations.errata?.[page.id]?.[mode];
   const poemLines = !isOttoman && readingAnnotations.poems[page.id];
   const asides = new Map((page.readingAsides || []).map(note => [note.after[mode], note]));
   const hit = new RegExp("^metin-" + mode + "-([0-9]+)(?:-([0-9]+))?$").exec(current.hit || "");
@@ -362,7 +376,7 @@ function textView(mode) {
 
   for (const [index, line] of text.entries()) {
     const notes = wordNotes.notesFor(page.id, mode, index);
-    const references = verseLines?.[index] || [];
+    const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index]);
     const sourceText = typeof line === "string" ? line : line.text;
     const poem = poemLines && poemLines[index];
     const translation = poem?.[0] === sourceText ? poem[1] : "";

@@ -748,17 +748,17 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "2": [
           [
-            0,
+            1,
             "سبحان الذي أسرى بعبده",
             "İsrâ sûresi, 1. âyet"
           ],
           [
-            22,
-            "فأوحى إلى عبده ما أوحى",
+            25,
+            "وأوحى إلى عبده ما أوحى",
             "Necm sûresi, 10. âyet"
           ],
           [
-            159,
+            163,
             "واعبد ربك حتى يأتيك اليقين",
             "Hicr sûresi, 99. âyet"
           ]
@@ -770,6 +770,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             317,
             "سبحان الذي أسرى بعبده",
             "İsrâ sûresi, 1. âyet"
+          ],
+          [
+            341,
+            "وأوحى إلى عبده ما أوحى",
+            "Necm sûresi, 10. âyet"
           ],
           [
             463,
@@ -1112,7 +1117,15 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ]
         ]
       },
-      "osmanlica": {}
+      "osmanlica": {
+        "4": [
+          [
+            9,
+            "لئن شكرتم لأزيدنكم",
+            "İbrâhim sûresi, 7. âyet"
+          ]
+        ]
+      }
     },
     "riyaz-77": {
       "latince": {
@@ -1279,12 +1292,20 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "0": [
           [
             42,
-            "فسوف يأتي الله بقوم يحبهم ويحبونه",
+            "وسوف يأتي الله بقوم يحبهم ويحبونه",
             "Mâide sûresi, 54. âyet"
           ]
         ]
       },
-      "osmanlica": {}
+      "osmanlica": {
+        "0": [
+          [
+            34,
+            "وسوف يأتي الله بقوم يحبهم ويحبونه",
+            "Mâide sûresi, 54. âyet"
+          ]
+        ]
+      }
     },
     "riyaz-110": {
       "latince": {
@@ -1497,7 +1518,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "1": [
           [
             0,
-            "شيء خلقه ثم هدى",
+            "أعطى كل شيء خلقه ثم هدى",
             "Tâhâ sûresi, 50. âyet"
           ]
         ]
@@ -1505,8 +1526,8 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "2": [
           [
-            0,
-            "شيء خلقه ثم هدى",
+            1,
+            "أعطى كل شيء خلقه ثم هدى",
             "Tâhâ sûresi, 50. âyet"
           ]
         ]
@@ -1594,20 +1615,34 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     },
     "riyaz-154": {
       "latince": {
-        "6": [
+        "4": [
           [
             0,
             "ليس كمثله شيء",
             "Şûrâ sûresi, 11. âyet"
+          ]
+        ],
+        "1": [
+          [
+            0,
+            "والله يقول الحق وهو يهدي السبيل",
+            "Ahzâb sûresi, 4. âyet"
           ]
         ]
       },
       "osmanlica": {
         "2": [
           [
-            470,
+            469,
             "ليس كمثله شيء",
             "Şûrâ sûresi, 11. âyet"
+          ]
+        ],
+        "0": [
+          [
+            503,
+            "والله يقول الحق وهو يهدي السبيل",
+            "Ahzâb sûresi, 4. âyet"
           ]
         ]
       }
@@ -1851,6 +1886,54 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "Der reh-i ‘ışk neşod kes be-yakîn mahrem-i râz / Her kes ber-haseb-i fehm ü gümân dâred",
         "Aşk yolunda kimse yakîn ile sırra mahrem olmadı. Herkes kavrayışı nisbetince bir zan taşır."
       ]
+    },
+    "riyaz-137": {
+      "4": [
+        "Zâtî ki ne-günced be-hayâl-i men ü tü / Şod fehm-i sıfât-i û kemâl-i men ü tü",
+        "Benim de senin de hayaline sığmayan O Zât’ın sıfatlarını anlamak, ikimizin de kemâlidir."
+      ],
+      "5": [
+        "Ey dil çi hemîşe gird-i künheş gerdî / Tersem ki be-sûzed per ü bâl-i men ü tü",
+        "Ey gönül, niçin hep O’nun künhü etrafında dönersin? Korkarım ki senin de benim de kanadımız yanar."
+      ]
+    }
+  },
+  "errata": {
+    "riyaz-22": {
+      "osmanlica": {
+        "1": [
+          [
+            22,
+            "من طين",
+            "Min tîn",
+            "Matbu s. 22’de «طين وخلقه» tek parantez içindedir. Hatâ–Sevâb Cedveli (s. 24, satır 4) iki alıntıyı «طين) و (خلقه» biçiminde ayırır."
+          ]
+        ]
+      }
+    },
+    "riyaz-129": {
+      "osmanlica": {
+        "2": [
+          [
+            228,
+            "أبدل الله",
+            "Ebdelallâh",
+            "Matbu satırda «ابد الله» yazılıdır. Hatâ–Sevâb Cedveli (s. 129, satır 9) eksik lâmı tamamlayarak «ابدل الله» diye tashih eder."
+          ]
+        ]
+      }
+    },
+    "riyaz-131": {
+      "osmanlica": {
+        "1": [
+          [
+            65,
+            "البخاريدن",
+            "El-Buhârî’den",
+            "Matbu satırda Muhammed b. İsmâîl’in nisbesi «النجارى» (Neccârî). Hatâ–Sevâb Cedveli (s. 131, satır 4) bu adı Buhârî olarak tashih eder."
+          ]
+        ]
+      }
     }
   }
 };

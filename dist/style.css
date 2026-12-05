@@ -456,6 +456,10 @@ h1 {
   text-decoration: underline dotted currentColor 1px;
   text-underline-offset: .16em;
 }
+:root:not([data-marks="false"]) .reading-text.ottoman .errata-reference:not(.verse-reference) {
+  text-decoration: underline dotted var(--dim) 1px;
+  text-underline-offset: .19em;
+}
 .reading-text .script-quote .verse-reference, .reading-text .epigraph .verse-reference { font-size: inherit; }
 .word-mark-active, .word-mark:focus-visible { background: var(--chosen); color: var(--rubric); }
 .word-mark:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
@@ -475,7 +479,13 @@ h1 {
   overflow-wrap: anywhere;
 }
 .word-note strong { font: 640 1.07rem/1.35 var(--serif); color: var(--rubric); }
-.word-note span { display: block; margin-top: .15rem; }
+.word-note span:not([hidden]) { display: block; margin-top: .15rem; }
+.word-note-errata { white-space: pre-line; }
+.word-note-meaning:not([hidden]) + .word-note-errata:not([hidden]) {
+  border-top: 1px solid var(--rule);
+  margin-top: .4rem;
+  padding-top: .4rem;
+}
 
 dialog:not(.arvasi-scan-dialog) {
   width: min(calc(100% - 2rem), 42rem);
