@@ -284,6 +284,11 @@ def glosses(text, glossary, max_words):
 
 def build(glossary_paths, review_path):
     corpus = json.loads((ROOT / "dist/corpus.js").read_text().removeprefix("window.ARVASI = ").strip().removesuffix(";"))
+    riyaz = ROOT / "dist/riyaz.js"
+    if riyaz.exists():
+        addition = json.loads(riyaz.read_text().removeprefix("window.ARVASI_RIYAZ = ").strip().removesuffix(";"))
+        corpus["pages"].extend(page for page in addition["pages"] if not page.get("scanOnly"))
+
     glossary, count = load_glossary(glossary_paths)
     max_words = max((len(key) for key in glossary), default=1)
     entries = {}

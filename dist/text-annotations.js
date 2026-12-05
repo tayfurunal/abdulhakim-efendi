@@ -599,6 +599,1072 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ]
         ]
       }
+    },
+    "riyaz-11": {
+      "latince": {
+        "2": [
+          [
+            927,
+            "Ülâike hizbüllâh. Elâ inne hizballâhi hümü’l-müflihûn.",
+            "Mücâdele sûresi, 22. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            626,
+            "أولئك حزب الله ألا إن حزب الله هم المفلحون",
+            "Mücâdele sûresi, 22. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-22": {
+      "latince": {
+        "0": [
+          [
+            42,
+            "قل الروح من أمر ربي",
+            "İsrâ sûresi, 85. âyet"
+          ],
+          [
+            65,
+            "ونفخت فيه من روحي",
+            "Hicr sûresi, 29. âyet"
+          ]
+        ],
+        "1": [
+          [
+            34,
+            "خلقه من تراب",
+            "Âl-i İmrân sûresi, 59. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            37,
+            "قل الروح من أمر ربي",
+            "İsrâ sûresi, 85. âyet"
+          ],
+          [
+            61,
+            "ونفخت فيه من روحي",
+            "Hicr sûresi, 29. âyet"
+          ]
+        ],
+        "1": [
+          [
+            33,
+            "خلقه من تراب",
+            "Âl-i İmrân sûresi, 59. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-25": {
+      "latince": {
+        "1": [
+          [
+            157,
+            "فأوحى إلى عبده ما أوحى",
+            "Necm sûresi, 10. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            140,
+            "فأوحى إلى عبده ما أوحى",
+            "Necm sûresi, 10. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-26": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "وعلم آدم الأسماء كلها",
+            "Bakara sûresi, 31. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            35,
+            "وعلم آدم الأسماء كلها",
+            "Bakara sûresi, 31. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-27": {
+      "latince": {
+        "3": [
+          [
+            510,
+            "فأولئك يبدل الله سيئاتهم حسنات",
+            "Furkân sûresi, 70. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "5": [
+          [
+            392,
+            "فأولئك يبدل الله سيئاتهم حسنات",
+            "Furkân sûresi, 70. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-29": {
+      "latince": {
+        "4": [
+          [
+            0,
+            "وما أبرئ نفسي إن النفس لأمارة بالسوء",
+            "Yûsuf sûresi, 53. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            63,
+            "وما أبرئ نفسي إن النفس لأمارة بالسوء",
+            "Yûsuf sûresi, 53. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-30": {
+      "latince": {
+        "2": [
+          [
+            0,
+            "سبحان الذي أسرى بعبده",
+            "İsrâ sûresi, 1. âyet"
+          ],
+          [
+            22,
+            "فأوحى إلى عبده ما أوحى",
+            "Necm sûresi, 10. âyet"
+          ],
+          [
+            159,
+            "واعبد ربك حتى يأتيك اليقين",
+            "Hicr sûresi, 99. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            317,
+            "سبحان الذي أسرى بعبده",
+            "İsrâ sûresi, 1. âyet"
+          ],
+          [
+            463,
+            "واعبد ربك حتى يأتيك اليقين",
+            "Hicr sûresi, 99. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-31": {
+      "latince": {
+        "3": [
+          [
+            64,
+            "وكلا نقص عليك من أنباء الرسل ما نثبت به فؤادك",
+            "Hûd sûresi, 120. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            166,
+            "وكلا نقص عليك من أنباء الرسل ما نثبت به فؤادك",
+            "Hûd sûresi, 120. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-32": {
+      "latince": {
+        "5": [
+          [
+            0,
+            "إن الذين قالوا ربنا الله ثم استقاموا تتنزل عليهم الملائكة ألا تخافوا ولا تحزنوا وأبشروا بالجنة التي كنتم توعدون",
+            "Fussilet sûresi, 30. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            199,
+            "إن الذين قالوا ربنا الله ثم استقاموا تتنزل عليهم الملائكة ألا تخافوا ولا تحزنوا وأبشروا بالجنة التي كنتم توعدون",
+            "Fussilet sûresi, 30. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-33": {
+      "latince": {
+        "2": [
+          [
+            653,
+            "وأن لو استقاموا على الطريقة لأسقيناهم ماء غدقا",
+            "Cin sûresi, 16. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            533,
+            "وأن لو استقاموا على الطريقة لأسقيناهم ماء غدقا",
+            "Cin sûresi, 16. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-37": {
+      "latince": {
+        "1": [
+          [
+            78,
+            "إليه يصعد الكلم الطيب",
+            "Fâtır sûresi, 10. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            196,
+            "إليه يصعد الكلم الطيب",
+            "Fâtır sûresi, 10. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-42": {
+      "latince": {
+        "5": [
+          [
+            0,
+            "وترى الجبال جامدة وهي تمر مر السحاب",
+            "Neml sûresi, 88. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            621,
+            "وترى الجبال جامدة وهي تمر مر السحاب",
+            "Neml sûresi, 88. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-51": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "فلما تجلى ربه للجبل جعله دكا وخر موسى صعقا",
+            "A‘râf sûresi, 143. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            243,
+            "فلما تجلى ربه للجبل جعله دكا وخر موسى صعقا",
+            "A‘râf sûresi, 143. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-53": {
+      "latince": {
+        "0": [
+          [
+            562,
+            "يمحو الله ما يشاء ويثبت",
+            "Ra‘d sûresi, 39. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            453,
+            "يمحو الله ما يشاء ويثبت",
+            "Ra‘d sûresi, 39. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-55": {
+      "latince": {
+        "0": [
+          [
+            102,
+            "وما تلك بيمينك يا موسى",
+            "Tâhâ sûresi, 17. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            78,
+            "وما تلك بيمينك يا موسى",
+            "Tâhâ sûresi, 17. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-57": {
+      "latince": {
+        "0": [
+          [
+            957,
+            "ولكل وجهة هو موليها",
+            "Bakara sûresi, 148. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            748,
+            "ولكل وجهة هو موليها",
+            "Bakara sûresi, 148. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-60": {
+      "latince": {
+        "2": [
+          [
+            357,
+            "وهو معكم أينما كنتم",
+            "Hadîd sûresi, 4. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            266,
+            "وهو معكم أينما كنتم",
+            "Hadîd sûresi, 4. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-64": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "وتوبوا إلى الله جميعا أيه المؤمنون لعلكم تفلحون",
+            "Nûr sûresi, 31. âyet"
+          ]
+        ],
+        "4": [
+          [
+            0,
+            "إن الله يحب التوابين ويحب المتطهرين",
+            "Bakara sûresi, 222. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            219,
+            "وتوبوا إلى الله جميعا أيه المؤمنون لعلكم تفلحون",
+            "Nûr sûresi, 31. âyet"
+          ],
+          [
+            368,
+            "إن الله يحب التوابين ويحب المتطهرين",
+            "Bakara sûresi, 222. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-65": {
+      "latince": {
+        "6": [
+          [
+            0,
+            "والذين جاهدوا فينا لنهدينهم سبلنا وإن الله لمع المحسنين",
+            "Ankebût sûresi, 69. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "5": [
+          [
+            0,
+            "والذين جاهدوا فينا لنهدينهم سبلنا وإن الله لمع المحسنين",
+            "Ankebût sûresi, 69. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-67": {
+      "latince": {
+        "5": [
+          [
+            251,
+            "إن أكرمكم عند الله أتقاكم",
+            "Hucurât sûresi, 13. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "5": [
+          [
+            203,
+            "إن أكرمكم عند الله أتقاكم",
+            "Hucurât sûresi, 13. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-70": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "إياي فارهبون",
+            "Bakara sûresi, 40. âyet"
+          ],
+          [
+            14,
+            "يخافون ربهم",
+            "Nahl sûresi, 50. âyet"
+          ]
+        ],
+        "4": [
+          [
+            0,
+            "يدعون ربهم خوفا وطمعا",
+            "Secde sûresi, 16. âyet"
+          ]
+        ],
+        "9": [
+          [
+            40,
+            "إنما يخشى الله من عباده العلماء",
+            "Fâtır sûresi, 28. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            1,
+            "إياي فارهبون",
+            "Bakara sûresi, 40. âyet"
+          ],
+          [
+            18,
+            "يخافون ربهم",
+            "Nahl sûresi, 50. âyet"
+          ]
+        ],
+        "5": [
+          [
+            154,
+            "إنما يخشى الله من عباده العلماء",
+            "Fâtır sûresi, 28. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-75": {
+      "latince": {
+        "4": [
+          [
+            13,
+            "لئن شكرتم لأزيدنكم",
+            "İbrâhim sûresi, 7. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {}
+    },
+    "riyaz-77": {
+      "latince": {
+        "10": [
+          [
+            16,
+            "كونوا مع الصادقين",
+            "Tevbe sûresi, 119. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "10": [
+          [
+            13,
+            "كونوا مع الصادقين",
+            "Tevbe sûresi, 119. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-81": {
+      "latince": {
+        "5": [
+          [
+            0,
+            "ويؤثرون على أنفسهم ولو كان بهم خصاصة",
+            "Haşr sûresi, 9. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            92,
+            "ويؤثرون على أنفسهم ولو كان بهم خصاصة",
+            "Haşr sûresi, 9. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-82": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "إنما حرم ربي الفواحش ما ظهر منها وما بطن",
+            "A‘râf sûresi, 33. âyet"
+          ]
+        ],
+        "4": [
+          [
+            0,
+            "وهو يتولى الصالحين",
+            "A‘râf sûresi, 196. âyet"
+          ]
+        ],
+        "5": [
+          [
+            0,
+            "ألا إن أولياء الله لا خوف عليهم",
+            "Yûnus sûresi, 62. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            70,
+            "إنما حرم ربي الفواحش ما ظهر منها وما بطن",
+            "A‘râf sûresi, 33. âyet"
+          ]
+        ],
+        "2": [
+          [
+            91,
+            "وهو يتولى الصالحين",
+            "A‘râf sûresi, 196. âyet"
+          ],
+          [
+            117,
+            "ألا إن أولياء الله لا خوف عليهم",
+            "Yûnus sûresi, 62. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-83": {
+      "latince": {
+        "7": [
+          [
+            41,
+            "قل سيروا في الأرض فانظروا كيف كان عاقبة المكذبين",
+            "En‘âm sûresi, 11. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "5": [
+          [
+            97,
+            "قل سيروا في الأرض فانظروا كيف كان عاقبة المكذبين",
+            "En‘âm sûresi, 11. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-85": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "وإلهكم إله واحد",
+            "Bakara sûresi, 163. âyet"
+          ]
+        ],
+        "3": [
+          [
+            0,
+            "الذين تتوفاهم الملائكة طيبين",
+            "Nahl sûresi, 32. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            0,
+            "وإلهكم إله واحد",
+            "Bakara sûresi, 163. âyet"
+          ]
+        ],
+        "3": [
+          [
+            2,
+            "الذين تتوفاهم الملائكة طيبين",
+            "Nahl sûresi, 32. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-86": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "وما قدروا الله حق قدره",
+            "En‘âm sûresi, 91. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            1,
+            "وما قدروا الله حق قدره",
+            "En‘âm sûresi, 91. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-87": {
+      "latince": {
+        "0": [
+          [
+            42,
+            "فسوف يأتي الله بقوم يحبهم ويحبونه",
+            "Mâide sûresi, 54. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {}
+    },
+    "riyaz-110": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "وفي أنفسكم أفلا تبصرون",
+            "Zâriyât sûresi, 21. âyet"
+          ]
+        ],
+        "7": [
+          [
+            0,
+            "رجال لا تلهيهم تجارة ولا بيع عن ذكر الله",
+            "Nûr sûresi, 37. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            454,
+            "وفي أنفسكم أفلا تبصرون",
+            "Zâriyât sûresi, 21. âyet"
+          ]
+        ],
+        "6": [
+          [
+            12,
+            "رجال لا تلهيهم تجارة ولا بيع عن ذكر الله",
+            "Nûr sûresi, 37. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-113": {
+      "latince": {
+        "3": [
+          [
+            150,
+            "فأينما تولوا فثم وجه الله",
+            "Bakara sûresi, 115. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            117,
+            "فأينما تولوا فثم وجه الله",
+            "Bakara sûresi, 115. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-114": {
+      "latince": {
+        "1": [
+          [
+            336,
+            "والسابقون السابقون",
+            "Vâkıa sûresi, 10. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            266,
+            "والسابقون السابقون",
+            "Vâkıa sûresi, 10. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-116": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "إنا أخلصناهم بخالصة ذكرى الدار",
+            "Sâd sûresi, 46. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            919,
+            "إنا أخلصناهم بخالصة ذكرى الدار",
+            "Sâd sûresi, 46. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-117": {
+      "latince": {
+        "5": [
+          [
+            684,
+            "والله الغني وأنتم الفقراء",
+            "Muhammed sûresi, 38. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {}
+    },
+    "riyaz-124": {
+      "latince": {
+        "6": [
+          [
+            0,
+            "والله يقول الحق وهو يهدي السبيل",
+            "Ahzâb sûresi, 4. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            658,
+            "والله يقول الحق وهو يهدي السبيل",
+            "Ahzâb sûresi, 4. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-133": {
+      "latince": {
+        "2": [
+          [
+            103,
+            "ومزاجه من تسنيم عينا يشرب بها المقربون",
+            "Mutaffifîn sûresi, 27–28. âyetler"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            88,
+            "ومزاجه من تسنيم عينا يشرب بها المقربون",
+            "Mutaffifîn sûresi, 27–28. âyetler"
+          ]
+        ]
+      }
+    },
+    "riyaz-135": {
+      "latince": {
+        "4": [
+          [
+            0,
+            "كل شيء هالك إلا وجهه",
+            "Kasas sûresi, 88. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            192,
+            "كل شيء هالك إلا وجهه",
+            "Kasas sûresi, 88. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-136": {
+      "latince": {
+        "3": [
+          [
+            180,
+            "لا يحيطون به علما",
+            "Tâhâ sûresi, 110. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            138,
+            "لا يحيطون به علما",
+            "Tâhâ sûresi, 110. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-139": {
+      "latince": {
+        "3": [
+          [
+            90,
+            "أفي الله شك فاطر السماوات والأرض",
+            "İbrâhim sûresi, 10. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            72,
+            "أفي الله شك فاطر السماوات والأرض",
+            "İbrâhim sûresi, 10. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-141": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "شيء خلقه ثم هدى",
+            "Tâhâ sûresi, 50. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            0,
+            "شيء خلقه ثم هدى",
+            "Tâhâ sûresi, 50. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-145": {
+      "latince": {
+        "5": [
+          [
+            310,
+            "فأينما تولوا فثم وجه الله",
+            "Bakara sûresi, 115. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            232,
+            "فأينما تولوا فثم وجه الله",
+            "Bakara sûresi, 115. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-146": {
+      "latince": {
+        "3": [
+          [
+            47,
+            "فأينما تولوا فثم وجه الله",
+            "Bakara sûresi, 115. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            38,
+            "فأينما تولوا فثم وجه الله",
+            "Bakara sûresi, 115. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-151": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "ربنا لا تؤاخذنا إن نسينا أو أخطأنا",
+            "Bakara sûresi, 286. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            307,
+            "ربنا لا تؤاخذنا إن نسينا أو أخطأنا",
+            "Bakara sûresi, 286. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-153": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "صنع الله الذي أتقن كل شيء",
+            "Neml sûresi, 88. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            312,
+            "صنع الله الذي أتقن كل شيء",
+            "Neml sûresi, 88. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-154": {
+      "latince": {
+        "6": [
+          [
+            0,
+            "ليس كمثله شيء",
+            "Şûrâ sûresi, 11. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            470,
+            "ليس كمثله شيء",
+            "Şûrâ sûresi, 11. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-157": {
+      "latince": {
+        "1": [
+          [
+            0,
+            "ما أصابك من حسنة فمن الله وما أصابك من سيئة فمن نفسك",
+            "Nisâ sûresi, 79. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            1,
+            "ما أصابك من حسنة فمن الله وما أصابك من سيئة فمن نفسك",
+            "Nisâ sûresi, 79. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-159": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "سبحان ربك رب العزة عما يصفون",
+            "Sâffât sûresi, 180. âyet"
+          ]
+        ],
+        "0": [
+          [
+            328,
+            "إن الله لغني عن العالمين",
+            "Ankebût sûresi, 6. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            0,
+            "سبحان ربك رب العزة عما يصفون",
+            "Sâffât sûresi, 180. âyet"
+          ]
+        ],
+        "0": [
+          [
+            256,
+            "إن الله لغني عن العالمين",
+            "Ankebût sûresi, 6. âyet"
+          ]
+        ]
+      }
     }
   },
   "poems": {
@@ -684,6 +1750,106 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "1": [
         "Derûndan âşinâ ol, zâhire bîgâne sansınlar.\nAceb zîbâ revişdir, âkil ol, dîvâne sansınlar.",
         "İçten âşinâ ol, dışarıdan yabancı sansınlar.\nNe güzel bir yol: akıllı ol, seni dîvâne sansınlar."
+      ]
+    },
+    "riyaz-6": {
+      "1": [
+        "Tasavvuf kenz-i fazlü’l-gayb-ı esrâr-ı tecellîdir / Tasavvuf âşinâyân-ı hâzin-i envâr-ı ma‘nâdır",
+        "Tasavvuf, tecellî sırlarına dair gaybî lütufların hazinesidir. Mâna nurlarının hazinedarını tanıyanların yoludur."
+      ],
+      "2": [
+        "Tasavvuf nüsha-i kâmûs-ı elfâz-ı hakîkatdir / Lugat-fehmân-ı irfân-perverân-ı lâ ve illâdır",
+        "Tasavvuf, hakikat sözlerini toplayan bir lügat nüshasıdır. Bu dili, tevhidin «lâ» ve «illâ»sıyla irfan bulanlar anlar."
+      ],
+      "3": [
+        "Tasavvufdur lisânü’l-kuds-i tahkîkât-ı lâhûtî / Anınla nutka kâdir hikmet-âgâhân-ı esmâdır",
+        "Tasavvuf, ilâhî hakikatleri anlatan mukaddes dildir. O dille ancak ilâhî isimlerin hikmetine âgâh olanlar konuşabilir."
+      ],
+      "4": [
+        "Tasavvufdur kemâl ü naks-ı nefsi eylemek îkân / Tasavvuf derk-i ahkâm-ı tecelliyât-ı Mevlâ’dır",
+        "Tasavvuf, nefsin kemalini ve noksanını yakînen bilmek, Mevlâ’nın tecellîlerinin hükümlerini idrak etmektir."
+      ],
+      "5": [
+        "Tasavvuf vahdet-âmûzende-i şer‘ ü hakîkatdir / Kıyâs etme hakîkat şer‘-i enverden müberrâdır",
+        "Tasavvuf, şerîat ile hakikatin birliğini öğretir. Hakikati, nurlu şerîattan ayrı sanma."
+      ],
+      "6": [
+        "Hüviyyet-zîb-i fıtrat-ı nûr-ı mahrem-hâne-i vuslat / Habîb-i Rabb-i İzzet kim hitâb-efrûz-ı Tâhâ’dır",
+        "Vuslat mahreminin nuru, Habîb-i Rabb-i İzzet’in fıtratını süsler. «Tâhâ» hitabı onunla şereflenir."
+      ],
+      "7": [
+        "Hadîsinde buyurdu: «Kavl ü güftârım şerîatdir / Tarîkatle hakîkat fi‘l ü hulkumdan hüveydâdır.»",
+        "Buyurduğu üzere şerîat sözlerinde, tarîkat ile hakikat ise fiillerinde ve ahlâkında görünür."
+      ],
+      "8": [
+        "Tevessülde bu yarlığ-ı belîğ-i hikmet-ârâya / Tehâlüf etdi isti‘dâd-ı ümmet, hayret-efzâdır",
+        "Hikmetle bezeli bu beliğ buyruğa tutunmada ümmetin istidatları hayret verecek derecede farklılaştı."
+      ],
+      "9": [
+        "Kimi zâhir-nigâh-ı kavl ü güftâr-ı Nebî oldu / Kimisi kavl ü fi‘linden fezâil-cûy-ı takvâdır",
+        "Kimi Nebî’nin sözlerinin zâhirine uydu. Kimi, hem sözünde hem fiilinde takvânın faziletlerini aradı."
+      ],
+      "10": [
+        "Kimi oldu tahakkuk-yâb-ı kavl ü fi‘l ü ahlâkı / Bu kısm ehl-i tasavvufdur, bevâtın-zîb-i eşyâdır",
+        "Kimi de onun sözünü, fiilini ve ahlâkını kendinde gerçekleştirdi. Eşyanın bâtınını bezeyen tasavvuf ehli işte bunlardır."
+      ]
+    },
+    "riyaz-7": {
+      "0": [
+        "Bu kavm-i çeşm-i vahdet-bîn azm ü ibtisârında / Cihândır bir tecellî-hâne, nûr-ı Hû ilkâdır",
+        "Vahdeti basiretle gören bu topluluğa göre cihan bir tecellîgâhtır. Oraya düşen, Hakk’ın nurudur."
+      ],
+      "1": [
+        "Değil da‘vâ-nümâ-yı în ü ân ehl-i safâ zîrâ / Tasavvuf ketm-i esrâr-ı me‘ânî, terk-i da‘vâdır",
+        "Ehl-i safâ şu veya bu iddiayı ortaya sürmez. Tasavvuf, mâna sırlarını saklamak ve iddiayı bırakmaktır."
+      ],
+      "2": [
+        "Cemâl-i hâline ol kavm-i feyz-âmûz-ı tahkîkin / Bu rengîn nüsha-i pâkîze meclâ-yı mücellâdır",
+        "Bu güzel, temiz nüsha, hakikatin feyziyle yetişenlerin hâl güzelliğini gösteren parlak bir aynadır."
+      ],
+      "3": [
+        "Harîm-efrûz-ı rahmet-hâne-i Hakk nice ebrârın / Teayyün-gâh-ı şânı bu kitâb-ı ibret-efzâdır",
+        "Hakk’ın rahmet harîmini nurlandıran nice iyinin şanı bu ibret verici kitapta belirir."
+      ],
+      "4": [
+        "Hakâyık-cû olanlar kurretü’l-ayn-ı nigâh etsin / Temâşâsı bunun bir özge rûhânî temâşâdır",
+        "Hakikat arayanlar onu gözlerinin nuru kılsın. Bunun seyrinde bambaşka bir ruhanî temaşa vardır."
+      ],
+      "5": [
+        "Cüneyd ü Bâyezîd ü Edhem-âsâ hayli aktâbın / Nişîmen-gâh-ı ünsâ, ünse gûyâ cebîn-sâdır",
+        "Sanki Cüneyd, Bâyezîd ve Edhem gibi nice kutbun alın sürdüğü üns meclisi göz önüne gelir."
+      ],
+      "6": [
+        "Bu bir mecmûa-i tahkîk-i hikmetdir ki her lafzı / Birer faslü’l-hitâb-ı mâ bihi’l-asl-i temennâdır",
+        "Bu kitap hikmeti tahkik eden bir mecmuadır. Her sözü, aranılan aslı açıkça bildiren kesin bir hükümdür."
+      ],
+      "7": [
+        "Husûsan ıstılâhât-ı salâh-âmûz-ı sûfiyye / Kemâ-hî bunda hep ma‘nâ-nümâ-yı zikr ü inbâdır",
+        "Husûsen sûfîlerin kişiyi salâha ulaştıran ıstılahları burada kendi mânalarıyla anılır ve açıklanır."
+      ]
+    },
+    "riyaz-159": {
+      "2": [
+        "Ân îşânend ü men çonînem yâ Rab",
+        "Onlar öyledir, ben ise böyleyim, yâ Rab."
+      ]
+    },
+    "riyaz-136": {
+      "1": [
+        "Mâ vahhade’l-vâhide min vâhidin / İz küllü men vahhadehû câhid",
+        "O Vâhid’i hiçbir kimse hakkıyla tevhid edemedi. Zira O’nu kendi sözüyle tevhid eden, tevhidin hakkını inkâr etmiş olur."
+      ],
+      "2": [
+        "Tevhîdü men yentıku ‘an na‘tihî / ‘Âriyetün ebtalehe’l-vâhid",
+        "O’nun vasfını dile getirenin tevhidi bir âriyettir. Vâhid, onu hükümsüz kılar."
+      ],
+      "5": [
+        "Ankā şikâr-ı kes neşeved, dâm bâz çîn / K’âncâ hemîşe bâd be-dest est dâm-râ",
+        "Ankā kimseye av olmaz, tuzağını topla. Orada tuzağın payına yelden başka bir şey düşmez."
+      ],
+      "8": [
+        "Der reh-i ‘ışk neşod kes be-yakîn mahrem-i râz / Her kes ber-haseb-i fehm ü gümân dâred",
+        "Aşk yolunda kimse yakîn ile sırra mahrem olmadı. Herkes kavrayışı nisbetince bir zan taşır."
       ]
     }
   }

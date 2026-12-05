@@ -630,3 +630,56 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .reading-text:not(.ottoman) .word-mark { text-decoration: none !important; }
   .comparison > section { display: block !important; }
 }
+
+.work-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+  max-width: 46rem;
+  margin: .38rem auto 0;
+  border-bottom: 1px solid var(--rule);
+}
+.work-navigation a {
+  margin-bottom: -1px;
+  padding: .66rem 0 .53rem;
+  border-bottom: 1px solid transparent;
+  color: var(--dim);
+  font: 500 .88rem/1.4 var(--sans);
+  text-decoration: none;
+}
+.work-navigation a:hover,
+.work-navigation a[aria-current] {
+  color: var(--ink);
+}
+.work-navigation a[aria-current] {
+  border-color: var(--rubric);
+}
+#riyaz-overview-sections .section-links {
+  padding-inline-start: 0;
+  columns: 2;
+  column-gap: 1.6rem;
+}
+#riyaz-overview-sections li { break-inside: avoid; }
+#riyaz-overview-sections .section-link { padding: .56rem 0; }
+
+@media (max-width: 650px) {
+  #riyaz-overview-sections .section-links { columns: auto; }
+}
+
+@media print {
+  .work-navigation { display: none; }
+}
+
+#riyaz-overview-sections > details {
+  border-top: 1px solid var(--rule);
+  padding-block: .28rem;
+}
+.reading-text p.ottoman-verse { text-align: center; line-height: 1.9; }
+.reading-text p.script-quote[lang="fa-Latn"] { color: inherit; font: inherit; }
+
+.reading-text .glossary-term {
+  margin: 1.15em 0 .14em;
+  color: var(--rubric);
+  font-weight: 620;
+}
+.reading-text .glossary-term + .script-quote { margin-top: 0; }

@@ -1,11 +1,23 @@
 "use strict";
 
 const $ = (id) => document.getElementById(id);
-const data = window.ARVASI;
-const siteTitle = $("overview-title").textContent;
+const base = window.ARVASI;
+const addition = window.ARVASI_RIYAZ || { chapters: [], pages: [], sections: [] };
+const data = {
+  ...base,
+  chapters: [...base.chapters, ...addition.chapters],
+  pages: [...base.pages, ...addition.pages],
+  sections: [...base.sections, ...addition.sections]
+};
 const overviewTitle = document.title;
+const riyazTitle = $("riyaz-overview-title").textContent;
+const authorName = "Seyyid Abdülhakîm-i Arvâsî";
 const modes = { latince: "Latin harfleri", osmanlica: "Osmanlıca", nusha: "Basılı nüsha", karsilastir: "Yan yana" };
-const readingOrder = data.pages.map((entry) => entry.id);
+const workOf = (page) => page?.work || "rabita";
+const workPages = {
+  rabita: base.pages,
+  riyaz: addition.pages
+};
 const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
 const sectionByHash = new Map(data.sections.map((entry) => ["#" + entry.id, entry]));
@@ -15,7 +27,7 @@ const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 const scanViewer = window.createArvasiScanViewer();
 const wordNotes = window.createReaderWordNotes($("reading"));
 const readingAnnotations = window.ARVASI_TEXT_ANNOTATIONS || { quran: {}, poems: {} };
-const scanPages = data.pages.flatMap(leavesFor);
+const workScans = Object.fromEntries(Object.entries(workPages).map(([work, pages]) => [work, pages.flatMap(leavesFor)]));
 let current;
 let toastTimeout;
 let searchMode = "all";
@@ -30,9 +42,9 @@ function element(tag, text, className) {
   return node;
 }
 
-function address(id, mode, section, hit) {
+function address(id, mode, section, hit, work = "rabita") {
   const anchor = section?.id || hit;
-  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) + (anchor ? "#" + anchor : "") : "?";
+  return id ? "?" + new URLSearchParams({ sayfa: id, tip: mode }) + (anchor ? "#" + anchor : "") : work === "riyaz" ? "?eser=riyaz" : "?";
 }
 
 function readerLink(label, id, mode, className, section) {
@@ -46,21 +58,22 @@ function stateFromUrl() {
   const query = new URLSearchParams(location.search);
   const page = pageById.get(query.get("sayfa")) ?? null;
   const requestedMode = query.get("tip");
-  const mode = page && Object.hasOwn(modes, requestedMode) ? requestedMode : "latince";
+  const work = page ? workOf(page) : query.get("eser") === "riyaz" ? "riyaz" : "rabita";
+  const mode = page?.scanOnly ? "nusha" : page && Object.hasOwn(modes, requestedMode) ? requestedMode : "latince";
   const section = sectionByHash.get(location.hash);
   const hit = new RegExp("^#(metin-" + mode + "-[0-9]+(?:-[0-9]+)?|matbu-[0-9]+)$").exec(location.hash)?.[1];
-  return { page, mode, section: section?.page === page?.id ? section : undefined, hit };
+  return { page, mode, work, section: section?.page === page?.id ? section : undefined, hit };
 }
 
-function setLocation(id, mode, scroll = "none", section, hit) {
+function setLocation(id, mode, scroll = "none", section, hit, work = "rabita") {
   const before = scroll === "preserve" && $("reading").getBoundingClientRect();
   const line = before && $("reader-toolbar").getBoundingClientRect().bottom + 8;
   const progress = before && before.height > 0 && before.top < line
     ? Math.min(1, (line - before.top) / before.height) : 0;
   const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode)
-    || current.section !== section || current.hit !== hit;
+    || (!id && current.work !== work) || current.section !== section || current.hit !== hit;
   if (changed) {
-    history.pushState({}, "", address(id, mode, section, hit));
+    history.pushState({}, "", address(id, mode, section, hit, work));
     render();
   }
   if (progress > 0) {
@@ -105,12 +118,15 @@ function syncContents() {
   }
 }
 
-function sectionLinks(mode) {
+function sectionLinks(mode, chapter, filter = (section) => section.sidebar !== false) {
   const list = element("ol", "", "section-links");
   for (const section of data.sections) {
+    const page = pageById.get(section.page);
+    if (page.chapter !== chapter || !filter(section)) continue;
     const item = element("li");
-    const link = readerLink("", section.page, mode, "section-link", section);
-    link.append(element("span", section.title), element("small", "s. " + section.folio));
+    const link = readerLink("", section.page, page.scanOnly ? "nusha" : mode, "section-link", section);
+    link.append(element("span", section.title));
+    if (section.folio) link.append(element("small", "s. " + section.folio));
     if (current.section === section) link.setAttribute("aria-current", "location");
     item.append(link);
     list.append(item);
@@ -120,11 +136,12 @@ function sectionLinks(mode) {
 
 function renderContents() {
   const overviewLink = $("overview-link");
+  overviewLink.href = address(null, null, null, null, current.work);
   if (current.page) overviewLink.removeAttribute("aria-current");
   else overviewLink.setAttribute("aria-current", "page");
-  const previousIndex = $("sidebar-sections");
   const groups = new Map();
   for (const chapter of data.chapters) {
+    if ((chapter.work || "rabita") !== current.work) continue;
     if (!groups.has(chapter.group)) {
       const group = element("section", "", "chapter-group");
       group.append(element("h3", chapter.group));
@@ -136,13 +153,13 @@ function renderContents() {
     if (chapter.byline) link.append(element("small", chapter.byline));
     if (current.page?.chapter === chapter.id) link.setAttribute("aria-current", "page");
     groups.get(chapter.group).append(link);
-    if (chapter.id === "rabita") {
+    if (chapter.id === "rabita" || chapter.id === "riyaz") {
       const index = element("details", "", "section-index");
-      index.id = "sidebar-sections";
-      const readingRisale = current.page?.chapter === chapter.id;
-      index.open = Boolean(current.section) || (readingRisale && previousIndex?.dataset.active === "true" && previousIndex.open);
-      index.dataset.active = String(readingRisale);
-      index.append(element("summary", "Risâlenin bölümleri"), sectionLinks(current.mode));
+      index.id = "sidebar-sections-" + chapter.id;
+      const previousIndex = $(index.id);
+      const readingChapter = current.page?.chapter === chapter.id;
+      index.open = readingChapter && (Boolean(current.section) || (previousIndex?.open ?? chapter.id === "riyaz"));
+      index.append(element("summary", "Bölümler"), sectionLinks(current.mode, chapter.id));
       groups.get(chapter.group).append(index);
     }
   }
@@ -152,6 +169,7 @@ function renderContents() {
 function renderToolbar() {
   for (const link of $("modes").querySelectorAll("[data-mode]")) {
     const mode = link.dataset.mode;
+    link.hidden = Boolean(current.page.scanOnly) && mode !== "nusha";
     link.href = address(current.page.id, mode, current.section);
     link.toggleAttribute("data-reader", true);
     if (mode === current.mode) link.setAttribute("aria-current", "true");
@@ -224,12 +242,13 @@ function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
     break: "transcript-break", script: "script-quote",
-    epigraph: "epigraph", verse: "verse"
+    epigraph: "epigraph", verse: "verse", term: "glossary-term"
   }[source.kind] : "";
   const heading = current.mode === "karsilastir" ? "h3" : "h2";
   const paragraph = element(source.kind === "title" ? heading : "p", "", style);
-  const script = source.lang === "ar-Latn" ? "" : source.lang || languageFor(source.text);
+  const script = source.lang?.endsWith("-Latn") ? "" : source.lang || languageFor(source.text);
   if (source.lang) paragraph.lang = source.lang;
+  if (source.kind === "verse" && isOttoman) paragraph.classList.add("ottoman-verse");
   if (source.kind === "break") {
     paragraph.dir = "ltr";
     paragraph.lang = "tr";
@@ -424,14 +443,16 @@ function scanView() {
     const section = element("section");
     section.dataset.facsimilePage = leaf.id;
     const folio = /^Matbu s\. (\d+)$/.exec(leaf.label)?.[1];
-    if (current.section && folio === String(current.section.folio)) setSectionTarget(section, current.section);
+    if (current.section && (folio === String(current.section.folio) || (!folio && leaves.length === 1))) {
+      setSectionTarget(section, current.section);
+    }
     else if (folio && current.hit === "matbu-" + folio) {
       section.id = current.hit;
       section.tabIndex = -1;
     }
     section.append(scanViewer.createPreview(leaf, () => {
       activeScanLeaf = leaf.id;
-      scanViewer.open(scanPages, leaf.id, navigateScan);
+      scanViewer.open(workScans[current.work], leaf.id, navigateScan);
     }));
     container.append(section);
   }
@@ -490,14 +511,16 @@ function comparisonView() {
 
 function renderPagination() {
   const { page, mode } = current;
+  const pages = workPages[current.work];
+  if ($("page-select").dataset.work !== current.work) initPageSelect(pages);
   $("page-select").value = page.id;
-  const index = readingOrder.indexOf(page.id);
+  const index = pages.indexOf(page);
   for (const [buttonId, offset] of [["previous", -1], ["next", 1]]) {
-    const adjacent = pageById.get(readingOrder[index + offset]);
+    const adjacent = pages[index + offset];
     for (const id of [buttonId, buttonId + "-quick"]) {
       const link = $(id);
       if (adjacent) {
-        link.href = address(adjacent.id, mode);
+        link.href = address(adjacent.id, adjacent.scanOnly ? "nusha" : mode);
         link.dataset.reader = "";
         link.removeAttribute("aria-disabled");
       } else {
@@ -509,8 +532,9 @@ function renderPagination() {
   }
 }
 
-function initPageSelect() {
-  $("page-select").replaceChildren(...data.pages.map((entry) => {
+function initPageSelect(pages) {
+  $("page-select").dataset.work = current.work;
+  $("page-select").replaceChildren(...pages.map((entry) => {
     const option = element("option", entry.label.replace("Matbu ", ""));
     option.value = entry.id;
     return option;
@@ -520,19 +544,38 @@ function initPageSelect() {
 function render() {
   wordNotes.dismiss();
   current = stateFromUrl();
-  const { page, mode } = current;
+  const { page, mode, work } = current;
   document.documentElement.dataset.view = page ? mode : "overview";
-  $("overview").hidden = Boolean(page);
+  $("overview").hidden = Boolean(page) || work !== "rabita";
+  $("riyaz-overview").hidden = Boolean(page) || work !== "riyaz";
   $("reader-body").hidden = !page;
+  for (const link of $("work-navigation").querySelectorAll("[data-work]")) {
+    if (link.dataset.work === work) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
   renderContents();
   syncContents();
   if (!page) {
-    document.title = overviewTitle;
-    $("overview-subtitle").textContent = chapterById.get("rabita").openingSubtitle;
-    const overviewIndex = $("overview-sections");
-    if (overviewIndex.hidden) {
-      overviewIndex.append(sectionLinks("latince"));
-      overviewIndex.hidden = false;
+    document.title = work === "riyaz" ? riyazTitle + " · " + authorName : overviewTitle;
+    if (work === "rabita") {
+      $("overview-subtitle").textContent = chapterById.get("rabita").openingSubtitle;
+      const overviewIndex = $("overview-sections");
+      if (overviewIndex.hidden) {
+        overviewIndex.append(sectionLinks("latince", "rabita"));
+        overviewIndex.hidden = false;
+      }
+    } else if (!$("riyaz-overview-sections").children.length) {
+      const catalog = $("riyaz-overview-sections");
+      catalog.append(sectionLinks("latince", "riyaz"));
+      for (const [label, first, last] of [
+        ["Istılâhât-ı sûfiyye", 27, 93],
+        ["Nakşibendiyye’nin on bir kelimesi", 107, 113]
+      ]) {
+        const details = element("details", "", "section-index");
+        details.append(element("summary", label),
+          sectionLinks("latince", "riyaz", (section) => section.sidebar === false && section.folio >= first && section.folio <= last));
+        catalog.append(details);
+      }
     }
     renderResume();
     return;
@@ -547,7 +590,7 @@ function render() {
   $("reply-byline").hidden = !chapter.byline;
   $("page-label").textContent = page.label;
   $("silsile-open").hidden = chapter.id !== "hatm";
-  document.title = chapter.title === siteTitle ? overviewTitle : chapter.title + " · " + siteTitle;
+  document.title = chapter.title + " · " + authorName;
   renderToolbar();
   const content = mode === "karsilastir" ? comparisonView()
     : mode === "nusha" ? scanView() : textView(mode);
@@ -669,14 +712,14 @@ function resultLink(page, mode, anchor, details, preview) {
 }
 
 function searchForPage(term) {
-  const match = /^(?:(?:s\.?|sayfa|sahife|س\.?)\s*)?(\d{1,2})$/.exec(term);
+  const match = /^(?:(?:s\.?|sayfa|sahife|س\.?)\s*)?(\d{1,3})$/.exec(term);
   if (!match) return null;
   const folio = Number(match[1]);
   const label = "Matbu s. " + folio;
-  const page = data.pages.find((entry) => leavesFor(entry).some((leaf) => leaf.label === label));
-  if (!page) return [];
   const choices = searchMode === "all" ? ["latince", "osmanlica", "nusha"] : [searchMode];
-  return choices.map((mode) => resultLink(page, mode, "matbu-" + folio, label + " · " + modes[mode]));
+  const pages = current.page ? workPages[current.work] : data.pages;
+  return pages.filter((entry) => leavesFor(entry).some((leaf) => leaf.label === label))
+    .flatMap((page) => choices.map((mode) => resultLink(page, mode, "matbu-" + folio, label + " · " + modes[mode])));
 }
 
 function runSearch() {
@@ -696,7 +739,11 @@ function runSearch() {
   }
   const found = [];
   let count = 0;
-  for (const entry of searchableText()) {
+  const entries = searchableText();
+  const ordered = current.work === "riyaz"
+    ? [...entries.filter((entry) => workOf(entry.page) === "riyaz"), ...entries.filter((entry) => workOf(entry.page) !== "riyaz")]
+    : entries;
+  for (const entry of ordered) {
     if (searchMode !== "all" && entry.mode !== searchMode) continue;
     const line = entry.lines.find((item) => item.key.includes(term));
     const matchesTitle = entry.mode === "latince" && entry.chapter.start === entry.page.id
@@ -725,9 +772,13 @@ function saveLocal(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Okuma depolama olmadan da çalışır. */ }
 }
 
+function positionKey(work) {
+  return work === "riyaz" ? "arvasi.son-sayfa.riyaz" : "arvasi.son-sayfa";
+}
+
 function renderResume() {
-  const link = $("resume-reading");
-  const saved = readLocal("arvasi.son-sayfa");
+  const link = $(current.work === "riyaz" ? "riyaz-resume-reading" : "resume-reading");
+  const saved = readLocal(positionKey(current.work));
   if (!saved || !pageById.has(saved.id) || !Object.hasOwn(modes, saved.mode)) {
     link.hidden = true;
     return;
@@ -738,7 +789,7 @@ function renderResume() {
 }
 
 function rememberReading() {
-  saveLocal("arvasi.son-sayfa", {
+  saveLocal(positionKey(current.work), {
     id: current.page.id,
     mode: current.mode,
     hash: current.section ? "#" + current.section.id : ""
@@ -802,7 +853,7 @@ document.addEventListener("click", (event) => {
   if (mode === "karsilastir" && sameTextView && narrowComparison.matches && current.mode !== "karsilastir") {
     comparisonMode = current.mode;
   }
-  setLocation(id, mode, sameTextView ? "preserve" : "page", section, hit);
+  setLocation(id, mode, sameTextView ? "preserve" : "page", section, hit, next.searchParams.get("eser") || "rabita");
 });
 
 $("contents-toggle").addEventListener("click", () => {
@@ -900,7 +951,6 @@ function restoreLocation(event) {
 window.addEventListener("popstate", restoreLocation);
 narrowContents.addEventListener("change", syncContents);
 systemTheme.addEventListener("change", () => applyPreferences(preferences, false));
-initPageSelect();
 applyPreferences(getPreferences(), false);
 restoreLocation();
 new ResizeObserver(([{ target }]) => {
