@@ -29,7 +29,7 @@ window.ARVASI = {
       "group": "1342 baskısı",
       "author": "Seyyid Abdülhakîm-i Arvâsî",
       "subtitle": "Necm-i İstikbâl Matbaası · İstanbul, 1342",
-      "openingSubtitle": "Nakş-bendî Tarîkat-i Aliyyesi’nde Yapılagelen “Râbıta-i Şerîfe”nin Keyfiyyetine ve İsbâtına Dâ’ir Risâledir",
+      "openingSubtitle": "Nakşibendî tarîkat-ı aliyyesinde yapılagelen râbıta-i şerîfenin keyfiyyetine ve isbâtına dâir risâledir.",
       "titleLeaf": "8"
     },
     {
