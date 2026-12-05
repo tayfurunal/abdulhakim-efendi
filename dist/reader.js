@@ -228,7 +228,7 @@ function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem
   }[source.kind] : "";
   const heading = current.mode === "karsilastir" ? "h3" : "h2";
   const paragraph = element(source.kind === "title" ? heading : "p", "", style);
-  const script = source.lang || languageFor(source.text);
+  const script = source.lang === "ar-Latn" ? "" : source.lang || languageFor(source.text);
   if (source.lang) paragraph.lang = source.lang;
   if (source.kind === "break") {
     paragraph.dir = "ltr";
@@ -283,6 +283,35 @@ function inlineQuotation(line, next) {
   return /^\s*(?:[’‘']|ile\s|cümlesinin\s|âyet-i\s)/u.test(next);
 }
 
+function readingAside(note, mode) {
+  const aside = element("aside", "", "reading-aside");
+  aside.lang = "tr";
+  aside.dir = "ltr";
+  if (note.description) aside.append(element("p", note.description, "reading-aside-description"));
+  if (note.source) {
+    const link = element("a", note.source.label);
+    link.href = note.source.href;
+    const source = element("p", "", "reading-aside-source");
+    source.append(link);
+    aside.append(source);
+  }
+  if (note.backTo) {
+    const section = sectionByHash.get(note.backTo);
+    const navigation = element("p", "", "reading-aside-source");
+    navigation.append(readerLink("Mektubun başı ve tercümeleri", section.page, mode, "", section));
+    aside.append(navigation);
+  }
+  for (const translation of note.translations || []) {
+    const disclosure = element("details");
+    disclosure.append(element("summary", translation.title));
+    const body = element("div", "", "reading-aside-translation");
+    for (const text of translation.paragraphs) body.append(element("p", text));
+    disclosure.append(body);
+    aside.append(disclosure);
+  }
+  return aside;
+}
+
 function textView(mode) {
   const page = current.page;
   const isOttoman = mode === "osmanlica";
@@ -301,6 +330,7 @@ function textView(mode) {
   const section = current.section;
   const verseLines = readingAnnotations.quran[page.id]?.[mode];
   const poemLines = !isOttoman && readingAnnotations.poems[page.id];
+  const asides = new Map((page.readingAsides || []).map(note => [note.after[mode], note]));
   const hit = new RegExp("^metin-" + mode + "-([0-9]+)(?:-([0-9]+))?$").exec(current.hit || "");
   let lastProse;
   let inlineParagraph;
@@ -346,8 +376,10 @@ function textView(mode) {
       if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
           (line.kind === "break" && current.hit === "matbu-" + line.text.split(" ").at(-1))) {
         markHit(paragraph);
-      } else if (section && (!isOttoman ? index === section.paragraph :
-        current.mode === "osmanlica" && line.kind === "break" && line.text === "Matbu s. " + section.folio)) {
+      } else if (section && (!isOttoman ? index === section.paragraph : current.mode === "osmanlica" &&
+        (section.ottomanParagraph === undefined
+          ? line.kind === "break" && line.text === "Matbu s. " + section.folio
+          : index === section.ottomanParagraph))) {
         setSectionTarget(paragraph, section);
       }
       block.append(paragraph);
@@ -360,6 +392,8 @@ function textView(mode) {
       }
       lastProse = !isOttoman && typeof line === "string" && /\s$/u.test(line) ? paragraph : undefined;
     }
+    const aside = asides.get(index);
+    if (aside) block.append(readingAside(aside, mode));
   }
   wordNotes.enable(block);
   return block;
@@ -494,6 +528,7 @@ function render() {
   syncContents();
   if (!page) {
     document.title = overviewTitle;
+    $("overview-subtitle").textContent = chapterById.get("rabita").openingSubtitle;
     const overviewIndex = $("overview-sections");
     if (overviewIndex.hidden) {
       overviewIndex.append(sectionLinks("latince"));
@@ -506,7 +541,8 @@ function render() {
   $("author").textContent = chapter.author || "";
   $("author").hidden = !chapter.author;
   $("title").textContent = chapter.title;
-  $("subtitle").textContent = chapter.subtitle;
+  const opening = page.id === chapter.start || page.id === chapter.titleLeaf;
+  $("subtitle").textContent = (opening && chapter.openingSubtitle) || chapter.subtitle;
   $("reply-byline").textContent = chapter.byline || "";
   $("reply-byline").hidden = !chapter.byline;
   $("page-label").textContent = page.label;

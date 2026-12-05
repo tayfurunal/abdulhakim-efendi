@@ -199,6 +199,7 @@ h1 {
   border-bottom: 1px solid var(--rule);
 }
 .book-intro h1 { font-size: clamp(2.25rem, 5.8vw, 4.25rem); font-weight: 550; line-height: 1.08; text-wrap: pretty; }
+.book-subtitle { max-width: 54ch; margin: .8rem 0 0; color: var(--dim); font: 400 1rem/1.55 var(--serif); }
 .book-intro .eyebrow { color: var(--rubric); margin-bottom: .8rem; }
 .book-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1.15rem; margin-top: 1.55rem; }
 .primary-action, .secondary-action {
@@ -377,7 +378,26 @@ h1 {
 .reading-text .epigraph { font: 1.22em/1.75 var(--arabic); text-align: center; margin-bottom: .72em; }
 .reading-text.ottoman .epigraph { font-size: 1em; }
 .reading-text .script-quote { font: 1.19em/1.76 var(--arabic); text-align: start; white-space: pre-line; }
+.reading-text .script-quote[lang="ar-Latn"] { color: inherit; font: inherit; }
 .reading-text.ottoman .script-quote { font-size: 1em; }
+.reading-aside {
+  margin: 0 auto 1.25rem;
+  color: var(--dim);
+  font: 400 .91rem/1.5 var(--sans);
+  text-align: start;
+}
+.reading-aside .reading-aside-description { margin: 0 .3rem .25rem; text-align: center; }
+.reading-aside .reading-aside-source { margin: 0 .3rem .7rem; font-size: .84rem; text-align: center; }
+.reading-aside a { color: var(--rubric); text-underline-offset: .16em; }
+.reading-aside details { border-block-start: 1px solid var(--rule); }
+.reading-aside details:last-child { border-block-end: 1px solid var(--rule); }
+.reading-aside summary { padding: .58rem .3rem; color: var(--rubric); cursor: pointer; }
+.reading-aside summary:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.reading-aside-translation {
+  padding: .2rem .6rem 1rem;
+  color: var(--ink);
+  font: 400 calc(var(--reading-size) * .86)/1.6 var(--serif);
+}
 .reading-text p.verse { color: var(--rubric); white-space: pre-line; text-align: start; }
 .reading-text p.poem-original { margin-block-end: .25em; text-align: center; }
 .reading-text .poem-original:not(.rtl-line) { font-family: var(--serif); color: var(--rubric); }
