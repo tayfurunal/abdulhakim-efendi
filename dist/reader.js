@@ -256,7 +256,7 @@ function languageFor(text) {
 }
 
 function insertText(node, text, notes, references, startOffset) {
-  const parts = text.split(/([\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff](?:[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\s]*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff])?)/gu);
+  const parts = text.split(/(\[٭\]|[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff](?:[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\s]*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff])?)/gu);
   let offset = startOffset;
   for (const [index, part] of parts.entries()) {
     if (!part) continue;
@@ -294,12 +294,12 @@ function insertOttoman(node, text, notes, startOffset) {
 
 function annotatedText(node, text, notes, references, write, offset = 0) {
   let used = 0;
-  for (const [start, surface, label, revision, reading, translation] of references) {
+  for (const [start, surface, label, revision, reading, translation, title = "Hadis nakli"] of references) {
     const local = start - offset;
     if (local < used || !text.startsWith(surface, local)) continue;
     write(node, text.slice(used, local), notes, offset + used);
     if (translation) {
-      wordNotes.appendInlineNote(node, surface, { title: "Hadis nakli", description: translation, revision });
+      wordNotes.appendInlineNote(node, surface, { title, description: translation, revision });
     } else {
       const gloss = revision && !label ? notes.find(([index, word]) => index === start && word === surface)?.[2] : undefined;
       wordNotes.appendReference(node, surface, label, revision, reading, gloss);
@@ -309,11 +309,11 @@ function annotatedText(node, text, notes, references, write, offset = 0) {
   write(node, text.slice(used), notes, offset + used);
 }
 
-function combineReferences(verses, revisions = [], hadiths = []) {
-  if (!revisions.length && !hadiths.length) return verses;
+function combineReferences(verses, revisions = [], translations = []) {
+  if (!revisions.length && !translations.length) return verses;
   const result = verses.map(reference => [...reference]);
-  for (const [start, surface, translation] of hadiths) {
-    result.push([start, surface, null, null, null, translation]);
+  for (const [start, surface, translation, title] of translations) {
+    result.push([start, surface, null, null, null, translation, title]);
   }
   for (const [start, surface, reading, note] of revisions) {
     const reference = result.find(([position, quote, label, , , translation]) =>
@@ -322,6 +322,14 @@ function combineReferences(verses, revisions = [], hadiths = []) {
     else result.push([start, surface, null, note, reading]);
   }
   return result.sort(([a], [b]) => a - b);
+}
+
+function quotationReferences(sourceText, quotations = []) {
+  return quotations.flatMap(({ anchor, text, title, translation }) => {
+    const surface = sourceText.includes(text) ? text : anchor;
+    const start = sourceText.indexOf(surface);
+    return start < 0 ? [] : [[start, surface, translation, title]];
+  });
 }
 
 function paragraphs(value) {
@@ -472,6 +480,7 @@ function textView(mode, comparisonCuts) {
   const verseLines = readingAnnotations.quran[page.id]?.[mode];
   const revisionLines = readingAnnotations.errata?.[page.id]?.[mode];
   const hadithLines = readingAnnotations.hadith?.[page.id]?.[mode];
+  const quotations = readingAnnotations.quotations?.[page.id];
   const poemLines = !isOttoman && readingAnnotations.poems[page.id];
   const inlineNote = page.inlineNote;
   const placement = inlineNote?.placements[mode];
@@ -504,8 +513,9 @@ function textView(mode, comparisonCuts) {
     const cuts = cutsByLine.get(index) || [];
     if (cuts[0] === 0) startPassage();
     const notes = wordNotes.notesFor(page.id, mode, index);
-    const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index], hadithLines?.[index]);
     const sourceText = typeof line === "string" ? line : line.text;
+    const translations = [...(hadithLines?.[index] || []), ...quotationReferences(sourceText, quotations)];
+    const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index], translations);
     const noteAnchor = placement ? sourceText.indexOf(placement.after) : -1;
     const insertion = noteAnchor < 0 ? undefined : {
       offset: noteAnchor + placement.after.length, text: placement.text, note: inlineNote

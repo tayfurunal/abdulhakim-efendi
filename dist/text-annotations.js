@@ -2708,5 +2708,15 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       }
     }
+  },
+  "quotations": {
+    "10": [
+      {
+        "anchor": "[٭]",
+        "text": "[٭] قال الشيخ أبو الحسن الشاذلي: من الأولياء من ينفع المريد الصادق بعد موته أكثر ما ينفعه حال حياته. ومن العباد من تولى الله سبحانه وتعالى أمره بواسطة روحانية بعض أوليائه ولو كان ميتاً في قبره، فيربي مريده وهو في قبره، ويسمع مريده صوته من القبر كما وقع لأبي الحسن الخرقاني مع شيخه أبي يزيد البسطامي.",
+        "title": "Şeyh Ebü’l-Hasan eş-Şâzelî",
+        "translation": "Velîlerden kimi, vefatından sonra sâdık müridine sağlığındakinden daha çok fayda verir. Allah Teâlâ, kullarından bazılarının işini velîlerinden birinin rûhâniyeti vasıtasıyla üstlenir. O velî vefat edip kabrinde bulunsa bile müridini terbiye eder. Müridi de onun sesini kabirden işitir. Nitekim Ebü’l-Hasan el-Harakānî ile şeyhi Ebû Yezîd el-Bistâmî arasında böyle olmuştur."
+      }
+    ]
   }
 };
