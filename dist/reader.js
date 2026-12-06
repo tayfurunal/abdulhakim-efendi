@@ -14,6 +14,7 @@ const rabitaTitle = $("overview-title").textContent;
 const riyazTitle = $("riyaz-overview-title").textContent;
 const authorName = "Seyyid Abdülhakîm-i Arvâsî Hazretleri";
 const modes = { latince: "Latin harfleri", osmanlica: "Osmanlıca", nusha: "Matbu nüsha", karsilastir: "Yan yana" };
+const comparisonOptions = ["latince", "osmanlica", "nusha"];
 const workOf = (page) => page?.work || "rabita";
 const workPages = {
   rabita: base.pages,
@@ -39,7 +40,8 @@ const workScans = Object.fromEntries(Object.entries(workPages).map(([work, pages
 let current;
 let toastTimeout;
 let searchMode = "all";
-let comparisonMode = "latince";
+let comparisonPair = ["latince", "osmanlica"];
+let comparisonSide = 0;
 let preferences;
 let activeScanLeaf;
 
@@ -54,9 +56,19 @@ function pageLabel(label = "") {
   return label.replace(/^Matbu (?=s\. \d)/, "");
 }
 
-function address(id, mode, section, hit, work = null) {
+function validComparisonPair(left, right) {
+  const first = comparisonOptions.includes(left) ? left : comparisonOptions.find((mode) => mode !== right);
+  const second = comparisonOptions.includes(right) && right !== first ? right : comparisonOptions.find((mode) => mode !== first);
+  return [first, second];
+}
+
+function address(id, mode, section, hit, work = null, pair = comparisonPair) {
   const anchor = section?.id || hit;
   const query = id ? new URLSearchParams({ sayfa: id, tip: mode }) : work ? new URLSearchParams({ eser: work }) : "";
+  if (id && mode === "karsilastir" && (pair[0] !== "latince" || pair[1] !== "osmanlica")) {
+    query.set("sol", pair[0]);
+    query.set("sag", pair[1]);
+  }
   return "?" + query + (anchor ? "#" + anchor : "");
 }
 
@@ -100,7 +112,8 @@ function stateFromUrl() {
       hit = `paragraf-${textMode}-${route.index}${nextOffset ? "-" + nextOffset : ""}`;
     }
   }
-  return { page, mode, work, section: destination === page?.id ? section : undefined, hit };
+  const pair = mode === "karsilastir" ? validComparisonPair(query.get("sol"), query.get("sag")) : undefined;
+  return { page, mode, work, section: destination === page?.id ? section : undefined, hit, pair };
 }
 
 function knownAnchor(hash) {
@@ -108,15 +121,16 @@ function knownAnchor(hash) {
     ? hash.slice(1) : undefined;
 }
 
-function setLocation(id, mode, scroll = "none", section, hit, work = null) {
+function setLocation(id, mode, scroll = "none", section, hit, work = null, pair = comparisonPair) {
   const before = scroll === "preserve" && $("reading").getBoundingClientRect();
   const line = before && $("reader-toolbar").getBoundingClientRect().bottom + 8;
   const progress = before && before.height > 0 && before.top < line
     ? Math.min(1, (line - before.top) / before.height) : 0;
   const changed = (current.page?.id ?? null) !== id || (id && current.mode !== mode)
-    || (!id && current.work !== work) || current.section !== section || current.hit !== hit;
+    || (!id && current.work !== work) || current.section !== section || current.hit !== hit
+    || (mode === "karsilastir" && pair.some((value, index) => value !== comparisonPair[index]));
   if (changed) {
-    history.pushState({}, "", address(id, mode, section, hit, work));
+    history.pushState({}, "", address(id, mode, section, hit, work, pair));
     render();
   }
   if (progress > 0) {
@@ -428,6 +442,10 @@ function readingAside(note, mode) {
   return aside;
 }
 
+function comparisonAnchorMode() {
+  return narrowComparison.matches ? comparisonPair[comparisonSide] : comparisonPair.find((mode) => mode !== "nusha");
+}
+
 function textView(mode, comparisonCuts) {
   const page = current.page;
   const isOttoman = mode === "osmanlica";
@@ -449,8 +467,7 @@ function textView(mode, comparisonCuts) {
     block.id = current.hit;
     block.tabIndex = -1;
   }
-  const anchorMode = current.mode === "karsilastir"
-    ? (narrowComparison.matches ? comparisonMode : "latince") : current.mode;
+  const anchorMode = current.mode === "karsilastir" ? comparisonAnchorMode() : current.mode;
   const section = mode === anchorMode ? current.section : undefined;
   const verseLines = readingAnnotations.quran[page.id]?.[mode];
   const revisionLines = readingAnnotations.errata?.[page.id]?.[mode];
@@ -562,7 +579,7 @@ function scanPage(leaf) {
 
 function navigateScan(leaf) {
   activeScanLeaf = leaf.id;
-  setLocation(leaf.ownerId, "nusha");
+  setLocation(leaf.ownerId, current.mode === "karsilastir" ? "karsilastir" : "nusha");
   const leafOnPage = $("reading").querySelector(`[data-facsimile-page="${CSS.escape(leaf.id)}"]`);
   leafOnPage?.scrollIntoView({ block: "start", behavior: "instant" });
 }
@@ -571,12 +588,13 @@ function scanView() {
   const page = current.page;
   const leaves = leavesFor(page);
   const container = element("div", "", leaves.length > 1 ? "scan-pages is-spread" : "scan-pages");
+  const sectionTarget = current.mode !== "karsilastir" || comparisonAnchorMode() === "nusha" ? current.section : undefined;
   for (const leaf of leaves) {
     const section = element("section");
     section.dataset.facsimilePage = leaf.id;
     const folio = /^Matbu s\. (\d+)$/.exec(leaf.label)?.[1];
-    if (current.section && (folio === String(current.section.folio) || (!folio && leaves.length === 1))) {
-      setSectionTarget(section, current.section);
+    if (sectionTarget && (folio === String(sectionTarget.folio) || (!folio && leaves.length === 1))) {
+      setSectionTarget(section, sectionTarget);
     }
     else if (folio && current.hit === "matbu-" + folio) {
       section.id = current.hit;
@@ -601,32 +619,74 @@ function scanView() {
 
 function comparisonView() {
   const pair = element("div", "", "comparison");
-  const alignment = window.ARVASI_COMPARE_CUTS?.[current.page.id] || [];
-  pair.style.setProperty("--comparison-rows", alignment.length + 2);
+  const includesScan = comparisonPair.includes("nusha");
+  const alignment = includesScan ? [] : window.ARVASI_COMPARE_CUTS?.[current.page.id] || [];
+  pair.style.setProperty("--comparison-rows", alignment.length + 1);
+  const controls = element("div", "", "comparison-controls");
   const picker = element("div", "", "comparison-picker");
   picker.setAttribute("role", "group");
-  picker.setAttribute("aria-label", "Karşılaştırılan yazı");
+  picker.setAttribute("aria-label", "Gösterilen taraf");
   const options = [];
-  pair.append(picker);
-  for (const mode of ["latince", "osmanlica"]) {
+  pair.append(controls);
+  for (const [side, mode] of comparisonPair.entries()) {
+    const sideLabel = side === 0 ? "Sol" : "Sağ";
     const section = element("section");
-    section.id = "comparison-" + mode;
+    section.id = "comparison-pane-" + side;
+    section.setAttribute("aria-label", `${sideLabel} · ${modes[mode]}`);
+    section.classList.toggle("comparison-scan", mode === "nusha");
+    const label = element("label", "", "comparison-control");
+    const select = element("select");
+    select.id = "comparison-select-" + side;
+    select.setAttribute("aria-controls", section.id);
+    for (const optionMode of comparisonOptions) {
+      const option = element("option", modes[optionMode]);
+      option.value = optionMode;
+      select.append(option);
+    }
+    select.value = mode;
+    label.append(element("span", sideLabel), select);
+    controls.append(label);
+    select.addEventListener("change", () => {
+      const next = [...comparisonPair];
+      const other = 1 - side;
+      if (select.value === next[other]) next[other] = next[side];
+      next[side] = select.value;
+      const line = controls.getBoundingClientRect().bottom + 6;
+      const origin = narrowComparison.matches ? pair.querySelector(".is-visible") : section;
+      const reading = origin.getBoundingClientRect();
+      const progress = reading.height && reading.top < line
+        ? Math.min(1, (line - reading.top) / reading.height) : 0;
+      comparisonSide = side;
+      history.replaceState(history.state, "", address(current.page.id, current.mode, current.section, current.hit, current.work, next));
+      render();
+      $(select.id).focus({ preventScroll: true });
+      if (progress) {
+        const pane = $(section.id).getBoundingClientRect();
+        window.scrollTo({ top: window.scrollY + pane.top + progress * pane.height - line, behavior: "instant" });
+      }
+    });
     const button = element("button", modes[mode]);
     button.type = "button";
     button.setAttribute("aria-controls", section.id);
     picker.append(button);
     const cuts = alignment.map(([latin, ottoman, offset]) => mode === "latince" ? [latin, 0] : [ottoman, offset]);
-    section.append(element("h2", modes[mode], "comparison-label"), textView(mode, cuts));
+    if (mode === "nusha") {
+      const passage = element("div", "", "comparison-passage");
+      passage.append(scanView());
+      section.append(passage);
+    } else {
+      section.append(textView(mode, cuts));
+    }
     pair.append(section);
-    options.push({ mode, button, section });
+    options.push({ button, section });
     button.addEventListener("click", () => {
-      if (mode === comparisonMode) return;
+      if (side === comparisonSide) return;
       wordNotes.dismiss();
-      const at = picker.getBoundingClientRect().bottom + 6;
+      const at = controls.getBoundingClientRect().bottom + 6;
       const previous = [...pair.querySelectorAll(".is-visible .comparison-passage")];
       const index = previous.findIndex(passage => passage.getBoundingClientRect().bottom > at);
       const box = previous[index]?.getBoundingClientRect();
-      comparisonMode = mode;
+      comparisonSide = side;
       selectComparison();
       const destination = section.querySelectorAll(".comparison-passage")[index];
       if (destination && box?.height && (index || box.top < at)) {
@@ -636,9 +696,10 @@ function comparisonView() {
       }
     });
   }
+  controls.append(picker);
   function selectComparison() {
-    for (const { mode, button, section } of options) {
-      const selected = mode === comparisonMode;
+    for (const [side, { button, section }] of options.entries()) {
+      const selected = side === comparisonSide;
       button.setAttribute("aria-pressed", String(selected));
       section.classList.toggle("is-visible", selected);
     }
@@ -682,6 +743,7 @@ function initPageSelect(pages) {
 function render() {
   wordNotes.dismiss();
   current = stateFromUrl();
+  if (current.pair) comparisonPair = current.pair;
   const { page, mode, work } = current;
   document.documentElement.dataset.view = page ? mode : work ? "overview" : "library";
   $("library").hidden = Boolean(work);
@@ -901,7 +963,8 @@ function renderResume() {
       const link = $(id);
       link.hidden = !page || !Object.hasOwn(modes, saved?.mode);
       if (link.hidden) continue;
-      link.href = address(page.id, saved.mode, section);
+      const pair = Array.isArray(saved.pair) ? validComparisonPair(saved.pair[0], saved.pair[1]) : undefined;
+      link.href = address(page.id, saved.mode, section, undefined, null, pair);
       link.title = pageLabel(page.label) + " · " + modes[saved.mode];
     }
   }
@@ -911,7 +974,8 @@ function rememberReading() {
   saveLocal(positionKey(current.work), {
     id: current.page.id,
     mode: current.mode,
-    hash: current.section ? "#" + current.section.id : ""
+    hash: current.section ? "#" + current.section.id : "",
+    pair: current.pair
   });
 }
 
@@ -968,10 +1032,11 @@ document.addEventListener("click", (event) => {
   const isMode = !!link.dataset.mode;
   document.querySelector("dialog[open]")?.close();
   const sameTextView = isMode && current.page?.id === id && current.mode !== "nusha" && mode !== "nusha";
-  if (mode === "karsilastir" && sameTextView && narrowComparison.matches && current.mode !== "karsilastir") {
-    comparisonMode = current.mode;
+  const pair = mode === "karsilastir" ? validComparisonPair(next.searchParams.get("sol"), next.searchParams.get("sag")) : undefined;
+  if (pair && current.mode !== "karsilastir") {
+    comparisonSide = Math.max(0, pair.indexOf(current.mode));
   }
-  setLocation(id, mode, sameTextView ? "preserve" : "page", section, hit, next.searchParams.get("eser"));
+  setLocation(id, mode, sameTextView ? "preserve" : "page", section, hit, next.searchParams.get("eser"), pair);
 });
 
 $("contents-toggle").addEventListener("click", () => {

@@ -486,32 +486,79 @@ h1 {
 .reading-text .text-hit { background: var(--chosen); border-inline-start: 2px solid var(--rubric); padding-inline-start: .5em; }
 .reading-text :is(span, bdi).text-hit { border: 0; padding-inline-start: 0; }
 .reading-text mark, .results mark { background: var(--chosen); color: var(--ink); border-radius: 2px; }
-.comparison { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
+.comparison { --pane-gutter: clamp(.8rem, 2vw, 1.5rem); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:root[data-view="karsilastir"] { --toolbar-offset: calc(var(--toolbar-height, 3.75rem) + 4rem); overflow-anchor: none; }
+.comparison-controls {
+  display: grid;
+  position: sticky;
+  top: var(--toolbar-height, 3.75rem);
+  z-index: 2;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-block: 1px solid var(--rule);
+  background: var(--paper);
+}
+.comparison-control {
+  display: flex;
+  position: relative;
+  min-width: 0;
+  gap: .65rem;
+  align-items: center;
+  padding: .4rem var(--pane-gutter);
+  color: var(--dim);
+  font: 610 .875rem/1.4 var(--sans);
+}
+.comparison-control + .comparison-control { border-inline-start: 1px solid var(--rule); }
+.comparison-control select {
+  appearance: none;
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: .35rem 1.65rem .35rem .65rem;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.comparison-control::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: calc(var(--pane-gutter) + .7rem);
+  top: 44%;
+  width: .35rem;
+  height: .35rem;
+  border: solid var(--dim);
+  border-width: 0 1.3px 1.3px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
 .comparison > section {
   display: grid;
-  grid-row: 1 / span var(--comparison-rows);
+  grid-row: 2 / span var(--comparison-rows);
   grid-template-rows: subgrid;
   min-width: 0;
-  border-top: 1px solid var(--rule);
 }
 .comparison > section + section { border-inline-start: 1px solid var(--rule); }
 .comparison .reading-text {
   display: grid;
-  grid-row: 2 / -1;
+  grid-row: 1 / -1;
   grid-template-rows: subgrid;
-  padding: .85rem clamp(.8rem, 2vw, 1.5rem) 1.5rem;
+  padding: .85rem var(--pane-gutter) 1.5rem;
+}
+.comparison-scan .comparison-passage { padding: .85rem var(--pane-gutter) 1.5rem; }
+.comparison-scan .scan-pages { margin: 0 auto; }
+@media screen and (min-width: 711px) and (min-height: 500px) {
+  .comparison-scan .scan-pages { position: sticky; top: calc(var(--toolbar-offset) + .35rem); }
+  .comparison-scan .arvasi-scan-preview-img {
+    max-height: calc(100dvh - var(--toolbar-offset) - 2.75rem);
+    object-fit: contain;
+  }
 }
 .comparison-passage { display: flow-root; min-width: 0; }
 .comparison-passage > :first-child { margin-block-start: 0; }
 .comparison-passage:not(:last-child) { padding-block-end: .8rem; }
 .comparison-passage + .comparison-passage { padding-block-start: .8rem; border-top: 1px solid var(--rule); }
-.comparison h2.comparison-label {
-  margin: 0;
-  padding: .75rem 0 0;
-  color: var(--dim);
-  font: 610 .875rem/1.4 var(--sans);
-  text-align: center;
-}
 .comparison-picker { display: none; }
 .scan-pages { display: grid; width: min(100%, 54rem); margin: .4rem auto 2rem; gap: 1rem; align-items: start; }
 .scan-pages.is-spread { grid-template-columns: repeat(2, minmax(0, 1fr)); direction: rtl; }
@@ -665,7 +712,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .focus-setting { display: none; }
 }
 @media (max-width: 710px) {
-  :root[data-view="karsilastir"] { --toolbar-offset: calc(var(--toolbar-height, 6.75rem) + 4rem); overflow-anchor: none; }
+  :root[data-view="karsilastir"] { --toolbar-offset: calc(var(--toolbar-height, 6.75rem) + 7rem); }
   .masthead-inner { min-height: 3.55rem; gap: .35rem; }
   .mast-actions { gap: .1rem; }
   .mast-actions .mast-search { min-width: 0; }
@@ -676,21 +723,18 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .library-work + .library-work, .library-catalog + .library-catalog { border-inline-start: 0; border-block-start: 1px solid var(--rule); padding-inline-start: 0; }
   .library-work h2 { max-width: none; }
   .library-actions { margin-top: .2rem; }
-  .comparison { display: block; }
-  .comparison-picker {
-    display: flex;
-    position: sticky;
+  .comparison { --pane-gutter: 0rem; display: block; }
+  .comparison-controls {
     top: var(--toolbar-height, 6.75rem);
-    z-index: 2;
-    background: var(--paper);
-    padding-block: .35rem;
-    margin-bottom: .42rem;
+    column-gap: .6rem;
   }
+  .comparison-control { gap: .3rem; }
+  .comparison-control + .comparison-control { border: 0; }
+  .comparison-picker { display: flex; grid-column: 1 / -1; padding-block-end: .35rem; }
+  .comparison-picker button { flex: 1; }
   .comparison > section + section { border-inline-start: 0; }
   .comparison > section, .comparison .reading-text { display: block; }
   .comparison > section:not(.is-visible) { display: none; }
-  .comparison .comparison-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .comparison .reading-text { padding-inline: 0; }
   .comparison-passage + .comparison-passage { padding-block-start: 0; border-top: 0; }
   .comparison-passage:not(:last-child) { padding-block-end: 1.05em; }
 }
@@ -726,7 +770,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
 }
 @media print {
   :root, :root[data-theme="night"], :root[data-theme="system"]:is(.is-dark) { color-scheme: light; --paper: #fff; --ink: #000; --dim: #333; --rubric: #723021; }
-  .masthead, .sidebar, .reader-toolbar, .folio-footer, .text-button, dialog, .word-note, .comparison-picker, .book-actions { display: none !important; }
+  .masthead, .sidebar, .reader-toolbar, .folio-footer, .text-button, dialog, .word-note, .comparison-controls, .book-actions { display: none !important; }
   .layout { display: block; padding: 0; }
   .reader { padding: 0; }
   .reading-text { padding: .5rem 0; }

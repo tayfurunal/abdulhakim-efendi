@@ -36,7 +36,8 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     const margin = 10;
     const gap = 6;
     const toolbarBottom = toolbar?.getBoundingClientRect().bottom || 0;
-    const topLimit = Math.max(originY, Math.min(toolbarBottom, originY + height / 3));
+    const controlsBottom = reading.querySelector(".comparison-controls")?.getBoundingClientRect().bottom || 0;
+    const topLimit = Math.max(originY, Math.min(Math.max(toolbarBottom, controlsBottom), originY + height / 3));
     const visible = [...active.getClientRects()].filter((box) => box.bottom > topLimit && box.top < originY + height);
     const word = visible.find((box) => pointerY >= box.top && pointerY <= box.bottom) || visible[0];
     if (!word) {
