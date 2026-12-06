@@ -35,7 +35,7 @@ const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 const scanViewer = window.createArvasiScanViewer();
 const wordNotes = window.createReaderWordNotes($("reading"));
 const readingAnnotations = window.ARVASI_TEXT_ANNOTATIONS || { quran: {}, poems: {} };
-const workScans = Object.fromEntries(Object.entries(workPages).map(([work, pages]) => [work, pages.flatMap(leavesFor)]));
+const workScans = Object.fromEntries(Object.entries(workPages).map(([work, pages]) => [work, pages.flatMap(leavesFor).map(scanPage)]));
 let current;
 let toastTimeout;
 let searchMode = "all";
@@ -48,6 +48,10 @@ function element(tag, text, className) {
   if (text) node.textContent = text;
   if (className) node.className = className;
   return node;
+}
+
+function pageLabel(label = "") {
+  return label.replace(/^Matbu (?=s\. \d)/, "");
 }
 
 function address(id, mode, section, hit, work = null) {
@@ -327,8 +331,10 @@ function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem
   if (source.kind === "break") {
     paragraph.dir = "ltr";
     paragraph.lang = "tr";
+    paragraph.textContent = pageLabel(source.text);
+    return paragraph;
   }
-  if (script && !isOttoman && source.kind !== "break") {
+  if (script && !isOttoman) {
     paragraph.lang = script;
     paragraph.dir = "rtl";
     paragraph.classList.add("rtl-line");
@@ -550,6 +556,10 @@ function leavesFor(page) {
   return page.leaves || [{ id: page.id, ownerId: page.id, label: page.label, scan: page.scan, size: page.size }];
 }
 
+function scanPage(leaf) {
+  return { ...leaf, label: pageLabel(leaf.label) };
+}
+
 function navigateScan(leaf) {
   activeScanLeaf = leaf.id;
   setLocation(leaf.ownerId, "nusha");
@@ -572,7 +582,7 @@ function scanView() {
       section.id = current.hit;
       section.tabIndex = -1;
     }
-    section.append(scanViewer.createPreview(leaf, () => {
+    section.append(scanViewer.createPreview(scanPage(leaf), () => {
       activeScanLeaf = leaf.id;
       scanViewer.open(workScans[current.work], leaf.id, navigateScan);
     }));
@@ -582,7 +592,7 @@ function scanView() {
     const spread = element("button", "Karşılıklı iki sayfa", "text-button scan-spread-link");
     spread.type = "button";
     spread.addEventListener("click", () => {
-      scanViewer.open([{ id: page.id, label: "Matbu s. 10–11", scan: page.spread, size: [2420, 1695] }], page.id);
+      scanViewer.open([{ id: page.id, label: "s. 10–11", scan: page.spread, size: [2420, 1695] }], page.id);
     });
     container.append(spread);
   }
@@ -656,14 +666,14 @@ function renderPagination() {
         link.setAttribute("aria-disabled", "true");
       }
     }
-    $(buttonId).querySelector("strong").textContent = adjacent?.label || "";
+    $(buttonId).querySelector("strong").textContent = pageLabel(adjacent?.label);
   }
 }
 
 function initPageSelect(pages) {
   $("page-select").dataset.work = current.work;
   $("page-select").replaceChildren(...pages.map((entry) => {
-    const option = element("option", entry.label.replace("Matbu ", ""));
+    const option = element("option", pageLabel(entry.label));
     option.value = entry.id;
     return option;
   }));
@@ -719,7 +729,7 @@ function render() {
   $("subtitle").textContent = (opening && chapter.openingSubtitle) || chapter.subtitle;
   $("reply-byline").textContent = chapter.byline || "";
   $("reply-byline").hidden = !chapter.byline;
-  $("page-label").textContent = page.label;
+  $("page-label").textContent = pageLabel(page.label);
   document.title = chapter.title + " · " + authorName;
   renderToolbar();
   const content = mode === "karsilastir" ? comparisonView()
@@ -731,7 +741,7 @@ function render() {
 
 function renderNotes(page) {
   const detail = element("section", "", "notes-section");
-  detail.append(element("h3", chapterById.get(page.chapter).label + " · " + page.label));
+  detail.append(element("h3", chapterById.get(page.chapter).label + " · " + pageLabel(page.label)));
   detail.append(element("p", page.source || data.imprint));
   if (page.scan) detail.append(readerLink("Bu sayfanın matbu nüshası", page.id, "nusha"));
   if (page.latince?.credit) detail.append(element("p", page.latince.credit, "citation"));
@@ -825,7 +835,7 @@ function searchForPage(term) {
   const pages = current.work ? workPages[current.work] : data.pages;
   return pages.filter((entry) => leavesFor(entry).some((leaf) => leaf.label === label))
     .flatMap((page) => choices.filter((mode) => !page.scanOnly || mode === "nusha")
-      .map((mode) => resultLink(page, mode, "matbu-" + folio, label + " · " + modes[mode])));
+      .map((mode) => resultLink(page, mode, "matbu-" + folio, pageLabel(label) + " · " + modes[mode])));
 }
 
 function runSearch() {
@@ -835,7 +845,7 @@ function runSearch() {
   const pages = searchForPage(term);
   if (pages !== null) {
     results.replaceChildren(...pages);
-    summary.textContent = pages.length ? "Matbu sayfaya git" : "Bu numarada bir matbu sayfa yok.";
+    summary.textContent = pages.length ? "Sayfaya git" : "Bu numarada bir sayfa yok.";
     return;
   }
   if (term.length < 2) {
@@ -863,7 +873,7 @@ function runSearch() {
       preview.lang = "ota-Arab";
     }
     const anchor = line && "paragraf-" + entry.mode + "-" + line.index + (start ? "-" + start : "");
-    found.push(resultLink(entry.page, entry.mode, anchor, entry.page.label + " · " + modes[entry.mode], preview));
+    found.push(resultLink(entry.page, entry.mode, anchor, pageLabel(entry.page.label) + " · " + modes[entry.mode], preview));
   }
   results.replaceChildren(...found);
   summary.textContent = count === 0 ? "Eşleşme bulunamadı."
@@ -892,7 +902,7 @@ function renderResume() {
       link.hidden = !page || !Object.hasOwn(modes, saved?.mode);
       if (link.hidden) continue;
       link.href = address(page.id, saved.mode, section);
-      link.title = page.label + " · " + modes[saved.mode];
+      link.title = pageLabel(page.label) + " · " + modes[saved.mode];
     }
   }
 }
