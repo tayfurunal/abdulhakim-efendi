@@ -54,6 +54,7 @@ SUFFIXES = (
     "in", "ın", "un", "ün", "nde", "nda", "ne", "na", "de", "da", "te", "ta",
     "si", "sı", "su", "sü", "yi", "yı", "yu", "yü", "le", "la", "i", "ı", "u", "ü", "a", "e",
 )
+IZAFET_SUFFIXES = frozenset({"i", "ı", "u", "ü", "yi", "yı", "yu", "yü"})
 
 
 def latin_key(word):
@@ -112,6 +113,15 @@ def paragraph_text(line):
     return line if isinstance(line, str) else line["text"]
 
 
+def can_gloss_latin(line):
+    if isinstance(line, str):
+        return True
+    kind = line.get("kind")
+    return kind not in {"break", "epigraph", "basmala"} and (
+        kind != "script" or line.get("lang", "").endswith("-Latn")
+    )
+
+
 def text_words(lines, ottoman):
     words = []
     for index, line in enumerate(lines):
@@ -132,7 +142,7 @@ def text_words(lines, ottoman):
                 words.append(Word(index, match.start(), match.end(), value, arabic_key(value), True, quoted))
             elif not ottoman:
                 for part in value.split("-"):
-                    if part in {"i", "ı", "u", "ü", "yi", "yı", "yu", "yü"} and words and part != value.split("-")[0]:
+                    if part in IZAFET_SUFFIXES and words and part != value.split("-")[0]:
                         words[-1].suffix += "-" + part
                     else:
                         words.append(Word(index, match.start(), match.end(), part, latin_key(part), False))
@@ -279,7 +289,10 @@ def glosses(text, glossary, max_words):
                 final = key[-1]
                 for suffix in SUFFIXES:
                     if len(final) >= len(suffix) + 4 and final.endswith(suffix):
-                        note = glossary.get((*key[:-1], final[:-len(suffix)].rstrip("'")))
+                        stem = final[:-len(suffix)].rstrip("'")
+                        if suffix in IZAFET_SUFFIXES:
+                            stem = stem.removesuffix("-")
+                        note = glossary.get((*key[:-1], stem))
                         if note:
                             break
             if note:
@@ -344,7 +357,7 @@ def build(glossary_paths, review_path):
         modern_text = list(map(paragraph_text, modern))
         note_spans = {}
         for i, line in enumerate(modern):
-            if isinstance(line, dict) and line.get("kind") in {"break", "epigraph", "basmala", "script"}:
+            if not can_gloss_latin(line):
                 continue
             note_spans[i] = list(glosses(modern_text[i], glossary, max_words))
             for start, surface, note in note_spans[i]:
