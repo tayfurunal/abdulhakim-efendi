@@ -88,6 +88,7 @@ button:disabled, [aria-disabled="true"] { cursor: default; }
 ::selection { background: var(--chosen); color: var(--ink); }
 
 .masthead { border-bottom: 1px solid var(--rule); }
+:root[data-view="library"] .masthead { border-bottom: 0; }
 .masthead-inner, .layout {
   max-width: 93rem;
   margin-inline: auto;
@@ -100,21 +101,18 @@ button:disabled, [aria-disabled="true"] { cursor: default; }
   justify-content: space-between;
   gap: 1rem;
 }
-.brand {
-  display: inline-flex;
+:root[data-view="library"] .masthead-inner { min-height: 3.55rem; }
+.home-link {
+  display: none;
   align-items: center;
-  gap: .75rem;
-  font: 635 clamp(1.02rem, 2vw, 1.3rem)/1.12 var(--serif);
+  min-height: 44px;
+  color: var(--dim);
+  font: 580 .875rem/1.4 var(--sans);
   text-decoration: none;
 }
-.brand::before {
-  content: "";
-  align-self: stretch;
-  width: 2px;
-  background: var(--rubric);
-}
-.brand:hover { color: var(--rubric); }
-.mast-actions { display: flex; align-items: center; gap: .65rem; }
+:root[data-view]:not([data-view="library"]) .home-link { display: inline-flex; }
+.home-link:hover { color: var(--rubric); text-decoration: underline; }
+.mast-actions { display: flex; align-items: center; gap: .65rem; margin-inline-start: auto; }
 .mast-actions button {
   display: inline-flex;
   align-items: center;
@@ -196,9 +194,9 @@ h1 {
   --column-gutter: clamp(1rem, 4.8vw, 3.5rem);
   max-width: 73rem;
   margin-inline: auto;
-  padding-top: clamp(.35rem, 2vw, 1.5rem);
+  padding-top: clamp(.35rem, 1vw, .8rem);
 }
-.library-intro { margin-block-end: clamp(1.75rem, 4vw, 3rem); }
+.library-intro { margin-block-end: clamp(1.6rem, 3.2vw, 2.4rem); }
 .library-intro h1 { font-size: clamp(2.1rem, 4.25vw, 3.8rem); font-weight: 570; text-wrap: pretty; }
 .library-intro p {
   max-width: 64ch;
@@ -705,7 +703,6 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
 @media (max-width: 365px) {
   .masthead-inner { gap: .25rem; }
   .mast-actions button { gap: .35rem; padding-inline: .35rem; }
-  .brand { gap: .35rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .modes a, .mast-actions button, .tool-button, .primary-action, .chapter-link { transition: background-color .12s ease, color .12s ease; }
