@@ -102,15 +102,28 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "وابتغوا إليه الوسيلة",
             "Mâide Sûresi · 35. âyet"
           ]
-        ],
-        "8": [
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            22,
+            "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
+            "Mâide Sûresi · 35. âyet"
+          ]
+        ]
+      }
+    },
+    "5-b": {
+      "latince": {
+        "1": [
           [
             135,
             "وابتغوا إليه الوسيلة",
             "Mâide Sûresi · 35. âyet"
           ]
         ],
-        "9": [
+        "2": [
           [
             107,
             "كونوا مع الصادقين",
@@ -121,19 +134,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            22,
-            "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
-            "Mâide Sûresi · 35. âyet"
-          ]
-        ],
-        "8": [
-          [
             110,
             "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
             "Mâide Sûresi · 35. âyet"
           ]
         ],
-        "9": [
+        "2": [
           [
             95,
             "كُونُوا مَعَ الصَّادِقِينَ",
@@ -150,13 +156,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "ليس كمثله شيء",
             "Şûrâ Sûresi · 11. âyet"
           ]
-        ],
-        "11": [
-          [
-            383,
-            "واذكروا الله كثيراً",
-            "Enfâl Sûresi · 45. âyet / Cum‘a Sûresi · 10. âyet"
-          ]
         ]
       },
       "osmanlica": {
@@ -166,8 +165,21 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "لَيْسَ كَمِثْلِهِ شَيْءٌ",
             "Şûrâ Sûresi · 11. âyet"
           ]
-        ],
-        "11": [
+        ]
+      }
+    },
+    "6-b": {
+      "latince": {
+        "5": [
+          [
+            383,
+            "واذكروا الله كثيراً",
+            "Enfâl Sûresi · 45. âyet / Cum‘a Sûresi · 10. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "5": [
           [
             322,
             "وَاذْكُرُوا اللَّهَ كَثِيرًا",
@@ -274,13 +286,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "ولا تكن من الغافلين",
             "A‘râf Sûresi · 205. âyet"
           ]
-        ],
-        "13": [
-          [
-            37,
-            "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
-            "Mâide Sûresi · 35. âyet"
-          ]
         ]
       },
       "osmanlica": {
@@ -290,8 +295,21 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "ولا تكن من الغافلين",
             "A‘râf Sûresi · 205. âyet"
           ]
-        ],
-        "13": [
+        ]
+      }
+    },
+    "16-b": {
+      "latince": {
+        "4": [
+          [
+            37,
+            "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
+            "Mâide Sûresi · 35. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
           [
             32,
             "وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ",
@@ -308,8 +326,21 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ",
             "Âl-i İmrân Sûresi · 31. âyet"
           ]
-        ],
-        "7": [
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            1,
+            "إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ",
+            "Âl-i İmrân Sûresi · 31. âyet"
+          ]
+        ]
+      }
+    },
+    "17-b": {
+      "latince": {
+        "0": [
           [
             268,
             "وَكُونُوا مَعَ الصَّادِقِينَ",
@@ -323,14 +354,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       "osmanlica": {
-        "1": [
-          [
-            1,
-            "إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ",
-            "Âl-i İmrân Sûresi · 31. âyet"
-          ]
-        ],
-        "7": [
+        "0": [
           [
             224,
             "وَكُونُوا مَعَ الصَّادِقِينَ",
@@ -359,13 +383,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "كُونُوا",
             "Tevbe Sûresi · 119. âyet"
           ]
-        ],
-        "11": [
-          [
-            0,
-            "لَوْلَا أَنْ رَأَى بُرْهَانَ رَبِّهِ",
-            "Yûsuf Sûresi · 24. âyet"
-          ]
         ]
       },
       "osmanlica": {
@@ -379,18 +396,33 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             95,
             "كونوا",
             "Tevbe Sûresi · 119. âyet"
-          ],
+          ]
+        ]
+      }
+    },
+    "18-b": {
+      "latince": {
+        "4": [
           [
-            2263,
+            0,
+            "لَوْلَا أَنْ رَأَى بُرْهَانَ رَبِّهِ",
+            "Yûsuf Sûresi · 24. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            153,
             "لولا ان رأى برهان ربه",
             "Yûsuf Sûresi · 24. âyet"
           ]
         ]
       }
     },
-    "20": {
+    "20-b": {
       "latince": {
-        "17": [
+        "5": [
           [
             0,
             "فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا",
@@ -401,16 +433,16 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            2490,
+            1158,
             "فتمثل لها بشرا سويا",
             "Meryem Sûresi · 17. âyet"
           ]
         ]
       }
     },
-    "21": {
+    "21-b": {
       "latince": {
-        "14": [
+        "6": [
           [
             0,
             "وَلَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَى",
@@ -419,7 +451,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       "osmanlica": {
-        "1": [
+        "0": [
           [
             603,
             "ليس للانسان الاماسعى",
@@ -428,9 +460,9 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       }
     },
-    "26": {
+    "26-b": {
       "latince": {
-        "7": [
+        "2": [
           [
             1,
             "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
@@ -454,7 +486,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       "osmanlica": {
-        "7": [
+        "2": [
           [
             1,
             "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
@@ -506,13 +538,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "وَاذْكُرْ رَبَّكَ فِي نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ الْجَهْرِ مِنَ الْقَوْلِ بِالْغُدُوِّ وَالْآصَالِ",
             "A‘râf Sûresi · 205. âyet"
           ]
-        ],
-        "8": [
-          [
-            1,
-            "ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً] [إِنَّهُ لَا يُحِبُّ الْمُعْتَدِينَ",
-            "A‘râf Sûresi · 55. âyet"
-          ]
         ]
       },
       "osmanlica": {
@@ -522,8 +547,21 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "وَاذْكُرْ رَبَّكَ فِي نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ الْجَهْرِ مِنَ الْقَوْلِ بِالْغُدُوِّ وَالْآصَالِ",
             "A‘râf Sûresi · 205. âyet"
           ]
-        ],
-        "10": [
+        ]
+      }
+    },
+    "29-b": {
+      "latince": {
+        "2": [
+          [
+            1,
+            "ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً] [إِنَّهُ لَا يُحِبُّ الْمُعْتَدِينَ",
+            "A‘râf Sûresi · 55. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
           [
             0,
             "ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً إِنَّهُ لَا يُحِبُّ الْمُعْتَدِينَ",
@@ -540,13 +578,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "وأعدوا لهم",
             "Enfâl Sûresi · 60. âyet"
           ]
-        ],
-        "8": [
-          [
-            599,
-            "وإنا له لحافظون",
-            "Hicr Sûresi · 9. âyet"
-          ]
         ]
       },
       "osmanlica": {
@@ -556,8 +587,21 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "واعدوا لهم",
             "Enfâl Sûresi · 60. âyet"
           ]
-        ],
+        ]
+      }
+    },
+    "31-b": {
+      "latince": {
         "2": [
+          [
+            599,
+            "وإنا له لحافظون",
+            "Hicr Sûresi · 9. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
           [
             739,
             "وانا له لحا\nفظون",
@@ -574,13 +618,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Elem neşrah leke",
             "İnşirâh Sûresi · 1. âyet"
           ]
-        ],
-        "7": [
-          [
-            180,
-            "Elem neşrah leke",
-            "İnşirâh Sûresi · 1. âyet"
-          ]
         ]
       },
       "osmanlica": {
@@ -590,8 +627,21 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "الم نشرح لك",
             "İnşirâh Sûresi · 1. âyet"
           ]
-        ],
-        "7": [
+        ]
+      }
+    },
+    "40-b": {
+      "latince": {
+        "0": [
+          [
+            180,
+            "Elem neşrah leke",
+            "İnşirâh Sûresi · 1. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
           [
             168,
             "الم نشرح لك",
@@ -806,7 +856,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     },
     "riyaz-32": {
       "latince": {
-        "5": [
+        "2": [
           [
             0,
             "إن الذين قالوا ربنا الله ثم استقاموا تتنزل عليهم الملائكة ألا تخافوا ولا تحزنوا وأبشروا بالجنة التي كنتم توعدون",
@@ -1316,9 +1366,9 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Zâriyât sûresi, 21. âyet"
           ]
         ],
-        "7": [
+        "6": [
           [
-            0,
+            15,
             "رجال لا تلهيهم تجارة ولا بيع عن ذكر الله",
             "Nûr sûresi, 37. âyet"
           ]
@@ -1327,7 +1377,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            454,
+            456,
             "وفي أنفسكم أفلا تبصرون",
             "Zâriyât sûresi, 21. âyet"
           ]
@@ -1703,44 +1753,44 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     }
   },
   "poems": {
-    "6": {
-      "6": [
+    "6-b": {
+      "0": [
         "Hûb kardan ez pür kardan est.",
         "Zikir, tekrar ede ede güzelleşir."
       ],
-      "8": [
+      "2": [
         "Zikr gu zikr tâ turâ cânest / pâki-yi dil zi-zikr-i Rahmânest.",
         "Zikret, zikret, canın sende oldukça.\nGönül Rahmân’ı anmakla arınır."
       ],
-      "10": [
+      "4": [
         "Herçi cüz-i zikr-i Hudâ-yı ahsenest / ger şeker horden buved cân kendenest.",
         "Hakk’ı anmaktan başka ne varsa,\nşeker yemek bile olsa, can çekişmektir."
       ],
-      "12": [
+      "6": [
         "Bes konem bes, zîrekânrâ în besest / bâng-i dû kerdem eger der deh kesest.",
         "Yeter, susayım artık. Anlayana bu kadarı yeter.\nKöyde kimse varsa iki kez seslendim."
       ]
     },
-    "10": {
-      "8": [
+    "10-b": {
+      "3": [
         "بر لب افتاده زبان سگم و تشنه‌لب\nآرزومند نمی از بحر احسان توام",
         "Dilim dışarı sarkmış, susuz bir köpeğim.\nİhsan denizinden bir çiy damlası dilerim."
       ]
     },
-    "11": {
-      "11": [
+    "11-b": {
+      "4": [
         "مر كرا روی به بهبود نداشت\nديدن روی نبی سود نداشت",
         "Yüzünü iyiliğe çevirmeyene\nPeygamber’in yüzünü görmek de fayda vermez."
       ]
     },
-    "15": {
-      "10": [
+    "15-b": {
+      "4": [
         "از خدا جوییم توفیق ادب / بی‌ادب محروم ماند از لطف رب\nبی‌ادب تنها نه خود را داشت بد / بلکه آتش در همه آفاق زد",
         "Edebi gözetebilmek için Allah’tan yardım dileyelim.\nEdepsiz, Rabbin lütfundan yoksun kalır.\nEdepsiz, kendi başını belâya sokar,\ndört bir yanı da ateşe verir."
       ]
     },
-    "22": {
-      "11": [
+    "22-b": {
+      "5": [
         "این دولتیست کنون تا کرا دهند",
         "Bu saâdet şimdi kime nasip olur?"
       ]
@@ -1749,12 +1799,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "2": [
         "ولو نظر الندمان ختم إنائها\nلأسكرهم من دونها ذلك الختم",
         "Şarap meclisindekiler kabın mührüne bir baksalar,\no mühür onları şarabı içmeden de sarhoş ederdi."
-      ],
-      "7": [
+      ]
+    },
+    "23-b": {
+      "1": [
         "همه شیران جهان بسته این سلسله را\nروبه از حیله چه‌سان بگسلد این سلسله را\nقاصری گر کند این طایفه را طعن و قصور\nحاش لله که برآرم به زبان این گله را",
         "Dünyanın bütün arslanları bu zincire bağlı.\nTilki bu zinciri hileyle nasıl koparsın?\nDar görüşlü biri bu topluluğu yerip onda kusur bulsa da\nAllah korusun, bu sitemi dilime almam."
       ],
-      "9": [
+      "3": [
         "چراغی را که ایزد برفروزد\nهر آن کسی پف کند ریشش بسوزد",
         "Allah’ın yaktığı kandili kim üfleyip söndürmeye kalksa,\nkendi sakalı tutuşur."
       ]
@@ -1765,12 +1817,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "Ey cân, gizli zikir yolunun erleri büyüktür.\nOnların rehberi Sıddîk-ı Ekber’dir."
       ]
     },
-    "35": {
-      "15": [
+    "35-b": {
+      "1": [
         "با خودی کفر، بی‌خودی دین است",
         "Benliğe tutunmak küfür, benlikten geçmek dindir."
       ],
-      "19": [
+      "5": [
         "دائم همه جا با همه کس در همه کار\nمیدان نهان گوشهٔ چشم جانب یار\nاز درون شو آشنا و ز بیرون بیگانه‌وش\nاینچنین زیبا روش کم می‌بود اندر جهان",
         "Her vakit, her yerde, herkesle, her işte\ngöz ucun gizlice yâre dönük olsun.\nİçten âşinâ ol, dışarıdan yabancı görün.\nBöylesi güzel bir yol dünyada ender bulunur."
       ]
@@ -1831,8 +1883,8 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     },
     "riyaz-7": {
       "0": [
-        "Bu kavm-i çeşm-i vahdet-bîn azm ü ibtisârında / Cihândır bir tecellî-hâne, nûr-ı Hû ilkâdır",
-        "Vahdeti basiretle gören bu topluluğa göre cihan bir tecellîgâhtır. Oraya düşen, Hakk’ın nurudur."
+        "Bu kavm-i çeşm-i vahdet-bîn azm ü ibtisârında / Cihândır bir tecellî-hâne-i nûr-ı Hû (el-Kâdir).",
+        "Vahdeti gören bu topluluğun nazarında cihan, Kâdir olan Allah’ın nuruna bir tecellîgâhtır."
       ],
       "1": [
         "Değil da‘vâ-nümâ-yı în ü ân ehl-i safâ zîrâ / Tasavvuf ketm-i esrâr-ı me‘ânî, terk-i da‘vâdır",
@@ -1895,6 +1947,16 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "5": [
         "Ey dil çi hemîşe gird-i künheş gerdî / Tersem ki be-sûzed per ü bâl-i men ü tü",
         "Ey gönül, niçin hep O’nun künhü etrafında dönersin? Korkarım ki senin de benim de kanadımız yanar."
+      ]
+    },
+    "riyaz-110": {
+      "2": [
+        "همچو نابینا مبر هر سوی دست\nبا تو در زیر گلیم است هر چه هست",
+        "Kör gibi her yana el uzatma. Aradığın ne varsa kilimin altında, senin yanındadır."
+      ],
+      "5": [
+        "از درون شو آشنا و از برون بیگانه‌وش\nاین چنین زیبا روش کم می‌بود اندر جهان",
+        "İçinden dost ol, dışından yabancı gibi görün. Böylesine güzel bir yol dünyada az bulunur."
       ]
     }
   },

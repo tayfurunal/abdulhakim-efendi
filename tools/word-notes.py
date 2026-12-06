@@ -43,6 +43,7 @@ FREQUENT = {
     "نعنى": {"yani"}, "يعنى": {"yani"}, "كبى": {"gibi"}, "كبي": {"gibi"},
     "وجود": {"vücud", "vücut"}, "اولان": {"olan"}, "اولور": {"olur"}, "حق": {"hak", "hakk"},
     "ائمه": {"eimme", "e'imme"}, "ختم": {"hatm", "hatim"}, "خواجگان": {"hacegan", "hvacegan"},
+    "اضاعه": {"izâ‘a"},
 }
 SUFFIXES = (
     "lerinden", "larından", "lerine", "larına", "lerinin", "larının", "lerden", "lardan",
@@ -57,6 +58,9 @@ SUFFIXES = (
 
 def latin_key(word):
     return unicodedata.normalize("NFC", word).replace("I", "ı").replace("İ", "i").lower().translate(TURKISH).strip("'")
+
+
+LATIN_BASIC = frozenset(map(latin_key, ("Râbıta", "Râbıta-i şerîfe", "Zikr", "Zikir", "Dua", "Namaz", "Hadis", "Âyet")))
 
 
 def arabic_key(word):
@@ -81,7 +85,10 @@ def arabic_skeletons(word):
     for index, char in enumerate(spelling):
         sound = CONSONANTS.get(char, "")
         silent = char in "وي" or (char == "ه" and index >= len(spelling) - 3)
-        choices = ("", sound) if silent else (sound,)
+        if char == "ض":
+            choices = ("d", "z")
+        else:
+            choices = ("", sound) if silent else (sound,)
         result = {prefix + tail for prefix in result for tail in choices}
     return result | {s[:-1] + "n" for s in result if s.endswith("k")}
 
@@ -282,6 +289,34 @@ def glosses(text, glossary, max_words):
         start = past if note else start + 1
 
 
+def word_notes_for_span(matches, original, modern, note_spans):
+    """Project a glossary phrase only where every word has a contiguous source match."""
+    by_start = {(target[0].line, target[0].start): index for index, (_, _, target) in enumerate(matches)}
+    phrases = {}
+    for line, spans in note_spans.items():
+        for start, surface, (_, meaning) in spans:
+            first = by_start.get((line, start))
+            if first is None:
+                continue
+            stop = start + len(surface)
+            source_start, source, target = matches[first]
+            source_end = source_start + len(source)
+            last = first
+            while target[-1].end < stop and last + 1 < len(matches):
+                next_start, next_source, next_target = matches[last + 1]
+                if (next_start != source_end or next_source[0].line != source[0].line or next_target[0].line != line
+                    or not modern[line][target[-1].end:next_target[0].start].isspace()
+                    or not original[source[0].line][source[-1].end:next_source[0].start].isspace()):
+                    break
+                source_end += len(next_source)
+                source = [*source, *next_source]
+                target = next_target
+                last += 1
+            if target[-1].line == line and target[-1].end == stop:
+                phrases[first] = (last, source, surface, meaning)
+    return phrases
+
+
 def build(glossary_paths, review_path):
     corpus = json.loads((ROOT / "dist/corpus.js").read_text().removeprefix("window.ARVASI = ").strip().removesuffix(";"))
     riyaz = ROOT / "dist/riyaz.js"
@@ -305,12 +340,24 @@ def build(glossary_paths, review_path):
         page_id = page["id"]
         original = page["osmanlica"]["text"]
         modern = page["latince"]["text"]
+        original_text = list(map(paragraph_text, original))
+        modern_text = list(map(paragraph_text, modern))
+        note_spans = {}
+        for i, line in enumerate(modern):
+            if isinstance(line, dict) and line.get("kind") in {"break", "epigraph", "basmala", "script"}:
+                continue
+            note_spans[i] = list(glosses(modern_text[i], glossary, max_words))
+            for start, surface, note in note_spans[i]:
+                if latin_key(note[0]) not in LATIN_BASIC:
+                    record("latince", page_id, i, start, surface, note)
+
         ottoman = text_words(original, True)
         latin = text_words(modern, False)
         matches = align(ottoman, latin)
         source_is_ocr = page["osmanlica"]["status"] == "ocr"
         covered = set()
         untranscribed = set()
+        aligned = []
         candidates[page_id] = (ottoman, covered, untranscribed)
         for index, (begin, end, latin_start, latin_end, score) in enumerate(matches):
             source = ottoman[begin:end]
@@ -320,37 +367,52 @@ def build(glossary_paths, review_path):
                 continue
             if any(w.quoted for w in source) or (source_is_ocr and score < 3.6) or not supported(matches, index):
                 continue
-            line = source[0].line
-            left, right = source[0].start, source[-1].end
-            surface = paragraph_text(original[line])[left:right]
-            if len(source) > 1 and not all(c.isspace() for c in paragraph_text(original[line])[source[0].end:source[-1].start]):
+            if len(source) > 1 and not original_text[source[0].line][source[0].end:source[-1].start].isspace():
                 continue
-            reading = " ".join(w.surface + w.suffix for w in target).rstrip("’")
-            record("osmanlica", page_id, line, left, surface, (reading,))
+            aligned.append((begin, source, target))
             covered.update(range(begin, end))
             if len(source) == len(target) == 1 and score >= 5:
-                observations[source[0].key][reading] += 1
-            review.append(f"{page_id}\t{line}\t{surface}\t{reading}\t{score}")
+                observations[source[0].key][target[0].surface + target[0].suffix] += 1
 
-        for i, line in enumerate(modern):
-            if isinstance(line, dict) and line.get("kind") in {"break", "epigraph", "basmala", "script"}:
+        phrases = word_notes_for_span(aligned, original_text, modern_text, note_spans)
+        consumed = -1
+        for index, (_, source, target) in enumerate(aligned):
+            if index <= consumed:
                 continue
-            for start, surface, note in glosses(paragraph_text(line), glossary, max_words):
-                record("latince", page_id, i, start, surface, note)
+            if index in phrases:
+                consumed, source, reading, meaning = phrases[index]
+                note = (reading, meaning)
+            else:
+                reading = " ".join(w.surface + w.suffix for w in target).rstrip("’")
+                note = (reading,)
+                for start, surface, (_, meaning) in glosses(reading, glossary, max_words):
+                    if start == 0 and surface == reading:
+                        note = (reading, meaning)
+            line, left = source[0].line, source[0].start
+            surface = original_text[line][left:source[-1].end]
+            record("osmanlica", page_id, line, left, surface, note)
+            review.append(f"{page_id}\t{line}\t{surface}\t{reading}")
 
     known = {}
     for key, evidence in observations.items():
-        if len({latin_key(reading) for reading in evidence}) == 1 and sum(evidence.values()) >= 3:
+        if len({latin_key(reading) for reading in evidence}) == 1 and sum(evidence.values()) >= 2:
             known[key] = evidence.most_common(1)[0][0]
+    unambiguous = {key: next(iter(readings)) for key, readings in FREQUENT.items() if len(readings) == 1}
+    for key, reading in unambiguous.items():
+        known.setdefault(key, reading)
 
     for page_id, (words, covered, untranscribed) in candidates.items():
         for i, word in enumerate(words):
-            if i in covered or i in untranscribed or word.quoted or word.key not in known or len(word.key) < 3:
+            if i in covered or i in untranscribed or word.quoted or word.key not in known:
+                continue
+            if len(word.key) < 3 and word.key not in unambiguous:
                 continue
             if not ({i - 1, i + 1} & covered):
                 continue
             reading = known[word.key]
-            record("osmanlica", page_id, word.line, word.start, word.surface, (reading,))
+            inferred = next((note[1] for left, surface, note in glosses(reading, glossary, max_words)
+                             if left == 0 and surface == reading), None)
+            record("osmanlica", page_id, word.line, word.start, word.surface, (reading, inferred) if inferred else (reading,))
             review.append(f"{page_id}\t{word.line}\t{word.surface}\t{reading}\tkayıtlı")
 
     for variants in records.values():

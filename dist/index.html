@@ -4,24 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9f8f4">
-  <meta name="description" content="Seyyid Abdülhakîm-i Arvâsî Hazretleri’nin Râbıta-i Şerîfe Risâlesi ve er-Riyâzü’t-Tasavvufiyye’si. Latin harfli metin, Osmanlıca ve basılı nüsha.">
-  <title>Râbıta-i Şerîfe Risâlesi · Seyyid Abdülhakîm-i Arvâsî</title>
+  <meta name="description" content="Seyyid Abdülhakîm-i Arvâsî Hazretleri’nin Râbıta-i Şerîfe Risâlesi ve er-Riyâzü’t-Tasavvufiyye’si. Latin harfli metin, Osmanlıca ve matbu nüsha.">
+  <title>Seyyid Abdülhakîm-i Arvâsî Hazretleri · Eserler</title>
   <link rel="icon" href="muhur.png">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
   <link rel="stylesheet" href="scan-viewer.css?v=10">
-  <script src="corpus.js?v=22" defer></script>
-  <script src="riyaz.js?v=2" defer></script>
-  <script src="word-notes.js?v=23" defer></script>
-  <script src="text-annotations.js?v=23" defer></script>
+  <script src="corpus.js?v=23" defer></script>
+  <script src="riyaz.js?v=3" defer></script>
+  <script src="word-notes.js?v=24" defer></script>
+  <script src="text-annotations.js?v=24" defer></script>
   <script src="word-reader.js?v=12" defer></script>
   <script src="scan-viewer.js?v=10" defer></script>
-  <script src="reader.js?v=17" defer></script>
+  <script src="reader.js?v=18" defer></script>
 </head>
 <body>
   <a class="skip" href="#okur">İçeriğe geç</a>
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="brand" href="?" data-reader aria-label="Seyyid Abdülhakîm-i Arvâsî, ana sayfa">Seyyid Abdülhakîm-i Arvâsî</a>
+      <a class="brand" href="?" data-reader aria-label="Seyyid Abdülhakîm-i Arvâsî Hazretleri, ana sayfa">Seyyid Abdülhakîm-i Arvâsî Hazretleri</a>
       <nav class="mast-actions" aria-label="Site araçları">
         <button id="contents-toggle" type="button" class="mast-button contents-toggle" aria-haspopup="dialog" aria-controls="contents-dialog" hidden><span class="ui-icon list-icon" aria-hidden="true"></span><span>İçindekiler</span></button>
         <button id="search-open" type="button" class="mast-button mast-search" aria-keyshortcuts="Meta+K Control+K"><span class="ui-icon search-icon" aria-hidden="true"></span><span>Ara</span></button>
@@ -34,27 +34,61 @@
         <nav id="contents" class="contents" aria-label="İçindekiler">
           <h2>İçindekiler</h2>
           <div id="chapter-list"></div>
-          <a id="overview-link" class="chapter-link overview-link" href="?" data-reader>Eser hakkında</a>
+          <a id="overview-link" class="chapter-link overview-link" href="?eser=rabita" data-reader>Eser hakkında</a>
         </nav>
       </div>
     </aside>
     <main id="okur" class="reader" tabindex="-1">
-      <nav id="work-navigation" class="work-navigation" aria-label="Eserler">
-        <a href="?" data-reader data-work="rabita">Râbıta-i Şerîfe Risâlesi</a>
+      <nav id="work-navigation" class="work-navigation" aria-label="Eserler" hidden>
+        <a href="?" data-reader>Ana sayfa</a>
+        <a href="?eser=rabita" data-reader data-work="rabita">Râbıta-i Şerîfe Risâlesi</a>
         <a href="?eser=riyaz" data-reader data-work="riyaz">er-Riyâzü’t-Tasavvufiyye</a>
       </nav>
-      <article id="overview" class="overview" aria-labelledby="overview-title">
+      <section id="library" class="library" aria-labelledby="library-title">
+        <h1 id="library-title">Eserler</h1>
+        <div class="library-works">
+          <article class="library-work" aria-labelledby="library-rabita-title">
+            <div class="library-work-title">
+              <h2 id="library-rabita-title"><a href="?eser=rabita" data-reader>Râbıta-i Şerîfe Risâlesi</a></h2>
+              <p class="library-arabic" lang="ota-Arab" dir="rtl">رابطه شريفه</p>
+            </div>
+            <p class="library-summary">Risâle, râbıtanın mahiyetini ve dayanaklarını anlatır. Nüshada Nakşibendiyye âdâbına dair mektuplarla Hatm-i Hâcegân da yer alır.</p>
+            <div class="library-actions">
+              <a href="?sayfa=9&amp;tip=latince" class="primary-action" data-reader>Oku</a>
+              <a href="?eser=rabita#rabita-contents" class="secondary-action" data-reader>İçindekiler</a>
+              <a href="?sayfa=9&amp;tip=nusha" class="secondary-action" data-reader>Matbu nüsha</a>
+            </div>
+            <a class="library-resume" id="library-rabita-resume" data-reader hidden>Kaldığın yerden oku</a>
+          </article>
+          <article class="library-work" aria-labelledby="library-riyaz-title">
+            <div class="library-work-title">
+              <h2 id="library-riyaz-title"><a href="?eser=riyaz" data-reader>er-Riyâzü’t-Tasavvufiyye</a></h2>
+              <p class="library-arabic" lang="ar" dir="rtl">الرياض التصوفية</p>
+            </div>
+            <p class="library-summary riyaz-summary">Seyyid Abdülhakîm Hazretleri, tasavvufun menşeini ve sûfîlerin kullandığı ıstılahları anlatır. Velâyet ve tevhid bahislerini vahdet-i vücûd meselesiyle tamamlar.</p>
+            <div class="library-actions">
+              <a href="?sayfa=riyaz-6&amp;tip=latince" class="primary-action" data-reader>Oku</a>
+              <a href="?eser=riyaz#riyaz-contents" class="secondary-action" data-reader>İçindekiler</a>
+              <a href="?sayfa=riyaz-6&amp;tip=nusha" class="secondary-action" data-reader>Matbu nüsha</a>
+            </div>
+            <a class="library-resume" id="library-riyaz-resume" data-reader hidden>Kaldığın yerden oku</a>
+          </article>
+        </div>
+      </section>
+      <article id="overview" class="overview" aria-labelledby="overview-title" hidden>
         <header class="book-intro">
           <p class="eyebrow">Seyyid Abdülhakîm-i Arvâsî Hazretleri</p>
           <h1 id="overview-title">Râbıta-i Şerîfe Risâlesi</h1>
           <p class="book-subtitle" id="overview-subtitle"></p>
           <div class="book-actions">
-            <a href="?sayfa=9&amp;tip=latince" class="primary-action" data-reader>Risâleyi oku</a>
-            <a href="?sayfa=3&amp;tip=latince" class="secondary-action" id="resume-reading" data-reader hidden>Kaldığın yerden oku</a>
+            <a href="?sayfa=9&amp;tip=latince" class="primary-action" data-reader>Oku</a>
+            <a href="?eser=rabita#rabita-contents" class="secondary-action" data-reader>İçindekiler</a>
+            <a href="?sayfa=9&amp;tip=nusha" class="secondary-action" data-reader>Matbu nüsha</a>
+            <a class="library-resume" id="resume-reading" data-reader hidden>Kaldığın yerden oku</a>
           </div>
         </header>
         <section class="overview-note" aria-labelledby="overview-note-title">
-          <h2 id="overview-note-title">Risâle hakkında</h2>
+          <h2 id="overview-note-title">Eser hakkında</h2>
           <p>Seyyid Abdülhakîm-i Arvâsî Hazretleri, Seyyid Hasan Efendi’ye 22 Haziran 1925’te yazdığı mektupta Kâşgarî Dergâhı’nda cuma günleri Hatm-i Hâcegân’a yüz kadar kişinin iştirâk ettiğini bildirir. Bu meclislere devam edenlerin ısrarıyla tarîkat âdâbına dair iki risâle hazırlamıştı. <em>Râbıta-i Şerîfe</em> bunlardan biridir.</p>
           <p>Râbıta bahsi Tevbe sûresinin 119. âyetiyle açılır. Seyyid Abdülhakîm Hazretleri, râbıtayı müridin kâmil bir mürşide kalben bağlanması ve onun sûretini huzûrunda olduğu gibi gıyâbında da hayalinde tutması diye tarif eder. Müridin Hakk’tan vâsıtasız feyz alacak hâle geldiğinde râbıtayı bırakacağını, mürşidine muhabbet ve nisbetini ise muhafaza edeceğini söyler.</p>
           <p>Kendisine râbıta edilen mürşidde aranacak vasıfları anlatırken Mevlânâ Hâlid-i Bağdâdî Hazretleri’ni misal verir. Mevlânâ Hâlid, ancak şeyhi Abdullah-ı Dehlevî’nin emri üzerine müridlerine kendisine râbıta etmelerini söylemiştir. Halîfelerinden birine bu hususta yazdığı mektup da risâlede yer alır.</p>
@@ -64,34 +98,21 @@
             <li>Fuâd Âsım Arvâs ve Şaban Er, <cite>Seyyid Abdülhakîm-i Arvâsî</cite>, 2018, s. 346–350, 659, 664, 670–671, 836–837.</li>
           </ul>
         </section>
-        <section class="overview-catalog" aria-labelledby="overview-contents">
+        <section class="overview-catalog" id="rabita-contents" aria-labelledby="overview-contents" tabindex="-1">
           <h2 id="overview-contents">İçindekiler</h2>
-          <dl class="overview-index">
-            <div>
-              <dt><a href="?sayfa=3&amp;tip=latince" data-reader>Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektûb</a><small><time datetime="1923-05-31">31 Mayıs 1339</time></small></dt>
-              <dd>Mübtedîler İçin Tarîkat-ı Aliyye-i Nakşıbendiyye’nin Âdâbını Beyân Eden Bir Mektub</dd>
-            </div>
-            <div>
-              <dt><a href="?sayfa=cevap&amp;tip=latince" data-reader>Ehıbbâdan bir zâtın bu mektûba cevâbı</a><small><time datetime="1923-06-10">10 Haziran 1339</time></small></dt>
-              <dd>Said Efendi</dd>
-            </div>
-            <div>
-              <dt><a href="?sayfa=9&amp;tip=latince" data-reader>Râbıta-i Şerîfe Risâlesi</a><small>s. 14–75</small></dt>
-              <dd><details class="section-index" id="overview-sections" hidden><summary>Risâlenin bölümleri</summary></details></dd>
-            </div>
-            <div><dt><a href="?sayfa=40&amp;tip=latince" data-reader>Hatm-i Hâcegân</a><small>s. 76–80</small></dt><dd>Hatm-i Hâcegân’ın icrâsı ve Silsile-i Şerîfe.</dd></div>
-          </dl>
+          <div id="rabita-overview-sections"></div>
         </section>
       </article>
       <article id="riyaz-overview" class="overview" aria-labelledby="riyaz-overview-title" hidden>
         <header class="book-intro">
           <p class="eyebrow">Seyyid Abdülhakîm-i Arvâsî Hazretleri</p>
           <h1 id="riyaz-overview-title">er-Riyâzü’t-Tasavvufiyye</h1>
-          <p class="book-subtitle">Tasavvufun menşeine, sûfîlerin ıstılahlarına ve tevhîdin mertebelerine dâir bir eserdir.</p>
+          <p class="book-subtitle" id="riyaz-subtitle"></p>
           <div class="book-actions">
-            <a href="?sayfa=riyaz-6&amp;tip=latince" class="primary-action" data-reader>Eseri oku</a>
-            <a href="?sayfa=riyaz-title&amp;tip=nusha" class="secondary-action" data-reader>Basılı nüsha</a>
-            <a class="secondary-action" id="riyaz-resume-reading" data-reader hidden>Kaldığın yerden oku</a>
+            <a href="?sayfa=riyaz-6&amp;tip=latince" class="primary-action" data-reader>Oku</a>
+            <a href="?eser=riyaz#riyaz-contents" class="secondary-action" data-reader>İçindekiler</a>
+            <a href="?sayfa=riyaz-6&amp;tip=nusha" class="secondary-action" data-reader>Matbu nüsha</a>
+            <a class="library-resume" id="riyaz-resume-reading" data-reader hidden>Kaldığın yerden oku</a>
           </div>
         </header>
         <section class="overview-note" aria-labelledby="riyaz-note-title">
@@ -103,7 +124,7 @@
             <li>Osman Gördebil, <cite>Abdülhakîm Arvâsî’nin er-Riyâzü’t-Tasavvufiyye İsimli Eseri</cite>, Selçuk Üniversitesi, 2011, s. 37, 40–42.</li>
           </ul>
         </section>
-        <section class="overview-catalog" aria-labelledby="riyaz-contents-title">
+        <section class="overview-catalog" id="riyaz-contents" aria-labelledby="riyaz-contents-title" tabindex="-1">
           <h2 id="riyaz-contents-title">İçindekiler</h2>
           <div id="riyaz-overview-sections"></div>
         </section>
@@ -119,7 +140,7 @@
           <nav id="modes" class="modes" aria-label="Okuma biçimi">
             <a data-mode="latince" href="?sayfa=9&amp;tip=latince">Latin harfleri</a>
             <a data-mode="osmanlica" href="?sayfa=9&amp;tip=osmanlica">Osmanlıca</a>
-            <a data-mode="nusha" href="?sayfa=9&amp;tip=nusha">Basılı nüsha</a>
+            <a data-mode="nusha" href="?sayfa=9&amp;tip=nusha">Matbu nüsha</a>
             <a data-mode="karsilastir" href="?sayfa=9&amp;tip=karsilastir">Karşılaştır</a>
           </nav>
           <div class="tools" aria-label="Okuma araçları">
@@ -141,7 +162,7 @@
             </div>
           </header>
           <div id="reading"></div>
-          <noscript><p class="no-script">Okuma görünümleri için JavaScript gerekir. <a href="nusha/09-r.webp">Basılı nüshanın ilk sayfasını aç</a>.</p></noscript>
+          <noscript><p class="no-script">Okuma görünümleri için JavaScript gerekir. <a href="nusha/09-r.webp">Matbu nüshanın ilk sayfasını aç</a>.</p></noscript>
           <nav class="folio-footer" id="pagination" aria-label="Sonraki veya önceki nüsha sayfası">
             <a id="previous" class="page-action" rel="prev"><span>Önceki sayfa</span><strong></strong></a>
             <a id="next" class="page-action" rel="next"><span>Sonraki sayfa</span><strong></strong></a>
