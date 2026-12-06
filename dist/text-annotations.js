@@ -2717,6 +2717,13 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "title": "Şeyh Ebü’l-Hasan eş-Şâzelî",
         "translation": "Velîlerden kimi, vefatından sonra sâdık müridine sağlığındakinden daha çok fayda verir. Allah Teâlâ, kullarından bazılarının işini velîlerinden birinin rûhâniyeti vasıtasıyla üstlenir. O velî vefat edip kabrinde bulunsa bile müridini terbiye eder. Müridi de onun sesini kabirden işitir. Nitekim Ebü’l-Hasan el-Harakānî ile şeyhi Ebû Yezîd el-Bistâmî arasında böyle olmuştur."
       }
+    ],
+    "11-b": [
+      {
+        "text": "فَلَا تَكُنْ مِنَ الْغَافِلِينَ فَإِنَّ هَذَا مِنْ مَزَالِقِ الْأَقْدَامِ",
+        "title": "Tercüme",
+        "translation": "Gafillerden olma. Zira bu meselede insanın ayağı kolayca kayabilir."
+      }
     ]
   }
 };

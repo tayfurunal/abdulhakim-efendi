@@ -327,6 +327,7 @@ function combineReferences(verses, revisions = [], translations = []) {
 function quotationReferences(sourceText, quotations = []) {
   return quotations.flatMap(({ anchor, text, title, translation }) => {
     const surface = sourceText.includes(text) ? text : anchor;
+    if (!surface) return [];
     const start = sourceText.indexOf(surface);
     return start < 0 ? [] : [[start, surface, translation, title]];
   });
