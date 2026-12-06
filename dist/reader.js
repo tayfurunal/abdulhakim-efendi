@@ -764,7 +764,6 @@ function render() {
       $("overview-subtitle").textContent = chapterById.get("rabita").openingSubtitle;
       $("rabita-overview-sections").replaceChildren(rabitaContents("latince"));
     } else if (work === "riyaz" && !$("riyaz-overview-sections").children.length) {
-      $("riyaz-subtitle").textContent = document.querySelector(".riyaz-summary").textContent;
       const catalog = $("riyaz-overview-sections");
       catalog.append(sectionLinks("latince", "riyaz"));
       for (const [label, first, last] of [
