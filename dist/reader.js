@@ -368,8 +368,13 @@ function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem
   return paragraph;
 }
 
-function ottomanParagraphs(line, references) {
-  if (typeof line !== "string" || line.length < 800) return [{ line, offset: 0 }];
+function ottomanParagraphs(line, references, cuts = []) {
+  if (typeof line !== "string") return [{ line, offset: 0 }];
+  if (cuts.length) {
+    const starts = [0, ...cuts];
+    return starts.map((offset, index) => ({ line: line.slice(offset, starts[index + 1]), offset }));
+  }
+  if (line.length < 800) return [{ line, offset: 0 }];
   const chunks = [];
   let start = 0;
   for (const boundary of line.matchAll(/[.!؟]\s+/gu)) {
@@ -417,7 +422,7 @@ function readingAside(note, mode) {
   return aside;
 }
 
-function textView(mode) {
+function textView(mode, comparisonCuts) {
   const page = current.page;
   const isOttoman = mode === "osmanlica";
   const text = paragraphs(page[mode]?.text);
@@ -449,8 +454,21 @@ function textView(mode) {
   const placement = inlineNote?.placements[mode];
   const asides = new Map((page.readingAsides || []).map(note => [note.after[mode], note]));
   const hit = new RegExp("^(?:metin|paragraf)-" + mode + "-([0-9]+)(?:-([0-9]+))?$").exec(current.hit || "");
+  const cutsByLine = new Map();
+  for (const [line, offset] of comparisonCuts || []) {
+    if (!cutsByLine.has(line)) cutsByLine.set(line, []);
+    cutsByLine.get(line).push(offset);
+  }
+  let passage = block;
   let lastProse;
   let inlineParagraph;
+
+  function startPassage() {
+    passage = element("div", "", "comparison-passage");
+    block.append(passage);
+    lastProse = undefined;
+    inlineParagraph = undefined;
+  }
 
   function markHit(node) {
     node.id = current.hit;
@@ -458,7 +476,10 @@ function textView(mode) {
     node.classList.add("text-hit");
   }
 
+  if (comparisonCuts) startPassage();
   for (const [index, line] of text.entries()) {
+    const cuts = cutsByLine.get(index) || [];
+    if (cuts[0] === 0) startPassage();
     const notes = wordNotes.notesFor(page.id, mode, index);
     const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index], hadithLines?.[index]);
     const sourceText = typeof line === "string" ? line : line.text;
@@ -471,7 +492,7 @@ function textView(mode) {
     const thisLine = hit && Number(hit[1]) === index;
     if (!isOttoman && !translation && inlineQuotation(line, text[index + 1])) {
       inlineParagraph = lastProse || element("p");
-      if (!lastProse) block.append(inlineParagraph);
+      if (!lastProse) passage.append(inlineParagraph);
       const clause = element("bdi");
       clause.dir = "rtl";
       clause.lang = line.lang;
@@ -490,8 +511,9 @@ function textView(mode) {
       continue;
     }
     inlineParagraph = undefined;
-    const chunks = isOttoman ? ottomanParagraphs(line, references) : [{ line, offset: 0 }];
+    const chunks = isOttoman ? ottomanParagraphs(line, references, cuts.filter(offset => offset > 0)) : [{ line, offset: 0 }];
     for (const chunk of chunks) {
+      if (chunk.offset > 0 && cuts.includes(chunk.offset)) startPassage();
       const paragraph = formatParagraph(chunk.line, isOttoman, notes, references, chunk.offset, Boolean(translation), insertion);
       const matchOffset = Number(hit?.[2] || 0);
       if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
@@ -500,18 +522,18 @@ function textView(mode) {
       } else if (section && chunk.offset === 0 && index === (isOttoman ? section.ottomanParagraph : section.paragraph)) {
         setSectionTarget(paragraph, section);
       }
-      block.append(paragraph);
+      passage.append(paragraph);
       if (translation) {
         paragraph.classList.add("poem-original");
         const rendering = element("p", "(" + translation + ")", "poem-translation");
         rendering.lang = "tr";
         rendering.dir = "ltr";
-        block.append(rendering);
+        passage.append(rendering);
       }
       lastProse = !isOttoman && typeof line === "string" && /\s$/u.test(line) ? paragraph : undefined;
     }
     const aside = asides.get(index);
-    if (aside) block.append(readingAside(aside, mode));
+    if (aside) passage.append(readingAside(aside, mode));
   }
   if (section && !block.querySelector(".section-target")) setSectionTarget(block, section);
   wordNotes.enable(block);
@@ -569,6 +591,8 @@ function scanView() {
 
 function comparisonView() {
   const pair = element("div", "", "comparison");
+  const alignment = window.ARVASI_COMPARE_CUTS?.[current.page.id] || [];
+  pair.style.setProperty("--comparison-rows", alignment.length + 2);
   const picker = element("div", "", "comparison-picker");
   picker.setAttribute("role", "group");
   picker.setAttribute("aria-label", "Karşılaştırılan yazı");
@@ -581,20 +605,24 @@ function comparisonView() {
     button.type = "button";
     button.setAttribute("aria-controls", section.id);
     picker.append(button);
-    section.append(element("h2", modes[mode], "comparison-label"), textView(mode));
+    const cuts = alignment.map(([latin, ottoman, offset]) => mode === "latince" ? [latin, 0] : [ottoman, offset]);
+    section.append(element("h2", modes[mode], "comparison-label"), textView(mode, cuts));
     pair.append(section);
     options.push({ mode, button, section });
     button.addEventListener("click", () => {
       if (mode === comparisonMode) return;
       wordNotes.dismiss();
       const at = picker.getBoundingClientRect().bottom + 6;
-      const previous = pair.querySelector(".is-visible").getBoundingClientRect();
-      const progress = previous.height ? Math.max(0, Math.min(1, (at - previous.top) / previous.height)) : 0;
+      const previous = [...pair.querySelectorAll(".is-visible .comparison-passage")];
+      const index = previous.findIndex(passage => passage.getBoundingClientRect().bottom > at);
+      const box = previous[index]?.getBoundingClientRect();
       comparisonMode = mode;
       selectComparison();
-      if (progress) {
-        const box = section.getBoundingClientRect();
-        window.scrollBy({ top: box.top + progress * box.height - at, behavior: "instant" });
+      const destination = section.querySelectorAll(".comparison-passage")[index];
+      if (destination && box?.height && (index || box.top < at)) {
+        const next = destination.getBoundingClientRect();
+        const progress = Math.max(0, (at - box.top) / box.height);
+        window.scrollTo({ top: window.scrollY + next.top + progress * next.height - at, behavior: "instant" });
       }
     });
   }

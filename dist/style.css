@@ -488,9 +488,24 @@ h1 {
 .reading-text :is(span, bdi).text-hit { border: 0; padding-inline-start: 0; }
 .reading-text mark, .results mark { background: var(--chosen); color: var(--ink); border-radius: 2px; }
 .comparison { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
-.comparison > section { min-width: 0; border-top: 1px solid var(--rule); }
+.comparison > section {
+  display: grid;
+  grid-row: 1 / span var(--comparison-rows);
+  grid-template-rows: subgrid;
+  min-width: 0;
+  border-top: 1px solid var(--rule);
+}
 .comparison > section + section { border-inline-start: 1px solid var(--rule); }
-.comparison .reading-text { padding: .85rem clamp(.8rem, 2vw, 1.5rem) 1.5rem; }
+.comparison .reading-text {
+  display: grid;
+  grid-row: 2 / -1;
+  grid-template-rows: subgrid;
+  padding: .85rem clamp(.8rem, 2vw, 1.5rem) 1.5rem;
+}
+.comparison-passage { display: flow-root; min-width: 0; }
+.comparison-passage > :first-child { margin-block-start: 0; }
+.comparison-passage:not(:last-child) { padding-block-end: .8rem; }
+.comparison-passage + .comparison-passage { padding-block-start: .8rem; border-top: 1px solid var(--rule); }
 .comparison h2.comparison-label {
   margin: 0;
   padding: .75rem 0 0;
@@ -651,7 +666,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .focus-setting { display: none; }
 }
 @media (max-width: 710px) {
-  :root[data-view="karsilastir"] { --toolbar-offset: calc(var(--toolbar-height, 6.75rem) + 4rem); }
+  :root[data-view="karsilastir"] { --toolbar-offset: calc(var(--toolbar-height, 6.75rem) + 4rem); overflow-anchor: none; }
   .masthead-inner { min-height: 3.55rem; gap: .35rem; }
   .mast-actions { gap: .1rem; }
   .mast-actions .mast-search { min-width: 0; }
@@ -673,9 +688,12 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
     margin-bottom: .42rem;
   }
   .comparison > section + section { border-inline-start: 0; }
+  .comparison > section, .comparison .reading-text { display: block; }
   .comparison > section:not(.is-visible) { display: none; }
   .comparison .comparison-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .comparison .reading-text { padding-inline: 0; }
+  .comparison-passage + .comparison-passage { padding-block-start: 0; border-top: 0; }
+  .comparison-passage:not(:last-child) { padding-block-end: 1.05em; }
 }
 @media (max-width: 580px) {
   :root { --gutter: clamp(.75rem, 4vw, 1.15rem); --toolbar-offset: 7.65rem; }

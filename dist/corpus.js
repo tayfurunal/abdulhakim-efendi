@@ -1590,10 +1590,6 @@ window.ARVASI = {
             "osmanlica": 0
           },
           "description": "Şeyh İsmâil eş-Şirvânî’ye gönderilen mektup.",
-          "source": {
-            "label": "Mektûbât-ı Mevlânâ Hâlid, 45. mektup",
-            "href": "https://www.necatiaksu.net/dosya/mektuplar_mhb/045.htm"
-          },
           "translations": [
             {
               "title": "Klasik Türkçe tercüme",
