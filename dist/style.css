@@ -196,12 +196,10 @@ h1 {
   margin-inline: auto;
   padding-top: clamp(.35rem, 1vw, .8rem);
 }
-.library-intro { margin-block-end: clamp(1.6rem, 3.2vw, 2.4rem); }
-.library-intro h1 { font-size: clamp(2.1rem, 4.25vw, 3.8rem); font-weight: 570; text-wrap: pretty; }
+.library-intro { margin-block-end: clamp(1.4rem, 3vw, 2.2rem); }
 .library-intro p {
   max-width: 64ch;
-  margin: .8rem 0 0;
-  color: var(--dim);
+  margin: 0;
   font: 400 clamp(1.14rem, 1.7vw, 1.4rem)/1.5 var(--serif);
   text-wrap: pretty;
 }
@@ -209,6 +207,7 @@ h1 {
   margin: 0 0 .8rem;
   color: var(--dim);
   font: 610 .9rem/1.5 var(--sans);
+  letter-spacing: normal;
 }
 .library-works, .library-catalogs {
   display: grid;
@@ -231,15 +230,15 @@ h1 {
   border-inline-start: 1px solid var(--rule);
   padding-inline-start: var(--column-gutter);
 }
-.library-work h3 {
+.library-work h2 {
   max-width: 17ch;
   margin: 0;
   font: 550 clamp(2.2rem, 3.5vw, 3.5rem)/1.05 var(--serif);
   letter-spacing: -.045em;
   overflow-wrap: anywhere;
 }
-.library-work h3 a { text-decoration: none; }
-.library-work h3 a:hover { color: var(--rubric); }
+.library-work h2 a { text-decoration: none; }
+.library-work h2 a:hover { color: var(--rubric); }
 .library-arabic {
   margin: .8rem 0 0;
   color: var(--rubric);
@@ -257,7 +256,7 @@ h1 {
 .library-resume { align-self: start; width: fit-content; padding-block: .6rem; font: 580 .875rem/1.5 var(--sans); }
 .library-resume:hover { color: var(--rubric); }
 .library-catalog { min-width: 0; padding-block: 1.5rem; }
-.library-catalog h3 { margin: 0 0 .75rem; font: 580 1.28rem/1.25 var(--serif); }
+.library-catalog h2 { margin: 0 0 .75rem; font: 580 1.28rem/1.25 var(--serif); }
 .library-catalog .section-links { margin: 0; border-block-start: 1px solid var(--rule); }
 .library-catalog .section-link { min-height: 44px; align-items: baseline; padding: .65rem .3rem; font-size: .9375rem; }
 .overview { max-width: 46rem; margin-inline: auto; }
@@ -675,7 +674,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .library-work { grid-template-rows: auto; }
   .library-work:first-child, .library-catalog:first-child { padding-inline-end: 0; }
   .library-work + .library-work, .library-catalog + .library-catalog { border-inline-start: 0; border-block-start: 1px solid var(--rule); padding-inline-start: 0; }
-  .library-work h3 { max-width: none; }
+  .library-work h2 { max-width: none; }
   .library-actions { margin-top: .2rem; }
   .comparison { display: block; }
   .comparison-picker {
