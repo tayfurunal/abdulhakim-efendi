@@ -276,24 +276,31 @@ function insertOttoman(node, text, notes, startOffset) {
 
 function annotatedText(node, text, notes, references, write, offset = 0) {
   let used = 0;
-  for (const [start, surface, label, revision, reading] of references) {
+  for (const [start, surface, label, revision, reading, translation] of references) {
     const local = start - offset;
     if (local < used || !text.startsWith(surface, local)) continue;
     write(node, text.slice(used, local), notes, offset + used);
-    const gloss = revision && !label ? notes.find(([index, word]) => index === start && word === surface)?.[2] : undefined;
-    wordNotes.appendReference(node, surface, label, revision, reading, gloss);
+    if (translation) {
+      wordNotes.appendInlineNote(node, surface, { title: "Hadis nakli", description: translation, revision });
+    } else {
+      const gloss = revision && !label ? notes.find(([index, word]) => index === start && word === surface)?.[2] : undefined;
+      wordNotes.appendReference(node, surface, label, revision, reading, gloss);
+    }
     used = local + surface.length;
   }
   write(node, text.slice(used), notes, offset + used);
 }
 
-function combineReferences(verses, revisions) {
-  if (!revisions?.length) return verses;
+function combineReferences(verses, revisions = [], hadiths = []) {
+  if (!revisions.length && !hadiths.length) return verses;
   const result = verses.map(reference => [...reference]);
+  for (const [start, surface, translation] of hadiths) {
+    result.push([start, surface, null, null, null, translation]);
+  }
   for (const [start, surface, reading, note] of revisions) {
-    const verse = result.find(([position, quote, label]) =>
-      label && position < start + surface.length && start < position + quote.length);
-    if (verse) verse[3] = verse[3] ? `${verse[3]}\n${note}` : note;
+    const reference = result.find(([position, quote, label, , , translation]) =>
+      (label || translation) && position < start + surface.length && start < position + quote.length);
+    if (reference) reference[3] = reference[3] ? `${reference[3]}\n${note}` : note;
     else result.push([start, surface, null, note, reading]);
   }
   return result.sort(([a], [b]) => a - b);
@@ -436,6 +443,7 @@ function textView(mode) {
   const section = mode === anchorMode ? current.section : undefined;
   const verseLines = readingAnnotations.quran[page.id]?.[mode];
   const revisionLines = readingAnnotations.errata?.[page.id]?.[mode];
+  const hadithLines = readingAnnotations.hadith?.[page.id]?.[mode];
   const poemLines = !isOttoman && readingAnnotations.poems[page.id];
   const inlineNote = page.inlineNote;
   const placement = inlineNote?.placements[mode];
@@ -452,7 +460,7 @@ function textView(mode) {
 
   for (const [index, line] of text.entries()) {
     const notes = wordNotes.notesFor(page.id, mode, index);
-    const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index]);
+    const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index], hadithLines?.[index]);
     const sourceText = typeof line === "string" ? line : line.text;
     const noteAnchor = placement ? sourceText.indexOf(placement.after) : -1;
     const insertion = noteAnchor < 0 ? undefined : {

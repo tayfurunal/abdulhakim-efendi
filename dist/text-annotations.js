@@ -1997,5 +1997,716 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       }
     }
+  },
+  "hadith": {
+    "12-b": {
+      "latince": {
+        "3": [
+          [
+            1,
+            "إِذَا تَحَيَّرْتُمْ فِي الْأُمُورِ",
+            "İşlerinizde ne yapacağınızı bilemediğinizde…"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            1,
+            "إِذَا تَحَيَّرْتُمْ فِي الْأُمُورِ",
+            "İşlerinizde ne yapacağınızı bilemediğinizde…"
+          ]
+        ]
+      }
+    },
+    "4": {
+      "latince": {
+        "4": [
+          [
+            128,
+            "ذكر الأولياء ينزل الرحمة",
+            "Velîlerin anılması rahmeti indirir."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            115,
+            "ذكر الأولياء ينزل الرحمة",
+            "Velîlerin anılması rahmeti indirir."
+          ]
+        ]
+      }
+    },
+    "9": {
+      "latince": {
+        "6": [
+          [
+            1,
+            "هُمْ جُلَسَاءُ اللّٰهِ",
+            "Onlar Allah’ın sohbet ehlidir."
+          ],
+          [
+            153,
+            "هُمُ الَّذِينَ إِذَا رُؤُوا ذُكِرَ اللّٰهُ",
+            "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "6": [
+          [
+            1,
+            "هم جلساء الله",
+            "Onlar Allah’ın sohbet ehlidir."
+          ],
+          [
+            112,
+            "هم الذين إذا رؤوا ذكر الله",
+            "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
+          ]
+        ]
+      }
+    },
+    "19": {
+      "latince": {
+        "2": [
+          [
+            0,
+            "يُنَادَى مِنْ كُلِّ أَبْوَابِ الْجَنَّةِ أَهْلُ أَبْوَابِ الْجَنَّةِ، وَقَالَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ: هَلْ يَدْخُلُ أَحَدٌ مِنْ تِلْكَ الْأَبْوَابِ كُلِّهَا؟ قَالَ: نَعَمْ، وَأَرْجُو أَنْ تَكُونَ مِنْهُمْ.",
+            "Cennetin her kapısından o kapının ehli çağrılır. Ebû Bekir, “Bu kapıların hepsinden cennete giren biri var mı?” diye sordu. Resûlullah, “Evet; senin de onlardan olmanı umuyorum,” buyurdu."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            429,
+            "ينادى من كل ابواب الجنة اهل ابواب الجنة وقال ابو بكر رضى الله عنه هل يدخل احد من تلك الابواب كلها قال نعم وأرجوا ان تكون منهم",
+            "Cennetin her kapısından o kapının ehli çağrılır. Ebû Bekir, “Bu kapıların hepsinden cennete giren biri var mı?” diye sordu. Resûlullah, “Evet; senin de onlardan olmanı umuyorum,” buyurdu."
+          ]
+        ]
+      }
+    },
+    "21": {
+      "osmanlica": {
+        "0": [
+          [
+            445,
+            "ثم حبب اليه الخلاء",
+            "Sonra ona yalnızlık sevdirildi."
+          ],
+          [
+            1266,
+            "هم الذين اذا رؤا ذكر الله",
+            "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
+          ],
+          [
+            1350,
+            "هم جلساء الله",
+            "Onlar Allah’ın sohbet ehlidir."
+          ]
+        ]
+      },
+      "latince": {
+        "3": [
+          [
+            0,
+            "ثُمَّ حُبِّبَ إِلَيْهِ الْخَلَاءُ",
+            "Sonra ona yalnızlık sevdirildi."
+          ]
+        ]
+      }
+    },
+    "21-b": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "هُمْ جُلَسَاءُ اللَّهِ",
+            "Onlar Allah’ın sohbet ehlidir."
+          ]
+        ],
+        "1": [
+          [
+            0,
+            "الَّذِينَ إِذَا رُؤُوا ذُكِرَ اللَّهُ",
+            "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
+          ]
+        ]
+      }
+    },
+    "30": {
+      "latince": {
+        "0": [
+          [
+            25,
+            "إنكم لا تدعون أصم ولا غائباً",
+            "Siz ne bir sağıra ne de uzakta olana sesleniyorsunuz."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            19,
+            "إِنَّكُمْ لَا تَدْعُونَ أَصَمَّ وَلَا غَائِبًا",
+            "Siz ne bir sağıra ne de uzakta olana sesleniyorsunuz."
+          ]
+        ]
+      }
+    },
+    "31": {
+      "latince": {
+        "1": [
+          [
+            213,
+            "أنا حجيجه",
+            "Onun karşısında davacı ben olurum."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            448,
+            "أنا حجيجة",
+            "Onun karşısında davacı ben olurum."
+          ]
+        ]
+      }
+    },
+    "34": {
+      "latince": {
+        "4": [
+          [
+            0,
+            "لَنْ يُؤْمِنَ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَابِعًا لِمَا جِئْتُ بِهِ",
+            "Sizden hiç kimse, arzusu benim getirdiğime uymadıkça iman etmiş olmaz."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            856,
+            "لَنْ يُؤْمِنَ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَابِعًا لِمَا جِئْتُ بِهِ",
+            "Sizden hiç kimse, arzusu benim getirdiğime uymadıkça iman etmiş olmaz."
+          ]
+        ]
+      }
+    },
+    "riyaz-13": {
+      "latince": {
+        "1": [
+          [
+            235,
+            "ذهب صفو الدنيا وبقي الكدر",
+            "Dünyanın safası gitti, kederi kaldı."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            194,
+            "ذهب صفو الدنيا وبقي الكدر",
+            "Dünyanın safası gitti, kederi kaldı."
+          ]
+        ]
+      }
+    },
+    "riyaz-20": {
+      "latince": {
+        "4": [
+          [
+            10,
+            "بعثت ألتمم مكارم األخالق",
+            "Ben güzel ahlâkı tamamlamak için gönderildim."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            118,
+            "بعثت لاتممم مكارم الاخلاق",
+            "Ben güzel ahlâkı tamamlamak için gönderildim."
+          ]
+        ]
+      }
+    },
+    "riyaz-22": {
+      "latince": {
+        "2": [
+          [
+            323,
+            "من أحب شيئا أكثرذكره",
+            "Kim bir şeyi severse, onu çok anar."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            263,
+            "من احب شيئا اكثر ذكره",
+            "Kim bir şeyi severse, onu çok anar."
+          ]
+        ]
+      }
+    },
+    "riyaz-24": {
+      "latince": {
+        "6": [
+          [
+            61,
+            "فعلمت علم االولين و االخرين",
+            "Öncekilerin ve sonrakilerin bilgisini öğrendim."
+          ],
+          [
+            135,
+            "إن الله رفع لي الدنيا فأنا أنظر إليها وإلى ما ىو كائن فيها إلى يوم القيامة كما أنظر إلى كفي",
+            "Allah dünyayı bana gösterdi; kıyamet gününe kadar olacak şeyleri, avucuma baktığım gibi görüyorum."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "6": [
+          [
+            70,
+            "فعلمت علم الاولين والاخرين",
+            "Öncekilerin ve sonrakilerin bilgisini öğrendim."
+          ],
+          [
+            136,
+            "ان الله قدرفع لى الدنيا فانا انضر اليها والى ماهو كائن فيها الى يوم",
+            "Allah dünyayı bana gösterdi; kıyamet gününe kadar olacak şeyleri, avucuma baktığım gibi görüyorum."
+          ]
+        ]
+      }
+    },
+    "riyaz-25": {
+      "latince": {
+        "0": [
+          [
+            38,
+            "قام فينا رسول الله ص مقاما فما ترك شيئا الى قيام الساعة االحدثنا بو",
+            "Resûlullah aramızda öyle bir konuşma yaptı ki kıyamete kadar olacak hiçbir şeyi bize anlatmadan bırakmadı."
+          ]
+        ],
+        "2": [
+          [
+            170,
+            "ما صب الله في صدري شيئا إال وصببتو في صدر أبو بكر",
+            "Allah’ın göğsüme akıttığı her şeyi ben de Ebû Bekir’in göğsüne akıttım."
+          ]
+        ],
+        "5": [
+          [
+            13,
+            "إلحسان أن تعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك",
+            "İhsan, Allah’ı görüyormuş gibi O’na kulluk etmendir. Sen O’nu görmesen de O seni görür."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            0,
+            "القيامة كما انظرالى كفی هذه",
+            "… kıyamet gününe kadar olacakları avucuma baktığım gibi görüyorum."
+          ],
+          [
+            60,
+            "قام فينا رسول الله صلى الله عليه وسلم مقاماً فماترك شيئأ الى قيام الساعة الاحدثنايه",
+            "Resûlullah aramızda öyle bir konuşma yaptı ki kıyamete kadar olacak hiçbir şeyi bize anlatmadan bırakmadı."
+          ]
+        ],
+        "2": [
+          [
+            129,
+            "ماصب الله فى صدرى شيئاً الاوصيبته فی صدرابی بكر",
+            "Allah’ın göğsüme akıttığı her şeyi ben de Ebû Bekir’in göğsüne akıttım."
+          ]
+        ],
+        "4": [
+          [
+            71,
+            "الاحسان ان تعبد الله كانك تراء فان لم تكن تراه فإنه يراك",
+            "İhsan, Allah’ı görüyormuş gibi O’na kulluk etmendir. Sen O’nu görmesen de O seni görür."
+          ]
+        ]
+      }
+    },
+    "riyaz-28": {
+      "latince": {
+        "5": [
+          [
+            25,
+            "Ümmetim üzerine en ziyâde hâvf ettiğim şey ittibâ-ı hevâdır",
+            "Ümmetim için en çok korktuğum şey hevâya uymaktır."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            30,
+            "امتم اوزرینه اك زیاده خوف ایتدیکم شئ اتباع هوادر",
+            "Ümmetim için en çok korktuğum şey hevâya uymaktır."
+          ]
+        ]
+      }
+    },
+    "riyaz-37": {
+      "latince": {
+        "2": [
+          [
+            157,
+            "ينزل إلى السماء الدنيا كل ليلة",
+            "Rabbimiz her gece dünya semasına iner."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            374,
+            "ينزل الى السماء الدنيا كل ليلة",
+            "Rabbimiz her gece dünya semasına iner."
+          ]
+        ]
+      }
+    },
+    "riyaz-55": {
+      "latince": {
+        "0": [
+          [
+            144,
+            "انو ليغان على قلبى",
+            "Kalbime bir bulanıklık gelir."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            118,
+            "انه ليغان على قلبی",
+            "Kalbime bir bulanıklık gelir."
+          ]
+        ]
+      }
+    },
+    "riyaz-60": {
+      "latince": {
+        "0": [
+          [
+            97,
+            "إلحسان أن تعبد الله كأنك تراه فإن لم تكن تراه فإنو يراك",
+            "İhsan, Allah’ı görüyormuş gibi O’na kulluk etmendir. Sen O’nu görmesen de O seni görür."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            77,
+            "الاحسان ان تعبدالله كأنك تراه فان لم تكن تراه فانه يراك",
+            "İhsan, Allah’ı görüyormuş gibi O’na kulluk etmendir. Sen O’nu görmesen de O seni görür."
+          ]
+        ]
+      }
+    },
+    "riyaz-79": {
+      "latince": {
+        "2": [
+          [
+            270,
+            "nefsî nefsî",
+            "Kendim, kendim! Ümmetim, ümmetim!"
+          ],
+          [
+            360,
+            "ümmetî ümmetî",
+            "Kendim, kendim! Ümmetim, ümmetim!"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            204,
+            "نقسی نفسی",
+            "Kendim, kendim! Ümmetim, ümmetim!"
+          ],
+          [
+            274,
+            "امتی امتى",
+            "Kendim, kendim! Ümmetim, ümmetim!"
+          ]
+        ]
+      }
+    },
+    "riyaz-81": {
+      "latince": {
+        "1": [
+          [
+            113,
+            "احسنهم خلقا",
+            "Ahlâkı en güzel olanı."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            88,
+            "احسنهم خلقا",
+            "Ahlâkı en güzel olanı."
+          ]
+        ]
+      }
+    },
+    "riyaz-122": {
+      "latince": {
+        "4": [
+          [
+            0,
+            "احب العباد الى الله االخفياء و االتقياء",
+            "Allah’ın en sevdiği kullar, göze çarpmayan ve takvâ sahibi olanlardır."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            1,
+            "احب العباد الى الله الاخفياء والاتقياء",
+            "Allah’ın en sevdiği kullar, göze çarpmayan ve takvâ sahibi olanlardır."
+          ]
+        ]
+      }
+    },
+    "riyaz-128": {
+      "latince": {
+        "1": [
+          [
+            1136,
+            "ما أوذي نبي مثل ما أوذيت",
+            "Hiçbir peygamber, benim gördüğüm eziyet kadar eziyet görmemiştir."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            930,
+            "ما أوذي نبي مثل ما أوذيت",
+            "Hiçbir peygamber, benim gördüğüm eziyet kadar eziyet görmemiştir."
+          ]
+        ]
+      }
+    },
+    "riyaz-129": {
+      "latince": {
+        "2": [
+          [
+            0,
+            "إن لله تعالى ثلاث مائة نفوس قلوبهم على قلب آدم، وله أربعون قلوبهم على قلب موسى، وله سبعة قلوبهم على قلب إبراهيم، وله خمسة قلوبهم على قلب جبريل، ولهم ثلاثة قلوبهم على قلب إبراهيم، وله واحد قلبهم على قلب إسرافيل، وكلما مات الواحد أبدل الله مكانه واحدا من العامة، بهم يرفع الله البلاء من هذه الأمة.",
+            "Allah’ın üç yüz kulu vardır. Kalpleri Âdem’in kalbi üzeredir. Kırkının kalbi Musa’nın, yedisinin İbrahim’in, beşinin Cebrâil’in, üçünün İbrahim’in, birinin İsrafil’in kalbi üzeredir. Onlardan biri ölünce Allah halktan birini onun yerine geçirir. Allah bu kimseler vasıtasıyla bu ümmetten belayı uzaklaştırır."
+          ]
+        ],
+        "5": [
+          [
+            122,
+            "إني لأجد ريح الرحمن من قبل اليمن",
+            "Yemen tarafından Rahmân’ın kokusunu alıyorum."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            0,
+            "إن لله تعالى ثلاث مائة نفوس قلوبهم على قلب آدم، وله أربعون قلوبهم على قلب موسى، وله سبعة قلوبهم على قلب إبراهيم، وله خمسة قلوبهم على قلب جبريل، ولهم ثلاثة قلوبهم على قلب إبراهيم، وله واحد قلبهم على قلب إسرافيل، وكلما مات الواحد أبدل الله مكانه واحداً من العامة، بهم يرفع الله البلاء من هذه الأمة.",
+            "Allah’ın üç yüz kulu vardır. Kalpleri Âdem’in kalbi üzeredir. Kırkının kalbi Musa’nın, yedisinin İbrahim’in, beşinin Cebrâil’in, üçünün İbrahim’in, birinin İsrafil’in kalbi üzeredir. Onlardan biri ölünce Allah halktan birini onun yerine geçirir. Allah bu kimseler vasıtasıyla bu ümmetten belayı uzaklaştırır."
+          ]
+        ],
+        "5": [
+          [
+            106,
+            "إني لأجد ريح الرحمن من قبل اليمن",
+            "Yemen tarafından Rahmân’ın kokusunu alıyorum."
+          ]
+        ]
+      }
+    },
+    "riyaz-131": {
+      "latince": {
+        "1": [
+          [
+            164,
+            "إن على رأس مائة لا يبقى على وجه الأرض ممن هو عليها أحد",
+            "Yeryüzünde bulunanlardan yüz yıl sonra hiç kimse kalmaz."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            137,
+            "إن على رأس مائة لا يبقى على وجه الأرض ممن هو عليها أحد",
+            "Yeryüzünde bulunanlardan yüz yıl sonra hiç kimse kalmaz."
+          ]
+        ]
+      }
+    },
+    "riyaz-136": {
+      "latince": {
+        "6": [
+          [
+            57,
+            "ما عرفناك حق معرفتك",
+            "Seni hakkıyla tanıyamadık."
+          ],
+          [
+            106,
+            "إن الله احتجب عن العقول كما احتجب عن الأبصار وإن الملأ الأعلى يطلبونه كما تطلبونه أنتم",
+            "Allah, akıllardan gizlendiği gibi gözlerden de gizlidir; yüce topluluk O’nu, sizin O’nu aradığınız gibi arar."
+          ]
+        ],
+        "9": [
+          [
+            160,
+            "تفكروا في خلق الله ولا تفكروا في ذات الله فإنكم لن تقدروا قدره",
+            "Allah’ın yarattıkları üzerinde düşünün. Allah’ın zâtı üzerinde düşünmeyin, çünkü O’nun yüceliğini kavrayamazsınız."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "6": [
+          [
+            40,
+            "ما عرفناك حق معرفتك",
+            "Seni hakkıyla tanıyamadık."
+          ],
+          [
+            82,
+            "إن الله احتجب عن العقول كما احتجب عن الأبصار وإن الملأ الأعلى يطلبونه كما تطلبونه أنتم",
+            "Allah, akıllardan gizlendiği gibi gözlerden de gizlidir; yüce topluluk O’nu, sizin O’nu aradığınız gibi arar."
+          ]
+        ],
+        "9": [
+          [
+            123,
+            "تفكروا في خلق الله ولا تفكروا في ذات الله فإنكم لن تقدروا قدره",
+            "Allah’ın yarattıkları üzerinde düşünün. Allah’ın zâtı üzerinde düşünmeyin, çünkü O’nun yüceliğini kavrayamazsınız."
+          ]
+        ]
+      }
+    },
+    "riyaz-151": {
+      "latince": {
+        "2": [
+          [
+            27,
+            "الكبرياء رداءى والعظمة ازارى",
+            "Büyüklük benim üst örtüm, azamet benim bel örtümdür."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            130,
+            "الكبرياء ردان والعظمة ازارى",
+            "Büyüklük benim üst örtüm, azamet benim bel örtümdür."
+          ]
+        ]
+      }
+    },
+    "riyaz-69": {
+      "latince": {
+        "1": [
+          [
+            34,
+            "الصمت حكمة",
+            "Susmak hikmettir."
+          ],
+          [
+            45,
+            "من كثر كالمو كثر سقطو",
+            "Çok konuşanın hatası artar."
+          ],
+          [
+            67,
+            "من صمت نجاء",
+            "Susan kurtulur."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "1": [
+          [
+            26,
+            "من صمت نجاء",
+            "Susan kurtulur."
+          ],
+          [
+            38,
+            "الصمت حكمة",
+            "Susmak hikmettir."
+          ],
+          [
+            50,
+            "من كثركلامه كثر سقطه",
+            "Çok konuşanın hatası artar."
+          ]
+        ]
+      }
+    },
+    "riyaz-80": {
+      "latince": {
+        "3": [
+          [
+            349,
+            "اتقوا فراسة المؤمن فإنو ينظر بنور الله",
+            "Müminin ferasetinden sakının; çünkü o Allah’ın nuruyla bakar."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            269,
+            "اتقوا فراسة المؤمنين فانه ينظر بنورالله",
+            "Müminin ferasetinden sakının; çünkü o Allah’ın nuruyla bakar."
+          ]
+        ]
+      }
+    },
+    "riyaz-135": {
+      "latince": {
+        "3": [
+          [
+            159,
+            "كان الله ولم يكن معو شيء",
+            "Allah vardı; O’nunla birlikte hiçbir şey yoktu."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            108,
+            "كان الله ولم بكن معه شیٔ",
+            "Allah vardı; O’nunla birlikte hiçbir şey yoktu."
+          ]
+        ]
+      }
+    }
   }
 };

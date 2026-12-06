@@ -193,6 +193,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     const marker = makeMarker(text);
     marker.classList.add("inline-reference");
     marker.tabIndex = 0;
+    if (note.revision) marker.dataset.revision = note.revision;
     inlineNotes.set(marker, note);
     node.append(marker);
   }
