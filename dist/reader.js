@@ -22,6 +22,13 @@ const workPages = {
 const pageById = new Map(data.pages.map((entry) => [entry.id, entry]));
 const chapterById = new Map(data.chapters.map((entry) => [entry.id, entry]));
 const sectionByHash = new Map(data.sections.map((entry) => ["#" + entry.id, entry]));
+const rabitaIndex = [
+  ...base.sections.filter((section) => section.sidebar !== false),
+  ...[["mektup", 3], ["cevap", 11], ["hatm", 76]].map(([id, folio]) => {
+    const chapter = chapterById.get(id);
+    return { title: chapter.label, page: chapter.start, folio };
+  })
+].sort((first, second) => first.folio - second.folio);
 const narrowContents = matchMedia("(max-width: 900px)");
 const narrowComparison = matchMedia("(max-width: 710px)");
 const systemTheme = matchMedia("(prefers-color-scheme: dark)");
@@ -93,7 +100,7 @@ function stateFromUrl() {
 }
 
 function knownAnchor(hash) {
-  return /^#(?:(?:metin|paragraf)-(?:latince|osmanlica)-[0-9]+(?:-[0-9]+)?|matbu-[0-9]+|(?:rabita|riyaz)-contents)$/.test(hash)
+  return /^#(?:(?:metin|paragraf)-(?:latince|osmanlica)-[0-9]+(?:-[0-9]+)?|matbu-[0-9]+|(?:library-)?(?:rabita|riyaz)-contents)$/.test(hash)
     ? hash.slice(1) : undefined;
 }
 
@@ -150,15 +157,13 @@ function syncContents() {
   }
 }
 
-function sectionItem(mode, section) {
+function sectionItem(mode, section, selected = current.section) {
   const page = pageById.get(sectionPage(section, mode));
   const item = element("li");
   const link = readerLink("", page.id, page.scanOnly ? "nusha" : mode, "section-link", section.id ? section : undefined);
-  const label = element("span", section.title);
-  if (section.byline) label.append(element("small", section.byline, "contents-byline"));
-  link.append(label);
+  link.append(element("span", section.title));
   if (section.folio) link.append(element("small", "s. " + section.folio));
-  if (current.section === section) link.setAttribute("aria-current", "location");
+  if (selected === section) link.setAttribute("aria-current", "location");
   else if (!current.section && current.page?.id === page.id && !section.id) link.setAttribute("aria-current", "page");
   item.append(link);
   return item;
@@ -173,16 +178,10 @@ function sectionLinks(mode, chapter, filter = (section) => section.sidebar !== f
 }
 
 function rabitaContents(mode) {
-  const list = element("ol", "", "section-links rabita-contents-list");
-  for (const [id, folio] of [["mektup", 3], ["cevap", 11], ["rabita", 14], ["hatm", 76]]) {
-    const chapter = chapterById.get(id);
-    const byline = [id === "mektup" || id === "cevap" ? chapter.margin : "", chapter.byline].filter(Boolean).join(" · ");
-    const lead = sectionItem(mode, { title: chapter.label, page: chapter.start, folio, byline });
-    lead.classList.add("contents-chapter");
-    if (current.page?.chapter === id && !current.section) lead.firstElementChild.setAttribute("aria-current", "page");
-    list.append(lead);
-    list.append(...sectionLinks(mode, id).children);
-  }
+  const list = element("ol", "", "section-links");
+  const folio = Number(/^Matbu s\. (\d+)$/.exec(current.page?.label || "")?.[1]);
+  const selected = current.section || rabitaIndex.findLast((section) => section.folio <= folio);
+  list.append(...rabitaIndex.map((section) => sectionItem(mode, section, selected)));
   return list;
 }
 
@@ -652,6 +651,9 @@ function render() {
           sectionLinks("latince", "riyaz", (section) => section.sidebar === false && section.folio >= first && section.folio <= last));
         catalog.append(details);
       }
+    } else if (!work && !$("library-rabita-contents").querySelector("ol")) {
+      $("library-rabita-contents").append(rabitaContents("latince"));
+      $("library-riyaz-contents").append(sectionLinks("latince", "riyaz"));
     }
     renderResume();
     return;

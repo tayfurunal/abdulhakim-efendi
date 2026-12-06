@@ -7,7 +7,7 @@
   <meta name="description" content="Seyyid Abdülhakîm-i Arvâsî Hazretleri’nin Râbıta-i Şerîfe Risâlesi ve er-Riyâzü’t-Tasavvufiyye’si. Latin harfli metin, Osmanlıca ve matbu nüsha.">
   <title>Seyyid Abdülhakîm-i Arvâsî Hazretleri · Eserler</title>
   <link rel="icon" href="muhur.png">
-  <link rel="stylesheet" href="style.css?v=18">
+  <link rel="stylesheet" href="style.css?v=19">
   <link rel="stylesheet" href="scan-viewer.css?v=10">
   <script src="corpus.js?v=23" defer></script>
   <script src="riyaz.js?v=3" defer></script>
@@ -15,13 +15,13 @@
   <script src="text-annotations.js?v=24" defer></script>
   <script src="word-reader.js?v=12" defer></script>
   <script src="scan-viewer.js?v=10" defer></script>
-  <script src="reader.js?v=18" defer></script>
+  <script src="reader.js?v=19" defer></script>
 </head>
 <body>
   <a class="skip" href="#okur">İçeriğe geç</a>
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="brand" href="?" data-reader aria-label="Seyyid Abdülhakîm-i Arvâsî Hazretleri, ana sayfa">Seyyid Abdülhakîm-i Arvâsî Hazretleri</a>
+      <a class="brand" href="?" data-reader aria-label="Matbu Eserler, ana sayfa">Matbu Eserler</a>
       <nav class="mast-actions" aria-label="Site araçları">
         <button id="contents-toggle" type="button" class="mast-button contents-toggle" aria-haspopup="dialog" aria-controls="contents-dialog" hidden><span class="ui-icon list-icon" aria-hidden="true"></span><span>İçindekiler</span></button>
         <button id="search-open" type="button" class="mast-button mast-search" aria-keyshortcuts="Meta+K Control+K"><span class="ui-icon search-icon" aria-hidden="true"></span><span>Ara</span></button>
@@ -45,34 +45,46 @@
         <a href="?eser=riyaz" data-reader data-work="riyaz">er-Riyâzü’t-Tasavvufiyye</a>
       </nav>
       <section id="library" class="library" aria-labelledby="library-title">
-        <h1 id="library-title">Eserler</h1>
+        <header class="library-intro">
+          <h1 id="library-title">Seyyid Abdülhakîm-i Arvâsî Hazretleri</h1>
+          <p>Sağlığında basılan iki eserini Latin harfli çevriyazısı, Osmanlıca metni ve matbu nüshasıyla burada okuyabilirsiniz.</p>
+        </header>
+        <h2 class="library-label">Eserler</h2>
         <div class="library-works">
           <article class="library-work" aria-labelledby="library-rabita-title">
             <div class="library-work-title">
-              <h2 id="library-rabita-title"><a href="?eser=rabita" data-reader>Râbıta-i Şerîfe Risâlesi</a></h2>
+              <h3 id="library-rabita-title"><a href="?eser=rabita" data-reader>Râbıta-i Şerîfe Risâlesi</a></h3>
               <p class="library-arabic" lang="ota-Arab" dir="rtl">رابطه شريفه</p>
             </div>
             <p class="library-summary">Risâle, râbıtanın mahiyetini ve dayanaklarını anlatır. Nüshada Nakşibendiyye âdâbına dair mektuplarla Hatm-i Hâcegân da yer alır.</p>
             <div class="library-actions">
               <a href="?sayfa=9&amp;tip=latince" class="primary-action" data-reader>Oku</a>
-              <a href="?eser=rabita#rabita-contents" class="secondary-action" data-reader>İçindekiler</a>
+              <a href="?#library-rabita-contents" class="secondary-action" data-reader>İçindekiler</a>
               <a href="?sayfa=9&amp;tip=nusha" class="secondary-action" data-reader>Matbu nüsha</a>
             </div>
             <a class="library-resume" id="library-rabita-resume" data-reader hidden>Kaldığın yerden oku</a>
           </article>
           <article class="library-work" aria-labelledby="library-riyaz-title">
             <div class="library-work-title">
-              <h2 id="library-riyaz-title"><a href="?eser=riyaz" data-reader>er-Riyâzü’t-Tasavvufiyye</a></h2>
+              <h3 id="library-riyaz-title"><a href="?eser=riyaz" data-reader>er-Riyâzü’t-Tasavvufiyye</a></h3>
               <p class="library-arabic" lang="ar" dir="rtl">الرياض التصوفية</p>
             </div>
-            <p class="library-summary riyaz-summary">Seyyid Abdülhakîm Hazretleri, tasavvufun menşeini ve sûfîlerin kullandığı ıstılahları anlatır. Velâyet ve tevhid bahislerini vahdet-i vücûd meselesiyle tamamlar.</p>
+            <p class="library-summary riyaz-summary">Tasavvufun zuhûrunu ve sûfîlerin ıstılahlarını anlatır. Velâyet ve tevhid bahislerini vahdet-i vücûd meselesiyle tamamlar.</p>
             <div class="library-actions">
               <a href="?sayfa=riyaz-6&amp;tip=latince" class="primary-action" data-reader>Oku</a>
-              <a href="?eser=riyaz#riyaz-contents" class="secondary-action" data-reader>İçindekiler</a>
+              <a href="?#library-riyaz-contents" class="secondary-action" data-reader>İçindekiler</a>
               <a href="?sayfa=riyaz-6&amp;tip=nusha" class="secondary-action" data-reader>Matbu nüsha</a>
             </div>
             <a class="library-resume" id="library-riyaz-resume" data-reader hidden>Kaldığın yerden oku</a>
           </article>
+        </div>
+        <div class="library-catalogs">
+          <nav class="library-catalog" id="library-rabita-contents" aria-labelledby="library-rabita-contents-title" tabindex="-1">
+            <h3 id="library-rabita-contents-title">Râbıta-i Şerîfe’nin içindekileri</h3>
+          </nav>
+          <nav class="library-catalog" id="library-riyaz-contents" aria-labelledby="library-riyaz-contents-title" tabindex="-1">
+            <h3 id="library-riyaz-contents-title">Riyâz’ın içindekileri</h3>
+          </nav>
         </div>
       </section>
       <article id="overview" class="overview" aria-labelledby="overview-title" hidden>
