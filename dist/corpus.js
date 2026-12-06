@@ -4747,6 +4747,21 @@ window.ARVASI = {
         1253,
         1860
       ],
+      "inlineNote": {
+        "title": "Silsile-i Şerîfe’ye ilâve",
+        "description": "Seyyid Ahmed Mekkî Üçışık, Hatm-i Hâcegân’da Silsile-i Şerîfe okunurken babası Seyyid Abdülhakîm-i Arvâsî’nin adının da anılması gerektiğini İkinci Keşkül’e kaydetmiştir.",
+        "citation": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 347–349 ve 705, dn. 146.",
+        "placements": {
+          "latince": {
+            "after": "es-Seyyid Fehîm, kaddesallâhü teâlâ esrârahü’l-azîz.",
+            "text": "Ve ilâ hatemeti’s-Silsileti’n-Nakş-bendiyyeti’l-Müceddidiyyeti’l-Hâlidiyyeti el-garîbe’l-muhâcir, et-tabîb li’l-kalbi’l-kâsî, eş-şehîd Eş-Şeyh, Es-Seyyid Abdilhakîmi’l-Arvâsî “Kaddesellâhü Te‘âlâ Esrârahü’l-‘Azîz!”"
+          },
+          "osmanlica": {
+            "after": "السيد فهيم قدّس الله تعالى أسراره العزيز",
+            "text": "وإلى خاتمة السلسلة النقشبندية المجددية الخالدية، الغريب المهاجر، الطبيب للقلب القاسي، الشهيد الشيخ السيد عبد الحكيم الأرواسي، قدّس الله تعالى أسراره العزيز."
+          }
+        }
+      },
       "osmanlica": {
         "text": [
           {
@@ -4803,33 +4818,6 @@ window.ARVASI = {
         "İçindekilerdeki bölüm adları matbu nüsha ve Arvâs–Er neşriyle karşılaştırıldı. Sayılar bölümlerin başladığı matbu sayfayı gösterir."
       ],
       "citation": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 347, 350–360, 664–702."
-    },
-    {
-      "id": "silsile",
-      "title": "Silsile-i Şerîfe’ye ilâve",
-      "body": [
-        "Arvâs ve Er’in aktardığına göre Seyyid Ahmed Mekkî Üçışık, Hatm-i Hâcegân’da Silsile-i Şerîfe okunurken babası Seyyid Abdülhakîm-i Arvâsî’nin adının da anılması gerektiğini İkinci Keşkül’e kaydetmiştir.",
-        "Arvâs–Er neşrinde bu ilâve, Seyyid Fehîm’in anıldığı ibârenin hemen ardından köşeli ayraç içinde yer alır. Aşağıdaki tıpkıbasımlar 1342 baskısındaki Silsile-i Şerîfe’yi gösterir."
-      ],
-      "quote": "Ve ilâ hatemeti’s-Silsileti’n-Nakş-bendiyyeti’l-Müceddidiyyeti’l-Hâlidiyyeti el-garîbe’l-muhâcir, et-tabîb li’l-kalbi’l-kâsî, eş-şehîd Eş-Şeyh, Es-Seyyid Abdilhakîmi’l-Arvâsî “Kaddesellâhü Te‘âlâ Esrârahü’l-‘Azîz!”",
-      "citation": "Fuâd Âsım Arvâs ve Şaban Er, Seyyid Abdülhakîm-i Arvâsî, Kutup Yıldızı Yayınları, İstanbul, 2018, s. 347–349 ve 705, dn. 146.",
-      "scans": [
-        {
-          "src": "kaynak/silsile-s347.webp",
-          "alt": "Silsile-i Şerîfe’nin 1342 baskısındaki 78. sayfasından tıpkıbasım",
-          "caption": "Matbu s. 78 · Arvâs ve Er, s. 347"
-        },
-        {
-          "src": "kaynak/silsile-s348.webp",
-          "alt": "Silsile-i Şerîfe’nin 1342 baskısındaki 79. sayfasından tıpkıbasım",
-          "caption": "Matbu s. 79 · Arvâs ve Er, s. 348"
-        },
-        {
-          "src": "kaynak/silsile-s349.webp",
-          "alt": "Silsile-i Şerîfe’nin 1342 baskısındaki 80. sayfasından tıpkıbasım",
-          "caption": "Matbu s. 80 · Arvâs ve Er, s. 349"
-        }
-      ]
     },
     {
       "title": "Metinlerin hazırlanışı",

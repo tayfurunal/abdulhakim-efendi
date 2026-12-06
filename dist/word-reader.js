@@ -6,10 +6,12 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   const label = tooltip.querySelector("strong");
   const explanation = tooltip.querySelector(".word-note-meaning");
   const revision = tooltip.querySelector(".word-note-errata");
+  const citation = tooltip.querySelector(".word-note-citation");
   const toolbar = document.querySelector(".reader-toolbar");
   const viewport = window.visualViewport;
   const wordSelector = ".word-mark";
-  const glossarySelector = ".word-mark:not(.verse-reference)";
+  const glossarySelector = ".word-mark:not(.verse-reference, .inline-reference)";
+  const inlineNotes = new WeakMap();
   let active = null;
   let pinned = false;
   let hideTimer;
@@ -56,7 +58,8 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     if (active !== word) {
       dismiss();
       const reference = word.dataset.verseReference;
-      const entry = reference ? [reference]
+      const inline = inlineNotes.get(word);
+      const entry = inline ? [inline.title, inline.description] : reference ? [reference]
         : data.entries[Number(word.dataset.wordNote)] || [word.dataset.revisionReading];
       if (!entry[0]) return;
       active = word;
@@ -65,6 +68,8 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
       explanation.hidden = !entry[1];
       revision.textContent = word.dataset.revision || "";
       revision.hidden = !word.dataset.revision;
+      citation.textContent = inline?.citation || "";
+      citation.hidden = !inline?.citation;
       active.setAttribute("aria-describedby", tooltip.id);
       active.classList.add("word-mark-active");
       tooltip.hidden = false;
@@ -100,7 +105,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
 
   reading.addEventListener("pointerover", (event) => {
     const word = wordAt(event.target);
-    if (word && event.pointerType === "mouse" && (!pinned || word === active || word.dataset.verseReference)) {
+    if (word && event.pointerType === "mouse" && (!pinned || word === active || word.dataset.verseReference || inlineNotes.has(word))) {
       show(word, pinned && word === active, event.clientY);
     }
   });
@@ -184,6 +189,14 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
     node.append(marker);
   }
 
+  function appendInlineNote(node, text, note) {
+    const marker = makeMarker(text);
+    marker.classList.add("inline-reference");
+    marker.tabIndex = 0;
+    inlineNotes.set(marker, note);
+    node.append(marker);
+  }
+
   function append(node, text, notes, offset = 0) {
     let used = 0;
     for (const [start, surface, entry] of notes) {
@@ -200,6 +213,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
 
   return {
     append,
+    appendInlineNote,
     appendReference,
     dismiss,
     notesFor(page, mode, line) {

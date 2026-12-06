@@ -305,7 +305,7 @@ function paragraphs(value) {
   return value.split(/\n\s*\n/).map((paragraph) => paragraph.trim()).filter(Boolean);
 }
 
-function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem) {
+function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem, insertion) {
   const source = typeof line === "string" ? { text: line } : line;
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
@@ -326,9 +326,20 @@ function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem
     paragraph.dir = "rtl";
     paragraph.classList.add("rtl-line");
   }
-  function writeText(node, text, offset) {
+  function writeRange(node, text, offset) {
     if (!isOttoman && !script) insertText(node, text, notes, references, offset);
     else annotatedText(node, text, notes, references, isOttoman ? insertOttoman : appendText, offset);
+  }
+  function writeText(node, text, offset) {
+    const position = insertion ? insertion.offset - offset : 0;
+    if (position <= 0 || position > text.length) {
+      writeRange(node, text, offset);
+      return;
+    }
+    writeRange(node, text.slice(0, position), offset);
+    node.append(" ");
+    wordNotes.appendInlineNote(node, `[${insertion.text}]`, insertion.note);
+    writeRange(node, text.slice(position), offset + position);
   }
   const lineBreak = source.kind === "epigraph" ? source.text.indexOf("\n") : -1;
   if (isPoem && source.text.includes(" / ")) {
@@ -426,6 +437,8 @@ function textView(mode) {
   const verseLines = readingAnnotations.quran[page.id]?.[mode];
   const revisionLines = readingAnnotations.errata?.[page.id]?.[mode];
   const poemLines = !isOttoman && readingAnnotations.poems[page.id];
+  const inlineNote = page.inlineNote;
+  const placement = inlineNote?.placements[mode];
   const asides = new Map((page.readingAsides || []).map(note => [note.after[mode], note]));
   const hit = new RegExp("^(?:metin|paragraf)-" + mode + "-([0-9]+)(?:-([0-9]+))?$").exec(current.hit || "");
   let lastProse;
@@ -441,6 +454,10 @@ function textView(mode) {
     const notes = wordNotes.notesFor(page.id, mode, index);
     const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index]);
     const sourceText = typeof line === "string" ? line : line.text;
+    const noteAnchor = placement ? sourceText.indexOf(placement.after) : -1;
+    const insertion = noteAnchor < 0 ? undefined : {
+      offset: noteAnchor + placement.after.length, text: placement.text, note: inlineNote
+    };
     const poem = poemLines && poemLines[index];
     const translation = poem?.[0] === sourceText ? poem[1] : "";
     const thisLine = hit && Number(hit[1]) === index;
@@ -467,7 +484,7 @@ function textView(mode) {
     inlineParagraph = undefined;
     const chunks = isOttoman ? ottomanParagraphs(line, references) : [{ line, offset: 0 }];
     for (const chunk of chunks) {
-      const paragraph = formatParagraph(chunk.line, isOttoman, notes, references, chunk.offset, Boolean(translation));
+      const paragraph = formatParagraph(chunk.line, isOttoman, notes, references, chunk.offset, Boolean(translation), insertion);
       const matchOffset = Number(hit?.[2] || 0);
       if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
           (line.kind === "break" && current.hit === "matbu-" + line.text.split(" ").at(-1))) {
@@ -667,7 +684,6 @@ function render() {
   $("reply-byline").textContent = chapter.byline || "";
   $("reply-byline").hidden = !chapter.byline;
   $("page-label").textContent = page.label;
-  $("silsile-open").hidden = chapter.id !== "hatm";
   document.title = chapter.title + " · " + authorName;
   renderToolbar();
   const content = mode === "karsilastir" ? comparisonView()
@@ -677,46 +693,21 @@ function render() {
   rememberReading();
 }
 
-function renderNotes(page, noteId) {
-  const content = $("sources-content");
-  const fragment = document.createDocumentFragment();
-  if (page) {
-    const detail = element("section", "", "notes-section");
-    detail.append(element("h3", chapterById.get(page.chapter).label + " · " + page.label));
-    detail.append(element("p", page.source || data.imprint));
-    if (page.scan) detail.append(readerLink("Bu sayfanın matbu nüshası", page.id, "nusha"));
-    if (page.latince?.credit) detail.append(element("p", page.latince.credit, "citation"));
-    if (page.osmanlica?.credit && page.osmanlica.credit !== page.latince?.credit) {
-      detail.append(element("p", page.osmanlica.credit, "citation"));
-    }
-    const readings = new Set([page.latince?.note, page.osmanlica?.status === "ocr" ? "Osmanlıca dizgi · OCR" : page.osmanlica?.note]);
-    for (const note of readings) {
-      if (note) detail.append(element("p", note, "citation"));
-    }
-    fragment.append(detail);
+function renderNotes(page) {
+  const detail = element("section", "", "notes-section");
+  detail.append(element("h3", chapterById.get(page.chapter).label + " · " + page.label));
+  detail.append(element("p", page.source || data.imprint));
+  if (page.scan) detail.append(readerLink("Bu sayfanın matbu nüshası", page.id, "nusha"));
+  if (page.latince?.credit) detail.append(element("p", page.latince.credit, "citation"));
+  if (page.osmanlica?.credit && page.osmanlica.credit !== page.latince?.credit) {
+    detail.append(element("p", page.osmanlica.credit, "citation"));
   }
-  const notes = noteId ? data.notes.filter((note) => note.id === noteId) : [];
-  for (const note of notes) {
-    const section = element("section", "", "notes-section");
-    for (const item of note.body) section.append(element("p", item));
-    if (note.quote) section.append(element("blockquote", note.quote));
-    if (note.citation) section.append(element("p", note.citation, "citation"));
-    if (note.sourceLink) {
-      const link = element("a", note.sourceLink.label);
-      link.href = note.sourceLink.url;
-      section.append(link);
-    }
-    const scans = (note.scans || []).map((scan) => ({ id: scan.src, label: scan.caption, scan: scan.src, alt: scan.alt }));
-    for (const scan of scans) {
-      const preview = scanViewer.createPreview(scan, () => scanViewer.open(scans, scan.id));
-      preview.querySelector("img").loading = "lazy";
-      section.append(preview);
-    }
-    fragment.append(section);
+  const readings = new Set([page.latince?.note, page.osmanlica?.status === "ocr" ? "Osmanlıca dizgi · OCR" : page.osmanlica?.note]);
+  for (const note of readings) {
+    if (note) detail.append(element("p", note, "citation"));
   }
-  content.replaceChildren(fragment);
+  $("sources-content").replaceChildren(detail);
   const dialog = $("sources-dialog");
-  $("sources-title").textContent = notes[0]?.title || "Kaynak bilgisi";
   wordNotes.dismiss();
   dialog.showModal();
   dialog.scrollTop = 0;
@@ -954,7 +945,6 @@ document.querySelector(".arvasi-scan-dialog").addEventListener("close", () => {
   activeScanLeaf = undefined;
 });
 $("page-source").addEventListener("click", () => renderNotes(current.page));
-$("silsile-open").addEventListener("click", () => renderNotes(null, "silsile"));
 
 function openSearch() {
   const dialog = $("search-dialog");

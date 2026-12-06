@@ -517,7 +517,7 @@ h1 {
 
 .word-mark { border-radius: .14em; cursor: help; }
 :root:not([data-marks="false"]) .reading-text:not(.ottoman) .word-mark { text-decoration: underline dotted var(--dim) 1px; text-underline-offset: .19em; }
-.reading-text .verse-reference {
+.reading-text .verse-reference, .reading-text .inline-reference {
   color: var(--rubric);
   text-decoration: underline dotted currentColor 1px;
   text-underline-offset: .16em;
@@ -551,6 +551,14 @@ h1 {
   border-top: 1px solid var(--rule);
   margin-top: .4rem;
   padding-top: .4rem;
+}
+.word-note-citation {
+  display: block;
+  margin-top: .45rem;
+  padding-top: .4rem;
+  border-top: 1px solid var(--rule);
+  color: var(--dim);
+  font: .82rem/1.45 var(--sans);
 }
 
 dialog:not(.arvasi-scan-dialog) {
