@@ -23,6 +23,13 @@
   font-weight: 400 700;
   unicode-range: U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC;
 }
+@font-face {
+  font-family: "Ottoman punctuation";
+  src: url("fonts/source-serif.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 900;
+  unicode-range: U+0028-0029,U+005B,U+005D;
+}
 :root {
   color-scheme: light;
   --paper: #f9f8f4;
@@ -37,7 +44,7 @@
   --sans: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
   --serif: "Source Serif", Georgia, serif;
   --arabic: Amiri, "Times New Roman", serif;
-  --ottoman-face: "Noto Naskh Arabic", var(--arabic);
+  --ottoman-face: "Ottoman punctuation", "Noto Naskh Arabic", var(--arabic);
   --reading-size: 1.3125rem;
   --leading: 1.69;
   --ottoman-leading: 1.83;
@@ -594,6 +601,8 @@ h1 {
   inset: 0 auto auto 0;
   width: max-content;
   max-width: min(23rem, calc(100vw - 20px));
+  max-height: calc(100dvh - 1.25rem);
+  overflow-y: auto;
   padding: .64rem .83rem;
   border: 1px solid var(--rule);
   border-radius: 8px;
@@ -778,30 +787,6 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .comparison > section { display: block !important; }
 }
 
-.work-navigation {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: 1.25rem;
-  max-width: 46rem;
-  margin: .38rem auto 0;
-  border-bottom: 1px solid var(--rule);
-}
-:root:not([data-view="overview"]) .work-navigation { max-width: none; margin: 0 0 1.05rem; }
-.work-navigation a {
-  margin-bottom: -1px;
-  padding: .66rem 0 .53rem;
-  border-bottom: 1px solid transparent;
-  color: var(--dim);
-  font: 500 .88rem/1.4 var(--sans);
-  text-decoration: none;
-}
-.work-navigation a:hover,
-.work-navigation a[aria-current] {
-  color: var(--ink);
-}
-.work-navigation a[aria-current] {
-  border-color: var(--rubric);
-}
 #riyaz-overview-sections .section-links {
   padding-inline-start: 0;
   columns: 2;
@@ -811,13 +796,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
 #riyaz-overview-sections .section-link { padding: .56rem 0; }
 
 @media (max-width: 650px) {
-  .work-navigation { column-gap: .75rem; }
-  .work-navigation a { font-size: .79rem; }
   #riyaz-overview-sections .section-links { columns: auto; }
-}
-
-@media print {
-  .work-navigation { display: none; }
 }
 
 #riyaz-overview-sections > details {

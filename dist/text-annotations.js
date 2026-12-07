@@ -1079,7 +1079,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "5": [
           [
-            0,
+            1,
             "والذين جاهدوا فينا لنهدينهم سبلنا وإن الله لمع المحسنين",
             "Ankebût sûresi, 69. âyet"
           ]
@@ -1099,7 +1099,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "5": [
           [
-            203,
+            202,
             "إن أكرمكم عند الله أتقاكم",
             "Hucurât sûresi, 13. âyet"
           ]
@@ -1132,6 +1132,32 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             40,
             "إنما يخشى الله من عباده العلماء",
             "Fâtır sûresi, 28. âyet"
+          ],
+          [
+            129,
+            "ويحذركم اللو نفسو",
+            "Âl-i İmrân Sûresi · 28. ve 30. âyetler"
+          ]
+        ],
+        "5": [
+          [
+            74,
+            "وخافون",
+            "Âl-i İmrân Sûresi · 175. âyet"
+          ]
+        ],
+        "7": [
+          [
+            0,
+            "انكنتممؤم",
+            "Âl-i İmrân Sûresi · 175. âyet"
+          ]
+        ],
+        "6": [
+          [
+            0,
+            "نين",
+            "Âl-i İmrân Sûresi · 175. âyet"
           ]
         ]
       },
@@ -1143,16 +1169,26 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Bakara sûresi, 40. âyet"
           ],
           [
-            18,
+            17,
             "يخافون ربهم",
             "Nahl sûresi, 50. âyet"
           ]
         ],
         "5": [
           [
+            63,
+            "وخافون ان کنتم مؤمنین",
+            "Âl-i İmrân Sûresi · 175. âyet"
+          ],
+          [
             154,
             "إنما يخشى الله من عباده العلماء",
             "Fâtır sûresi, 28. âyet"
+          ],
+          [
+            236,
+            "ويحذركم الله نفسه",
+            "Âl-i İmrân Sûresi · 28. ve 30. âyetler"
           ]
         ]
       }
@@ -1750,6 +1786,158 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ]
         ]
       }
+    },
+    "25-b": {
+      "latince": {
+        "0": [
+          [
+            807,
+            "اذكروا الله كثيرًا",
+            "Enfâl Sûresi · 45. âyet / Cum‘a Sûresi · 10. âyet"
+          ],
+          [
+            831,
+            "اذكروني أذكركم",
+            "Bakara Sûresi · 152. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            675,
+            "اذكروا الله كثيرًا",
+            "Enfâl Sûresi · 45. âyet / Cum‘a Sûresi · 10. âyet"
+          ],
+          [
+            698,
+            "اذكروني أذكركم",
+            "Bakara Sûresi · 152. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-45": {
+      "latince": {
+        "1": [
+          [
+            58,
+            "اك نعبدواي",
+            "Fâtiha Sûresi · 5. âyet"
+          ]
+        ],
+        "2": [
+          [
+            0,
+            "اك نست",
+            "Fâtiha Sûresi · 5. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            56,
+            "اياك نعبد",
+            "Fâtiha Sûresi · 5. âyet"
+          ],
+          [
+            79,
+            "اياك نستمين",
+            "Fâtiha Sûresi · 5. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-56": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "ولهم رزقهم",
+            "Meryem Sûresi · 62. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "2": [
+          [
+            205,
+            "ولهم رزقهم قيها بكرة وعشيا",
+            "Meryem Sûresi · 62. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-61": {
+      "latince": {
+        "4": [
+          [
+            93,
+            "اياك نعبد",
+            "Fâtiha Sûresi · 5. âyet"
+          ]
+        ],
+        "5": [
+          [
+            0,
+            "واياك نست",
+            "Fâtiha Sûresi · 5. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            73,
+            "اياك نعبد",
+            "Fâtiha Sûresi · 5. âyet"
+          ],
+          [
+            96,
+            "واياك نستعين",
+            "Fâtiha Sûresi · 5. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-28": {
+      "latince": {
+        "3": [
+          [
+            0,
+            "سعن الهوى",
+            "Nâziât Sûresi · 40. âyet"
+          ]
+        ],
+        "4": [
+          [
+            0,
+            "ونهى النف",
+            "Nâziât Sûresi · 40. âyet"
+          ]
+        ]
+      },
+      "osmanlica": {
+        "3": [
+          [
+            1,
+            "ونهى النفس عن الهوى",
+            "Nâziât Sûresi · 40. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-137": {
+      "osmanlica": {
+        "0": [
+          [
+            136,
+            "ومارب العالمين",
+            "Şuarâ Sûresi · 23. âyet"
+          ]
+        ]
+      }
     }
   },
   "poems": {
@@ -2082,7 +2270,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            429,
+            431,
             "ينادى من كل ابواب الجنة اهل ابواب الجنة وقال ابو بكر رضى الله عنه هل يدخل احد من تلك الابواب كلها قال نعم وأرجوا ان تكون منهم",
             "Cennetin her kapısından o kapının ehli çağrılır. Ebû Bekir, “Bu kapıların hepsinden cennete giren biri var mı?” diye sordu. Resûlullah, “Evet; senin de onlardan olmanı umuyorum,” buyurdu."
           ]
@@ -2723,6 +2911,1762 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "فَلَا تَكُنْ مِنَ الْغَافِلِينَ فَإِنَّ هَذَا مِنْ مَزَالِقِ الْأَقْدَامِ",
         "title": "Tercüme",
         "translation": "Gafillerden olma. Zira bu meselede insanın ayağı kolayca kayabilir."
+      }
+    ],
+    "33-b": [
+      {
+        "text": "إنه تعالى وراء الوراء ثم وراء الوراء",
+        "title": "İmâm-ı Rabbânî’nin Mektûbât’ından",
+        "translation": "Şüphesiz Allah Teâlâ ötelerin ötesindedir, onun da ötesindedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "انه تعالى وراء الوراء ثم\nوراء الوراء",
+        "title": "İmâm-ı Rabbânî’nin Mektûbât’ından",
+        "translation": "Şüphesiz Allah Teâlâ ötelerin ötesindedir, onun da ötesindedir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-53": [
+      {
+        "text": "ما رجع من رجع االمن الطريق",
+        "title": "Tercüme",
+        "translation": "Geri dönen, daha menzile varmadan yoldan dönmüştür.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مارجع من رجع الامن الطريق",
+        "title": "Tercüme",
+        "translation": "Geri dönen, daha menzile varmadan yoldan dönmüştür.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ينكشف للقلوب عن انوار الغيوب",
+        "title": "Tercüme",
+        "translation": "Tezellî, gayb nurlarından kalplere açılan şeydir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مايكشف للقلوب عن انوار الغيوب",
+        "title": "Tercüme",
+        "translation": "Tezellî, gayb nurlarından kalplere açılan şeydir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-135": [
+      {
+        "text": "االن كما كان",
+        "title": "Tercüme",
+        "translation": "Şimdi de ezelde olduğu gibidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الآن كما كان",
+        "title": "Tercüme",
+        "translation": "Şimdi de ezelde olduğu gibidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التوحيد عزيم ال يقضى دينو وغزيب",
+        "title": "Tercüme",
+        "translation": "Tevhid, borcu ödenemeyen bir alacaklı ve hakkı verilemeyen bir gariptir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اليؤدى حقو",
+        "title": "Tercüme",
+        "translation": "Tevhid, borcu ödenemeyen bir alacaklı ve hakkı verilemeyen bir gariptir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التوحيد عزبم لا يقضى دينه وغريب لايؤدى حقه",
+        "title": "Tercüme",
+        "translation": "Tevhid, borcu ödenemeyen bir alacaklı ve hakkı verilemeyen bir gariptir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "دنيايى ترا آخرت كردا نيديم",
+        "title": "Tercüme",
+        "translation": "Dünyanı sana âhiret kıldık.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "دنیای ثرا آخرت کردا نیدیم",
+        "title": "Tercüme",
+        "translation": "Dünyanı sana âhiret kıldık.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-109": [
+      {
+        "text": "ادب المسافران نجاوز ىو قدمو",
+        "title": "Tercüme",
+        "translation": "Yolcunun edebi, düşüncesinin adımını aşmamasıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ادب المسافران نجاوز هوقدمه",
+        "title": "Tercüme",
+        "translation": "Yolcunun edebi, düşüncesinin adımını aşmamasıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "در نكذشته نظرش اذ قدم كم زده بى همدمىء مرشيدم",
+        "title": "Molla Câmî, Tuhfetü’l-Ahrâr",
+        "translation": "Hemen her nefesine uyanıklık yoldaş oldu, bakışı adımının ötesine geçmedi. Kendi benliğini öyle çabuk aştı ki adımı bakışının gerisinde kalmadı.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "نمانده قدمش اذ نظر باز بس كه زخود كرد بسر عت ظفر",
+        "title": "Molla Câmî, Tuhfetü’l-Ahrâr",
+        "translation": "Hemen her nefesine uyanıklık yoldaş oldu, bakışı adımının ötesine geçmedi. Kendi benliğini öyle çabuk aştı ki adımı bakışının gerisinde kalmadı.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "م زدهبی همدمیٔ هر ضی دم",
+        "title": "Molla Câmî, Tuhfetü’l-Ahrâr",
+        "translation": "Hemen her nefesine uyanıklık yoldaş oldu, bakışı adımının ötesine geçmedi. Kendi benliğini öyle çabuk aştı ki adımı bakışının gerisinde kalmadı.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "در نكذشته نظرش ازقدم",
+        "title": "Molla Câmî, Tuhfetü’l-Ahrâr",
+        "translation": "Hemen her nefesine uyanıklık yoldaş oldu, bakışı adımının ötesine geçmedi. Kendi benliğini öyle çabuk aştı ki adımı bakışının gerisinde kalmadı.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "پس که زخود کرد یسر عت ظفر",
+        "title": "Molla Câmî, Tuhfetü’l-Ahrâr",
+        "translation": "Hemen her nefesine uyanıklık yoldaş oldu, bakışı adımının ötesine geçmedi. Kendi benliğini öyle çabuk aştı ki adımı bakışının gerisinde kalmadı.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "باز بمانده قدمش از نظر",
+        "title": "Molla Câmî, Tuhfetü’l-Ahrâr",
+        "translation": "Hemen her nefesine uyanıklık yoldaş oldu, bakışı adımının ötesine geçmedi. Kendi benliğini öyle çabuk aştı ki adımı bakışının gerisinde kalmadı.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "text": "أعاذنا الله تعالى من سوء التفهم في الدين.",
+        "title": "Tercüme",
+        "translation": "Allah Teâlâ bizi dinde yanlış anlayıştan korusun."
+      },
+      {
+        "text": "هدانا الله سبحانه وتعالى إلى سواء الطريق.",
+        "title": "Tercüme",
+        "translation": "Allah Sübhânehû ve Teâlâ bizi dosdoğru yola iletsin."
+      }
+    ],
+    "27": [
+      {
+        "text": "إن الله سبعين ألف حجاب إلى أمره فهو وراء الوراء ثم وراء الوراء ثم وراء الوراء وكلما خطر ببالك فإنه غير ذلك",
+        "title": "Tercüme",
+        "translation": "Allah’ın emrine ulaşıncaya dek yetmiş bin perde vardır. O, ötelerin ötesindedir; sonra yine ötelerin ötesinde, sonra yine ötelerin ötesindedir. Aklına ne gelirse, O ondan başkadır."
+      }
+    ],
+    "30-b": [
+      {
+        "text": "خير الكلام ما قل ودل",
+        "title": "Tercüme",
+        "translation": "Sözün hayırlısı kısa ve öz olandır."
+      }
+    ],
+    "35": [
+      {
+        "text": "يا فعال",
+        "title": "Tercüme",
+        "translation": "Ey dilediğini yapan Allah!"
+      },
+      {
+        "text": "لا إله إلا الله",
+        "title": "Tercüme",
+        "translation": "Allah’tan başka ilâh yoktur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لا اله الا الله",
+        "title": "Tercüme",
+        "translation": "Allah’tan başka ilâh yoktur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "لا موجود في الحقيقة إلا الله",
+        "title": "Tercüme",
+        "translation": "Hakikatte Allah’tan başka var olan yoktur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لا موجود فى الحقيقة الا الله",
+        "title": "Tercüme",
+        "translation": "Hakikatte Allah’tan başka var olan yoktur.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "38": [
+      {
+        "text": "وَدُونَهُ خَرْطُ الْقَتَادِ",
+        "title": "Tercüme",
+        "translation": "Buna ulaşmak, dikenli katâd ağacını soymaktan bile zordur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "و دونه خرط\nالقتاد",
+        "title": "Tercüme",
+        "translation": "Buna ulaşmak, dikenli katâd ağacını soymaktan bile zordur.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "text": "حسنات الأبرار سيئات المقربين",
+        "title": "Tercüme",
+        "translation": "İyilerin güzel amelleri, Allah’a yakın kullar için kusur sayılır."
+      }
+    ],
+    "12-b": [
+      {
+        "text": "إذا زار إنسان قبر ولي يعرفه ذلك الولي وإذا سلم عليه يرد عليه السلام وإذا ذكر الله تعالى على قبره ذكره معه، وحاشى قلوب العارفين أن تخبر بغير ربهم. ومعلوم أن الأولياء إنما ينتقلون من دار إلى دار، فحرمتهم أمواتًا كحرمتهم أحياءً، والأدب معهم بعد موتهم كالأدب معهم حال حياتهم، فلا يدس الزائر بقدميه ولا يمشي على قبره برجليه. ولا تعاشر الأولياء إلا بالأدب في حال الحياة وفي حال المماة. وإذا مات الولي صلى عليه جميع أرواح الأنبياء والأولياء عليهم الصلاة والسلام، إلى هذا أشاروا وقالوا حاشى الصوفي أن يموت.",
+        "title": "Tercüme",
+        "translation": "Bir kimse tanıdığı bir velînin kabrini ziyaret ederse o velî onu tanır. Ziyaretçi selâm verince velî selâmını alır; kabrinin başında Allah’ı anarsa velî de onunla birlikte Allah’ı anar. Âriflerin kalpleri Rablerinden başkasından söz etmeye tenezzül etmez. Velîler bir yurttan ötekine göç ederler; ölümden sonraki hürmetleri yaşarken gördükleri hürmet gibidir. Vefatlarından sonra da onlara karşı edep, hayattayken gösterilen edeptir: ziyaretçi ayaklarıyla onları incitmesin, kabirlerinin üzerine basıp yürümesin. Velîlerle hayatta da vefatlarından sonra da ancak edeple beraber olun. Velî vefat edince bütün peygamber ve velîlerin ruhları ona salât eder. “Sûfî ölmez” sözüyle buna işaret etmişlerdir."
+      }
+    ],
+    "15": [
+      {
+        "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ",
+        "title": "Tercüme",
+        "translation": "Güç ve kuvvet ancak yüce ve azamet sahibi Allah’ın yardımıyladır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لا حول ولا قوة إلا بالله العلي العظيم",
+        "title": "Tercüme",
+        "translation": "Güç ve kuvvet ancak yüce ve azamet sahibi Allah’ın yardımıyladır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "15-b": [
+      {
+        "text": "الطَّرِيقَةُ كُلُّهَا أَدَبٌ",
+        "title": "Tercüme",
+        "translation": "Tarîkatin bütünü edepten ibarettir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الطريقة كلها أدب",
+        "title": "Tercüme",
+        "translation": "Tarîkatin bütünü edepten ibarettir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "18-b": [
+      {
+        "text": "وَاللَّهُ هُوَ الْهَادِي إِلَى سَوَاءِ الطَّرِيقِ",
+        "title": "Tercüme",
+        "translation": "Dosdoğru yola ileten yalnız Allah’tır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "أَنَّهُ سَمِعَ",
+        "title": "Tercüme",
+        "translation": "…şöyle işittiği:",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "انه سمع",
+        "title": "Tercüme",
+        "translation": "…şöyle işittiği:",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "19": [
+      {
+        "text": "يُوسُفَ عَلَيْهِ السَّلَامُ صَوْتًا إِيَّاكَ وَإِيَّاهَا فَلَمْ يَكْتَرِثْ لَهُ فَسَمِعَهُ ثَانِيًا فَلَمْ يَعْمَلْ بِهِ فَسَمِعَ ثَالِثًا أَعْرِضْ عَنْهَا فَلَمْ يَنْجَعْ فِيهِ حَتَّى مَثَلَ لَهُ يَعْقُوبُ عَلَيْهِ السَّلَامُ عَاضًّا عَلَى أَنَامِلِهِ وَقِيلَ ضَرَبَ بِيَدِهِ عَلَى صَدْرِهِ",
+        "title": "Tercüme",
+        "translation": "Yûsuf aleyhisselâm’a bir ses, “Ondan sakın!” diye seslendi; fakat o bu uyarıyı önemsemedi. Sesi ikinci kez işitti, yine gereğini yapmadı. Üçüncü kez “Ondan yüz çevir!” denildi; bu da ona tesir etmedi. Nihayet Ya‘kūb aleyhisselâm parmaklarını ısırarak karşısında belirinceye kadar böyle sürdü. Bir rivayete göre elini göğsüne vurmuştu.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "يوسف عليه السلام ًاصوت اياك واياها فلم يكترث له فسمعه ًاثاني فلم يعمل به فسمع ًاثالث أعرض عنها فلم ينجع فيه حتى مثل له يعقوب عليه السلام ًاعاض على انملته ، وقيل ضرب بيده على صدره",
+        "title": "Tercüme",
+        "translation": "Yûsuf aleyhisselâm’a bir ses, “Ondan sakın!” diye seslendi; fakat o bu uyarıyı önemsemedi. Sesi ikinci kez işitti, yine gereğini yapmadı. Üçüncü kez “Ondan yüz çevir!” denildi; bu da ona tesir etmedi. Nihayet Ya‘kūb aleyhisselâm parmaklarını ısırarak karşısında belirinceye kadar böyle sürdü. Bir rivayete göre elini göğsüne vurmuştu.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "22-b": [
+      {
+        "text": "ربنا أرنا الحق حقا وارزقنا اتباعه وأرنا الباطل باطلا وارزقنا اجتنابه",
+        "title": "Tercüme",
+        "translation": "Rabbimiz, bize hakkı hak olarak göster ve ona uymayı nasip et; bâtılı da bâtıl olarak göster ve ondan sakınmayı nasip et.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ربنا أرنا الحق حقا وارزقنا اتباعه وارنا الباطل ًاباطل وارزقنا اجتنابه",
+        "title": "Tercüme",
+        "translation": "Rabbimiz, bize hakkı hak olarak göster ve ona uymayı nasip et; bâtılı da bâtıl olarak göster ve ondan sakınmayı nasip et.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "23-b": [
+      {
+        "text": "اللهم ارزقنا حبك وحب من يحبك وحب عمل يقربنا إليك، وصلى الله تعالى على سيد العالمين وسند المتقين وحجة المرسلين وعلى آله وصحبه أجمعين.",
+        "title": "Tercüme",
+        "translation": "Allah’ım, bize Senin sevgini, Seni sevenlerin sevgisini ve bizi Sana yaklaştıracak amellere duyulan sevgiyi nasip et. Âlemlerin Efendisi’ne, takvâ sahiplerinin dayanağına, peygamberlerin hüccetine; âline ve ashabına Allah’ın salâtı olsun.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اللهم ارزقنا حبك وحب من يحبك وحب عمل يقربنا اليك وصلى الله تعالى على سيد العالمين و سند المتقين وحجة المرسلين وعلى اله وصحبه اجمعين",
+        "title": "Tercüme",
+        "translation": "Allah’ım, bize Senin sevgini, Seni sevenlerin sevgisini ve bizi Sana yaklaştıracak amellere duyulan sevgiyi nasip et. Âlemlerin Efendisi’ne, takvâ sahiplerinin dayanağına, peygamberlerin hüccetine; âline ve ashabına Allah’ın salâtı olsun.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "25-b": [
+      {
+        "text": "حقّقنا الله سبحانه وتعالى بحقيقة أسرار ذكره.",
+        "title": "Tercüme",
+        "translation": "Allah Sübhânehû ve Teâlâ bizi zikrinin sırlarının hakikatine eriştirsin."
+      }
+    ],
+    "28": [
+      {
+        "text": "والاسم إن أريد به اللفظ فغير المسمى لأنه يتألف من أصوات مقطعة غير قارة ويختلف باختلاف الأمم والأعصار ويتعدد تارة ويتحد أخرى والمسمى لا يكون كذلك وإن أريد به ذات الشيء فهو المسمى لكن لم يشتهر بهذا اللفظ وإن أريد به الصفة كما هو عند الأشعري انقسم انقسام الصفة عنده إلى ما هو نفس المسمى وإلى ما هو غيره وإلى ما ليس هو ولا غيره",
+        "title": "Tercüme",
+        "translation": "İsimden maksat telaffuz edilen lafız ise, seslerden oluştuğu, sabit kalmayıp milletlere ve asırlara göre değiştiği, kimi zaman çoğalıp kimi zaman tek biçimde olduğu için isimlendirilenden başkadır; isimlendirilen ise böyle değildir. İsimle şeyin zâtı kastediliyorsa o, isimlendirilenin kendisidir; ancak bu kullanım yaygınlaşmamıştır. Eş‘arî’nin görüşünde olduğu gibi isimle sıfat kastediliyorsa isim, sıfatın taksimine göre üçe ayrılır: isimlendirilenin aynı olan, ondan başka olan ve ne o ne de başkası olan."
+      },
+      {
+        "text": "من حيث الذات عين المسمى ومن حيث الصفات غير",
+        "title": "Tercüme",
+        "translation": "Zât bakımından isim, isimlendirilmişin aynıdır; sıfatlar bakımından ise ondan başkadır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الذات عين مسمى و من حيث الصفات غير",
+        "title": "Tercüme",
+        "translation": "Zât bakımından isim, isimlendirilmişin aynıdır; sıfatlar bakımından ise ondan başkadır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ليس الاسم غير المسمى",
+        "title": "Tercüme",
+        "translation": "İsim, isimlendirilenden başka değildir."
+      }
+    ],
+    "40": [
+      {
+        "text": "أستغفر الله أستغفر الله أستغفر الله الكريم رب العرش العظيم وأتوب إليه",
+        "title": "Tercüme",
+        "translation": "Allah’tan bağışlanma dilerim, Allah’tan bağışlanma dilerim, yüce Arş’ın cömert ve ulu Rabbi Allah’tan bağışlanma dilerim ve O’na tevbe ederim."
+      }
+    ],
+    "41": [
+      {
+        "text": "الحمد لله رب العالمين، الحمد لله حق حمده وثنائه، والصلاة والسلام على خير خلقه محمد وآله وصحبه أجمعين. بلّغ اللهم وأوصل وقدّم مثل ثواب هذه الختمة الشريفة المباركة بعد القبول منا بالفضل والكرم إلى روح منبع الصدق والصفا أشرف الورى سيدنا محمد المصطفى صلى الله تعالى عليه وسلم، وإلى أرواح كل من سادات السلسلة العلية النقشبندية والقادرية والسهروردية والكبروية والچشتية قدّس الله تعالى أسرارهم العزيز، وعلى الخصوص والخلوص إلى روح شيخنا وقدوتنا وإمامنا وإمام الطريقة وغوث الخليقة وشمس فلك الحقيقة ذي الفيض الجاري والنور الساري الشيخ بهاء الحق والحقيقة والدين الشيخ محمد الأويسي البخاري المعروف بشاه نقشبند قدّس الله تعالى أسراره",
+        "title": "Silsile-i Şerîfe",
+        "translation": "Âlemlerin Rabbi Allah’a hamd olsun; O’na hakkıyla hamd ve senâ olsun. Yaratılmışların en hayırlısı Muhammed’e, âline ve ashabına salât ve selâm olsun. Allah’ım, bu mübarek hatmin sevabının bir mislini lütuf ve kereminle bizden kabul buyurduktan sonra, doğruluk ve safâ kaynağı, yaratılmışların en şereflisi Efendimiz Muhammed el-Mustafâ’nın ruhuna ulaştırıp hediye eyle. Nakşibendî, Kâdirî, Sühreverdî, Kübrevî ve Çiştî büyüklerinin ruhlarına da ulaştır. Bilhassa şeyhimizin, örneğimizin ve imamımızın; tarikatın imamı, mahlûkatın imdadına yetişen, hakikat feleğinin güneşi, feyzi akıp nuru yayılan Şeyh Bahâü’l-Hak ve’l-Hakîka ve’d-Dîn, Şâh-ı Nakşibend diye bilinen Şeyh Muhammed el-Üveysî el-Buhârî’nin ruhuna da ulaştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "41-b": [
+      {
+        "text": "العزيز، وإلى روح سلطان الأولياء برهان الأصفياء نجل الحسنين نور الخافقين أبي محمد محيي الدين الغوث الأعظم الشيخ عبد القادر الجيلاني قدّس الله تعالى أسراره العزيز، وإلى روح منبع المعارف والكمال سيد السادات الشيخ السيد أمير كلال قدّس سره، وإلى روح المقبل عليك ولما سواك الناسي الشيخ محمد بابا السماسي قدّس سره، وإلى روح الواله في محبة مولاه الغني المعروف بحضرت عزيزان الشيخ خواجه علي الراميتني قدّس سره، وإلى روح المعرض عن المراد الدنيوي والأخروي الشيخ محمود الأنجير فغنوي قدّس سره، وإلى روح المتسلق عن الحجاب البشري الشيخ عارف الريوكري قدّس سره، وإلى روح المحبوب السبحاني شيخ المشايخ الشيخ عبد الخالق الغجدواني قدّس سره.",
+        "title": "Silsile-i Şerîfe",
+        "translation": "Velîlerin sultanı, saf kişilerin delili, Hasaneyn’in torunu, iki ufkun nuru Ebû Muhammed Muhyiddin, büyük gavs Şeyh Abdülkādir-i Geylânî’nin ruhuna ulaştır. Mârifet ve kemal kaynağı, efendilerin efendisi Şeyh Emir Külâl’in ruhuna; yalnız Sana yönelip Senden başkasını unutan Şeyh Muhammed Baba Semmâsî’nin ruhuna; Mevlâsının muhabbetiyle kendinden geçen, Ganî diye anılan Hazret-i Azîzân Şeyh Hâce Ali Râmitenî’nin ruhuna; dünya ve âhiret muradından yüz çeviren Şeyh Mahmûd Encîr Fağnevî’nin ruhuna; beşerî perdeden yükselen Şeyh Ârif Rivegerî’nin ruhuna; ilâhî sevgili, şeyhlerin şeyhi Şeyh Abdülhâlık Gucdüvânî’nin ruhuna ulaştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "وإلى روح القطب الرباني الغوث الصمداني الهيكل النوراني الشيخ أحمد الفاروقي السرهندي المعروف بالإمام الرباني مجدّد الألف الثاني قدّس الله تعالى أسراره العزيز، وإلى روح قطب دائرة الإرشاد غوث الثقلين على السداد السائر في الله الراكع الساجد المجاهد ذي الجناحين حضرت ضياء الدين مولانا الشيخ خالد قدّس الله تعالى أسراره العزيز، وإلى روح الحلم ونور الظلام الهادي بين العشائر والأقوام حضرت سراج الدين من خلف سيد الأنام الشيخ السيد عبد الله قدّس الله تعالى أسراره العزيز، وإلى",
+        "title": "Silsile-i Şerîfe",
+        "translation": "Rubûbânî kutub, Samedânî gavs ve nûrânî heyet Şeyh Ahmed Fârûkî Serhendî’nin (İmâm-ı Rabbânî, Müceddid-i Elf-i Sânî diye tanınır) ruhuna; irşad dairesinin kutbu, insan ve cinlerin gavsı, doğru yol üzere yürüyen, Allah’a yönelmiş, rükû ve secde eden mücâhid, çift kanatlı Hazret-i Ziyâüddîn Mevlânâ Hâlid’in ruhuna; kabileler ve topluluklar arasında hilm ve nur kaynağı, âlemlerin efendisinin ardılı Hazret-i Sirâcüddîn Şeyh Seyyid Abdullah’ın ruhuna ulaştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "42": [
+      {
+        "text": "روح شيخنا الغيور الذي به نتباهى مولانا الوقور قطب الإرشاد والمدار حضرت شهاب الدين الشيخ سيد طه قدّس الله تعالى أسراره العزيز، وإلى روح كهف المريدين شمس الواصلين ملاذ الغرباء وملجأ المساكين ذي الفيض الطافح والنور اللائح الناجي الفائز الفالح مولانا الشيخ السيد محمد صالح قدّس الله تعالى أسراره العزيز، وإلى روح شيخنا الولي الحليم مصدر الحضور والنسبة والفيض العميم مثل الصحابة في زمن جده النبي الرسول الكريم مولانا الشيخ السيد فهيم قدّس الله تعالى أسراره العزيز",
+        "title": "Silsile-i Şerîfe",
+        "translation": "Şeyhimiz, gayretiyle övündüğümüz muhterem Mevlânâ, irşad kutbu ve merkezi Hazret-i Şihâbüddîn Şeyh Seyyid Tâhâ’nın ruhuna; müridlerin sığınağı, vuslata erenlerin güneşi, gariplerin dayanağı ve yoksulların sığınağı, taşkın feyiz ve parlayan nur sahibi, kurtuluşa ermiş ve bahtiyar Mevlânâ Şeyh Seyyid Muhammed Sâlih’in ruhuna; sahâbeye benzeyen, ceddinin zamanında Peygamber-i Kerîm’in yanında huzur, nisbet ve engin feyiz kaynağı, mülâyim velî şeyhimiz Mevlânâ Şeyh Seyyid Fehîm’in ruhuna ulaştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "وإلى أرواح كل من السادات والخلفاء والمريدين والمحسوبين والمنسوبين من هذه الطريقة العلية وسائر الطرق.",
+        "title": "Silsile-i Şerîfe",
+        "translation": "Bu yüce tarîkatın ve diğer tarîkatların efendilerinin, halifelerinin, müridlerinin, müntesiplerinin ve kendilerine nisbet edenlerin tümünün ruhlarına ulaştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "اللهم اجعل مثل ثوابها مكتوباً في صحيفة أعمال كل، وزدنا بها محبة عند جناب كل، وأفض علينا من بركات كل، وأتمم لنا سلوك هذه الطريقة ووفقنا لمرضات شيخنا وامتثال أوامره واجتناب نواهيه وارزقنا البقاء بك بعد الفناء فيك على قدم ساداتنا السالكين فيها. ربنا اغفر لنا ولآبائنا ولإخواننا نسباً وطريقةً ولمن وصينا ووصيناه بدعاء الخير أحياء منهم وأمواتاً ولكافة المسلمين. آمين والحمد لله رب العالمين.",
+        "title": "Hatm-i Hâcegân duası",
+        "translation": "Allah’ım, bunun sevabının mislini her birinin amel defterine yaz; bununla her birinin katında bize muhabbet ihsan et; her birinin bereketinden bize bolca pay ver. Bu tarîkatteki sülûkümüzü tamamla; şeyhimizin rızasına uygun yaşamayı, emirlerine uymayı ve yasaklarından sakınmayı nasip et. Bize, bu yolda yürüyen efendilerimizin izinde, Sende fânî olduktan sonra Seninle bâkî olmayı nasip eyle. Rabbimiz, bize, ana-babalarımıza, nesep ve tarîkat kardeşlerimize, birbirimize hayır duası vasiyet ettiklerimize, yaşayan ve ölmüş bütün Müslümanlara mağfiret eyle. Âmin; hamd âlemlerin Rabbi Allah’a mahsustur.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-16": [
+      {
+        "text": "الدخول فى كل خلق سنى والخروج من كل خلق دنى",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, her güzel ahlâkla donanmak, her aşağı huydan sıyrılmaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التصوف الدخول فى كل خلق سنىٍ والخروج من كل خلق دنى",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, her güzel ahlâkla donanmak, her aşağı huydan sıyrılmaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التصوف االخلذ بالحقايق و اليأس ممافى ايدى الخاالءق",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, hakikatlere sarılmak ve insanların elindekilerden ümidini kesmektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التصوف الاخذ بالجقايق واليأس ممافی ايدی، الخلائق",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, hakikatlere sarılmak ve insanların elindekilerden ümidini kesmektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التصوف االناخة على باب الجيب وانطرد عنو",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, Habîb’in kapısında diz çökmek, kovulsa da oradan ayrılmamaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التصوف الاناخة على باب الحبيب وان طردعنه",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, Habîb’in kapısında diz çökmek, kovulsa da oradan ayrılmamaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التصوف صفوة القرب بعد كدورة البعد",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, uzaklığın bulanıklığından sonra yakınlığın arılığıdır."
+      },
+      {
+        "text": "الصوفى منقطع عن الخلق بالقلب متصل بالحق",
+        "title": "Tercüme",
+        "translation": "Sûfî, kalbiyle halktan kopuk, Hakk’a bağlıdır."
+      },
+      {
+        "text": "التصوف برقة محرقة",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, yakıcı bir şimşektir."
+      },
+      {
+        "text": "التصوف مراقبة االحوال واللزوم االدب",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, hâlleri gözetmek ve edebe bağlı kalmaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التصوف مراقبة الاحوال واللزوم الادب",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, hâlleri gözetmek ve edebe bağlı kalmaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الصوفى اليكدره شيء ويصفو بو كل شيء",
+        "title": "Tercüme",
+        "translation": "Sûfîyi hiçbir şey bulandırmaz. Her şey onunla berraklaşır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الصوفى لايكدره شئ ويصفو به كل شیٔ",
+        "title": "Tercüme",
+        "translation": "Sûfîyi hiçbir şey bulandırmaz. Her şey onunla berraklaşır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "اىل التصوف فوم آثر و الله عز و جل على كل شليء فآثرىم الله عز و جل",
+        "title": "Tercüme",
+        "translation": "Tasavvuf ehli Allah’ı her şeye üstün tutar. Allah da onları her şeyin üstünde tutar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "على كل شليء",
+        "title": "Tercüme",
+        "translation": "Tasavvuf ehli Allah’ı her şeye üstün tutar. Allah da onları her şeyin üstünde tutar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اهل التصوف قوم آثرو الله عزوجل على کل شیٔ فآثرهم الله عزوجل على كل شئ",
+        "title": "Tercüme",
+        "translation": "Tasavvuf ehli Allah’ı her şeye üstün tutar. Allah da onları her şeyin üstünde tutar.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التصوف حال تضمحل فيها معالم البشرية",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, beşerî izlerin silinip yok olduğu bir hâldir."
+      },
+      {
+        "text": "الصوفى يكون مع الواردات ال مع االوراد",
+        "title": "Tercüme",
+        "translation": "Sûfî, evrâd ile değil, kalbe gelen manevî vâridlerle beraberdir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الصوفى يكون مع الواردات لامع الاوراد",
+        "title": "Tercüme",
+        "translation": "Sûfî, evrâd ile değil, kalbe gelen manevî vâridlerle beraberdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التصوف االعراض عن االعتراض اى على غير المناىى الشرعيو",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, şer‘an yasaklanmamış şeylere itiraz etmekten sakınmaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التصوف الاعراض عن الاعتراض. ای على غير المناهى الشرعيه",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, şer‘an yasaklanmamış şeylere itiraz etmekten sakınmaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الصوفى اليتغير وان تغير اليتكدر",
+        "title": "Tercüme",
+        "translation": "Sûfî değişmez, değişse bile bulanmaz.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الصوفی لايتغير وان تغير لايتكدر",
+        "title": "Tercüme",
+        "translation": "Sûfî değişmez, değişse bile bulanmaz.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "بالىم جلوس مع الله",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, Allah Teâlâ’nın huzûrunda kaygısızca oturmaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "بلاهم  جلوس مع الله تعالى",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, Allah Teâlâ’nın huzûrunda kaygısızca oturmaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التصوف عنوة الصلح فيها",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, sulhu olmayan bir mücâhededir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التصوف عنوة لاصلح فيها",
+        "title": "Tercüme",
+        "translation": "Tasavvuf, sulhu olmayan bir mücâhededir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-18": [
+      {
+        "text": "خير دار حل فيها خير ارباب الديار وقد يوافق الله خيارا بالخيار",
+        "title": "Tercüme",
+        "translation": "En hayırlı ev, o diyarın en hayırlı kimselerinin konakladığı evdir. Allah, hayırlı kimseleri hayırlı kimselerle bir araya getirir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "خيردار حل قيها خير ارباب الديار     وقديماً وفق الله خياراً بالخيار",
+        "title": "Tercüme",
+        "translation": "En hayırlı ev, o diyarın en hayırlı kimselerinin konakladığı evdir. Allah, hayırlı kimseleri hayırlı kimselerle bir araya getirir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "لقلع الجلبال باالبر ايسر من قلع الكبر من القلوب",
+        "title": "Tercüme",
+        "translation": "Dağları iğnelerle söküp kaldırmak, kalplerdeki kibri söküp atmaktan daha kolaydır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لقلع الجبال رسا بالابرايسر من قلع الكبرمن القلوب",
+        "title": "Tercüme",
+        "translation": "Dağları iğnelerle söküp kaldırmak, kalplerdeki kibri söküp atmaktan daha kolaydır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "اعوذ بالله من علم الينفع",
+        "title": "Tercüme",
+        "translation": "Fayda vermeyen ilimden Allah’a sığınırım.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اعوذ بالله من علم لا يتفع",
+        "title": "Tercüme",
+        "translation": "Fayda vermeyen ilimden Allah’a sığınırım.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-10": [
+      {
+        "text": "Lâ havle velâ kuvvete illâ billâhi’l-‘aliyyi’l-‘azîm.",
+        "title": "Tercüme",
+        "translation": "Güç ve kuvvet ancak yüce ve ulu Allah’ın yardımıyladır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لاحول ولاقوة الابالله العلى العظيم",
+        "title": "Tercüme",
+        "translation": "Güç ve kuvvet ancak yüce ve ulu Allah’ın yardımıyladır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-22": [
+      {
+        "text": "من أكثرذكر شيء احبو غاليا",
+        "title": "Tercüme",
+        "translation": "Bir şeyi çokça anan, ekseriya onu sever.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "من اكثر ذك شئ احبه غالبا",
+        "title": "Tercüme",
+        "translation": "Bir şeyi çokça anan, ekseriya onu sever.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-23": [
+      {
+        "text": "وجمع بعضهم عالمات حسن الخلق ان يكون كثير الحياء قليل االذي",
+        "title": "Tercüme",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اللماز, شفيق, عفيف, رفيق, حليم, شكور, رضى,وصول, وقور, صبور, قليل الزلل وىوبر, قليل الفضول, كثير العمل,الكالم",
+        "title": "Tercüme",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "يرضى في, يحب في الله و يبغض في الله, بشاش, ىشاش, والعجول والحقود والبخيل والحسود, والمغتاب, والنمام,والسباب",
+        "title": "Tercüme",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الله و يبغض في الله فهذا ىو حسن الخلق و حققنا الله تعالى بمعاليو",
+        "title": "Tercüme",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "وجمع بعضهم علامات حسن الخلق ان يكون كثیر الحياء، قليل الاذی، كسثير الصلاح، صدوق اللسان، قليل الكلام، كثيرالعمل،، قليل الفضول، قليل الزلل وهوبر، صبور، وقور، وصول، رضى، شكور، حلم ، رفيق، عفيف ، شفيق ، لالماز، ولاسباب، ولاتمام. ولا مغتاب، ولاعجول ولاحقود ولايخيل ولاحود، هشاش، بشاش، يحب فی الله ويبغض فی الله، يرضى فی الله ويغضب فی الله قهذاهو حسن الخلق وحققنا الله تعالى بمعاليه",
+        "title": "Tercüme",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-31": [
+      {
+        "text": "االرادة لوعة تهون كل روعة",
+        "title": "Tercüme",
+        "translation": "İrade, her korkuyu hafifleten bir iç yangınıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الارادة لوعة تهون كل روعة",
+        "title": "Tercüme",
+        "translation": "İrade, her korkuyu hafifleten bir iç yangınıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-35": [
+      {
+        "text": "كل يوم يمر يأخذ بعضى يورث القلب حسرة ثم يمضى",
+        "title": "Tercüme",
+        "translation": "Geçen her gün benden bir parça alır. Gönülde hasret bırakıp sonra geçip gider.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "كل يوم يمرريا خذ بعضى يورث القلب حسرة ثم يمضی",
+        "title": "Tercüme",
+        "translation": "Geçen her gün benden bir parça alır. Gönülde hasret bırakıp sonra geçip gider.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-36": [
+      {
+        "text": "ومن البحر يستفيض الغمام",
+        "title": "Tercüme",
+        "translation": "Bulutlar bereketini denizden alır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ومن البحر يستفيض الفمام",
+        "title": "Tercüme",
+        "translation": "Bulutlar bereketini denizden alır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-38": [
+      {
+        "text": "طوارق انوار تلوح اذابدت فتظهر كتمانا وتخبر عن جمع",
+        "title": "Tercüme",
+        "translation": "Nurlar ansızın parıldar. Belirdiklerinde gizliyi açığa çıkarır ve cem‘ hâlinden haber verir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "طوارق انوار تلوح اذابدت      فتظهر كتمانا وتخير عن جمع",
+        "title": "Tercüme",
+        "translation": "Nurlar ansızın parıldar. Belirdiklerinde gizliyi açığa çıkarır ve cem‘ hâlinden haber verir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-40": [
+      {
+        "text": "قف على اليساط اياك واالنبساط",
+        "title": "Tercüme",
+        "translation": "Edep yaygısında sabit dur, teklifsizliğe kapılma.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "قف على البساط اياك والانبساط",
+        "title": "Tercüme",
+        "translation": "Edep yaygısında sabit dur, teklifsizliğe kapılma.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-41": [
+      {
+        "text": "كرتيغ ادر از كوى آن ماه كردن نهادم الحمد لله",
+        "title": "Tercüme",
+        "translation": "O ay yüzlünün diyarından kılıç yağsa, boynumuzu uzatırız. Hamdolsun.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "کرتیغ بارد از کوی آن ماه",
+        "title": "Tercüme",
+        "translation": "O ay yüzlünün diyarından kılıç yağsa, boynumuzu uzatırız. Hamdolsun.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "كردن هادم الحمدلله",
+        "title": "Tercüme",
+        "translation": "O ay yüzlünün diyarından kılıç yağsa, boynumuzu uzatırız. Hamdolsun.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-44": [
+      {
+        "text": "ومن يك وجده وجدا صحيحا فلم يحتج الى قول المغنى",
+        "title": "Tercüme",
+        "translation": "Kim gerçek bir vecde ermişse şarkıcının sözüne ihtiyaç duymaz.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ومن يك وجده وجداً صحيحاً",
+        "title": "Tercüme",
+        "translation": "Kim gerçek bir vecde ermişse şarkıcının sözüne ihtiyaç duymaz.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "فلم يحتج الى قول المفنى",
+        "title": "Tercüme",
+        "translation": "Kim gerçek bir vecde ermişse şarkıcının sözüne ihtiyaç duymaz.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-56": [
+      {
+        "text": "من اى اكناف السماء تطلع يا ايها البرق الذى قد يلمع",
+        "title": "Tercüme",
+        "translation": "Göğün hangi yanından doğarsın, ey parlayan şimşek?",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "يا ايها البرق الذى قد يلمع",
+        "title": "Tercüme",
+        "translation": "Göğün hangi yanından doğarsın, ey parlayan şimşek?",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "من اى اكتاف السماء تطاع",
+        "title": "Tercüme",
+        "translation": "Göğün hangi yanından doğarsın, ey parlayan şimşek?",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "كان لتسليمو على وداعا افترقنا حوال فلما التقينا",
+        "title": "Tercüme",
+        "translation": "Bir yıl ayrı kaldık. Kavuştuğumuzda, onun selâmı bana bir veda oldu.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "افترقنا حولا فلما التقينا",
+        "title": "Tercüme",
+        "translation": "Bir yıl ayrı kaldık. Kavuştuğumuzda, onun selâmı bana bir veda oldu.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "كان لتسليمه علىّ وداعا",
+        "title": "Tercüme",
+        "translation": "Bir yıl ayrı kaldık. Kavuştuğumuzda, onun selâmı bana bir veda oldu.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-57": [
+      {
+        "text": "والعين باكية لم تشبع النظر",
+        "title": "Tercüme",
+        "translation": "Gözyaşı döken göz, bakmaya doymamıştır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "والعین باكية لم تشمم النظر",
+        "title": "Tercüme",
+        "translation": "Gözyaşı döken göz, bakmaya doymamıştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ام ارتفعت عن وجو ليلى البراقع أبرق بدا من جانب الغور المع",
+        "title": "Tercüme",
+        "translation": "Gavr tarafından parlayan bir şimşek mi belirdi, yoksa Leylâ’nın yüzündeki örtüler mi kalktı?",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ام ارتفعت عن وجه ليلى البراقع",
+        "title": "Tercüme",
+        "translation": "Gavr tarafından parlayan bir şimşek mi belirdi, yoksa Leylâ’nın yüzündeki örtüler mi kalktı?",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "أبرق بدا من جانب الغور لامع",
+        "title": "Tercüme",
+        "translation": "Gavr tarafından parlayan bir şimşek mi belirdi, yoksa Leylâ’nın yüzündeki örtüler mi kalktı?",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-58": [
+      {
+        "text": "ضحك زمانا وبكيت زمانا",
+        "title": "Tercüme",
+        "translation": "Bir zaman güldüm, bir zaman ağladım. Bugün ise ne gülerim ne ağlarım.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "وانا اليوم الاضحك والابكى",
+        "title": "Tercüme",
+        "translation": "Bir zaman güldüm, bir zaman ağladım. Bugün ise ne gülerim ne ağlarım.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ضحکت زمانا ويكیت زمانا",
+        "title": "Tercüme",
+        "translation": "Bir zaman güldüm, bir zaman ağladım. Bugün ise ne gülerim ne ağlarım.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "وانا اليوم لااضحك ولا ابكی",
+        "title": "Tercüme",
+        "translation": "Bir zaman güldüm, bir zaman ağladım. Bugün ise ne gülerim ne ağlarım.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-73": [
+      {
+        "text": "االعداوة من عاداك عن حسد كل العدوان قد ترجى ازالتها",
+        "title": "Tercüme",
+        "translation": "Her düşmanlığın sona ermesi umulur. Hasetten doğan düşmanlık bunun dışındadır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الاعداوة من عاداك عن حسد",
+        "title": "Tercüme",
+        "translation": "Her düşmanlığın sona ermesi umulur. Hasetten doğan düşmanlık bunun dışındadır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "كل العدوان قدتر جى ازالنها",
+        "title": "Tercüme",
+        "translation": "Her düşmanlığın sona ermesi umulur. Hasetten doğan düşmanlık bunun dışındadır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-82": [
+      {
+        "text": "الولى ىو العارف بالله حسب مايمكن المواظب على الطاعات المعرض عن المرحمات والمجتنب عن االنهماك فى الشهوات",
+        "title": "Tercüme",
+        "translation": "Velî, Allah’ı tanıyan, gücü yettiğince tâatleri sürdüren, haramlardan ve şehvetlere dalmaktan kaçınan kimsedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الولى هو العارف بالله حسب مايمكن المواظب على الطاعات المعرض عن المحرمات والمجتنب عن الانهماك فى الشهوات",
+        "title": "Tercüme",
+        "translation": "Velî, Allah’ı tanıyan, gücü yettiğince tâatleri sürdüren, haramlardan ve şehvetlere dalmaktan kaçınan kimsedir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-84": [
+      {
+        "text": "ملكن عين السخط تبدى المسا ويا لعين الرضا عن كل عيب كليلة",
+        "title": "Tercüme",
+        "translation": "Rıza gözü her kusuru görmezden gelir. Öfke gözü ise kusurları ortaya döker.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "المين الرضا عن كل عيب كلياة * ولكن عين السخط تبدى المساويا",
+        "title": "Tercüme",
+        "translation": "Rıza gözü her kusuru görmezden gelir. Öfke gözü ise kusurları ortaya döker.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-86": [
+      {
+        "text": "وما عرفوا اللوحق معرفتو",
+        "title": "Tercüme",
+        "translation": "Allah’ı O’na yaraşır biçimde tanımadılar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "وماهرفوا الله حق معرقته",
+        "title": "Tercüme",
+        "translation": "Allah’ı O’na yaraşır biçimde tanımadılar.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-92": [
+      {
+        "text": "كل طريقة وحقيقة ردتها الشريعة فهى الحاد وزندقة",
+        "title": "Tercüme",
+        "translation": "Şeriatın reddettiği her tarikat ve hakikat, ilhâd ve zındıklıktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "كل طريقة وحقيقة ردتها الشريعة فهی الحاد وزندقة",
+        "title": "Tercüme",
+        "translation": "Şeriatın reddettiği her tarikat ve hakikat, ilhâd ve zındıklıktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-116": [
+      {
+        "text": "المالمى ىو الذى اليظهر خيرا وال يضمر شرا",
+        "title": "Tercüme",
+        "translation": "Melâmî, hayrı açığa vurmayan ve içinde şer beslemeyen kimsedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الملامى هو الذى لايظهر خيرا ولايضمر شرا",
+        "title": "Tercüme",
+        "translation": "Melâmî, hayrı açığa vurmayan ve içinde şer beslemeyen kimsedir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-117": [
+      {
+        "text": "وىما حرامان على اىل الله تعالى الدنيا حرام على اىل االخرة واالخرة حرام على اىل الدنيا",
+        "title": "Tercüme",
+        "translation": "Dünya, âhiret ehline; âhiret, dünya ehline; ikisi de Allah ehline haramdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الذنيا حرام على اهل الآخرة والآخرة حرام على اهل الدنيا وهما حرامان على اهل الله تعالى",
+        "title": "Tercüme",
+        "translation": "Dünya, âhiret ehline; âhiret, dünya ehline; ikisi de Allah ehline haramdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-122": [
+      {
+        "text": "اعاذ ناالله تعالى من السمعة والرياء وىو حافظ",
+        "title": "Tercüme",
+        "translation": "Allah bizi gösterişten ve riyadan korusun; belâlara karşı koruyan O’dur. Korunma ve başarı Allah’tandır; tahkikin dizginleri O’nun elindedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الباليا بالله العصمةوالتوفيق وبيو ازمة التحقيق",
+        "title": "Tercüme",
+        "translation": "Allah bizi gösterişten ve riyadan korusun; belâlara karşı koruyan O’dur. Korunma ve başarı Allah’tandır; tahkikin dizginleri O’nun elindedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اعاذنا الله تعالى من السمعة والرياء وهو حانظ البلايا بالله العصمة والتوفیق وبيده ازمة التحقيق",
+        "title": "Tercüme",
+        "translation": "Allah bizi gösterişten ve riyadan korusun; belâlara karşı koruyan O’dur. Korunma ve başarı Allah’tandır; tahkikin dizginleri O’nun elindedir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الطبقة اوالن طاءفة علت ىممهم وصفت قصودىم وصلح سلو كهم ولم يشر اليهم باال صابع اولءك ذخاءر الله تعالى حيث كانو",
+        "title": "Tercüme",
+        "translation": "İlk tabaka; himmetleri yüce, niyetleri saf, yolları düzgün ve parmakla gösterilmeyen kimselerdir. Onlar Allah’ın hazineleridir; nerede olurlarsa olsunlar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الطبقة الاولى طائفة علت هممهم وصفت قصودهم وصلح سلو كهم ولم يشراليهم بالا صابع اولئك ذخائر الله تعالى حيث كانوا",
+        "title": "Tercüme",
+        "translation": "İlk tabaka; himmetleri yüce, niyetleri saf, yolları düzgün ve parmakla gösterilmeyen kimselerdir. Onlar Allah’ın hazineleridir; nerede olurlarsa olsunlar.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-123": [
+      {
+        "text": "اولياءى تحت قبابى ال يعر فهم غيرى",
+        "title": "Tercüme",
+        "translation": "Evliyam kubbelerimin altındadır; onları benden başkası tanımaz.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اوليانى تحت قبافی لايعر فهم غيرى",
+        "title": "Tercüme",
+        "translation": "Evliyam kubbelerimin altındadır; onları benden başkası tanımaz.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "طاءفة اشاروا عن منزل وىم فى غيره وداروا بامرىم وىم بغيره ونادوا على شان",
+        "title": "Tercüme",
+        "translation": "Bir topluluk, başka bir makamdayken başka bir makamı işaret eder; işlerini de başka yerdeymiş gibi yürütür. Hakk’ın gayreti onları gizler, edepleri korur, zarafetleri terbiye eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "وىم على غيره غيرة عليهم تسترىم وادب فيهم يصونهم وظرف يهذبهم",
+        "title": "Tercüme",
+        "translation": "Bir topluluk, başka bir makamdayken başka bir makamı işaret eder; işlerini de başka yerdeymiş gibi yürütür. Hakk’ın gayreti onları gizler, edepleri korur, zarafetleri terbiye eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "طائفة اشاروا عن منزل وهم فی غیرهوداروا بامرهم وهم بغيره ونادوا على شان وهم على غيره غيرة عليهم تسترهم وادب فيهم يصونهم وظرف يهذبهم",
+        "title": "Tercüme",
+        "translation": "Bir topluluk, başka bir makamdayken başka bir makamı işaret eder; işlerini de başka yerdeymiş gibi yürütür. Hakk’ın gayreti onları gizler, edepleri korur, zarafetleri terbiye eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-124": [
+      {
+        "text": "طاءفة اسر ىم الحق عنهم فاالح الءما اذىلهم عن ادراك ماىم فيو وىيمهم عن",
+        "title": "Tercüme",
+        "translation": "Üçüncü tabaka, Hakk’ın kendilerini kendi hâllerini idrak etmekten alıkoyduğu kimselerdir. Hâllerine dair bilgiyi onlardan gizlemiş; makamlarının doğruluğuna işaret eden delillerle birlikte onları örtülü bırakmıştır. İçlerinde kaynağı bilinmeyen gerçek bir sevgi ve sebebi açığa çıkmayan garip bir vecd vardır. Bu, velâyet makamlarının en ince hâllerindendir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "شهود ماىم بو وضن بحالهم على عليهم معرفة ماىم ب و فاستتروا عنهم مع شواىد تشهدلهم بصحة مقامهم من قصد صادق",
+        "title": "Tercüme",
+        "translation": "Üçüncü tabaka, Hakk’ın kendilerini kendi hâllerini idrak etmekten alıkoyduğu kimselerdir. Hâllerine dair bilgiyi onlardan gizlemiş; makamlarının doğruluğuna işaret eden delillerle birlikte onları örtülü bırakmıştır. İçlerinde kaynağı bilinmeyen gerçek bir sevgi ve sebebi açığa çıkmayan garip bir vecd vardır. Bu, velâyet makamlarının en ince hâllerindendir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ىيجة وغيب حب حقيقي يخفى عليهم مبداء علمو و وجد غريب ال ينكشف لهم موقده وىذا من رقة مقامات اىل الوالية",
+        "title": "Tercüme",
+        "translation": "Üçüncü tabaka, Hakk’ın kendilerini kendi hâllerini idrak etmekten alıkoyduğu kimselerdir. Hâllerine dair bilgiyi onlardan gizlemiş; makamlarının doğruluğuna işaret eden delillerle birlikte onları örtülü bırakmıştır. İçlerinde kaynağı bilinmeyen gerçek bir sevgi ve sebebi açığa çıkmayan garip bir vecd vardır. Bu, velâyet makamlarının en ince hâllerindendir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "طائفة اسرهم الحق عنهم فالاح لانما اذهلهم عن ادرال ماهم فيه وهیمهم عن شهود ماهم يه وضن بحالهم على علمهم معرفة ماهميه فاستتروا عنهم مع شواهد تشهدلهم بصحة مقامهم من قصد صادق هیجة وغيب حب حقيقی یحفی علیهم مبداء علمه ووحجد غريب لاينكشف لهم موقده وهذامن رقة مقامات اهل الولاية",
+        "title": "Tercüme",
+        "translation": "Üçüncü tabaka, Hakk’ın kendilerini kendi hâllerini idrak etmekten alıkoyduğu kimselerdir. Hâllerine dair bilgiyi onlardan gizlemiş; makamlarının doğruluğuna işaret eden delillerle birlikte onları örtülü bırakmıştır. İçlerinde kaynağı bilinmeyen gerçek bir sevgi ve sebebi açığa çıkmayan garip bir vecd vardır. Bu, velâyet makamlarının en ince hâllerindendir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-125": [
+      {
+        "text": "فما رأيت احسن سنة منهم واكثر شغال منهم بالله",
+        "title": "Tercüme",
+        "translation": "Mekke’de onlarla buluştum; selâmlaştık, konuşup görüştük. Onlardan daha güzel bir yol tutan ve Allah’la daha çok meşgul olan kimseler görmedim.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "قما رايت فی مارایت احسن سمة منهم واكثر شغلاً منهم بالله",
+        "title": "Tercüme",
+        "translation": "Mekke’de onlarla buluştum; selâmlaştık, konuşup görüştük. Onlardan daha güzel bir yol tutan ve Allah’la daha çok meşgul olan kimseler görmedim.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-127": [
+      {
+        "text": "األبدال في ىذه األمة ثالثون مثل إبراىيم خليل الرحمن عز و جل كلما مات رجل أبدل الله تبارك وتعالى مكانو رجال",
+        "title": "Tercüme",
+        "translation": "Bu ümmette otuz abdâl vardır; kalpleri Rahmân’ın dostu İbrahim’in kalbi üzeredir. Onlardan biri ölünce Allah onun yerine bir başkasını getirir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الابدال فى هذه الامة ثلاثون رجلاً قلوبهم على قلب ابراهیم خليل الرحمن كلما مات رجل منهم ابدل الله مكانه رجلاً",
+        "title": "Tercüme",
+        "translation": "Bu ümmette otuz abdâl vardır; kalpleri Rahmân’ın dostu İbrahim’in kalbi üzeredir. Onlardan biri ölünce Allah onun yerine bir başkasını getirir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-128": [
+      {
+        "text": "سوف اجلل على ظهرك اربعين صديقا كلما مات منهم رجل ابدالله مكانو رجال",
+        "title": "Tercüme",
+        "translation": "Yeryüzünün sırtına kırk sıddîk yerleştireceğim; onlardan biri ölünce Allah onun yerine bir başkasını koyar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "سوف اجلل على ظهرك اربعين صديقا كلمامات منهم رحيل ابدالله مكانه وجلاً",
+        "title": "Tercüme",
+        "translation": "Yeryüzünün sırtına kırk sıddîk yerleştireceğim; onlardan biri ölünce Allah onun yerine bir başkasını koyar.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-134": [
+      {
+        "text": "فلما استبان الصبح أدرج ضوؤه بالسفاده اضواء انوار الكواكب",
+        "title": "Tercüme",
+        "translation": "Sabah aydınlanınca yıldızların parıltısı onun ışığında kayboldu.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "فلما استبان الصبح ادر ج ضوؤه بالسفاده اضواء انوار الكواكب",
+        "title": "Tercüme",
+        "translation": "Sabah aydınlanınca yıldızların parıltısı onun ışığında kayboldu.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "التوحيد معنى يضمحل فيو الرسوم ويندرج فيو العلوم وليكون الله تعالى كمالم يزل",
+        "title": "Tercüme",
+        "translation": "Tevhid, izlerin silinip ilimlerin onda toplandığı ve Allah’ın ezelden beri olduğu gibi olduğu bir mânadır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "القوححيد معنی یضمععل فيه الرسوم ويندرج فيه العلوم وليكون الله تعالى كمالم يزل",
+        "title": "Tercüme",
+        "translation": "Tevhid, izlerin silinip ilimlerin onda toplandığı ve Allah’ın ezelden beri olduğu gibi olduğu bir mânadır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-137": [
+      {
+        "text": "مكر بخواب بو بينم خيال منظره دىوست من كداو نجأي وصل اوىيهات",
+        "title": "Tercüme",
+        "translation": "Ben neredeyim, O’na kavuşmak nerede! Ah, belki dostun yüzünü düşümde görebilirim.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "من کداونجای وصل اوهیهات مکر بخواب به بینم خیال منظره دوست",
+        "title": "Tercüme",
+        "translation": "Ben neredeyim, O’na kavuşmak nerede! Ah, belki dostun yüzünü düşümde görebilirim.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "يادلياللمن تحير فيكا قد تحيرت فيك خذبيدى",
+        "title": "Tercüme",
+        "translation": "Ey senin hayretinle yolunu yitirenlerin kılavuzu! Sende hayrete düştüm, elimden tut.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "قد تحيرت فيك خذبيدى يادليلالمن تحير فيكا",
+        "title": "Tercüme",
+        "translation": "Ey senin hayretinle yolunu yitirenlerin kılavuzu! Sende hayrete düştüm, elimden tut.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "فواحيرنا ان لم يكن فيك حيرتى وما اخترت حتى اخترت حبك موىبا",
+        "title": "Tercüme",
+        "translation": "Aşkını yol edininceye dek hayrete düşmemiştim. Ah, hayretim sende olmasaydı, vay hâlime!",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "فواحيرتا ان لم يكن فيك حيرف",
+        "title": "Tercüme",
+        "translation": "Aşkını yol edininceye dek hayrete düşmemiştim. Ah, hayretim sende olmasaydı, vay hâlime!",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "وما اخترت حق اخترت حبك موهبا",
+        "title": "Tercüme",
+        "translation": "Aşkını yol edininceye dek hayrete düşmemiştim. Ah, hayretim sende olmasaydı, vay hâlime!",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-138": [
+      {
+        "text": "ان الله تعالى يتجلى لعباده من غيران رأه واراىم نفسو من غيران يتجلى لهم",
+        "title": "Tercüme",
+        "translation": "Allah Teâlâ kullarına, onlar kendisini görmeden tecellî eder. Kullarına tecellî etmeden de kendisini onlara gösterir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "تعالى بتجلى لعباده من غيران رآء واراهم نفسه من غيران يتجملى لهم",
+        "title": "Tercüme",
+        "translation": "Allah Teâlâ kullarına, onlar kendisini görmeden tecellî eder. Kullarına tecellî etmeden de kendisini onlara gösterir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "رأيتو معرفتو فعبدتو لم اعبد ربالم اره",
+        "title": "Tercüme",
+        "translation": "Rabbimi gördüm, O’nu tanıdım ve O’na kulluk ettim; görmediğim bir rabbe kulluk etmem.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "رايته معر فته فعبدته لم اعبد وبالم اره",
+        "title": "Tercüme",
+        "translation": "Rabbimi gördüm, O’nu tanıdım ve O’na kulluk ettim; görmediğim bir rabbe kulluk etmem.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ان للحق فى كل خلق ظهورا خاصا فهو الظاىر في كل مفهوم وىو الباطن عن كل فهم",
+        "title": "Tercüme",
+        "translation": "Hakk’ın her mahlûkta kendine mahsus bir tecellîsi vardır; her mefhumda zâhir, her idrakin ötesinde bâtındır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ان للحق فى كل خلق ظهورأخاصا فهو الظاهر فی كل مفهوم وهوالباطن عن كل فهم",
+        "title": "Tercüme",
+        "translation": "Hakk’ın her mahlûkta kendine mahsus bir tecellîsi vardır; her mefhumda zâhir, her idrakin ötesinde bâtındır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "آن حسن كو جلوه مكندىر نفس اوصاف كمال اونهانست بس",
+        "title": "Tercüme",
+        "translation": "O güzellik her an tecellî eder; yine de kemal sıfatları gizlidir. O perçem ortaya çıksa, anlatsam yüz fitne kopar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "صد فتنو شود كريكويم بكس وبن طره كو آنجو ميشود ىم ظاىر",
+        "title": "Tercüme",
+        "translation": "O güzellik her an tecellî eder; yine de kemal sıfatları gizlidir. O perçem ortaya çıksa, anlatsam yüz fitne kopar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آن حسن که جلوه میکندهرتفس اوصاف کمال اونهانست بس وین طره که آنجه میشودهم ظاهر صد فتنه شود کربکویم بکس",
+        "title": "Tercüme",
+        "translation": "O güzellik her an tecellî eder; yine de kemal sıfatları gizlidir. O perçem ortaya çıksa, anlatsam yüz fitne kopar.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ماعر فنا حق معرفتك اعتضام الورى بمعرفتك",
+        "title": "Tercüme",
+        "translation": "Seni hakkıyla tanıyamadık; mahlûkatın sığınağı Senin marifetindir. Vasfedenler sıfatlarını anlatmakta âciz kaldı; biz insanız.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "عجز الواصفون عن صفاتك تم علينا فاننا بشر",
+        "title": "Tercüme",
+        "translation": "Seni hakkıyla tanıyamadık; mahlûkatın sığınağı Senin marifetindir. Vasfedenler sıfatlarını anlatmakta âciz kaldı; biz insanız.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ماعر فنا حق معر فتك اعتصام الورى بمعر فتك",
+        "title": "Tercüme",
+        "translation": "Seni hakkıyla tanıyamadık; mahlûkatın sığınağı Senin marifetindir. Vasfedenler sıfatlarını anlatmakta âciz kaldı; biz insanız.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "عجز الو اصفون عن صقاتك تب علينا فاننا بشر",
+        "title": "Tercüme",
+        "translation": "Seni hakkıyla tanıyamadık; mahlûkatın sığınağı Senin marifetindir. Vasfedenler sıfatlarını anlatmakta âciz kaldı; biz insanız.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-139": [
+      {
+        "text": "البتو بصورتى در آيد زاروكو بعقل چون در آيد",
+        "title": "Tercüme",
+        "translation": "Akla gelen, elbette bir sûrete bürünür. Ne tasavvur edersen et, O’nun cemâlinin tecellîlerinden bir hayaldir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "پس ىرجو مبكنی خيالش باشد زمظاىر جمالش",
+        "title": "Tercüme",
+        "translation": "Akla gelen, elbette bir sûrete bürünür. Ne tasavvur edersen et, O’nun cemâlinin tecellîlerinden bir hayaldir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "زاروكه يعقل حچون در ايد. البته يصورف در ايد",
+        "title": "Tercüme",
+        "translation": "Akla gelen, elbette bir sûrete bürünür. Ne tasavvur edersen et, O’nun cemâlinin tecellîlerinden bir hayaldir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "پس هرچه ميكنی خيالش باشد زمظا هر جمالش",
+        "title": "Tercüme",
+        "translation": "Akla gelen, elbette bir sûrete bürünür. Ne tasavvur edersen et, O’nun cemâlinin tecellîlerinden bir hayaldir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ما الدليل على اثبات الصانع",
+        "title": "Tercüme",
+        "translation": "“Yaratıcı’nın varlığına delil nedir?” dediler. “Sabah olunca kandile gerek kalmaz,” buyurdu.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اغنى الصباح عن المصباح",
+        "title": "Tercüme",
+        "translation": "“Yaratıcı’nın varlığına delil nedir?” dediler. “Sabah olunca kandile gerek kalmaz,” buyurdu."
+      },
+      {
+        "text": "ماالدليل على اثبات الصانع",
+        "title": "Tercüme",
+        "translation": "“Yaratıcı’nın varlığına delil nedir?” dediler. “Sabah olunca kandile gerek kalmaz,” buyurdu.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الشيء اذا جاوز حده انعكس الى ضده",
+        "title": "Tercüme",
+        "translation": "Bir şey sınırını aşınca zıddına döner.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اذاجاوز حده انعكس الی ضده",
+        "title": "Tercüme",
+        "translation": "Bir şey sınırını aşınca zıddına döner.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "آن ياركو غير اومرايارى نيست وزكلشنى وصل او مراخارى نيست",
+        "title": "Tercüme",
+        "translation": "O yârdan başkası bana yâr değildir; O’nun vuslatının gül bahçesinde bana diken yoktur. Zâtının varlığında gizlilik yoktur; yine de hakikati gizlidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "درىستىء ذات او خفاى نيست كركنو حقيقتش خفايى دارد",
+        "title": "Tercüme",
+        "translation": "O yârdan başkası bana yâr değildir; O’nun vuslatının gül bahçesinde bana diken yoktur. Zâtının varlığında gizlilik yoktur; yine de hakikati gizlidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آن یار که غیر او مرایاری بیسمت    وزکلاشفی و صل او مراخاری نیست کرکنه حقيقتش خفای دارد در هستیٔ ذات او خفای بیست",
+        "title": "Tercüme",
+        "translation": "O yârdan başkası bana yâr değildir; O’nun vuslatının gül bahçesinde bana diken yoktur. Zâtının varlığında gizlilik yoktur; yine de hakikati gizlidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-144": [
+      {
+        "text": "الحقيقة واحدة والتعينات متعددة",
+        "title": "Tercüme",
+        "translation": "Hakikat birdir, taayyünler çoktur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الحقيقه واحدة والتعينات متعددة",
+        "title": "Tercüme",
+        "translation": "Hakikat birdir, taayyünler çoktur.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-151": [
+      {
+        "text": "ىمسايو و ىمنشين و ىمره ىمو اوست دردلق كدا و اطلس شو ىمو اوست",
+        "title": "Tercüme",
+        "translation": "Komşu, yoldaş ve yol arkadaşı hep O’dur; dilencinin hırkası da padişahın atlası da O’dur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "همسایه وهمنشین وهمره همه اوست دردلق کدا واطلس شه همه اوست",
+        "title": "Tercüme",
+        "translation": "Komşu, yoldaş ve yol arkadaşı hep O’dur; dilencinin hırkası da padişahın atlası da O’dur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "اللهم أرنا الحق حقا وارزقنا اتباعه وأرنا الباطل باطلا وارزقنا اجتنابه",
+        "title": "Tercüme",
+        "translation": "Allah’ım, bize hakkı hak olarak göster ve ona uymayı nasip et; bâtılı bâtıl olarak göster ve ondan sakınmayı nasip et.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اللهم ارنا الحق حقا وارزقنا اتباعه وارنا الباطل باطلا وارزقنا اجتنابه",
+        "title": "Tercüme",
+        "translation": "Allah’ım, bize hakkı hak olarak göster ve ona uymayı nasip et; bâtılı bâtıl olarak göster ve ondan sakınmayı nasip et.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-156": [
+      {
+        "text": "نودادی ىمو چيز من چيزتست نياوردم ازخانو چيزی نخست",
+        "title": "Tercüme",
+        "translation": "Evden hiçbir şey getirmedim; Sen verdin, her şeyim Senindir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ياوردم ازخانه چيزی نخست تودادی همه جين من جير تست",
+        "title": "Tercüme",
+        "translation": "Evden hiçbir şey getirmedim; Sen verdin, her şeyim Senindir.",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ]
   }

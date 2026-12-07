@@ -103,8 +103,9 @@ def blocked_latin_boundaries(lines):
     return blocked
 
 
-def protected_ranges(page_id, line_count, annotations, word_notes):
+def protected_ranges(page_id, lines, annotations, word_notes):
     ranges = defaultdict(list)
+    line_count = len(lines)
     for family in ("quran", "hadith", "errata"):
         records = annotations.get(family, {}).get(page_id, {}).get("osmanlica", {})
         for row, values in records.items():
@@ -119,6 +120,14 @@ def protected_ranges(page_id, line_count, annotations, word_notes):
             continue
         for offset, surface, *_ in values:
             ranges[int(row)].append((offset, offset + len(surface)))
+    for note in annotations.get("quotations", {}).get(page_id, []):
+        if note.get("modes") and "osmanlica" not in note["modes"]:
+            continue
+        for row, line in enumerate(lines):
+            text = line_text(line)
+            surface = note["text"] if note["text"] in text else note.get("anchor")
+            if surface:
+                ranges[row].extend(match.span() for match in re.finditer(re.escape(surface), text))
     return ranges
 
 
@@ -275,7 +284,7 @@ def build():
         matches = wn.align(source_words, target_words)
         target_links, strong_pairs = row_anchor_evidence(source_words, target_words, matches, wn.supported)
         blocked = blocked_latin_boundaries(latin_lines)
-        protected = protected_ranges(page_id, len(ottoman_lines), annotations, word_notes)
+        protected = protected_ranges(page_id, ottoman_lines, annotations, word_notes)
         row_positions = defaultdict(list)
         for index, word in enumerate(target_words):
             row_positions[word.line].append(index)

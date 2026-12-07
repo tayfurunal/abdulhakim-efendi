@@ -256,21 +256,32 @@ function languageFor(text) {
 }
 
 function insertText(node, text, notes, references, startOffset) {
-  const parts = text.split(/(\[٭\]|[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff](?:[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\s]*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff])?)/gu);
-  let offset = startOffset;
-  for (const [index, part] of parts.entries()) {
-    if (!part) continue;
-    if (!(index % 2)) {
-      annotatedText(node, part, notes, references, wordNotes.append, offset);
-    } else {
-      const clause = element("bdi");
-      clause.lang = "ar";
-      clause.dir = "rtl";
-      annotatedText(clause, part, notes, references, appendText, offset);
-      node.append(clause);
+  const arabic = /\[٭\]|[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff](?:[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff\s]*[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff])?/gu;
+  const ranges = Array.from(text.matchAll(arabic), match => [match.index, match.index + match[0].length]);
+  // An annotated passage can span more than one Arabic run when it contains punctuation.
+  for (const [start, surface] of references) {
+    const local = start - startOffset;
+    if (local >= 0 && text.startsWith(surface, local) && /\p{Script=Arabic}/u.test(surface) && !/\p{Script=Latin}/u.test(surface)) {
+      ranges.push([local, local + surface.length]);
     }
-    offset += part.length;
   }
+  const merged = [];
+  for (const [start, end] of ranges.sort(([a], [b]) => a - b)) {
+    const last = merged[merged.length - 1];
+    if (last && start < last[1]) last[1] = Math.max(last[1], end);
+    else merged.push([start, end]);
+  }
+  let offset = 0;
+  for (const [start, end] of merged) {
+    annotatedText(node, text.slice(offset, start), notes, references, wordNotes.append, startOffset + offset);
+    const clause = element("bdi");
+    clause.lang = "ar";
+    clause.dir = "rtl";
+    annotatedText(clause, text.slice(start, end), notes, references, appendText, startOffset + start);
+    node.append(clause);
+    offset = end;
+  }
+  annotatedText(node, text.slice(offset), notes, references, wordNotes.append, startOffset + offset);
 }
 
 function appendText(node, text) {
@@ -324,12 +335,18 @@ function combineReferences(verses, revisions = [], translations = []) {
   return result.sort(([a], [b]) => a - b);
 }
 
-function quotationReferences(sourceText, quotations = []) {
-  return quotations.flatMap(({ anchor, text, title, translation }) => {
+function quotationReferences(sourceText, quotations = [], mode) {
+  return quotations.flatMap(({ anchor, text, title, translation, modes }) => {
+    if (modes && !modes.includes(mode)) return [];
     const surface = sourceText.includes(text) ? text : anchor;
     if (!surface) return [];
-    const start = sourceText.indexOf(surface);
-    return start < 0 ? [] : [[start, surface, translation, title]];
+    const references = [];
+    let start = sourceText.indexOf(surface);
+    while (start >= 0) {
+      references.push([start, surface, translation, title]);
+      start = sourceText.indexOf(surface, start + surface.length);
+    }
+    return references;
   });
 }
 
@@ -515,7 +532,7 @@ function textView(mode, comparisonCuts) {
     if (cuts[0] === 0) startPassage();
     const notes = wordNotes.notesFor(page.id, mode, index);
     const sourceText = typeof line === "string" ? line : line.text;
-    const translations = [...(hadithLines?.[index] || []), ...quotationReferences(sourceText, quotations)];
+    const translations = [...(hadithLines?.[index] || []), ...quotationReferences(sourceText, quotations, mode)];
     const references = combineReferences(verseLines?.[index] || [], revisionLines?.[index], translations);
     const noteAnchor = placement ? sourceText.indexOf(placement.after) : -1;
     const insertion = noteAnchor < 0 ? undefined : {
@@ -758,14 +775,9 @@ function render() {
   const { page, mode, work } = current;
   document.documentElement.dataset.view = page ? mode : work ? "overview" : "library";
   $("library").hidden = Boolean(work);
-  $("work-navigation").hidden = !work;
   $("overview").hidden = Boolean(page) || work !== "rabita";
   $("riyaz-overview").hidden = Boolean(page) || work !== "riyaz";
   $("reader-body").hidden = !page;
-  for (const link of $("work-navigation").querySelectorAll("[data-work]")) {
-    if (link.dataset.work === work) link.setAttribute("aria-current", "page");
-    else link.removeAttribute("aria-current");
-  }
   renderContents();
   syncContents();
   if (!page) {
