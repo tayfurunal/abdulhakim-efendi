@@ -4818,7 +4818,7 @@ window.ARVASI = {
     {
       "title": "Metinlerin hazırlanışı",
       "body": [
-        "Latin harfli metin 1342 baskısından çevrildi. Tereddütlü yerlerde İbrâhim Baz’ın neşri, Arvâs ve Er’in metni ve sadeleştirilmiş tercüme karşılaştırma için kullanıldı. […] okunamayan ibareyi, [?] veya soru işaretli köşeli ayraç tereddütlü okumayı gösterir.",
+        "Transkripsiyon 1342 baskısı esas alınarak hazırlandı. Tereddütlü yerlerde İbrâhim Baz’ın neşri, Arvâs ve Er’in metni ve sadeleştirilmiş tercüme karşılaştırma için kullanıldı. […] okunamayan ibareyi, [?] veya soru işaretli köşeli ayraç tereddütlü okumayı gösterir.",
         "Sayfa numaraları 1342 baskısına aittir. Taramadaki karşılıklı sayfalar aynı ekranda yer alır."
       ],
       "citation": "İbrâhim Baz, “Abdülhakîm-i Arvâsî’nin Nakşibendiyye’nin Âdâbını Mübeyyin Bir Mektubu”, Şırnak Üniversitesi İlâhiyat Fakültesi Dergisi, s. 221–228. Arvâs ve Er, s. 659–705."
@@ -4829,7 +4829,7 @@ window.ARVASI = {
         "Matbaa-i Bahriye’nin 1341 tarihli 42 sayfalık baskısı, 1342 nüshasının risâle unvanı ve 14–43. sayfalarıyla karşılaştırıldı. Kelime düzeltmelerinde 1342 baskısındaki satır esas alındı."
       ],
       "sourceLink": {
-        "label": "1341 baskısı ve Necati Aksu’nun çevriyazısı",
+        "label": "1341 baskısı ve Necati Aksu’nun transkripsiyonu",
         "url": "https://www.necatiaksu.net/dosya/rabita-i_serife/index.html?autoflip=42"
       }
     }

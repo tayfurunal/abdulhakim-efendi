@@ -13,7 +13,7 @@ const overviewTitle = document.title;
 const rabitaTitle = $("overview-title").textContent;
 const riyazTitle = $("riyaz-overview-title").textContent;
 const authorName = "Seyyid Abdülhakîm-i Arvâsî Hazretleri";
-const modes = { latince: "Latin harfleri", osmanlica: "Osmanlıca", nusha: "Matbu nüsha", karsilastir: "Yan yana" };
+const modes = { latince: "Transkripsiyon", osmanlica: "Osmanlıca", nusha: "Matbu nüsha", karsilastir: "Yan yana" };
 const comparisonOptions = ["latince", "osmanlica", "nusha"];
 const workOf = (page) => page?.work || "rabita";
 const workPages = {
@@ -478,7 +478,7 @@ function textView(mode, comparisonCuts) {
   const text = paragraphs(page[mode]?.text);
   if (!text.length) {
     const empty = element("p", "", "empty");
-    empty.append(isOttoman ? "Bu sayfa için seçilebilir Osmanlıca metin yok. " : "Bu sayfanın Latin harfli çevriyazısı henüz eklenmedi. ");
+    empty.append(isOttoman ? "Bu sayfa için seçilebilir Osmanlıca metin yok. " : "Bu sayfanın transkripsiyonu henüz eklenmedi. ");
     if (page.scan) empty.append(readerLink("Matbu nüshayı aç", page.id, "nusha"));
     return empty;
   }
