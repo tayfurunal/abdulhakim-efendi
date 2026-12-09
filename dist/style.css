@@ -216,15 +216,14 @@ h1 {
   font: 610 .9rem/1.5 var(--sans);
   letter-spacing: normal;
 }
-.library-works, .library-catalogs {
+.library-works {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-block-end: 1px solid var(--rule);
+  border-block: 1px solid var(--rule);
 }
-.library-works { border-block-start: 1px solid var(--rule); }
 .library-work {
   display: grid;
-  grid-row: span 3;
+  grid-row: span 4;
   grid-template-rows: subgrid;
   align-content: start;
   align-items: start;
@@ -232,8 +231,8 @@ h1 {
   min-width: 0;
   padding-block: clamp(1.35rem, 3.15vw, 2.6rem);
 }
-.library-work:first-child, .library-catalog:first-child { padding-inline-end: var(--column-gutter); }
-.library-work + .library-work, .library-catalog + .library-catalog {
+.library-work:first-child { padding-inline-end: var(--column-gutter); }
+.library-work + .library-work {
   border-inline-start: 1px solid var(--rule);
   padding-inline-start: var(--column-gutter);
 }
@@ -260,10 +259,10 @@ h1 {
   text-wrap: pretty;
 }
 .library-actions { display: flex; flex-wrap: wrap; gap: .42rem; margin-top: .65rem; }
-.library-catalog { min-width: 0; padding-block: 1.5rem; }
-.library-catalog h2 { margin: 0 0 .75rem; font: 580 1.28rem/1.25 var(--serif); }
-.library-catalog .section-links { margin: 0; border-block-start: 1px solid var(--rule); }
-.library-catalog .section-link { min-height: 44px; align-items: baseline; padding: .65rem .3rem; font-size: .9375rem; }
+.library-actions button { background: transparent; }
+.library-about { margin-block-start: .7rem; padding-block-start: 1.15rem; border-block-start: 1px solid var(--rule); }
+.library-about h3 { margin: 0 0 .7rem; font: 600 1.35rem/1.25 var(--serif); }
+.library-about p { max-width: 58ch; margin: 0 0 .8em; font: 400 1.06rem/1.65 var(--serif); text-wrap: pretty; }
 .overview { max-width: 46rem; margin-inline: auto; }
 :root[data-view="overview"] .reader { padding-top: 0; }
 .book-intro {
@@ -656,7 +655,8 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
 .close { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 6px; background: transparent; font: 1.6rem/1 var(--sans); }
 .dialog-body { padding: 1.1rem 1.25rem 1.45rem; }
 #contents-drawer .contents h2 { display: none; }
-#contents-drawer .chapter-link, #contents-drawer .section-link { min-height: 44px; }
+#contents-drawer .chapter-link, #contents-drawer .section-link, #library-contents-list .section-link { min-height: 44px; }
+#library-contents-list > .section-links { margin-block-start: 0; }
 .search-field { display: flex; align-items: center; gap: .65rem; padding-inline-start: .8rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
 .search-field:focus-within { outline: 2px solid var(--rubric); outline-offset: 2px; }
 #query { flex: 1; width: 100%; min-width: 0; min-height: 46px; padding: .55rem .6rem .55rem 0; background: transparent; border: 0; outline: 0; }
@@ -723,10 +723,10 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   .mast-actions { gap: .1rem; }
   .mast-actions .mast-search { min-width: 0; }
   .mast-actions button { padding-inline: .52rem; }
-  .library-works, .library-catalogs { display: block; }
+  .library-works { display: block; }
   .library-work { grid-template-rows: auto; }
-  .library-work:first-child, .library-catalog:first-child { padding-inline-end: 0; }
-  .library-work + .library-work, .library-catalog + .library-catalog { border-inline-start: 0; border-block-start: 1px solid var(--rule); padding-inline-start: 0; }
+  .library-work:first-child { padding-inline-end: 0; }
+  .library-work + .library-work { border-inline-start: 0; border-block-start: 1px solid var(--rule); padding-inline-start: 0; }
   .library-work h2 { max-width: none; }
   .library-actions { margin-top: .2rem; }
   .comparison { --pane-gutter: 0rem; display: block; }
@@ -796,7 +796,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
   #riyaz-overview-sections .section-links { columns: auto; }
 }
 
-#riyaz-overview-sections > details {
+#riyaz-overview-sections > details, #library-contents-list > details {
   border-top: 1px solid var(--rule);
   padding-block: .28rem;
 }

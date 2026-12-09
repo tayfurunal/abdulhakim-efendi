@@ -203,6 +203,28 @@ function rabitaContents(mode) {
   return list;
 }
 
+function riyazContents() {
+  const contents = [sectionLinks("latince", "riyaz")];
+  for (const [label, first, last] of [
+    ["Istılâhât-ı sûfiyye", 27, 93],
+    ["Nakşibendiyye’nin on bir kelimesi", 107, 113]
+  ]) {
+    const details = element("details", "", "section-index");
+    details.append(element("summary", label),
+      sectionLinks("latince", "riyaz", (section) => section.sidebar === false && section.folio >= first && section.folio <= last));
+    contents.push(details);
+  }
+  return contents;
+}
+
+function openLibraryContents(work) {
+  const dialog = $("library-contents-dialog");
+  $("library-contents-title").textContent = work === "riyaz" ? "Riyâz’ın içindekileri" : "Râbıta-i Şerîfe’nin içindekileri";
+  $("library-contents-list").replaceChildren(...(work === "riyaz" ? riyazContents() : [rabitaContents("latince")]));
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+
 function renderContents() {
   const overviewLink = $("overview-link");
   overviewLink.href = address(null, null, null, null, current.work);
@@ -770,6 +792,8 @@ function initPageSelect(pages) {
 
 function render() {
   wordNotes.dismiss();
+  const libraryDialog = $("library-contents-dialog");
+  if (libraryDialog.open) libraryDialog.close();
   current = stateFromUrl();
   if (current.pair) comparisonPair = current.pair;
   const { page, mode, work } = current;
@@ -787,20 +811,7 @@ function render() {
       $("overview-subtitle").textContent = chapterById.get("rabita").openingSubtitle;
       $("rabita-overview-sections").replaceChildren(rabitaContents("latince"));
     } else if (work === "riyaz" && !$("riyaz-overview-sections").children.length) {
-      const catalog = $("riyaz-overview-sections");
-      catalog.append(sectionLinks("latince", "riyaz"));
-      for (const [label, first, last] of [
-        ["Istılâhât-ı sûfiyye", 27, 93],
-        ["Nakşibendiyye’nin on bir kelimesi", 107, 113]
-      ]) {
-        const details = element("details", "", "section-index");
-        details.append(element("summary", label),
-          sectionLinks("latince", "riyaz", (section) => section.sidebar === false && section.folio >= first && section.folio <= last));
-        catalog.append(details);
-      }
-    } else if (!work && !$("library-rabita-contents").querySelector("ol")) {
-      $("library-rabita-contents").append(rabitaContents("latince"));
-      $("library-riyaz-contents").append(sectionLinks("latince", "riyaz"));
+      $("riyaz-overview-sections").append(...riyazContents());
     }
     renderReadLinks();
     return;
@@ -1071,6 +1082,12 @@ $("contents-toggle").addEventListener("click", () => {
   const selected = nav.querySelector('[aria-current="location"]') || nav.querySelector('[aria-current="page"]');
   selected?.scrollIntoView({ block: "nearest" });
 });
+for (const button of $("library").querySelectorAll("[data-library-contents]")) {
+  button.addEventListener("click", () => {
+    button.focus({ preventScroll: true });
+    openLibraryContents(button.dataset.libraryContents);
+  });
+}
 $("page-select").addEventListener("change", (event) => setLocation(event.target.value, current.mode, "page"));
 document.querySelector(".arvasi-scan-dialog").addEventListener("close", () => {
   if (!activeScanLeaf) return;
@@ -1152,9 +1169,17 @@ $("copy-link").addEventListener("click", async () => {
 });
 function restoreLocation(event) {
   render();
-  if (!event && (current.section || current.hit)) requestAnimationFrame(() => scrollToTarget());
+  const catalog = !current.work && /^library-(rabita|riyaz)-contents$/.exec(current.hit || "");
+  if (catalog) openLibraryContents(catalog[1]);
+  else if (!event && (current.section || current.hit)) requestAnimationFrame(() => scrollToTarget());
 }
 
+for (const note of $("library").querySelectorAll("[data-about-source]")) {
+  const source = $(note.dataset.aboutSource);
+  for (const content of source.querySelectorAll(":scope > p, :scope > .overview-references")) {
+    note.append(content.cloneNode(true));
+  }
+}
 window.addEventListener("popstate", restoreLocation);
 narrowContents.addEventListener("change", syncContents);
 systemTheme.addEventListener("change", () => applyPreferences(preferences, false));
