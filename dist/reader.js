@@ -1147,7 +1147,7 @@ function restoreLocation(event) {
 
 for (const note of $("library").querySelectorAll("[data-about-source]")) {
   const source = $(note.dataset.aboutSource);
-  for (const content of source.querySelectorAll(":scope > p, :scope > .overview-references")) {
+  for (const content of source.querySelectorAll(":scope > p")) {
     note.append(content.cloneNode(true));
   }
 }
