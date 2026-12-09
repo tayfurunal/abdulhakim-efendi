@@ -813,7 +813,6 @@ function render() {
     } else if (work === "riyaz" && !$("riyaz-overview-sections").children.length) {
       $("riyaz-overview-sections").append(...riyazContents());
     }
-    renderReadLinks();
     return;
   }
   const chapter = chapterById.get(page.chapter);
@@ -831,7 +830,6 @@ function render() {
     : mode === "nusha" ? scanView() : textView(mode);
   $("reading").replaceChildren(content);
   renderPagination();
-  rememberReading();
 }
 
 function renderNotes(page) {
@@ -981,38 +979,6 @@ function readLocal(key) {
 
 function saveLocal(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Okuma depolama olmadan da çalışır. */ }
-}
-
-function positionKey(work) {
-  return work === "riyaz" ? "arvasi.son-sayfa.riyaz" : "arvasi.son-sayfa";
-}
-
-function renderReadLinks() {
-  for (const work of Object.keys(workPages)) {
-    const saved = readLocal(positionKey(work));
-    const section = sectionByHash.get(saved?.hash);
-    const page = pageById.get(sectionPage(section, saved?.mode) || saved?.id);
-    const canResume = page && workOf(page) === work && Object.hasOwn(modes, saved?.mode);
-    const pair = Array.isArray(saved?.pair) ? validComparisonPair(saved.pair[0], saved.pair[1]) : validComparisonPair();
-    for (const link of document.querySelectorAll(`[data-read-work="${work}"]`)) {
-      if (canResume) {
-        link.href = address(page.id, saved.mode, section, undefined, null, pair);
-        link.title = pageLabel(page.label) + " · " + modes[saved.mode];
-      } else {
-        link.href = address(chapterById.get(work).start, "latince");
-        link.removeAttribute("title");
-      }
-    }
-  }
-}
-
-function rememberReading() {
-  saveLocal(positionKey(current.work), {
-    id: current.page.id,
-    mode: current.mode,
-    hash: current.section ? "#" + current.section.id : "",
-    pair: current.pair
-  });
 }
 
 function getPreferences() {
