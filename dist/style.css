@@ -263,6 +263,8 @@ h1 {
 .library-about { margin-block-start: .7rem; padding-block-start: 1.15rem; border-block-start: 1px solid var(--rule); }
 .library-about h3 { margin: 0 0 .7rem; font: 600 1.35rem/1.25 var(--serif); }
 .library-about p { max-width: 58ch; margin: 0 0 .8em; font: 400 1.06rem/1.65 var(--serif); text-wrap: pretty; }
+.library-footer { padding-block-start: 1rem; }
+.library-footer button { background: transparent; }
 .overview { max-width: 46rem; margin-inline: auto; }
 :root[data-view="overview"] .reader { padding-top: 0; }
 .book-intro {
@@ -776,7 +778,7 @@ dialog:not(.arvasi-scan-dialog)::backdrop { background: #21231fa1; }
 }
 @media print {
   :root, :root[data-theme="night"], :root[data-theme="system"]:is(.is-dark) { color-scheme: light; --paper: #fff; --ink: #000; --dim: #333; --rubric: #723021; }
-  .masthead, .sidebar, .reader-toolbar, .folio-footer, .text-button, dialog, .word-note, .comparison-controls, .book-actions { display: none !important; }
+  .masthead, .sidebar, .reader-toolbar, .folio-footer, .text-button, dialog, .word-note, .comparison-controls, .book-actions, .library-footer { display: none !important; }
   .layout { display: block; padding: 0; }
   .reader { padding: 0; }
   .reading-text { padding: .5rem 0; }

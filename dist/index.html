@@ -7,7 +7,7 @@
   <meta name="description" content="Seyyid Abdülhakîm-i Arvâsî Hazretleri’nin Râbıta-i Şerîfe Risâlesi ve er-Riyâzü’t-Tasavvufiyye’si. Transkripsiyon, Osmanlıca ve matbu nüsha.">
   <title>Seyyid Abdülhakîm-i Arvâsî Hazretleri · Eserler</title>
   <link rel="icon" href="muhur.png">
-  <link rel="stylesheet" href="style.css?v=27">
+  <link rel="stylesheet" href="style.css?v=28">
   <link rel="stylesheet" href="scan-viewer.css?v=10">
   <script src="corpus.js?v=28" defer></script>
   <script src="riyaz.js?v=5" defer></script>
@@ -16,7 +16,7 @@
   <script src="compare-alignment.js?v=2" defer></script>
   <script src="word-reader.js?v=15" defer></script>
   <script src="scan-viewer.js?v=10" defer></script>
-  <script src="reader.js?v=32" defer></script>
+  <script src="reader.js?v=33" defer></script>
 </head>
 <body>
   <a class="skip" href="#okur">İçeriğe geç</a>
@@ -77,6 +77,9 @@
             </section>
           </article>
         </div>
+        <footer class="library-footer">
+          <button id="study-open" class="secondary-action" type="button" aria-haspopup="dialog" aria-controls="study-dialog">Çalışma hakkında</button>
+        </footer>
       </section>
       <article id="overview" class="overview" aria-labelledby="overview-title" hidden>
         <header class="book-intro">
@@ -95,10 +98,6 @@
           <p>Râbıta bahsi Tevbe sûresinin 119. âyetiyle açılır. Seyyid Abdülhakîm Hazretleri, râbıtayı müridin kâmil bir mürşide kalben bağlanması ve onun sûretini huzûrunda olduğu gibi gıyâbında da hayalinde tutması diye tarif eder. Müridin Hakk’tan vâsıtasız feyz alacak hâle geldiğinde râbıtayı bırakacağını, mürşidine muhabbet ve nisbetini ise muhafaza edeceğini söyler.</p>
           <p>Kendisine râbıta edilen mürşidde aranacak vasıfları anlatırken Mevlânâ Hâlid-i Bağdâdî Hazretleri’ni misal verir. Mevlânâ Hâlid, ancak şeyhi Abdullah-ı Dehlevî’nin emri üzerine müridlerine kendisine râbıta etmelerini söylemiştir. Halîfelerinden birine bu hususta yazdığı mektup da risâlede yer alır.</p>
           <p>İlk baskı 1341’de (1923) Matbaa-i Bahriyye’de kırk iki sahife olarak çıktı. Mevcudu kalmayınca ilâvelerle bin adet daha basıldı. Eldeki seksen sahifelik nüsha, İstanbul’daki Necm-i İstikbâl Matbaası’nın 1342 tarihli ikinci baskısıdır. İçindeki 1 Mart 1924 tarihli mektup, kitabın o tarihten sonra basıldığını gösterir. Nüshanın başında 31 Mayıs 1339 tarihli âdâb mektubu ile Said Efendi’nin cevâbı, sonunda Hatm-i Hâcegân ve Silsile-i Şerîfe vardır.</p>
-          <ul class="overview-references" aria-label="Bilgi notunun kaynakları">
-            <li>Ekrem Buğra Ekinci, <cite>Hayatı ve Hâtıralarıyla Seyyid Abdülhakîm Arvâsî</cite>, 2016, s. 89–90.</li>
-            <li>Fuâd Âsım Arvâs ve Şaban Er, <cite>Seyyid Abdülhakîm-i Arvâsî</cite>, 2018, s. 346–350, 659, 664, 670–671, 836–837.</li>
-          </ul>
         </section>
         <section class="overview-catalog" id="rabita-contents" aria-labelledby="overview-contents" tabindex="-1">
           <h2 id="overview-contents">İçindekiler</h2>
@@ -183,6 +182,26 @@
   <dialog id="library-contents-dialog" aria-labelledby="library-contents-title">
     <header class="dialog-header"><h2 id="library-contents-title">İçindekiler</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat" autofocus>×</button></form></header>
     <nav class="dialog-body" id="library-contents-list" aria-labelledby="library-contents-title"></nav>
+  </dialog>
+  <dialog id="study-dialog" aria-labelledby="study-title">
+    <header class="dialog-header"><h2 id="study-title">Çalışma hakkında</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat" autofocus>×</button></form></header>
+    <div class="dialog-body notes">
+      <section class="notes-section" aria-labelledby="study-rabita">
+        <h3 id="study-rabita">Râbıta-i Şerîfe Risâlesi</h3>
+        <p>Osmanlıca metin ve transkripsiyon için İstanbul’da Necm-i İstikbâl Matbaası’nda basılan 1342 tarihli ikinci baskı esas alındı. Matbaa-i Bahriyye’nin 1341 tarihli ilk baskısı, ikinci baskının risâle unvanı ve 14–43. sayfalarıyla karşılaştırıldı. İlk baskının görüntüleri ve transkripsiyonu için Necati Aksu’nun dijital neşrinden yararlanıldı.</p>
+        <p>Osmanlıca dizgide Carbon ile çıkarılan ayrı metinden, transkripsiyonun mânâ kontrolünde ise Şaban Er’in sadeleştirilmiş tercümesinden yararlanıldı. Tercüme transkripsiyonla paragraf paragraf karşılaştırıldı. Okunuşu etkileyen farklarda 1342 baskısındaki satıra dönüldü. Başlangıçtaki âdâb mektubunun tereddütlü yerlerinde İbrâhim Baz’ın 2012’de yayımladığı mektup metnine de bakıldı.</p>
+        <p>Risâlenin baskı tarihçesi ve muhtevasına dair tanıtımda Ekrem Buğra Ekinci’nin <cite>Hayatı ve Hâtıralarıyla Seyyid Abdülhakîm Arvâsî</cite> adlı eseriyle Fuâd Âsım Arvâs ve Şaban Er’in <cite>Seyyid Abdülhakîm-i Arvâsî</cite> adlı çalışmasından faydalanıldı.</p>
+      </section>
+      <section class="notes-section" aria-labelledby="study-riyaz">
+        <h3 id="study-riyaz">er-Riyâzü’t-Tasavvufiyye</h3>
+        <p>Mekteb-i Harbiye Matbaası’nın 1341 tarihli baskısı esas alındı. Sitedeki görüntüler Marmara Üniversitesi İlâhiyat Fakültesi Kütüphanesi’nin 3650 numaralı nüshasına aittir. Transkripsiyon hazırlanırken Osman Gördebil’in Selçuk Üniversitesi’nde 2011’de tamamladığı <cite>Abdülhakîm Arvâsî’nin er-Riyâzü’t-Tasavvufiyye İsimli Eseri (Metin Transkribe ve Tahlîli)</cite> başlıklı yüksek lisans tezinden yararlanıldı. Mânâ kontrolünde Şaban Er’in tercümesine başvuruldu.</p>
+        <p>Osmanlıca dizginin 3–159. sayfaları Assistin’deki ayrı metin tanıma çalışmasıyla karşılaştırıldı. Okunuşu değiştiren farklar matbu satır, transkripsiyon ve tercüme birlikte okunarak değerlendirildi. Kitabın sonundaki Hatâ–Sevâb Cetveli’nin düzelttiği ibareler iki metne de işlendi. Matbu sayfa ile cetvel farklı olduğunda iki okunuş da ilgili Osmanlıca ibarenin açıklamasına kaydedildi.</p>
+      </section>
+      <section class="notes-section" aria-labelledby="study-notes">
+        <h3 id="study-notes">Metin ve okuma notları</h3>
+        <p>Sayfa sırası esas alınan baskıları takip eder. Kelimeler metindeki kullanımlarına göre açıklandı. Âyetler için sûre adı ve âyet numarası, Arapça ve Farsça iktibaslar ile şiirler için Türkçe karşılık verildi.</p>
+      </section>
+    </div>
   </dialog>
   <dialog id="search-dialog" aria-labelledby="search-title">
     <header class="dialog-header"><h2 id="search-title">Metinlerde ara</h2><form method="dialog"><button class="close" type="submit" aria-label="Kapat">×</button></form></header>

@@ -792,8 +792,7 @@ function initPageSelect(pages) {
 
 function render() {
   wordNotes.dismiss();
-  const libraryDialog = $("library-contents-dialog");
-  if (libraryDialog.open) libraryDialog.close();
+  document.querySelector("#library-contents-dialog[open], #study-dialog[open]")?.close();
   current = stateFromUrl();
   if (current.pair) comparisonPair = current.pair;
   const { page, mode, work } = current;
@@ -1054,6 +1053,12 @@ for (const button of $("library").querySelectorAll("[data-library-contents]")) {
     openLibraryContents(button.dataset.libraryContents);
   });
 }
+$("study-open").addEventListener("click", (event) => {
+  event.currentTarget.focus({ preventScroll: true });
+  const dialog = $("study-dialog");
+  dialog.showModal();
+  dialog.scrollTop = 0;
+});
 $("page-select").addEventListener("change", (event) => setLocation(event.target.value, current.mode, "page"));
 document.querySelector(".arvasi-scan-dialog").addEventListener("close", () => {
   if (!activeScanLeaf) return;
