@@ -411,7 +411,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       "osmanlica": {
-        "0": [
+        "1": [
           [
             153,
             "لولا ان رأى برهان ربه",
@@ -451,7 +451,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       "osmanlica": {
-        "0": [
+        "1": [
           [
             603,
             "ليس للانسان الاماسعى",
@@ -603,7 +603,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            739,
+            678,
             "وانا له لحا\nفظون",
             "Hicr Sûresi · 9. âyet"
           ]
@@ -2281,19 +2281,9 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            445,
+            425,
             "ثم حبب اليه الخلاء",
             "Sonra ona yalnızlık sevdirildi."
-          ],
-          [
-            1266,
-            "هم الذين اذا رؤا ذكر الله",
-            "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
-          ],
-          [
-            1350,
-            "هم جلساء الله",
-            "Onlar Allah’ın sohbet ehlidir."
           ]
         ]
       },
@@ -2319,8 +2309,22 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "1": [
           [
             0,
-            "الَّذِينَ إِذَا رُؤُوا ذُكِرَ اللَّهُ",
+            "هُمُ الَّذِينَ إِذَا رُؤُوا ذُكِرَ اللَّهُ",
             "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "0": [
+          [
+            67,
+            "هم الذين اذا رؤا ذكر الله",
+            "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
+          ],
+          [
+            151,
+            "هم جلساء الله",
+            "Onlar Allah’ın sohbet ehlidir."
           ]
         ]
       }

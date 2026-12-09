@@ -18,11 +18,11 @@ ROOT = Path(__file__).resolve().parents[1]
 ARABIC_LETTER = "\u0620-\u063f\u0641-\u064a\u066e-\u066f\u0671-\u06d3\u06fa-\u06fc\u0750-\u077f\u08a0-\u08c9\ufb50-\ufdff\ufe80-\ufefc"
 ARABIC_WORD = rf"[{ARABIC_LETTER}][{ARABIC_LETTER}\u0640\u064b-\u065f\u0670\u200c\u200d]*"
 LATIN_LETTER = "A-Za-zÀ-ÖØ-öø-žḀ-ỿ"
-LATIN_WORD = rf"[{LATIN_LETTER}]+(?:[’'‘ʼ\-][{LATIN_LETTER}]+)*[‘’]?"
+LATIN_WORD = rf"[ʿʾ]?[{LATIN_LETTER}]+(?:(?:[’'‘ʼʿʾ]|-[ʿʾ]?)[{LATIN_LETTER}]+)*[‘’ʿʾ]?"
 WORDS = re.compile(rf"{ARABIC_WORD}|{LATIN_WORD}")
 PLAIN_LATIN = re.compile(LATIN_WORD)
 ARABIC_START = re.compile(rf"^[{ARABIC_LETTER}]")
-TURKISH = str.maketrans("âîûêôāīū‘’ʼ‐‑", "aiueoaiu'''--")
+TURKISH = str.maketrans("âîûêôāīū‘’ʼʿʾ‐‑", "aiueoaiu'''''--")
 ARABIC_KEY = str.maketrans("کڪیيىېۀەةأإآٱ", "ككييييهههاااا")
 CONSONANTS = {
     **dict.fromkeys("حخه", "h"), **dict.fromkeys("صسث", "s"), **dict.fromkeys("ظذز", "z"),
@@ -96,6 +96,45 @@ def arabic_skeletons(word):
 
 FREQUENT = {arabic_key(key): {latin_key(value) for value in values} for key, values in FREQUENT.items()}
 
+READING_VARIANTS = {
+    "او": "o", "آ": "a", "ابو": "ebû ebu", "ايجون": "içün için", "كى": "ki gibi",
+    "كيدير": "gibidir", "يكرمى": "yirmi", "عين": "ayn aynen", "عينا": "aynen",
+    "قلبا": "kalben", "امتثالا": "imtisâlen", "معنى": "ma‘nâ ma‘nen",
+    "لغة": "lugat lugaten", "بعضا": "ba‘zan bazen bâzen", "مفصل": "mufassal mufassalan",
+    "و": "ve u ü vü vu", "ايچون": "içün için", "شو": "şu", "دحى": "dahî de",
+    "آن": "an ân", "عن": "an", "مع": "ma‘a", "لا": "lâ", "ابا": "ebâ", "ابى": "ebî",
+    "ايدى": "idi", "ادى": "idi", "اوله": "ola", "ايكى": "iki", "يكى": "iki",
+    "اوچ": "üç", "اوج": "üç", "اون": "on", "اين": "în", "آسا": "âsâ", "جو": "cû",
+    "عائد": "âid âit", "عدد": "aded adet", "عددى": "adedi", "عد": "add",
+    "ياڭلز": "yalnız", "يالكز": "yalnız", "بالكز": "yalnız", "ابله": "ile",
+    "آنكله": "onunla anınla ânınla", "اوڭا": "ona", "اوكا": "ona", "آكا": "ona",
+    "اعطا": "i‘tâ", "اندرية": "içeriye", "نفسير": "tefsîr", "يعضا": "ba‘zan bazen bâzen",
+    "یعفی": "ya‘nî yani", "خوب": "hûb iyi", "نجيسى": "ikincisi üçüncüsü dördüncüsü beşincisi",
+    "ثانيا": "sâniyen", "تماما": "tamâmen", "تأكيدا": "te’kîden", "جوابا": "cevâben",
+    "ذوقا": "zevken", "اولمغه": "olmağa olmaya", "ايتديرمكه": "etdirmeğe etdirmeye ettirmeye",
+    "ايتمكه": "etmeğe etmeye", "نا": "nâ", "انا": "ana anâ", "آنى": "anı ânı",
+    "عالى": "âlî", "على": "alâ alî", "اعلا": "a‘lâ âlâ", "كيمه": "kime kimse",
+    "الرياض التصوفية": "erriyâzü’ttasavvufiyye",
+    "بسم الله الرحمن الرحيم": "bismillâhirraḥmânirraḥîm bismillâhirrahmânirrahîm",
+    "على الدوام": "ale’ddevâm alâ’ddevâm", "على العاده": "alelâde", "اولقدر": "okadar",
+    "فى الشيخنك": "fi’şşeyhin", "خلوة خانه": "halvethâne", "لائق": "lâyık",
+    "مقربين": "mukarrabîn mukarrabîndir", "طه": "tâhâ tâhâ’ya", "حافظك": "hâfızasından",
+    "بهاء الدين": "bahâüddîn", "ما وراء النهر": "mâverâünnehir",
+    "عليه الصلاة والسلام": "aleyhi’ssalâtüve’sselâm",
+    "مشار اليه": "müşârunileyh", "خليفة الله": "halîfetullâh",
+    "بالخصوص": "bilhusûs bâhusûs", "بالقوه": "bilkuvve", "الى الله": "ilallâh",
+    "قدس سره": "ks", "عليه السلام": "as", "رضى الله عنه": "ra", "رضى الله عنهما": "ra",
+    "صلى الله عليه وسلم": "sav", "صلى الله عليه وسلمك": "savin",
+}
+READING_VARIANTS = {arabic_key(key): {latin_key(word) for word in words.split()}
+                    for key, words in READING_VARIANTS.items()}
+CONSONANT_FOLD = str.maketrans("gbdc", "kptç")
+SUN_LETTERS = "تثدذرزسشصضطظلن"
+ATTACHED_ARTICLES = frozenset({
+    "el", "ed", "en", "er", "es", "eş", "et", "ez", "fi'ş", "fi's", "bi'l", "bi't",
+    "ale'd", "ala'd", "ale'l", "ala'l",
+})
+
 
 @dataclass
 class Word:
@@ -122,7 +161,7 @@ def can_gloss_latin(line):
     )
 
 
-def text_words(lines, ottoman):
+def text_words(lines, ottoman, transcribed_rows=()):
     words = []
     for index, line in enumerate(lines):
         text = paragraph_text(line)
@@ -137,7 +176,7 @@ def text_words(lines, ottoman):
             value = match.group()
             is_arabic = bool(ARABIC_START.match(value))
             if is_arabic:
-                quoted = kind in {"basmala", "epigraph", "script"} and (not isinstance(line, dict) or line.get("lang") != "ota-Arab")
+                quoted = kind in {"basmala", "epigraph", "script"} and index not in transcribed_rows and line.get("lang") != "ota-Arab"
                 quoted = quoted or any(begin < match.start() < end for begin, end in quote_ranges)
                 words.append(Word(index, match.start(), match.end(), value, arabic_key(value), True, quoted))
             elif not ottoman:
@@ -255,6 +294,152 @@ def supported(matches, index):
     return (left or right) if score >= 3.6 else (left and right)
 
 
+@lru_cache(maxsize=None)
+def reading_skeleton(word):
+    plain = "".join(
+        letter if letter in "çğöşü" else "".join(
+            char for char in unicodedata.normalize("NFD", letter) if unicodedata.category(char) != "Mn"
+        )
+        for letter in word
+    )
+    return repeated_letters(latin_skeleton(plain).translate(CONSONANT_FOLD))
+
+
+@lru_cache(maxsize=None)
+def reading_skeletons(spelling):
+    stems = {spelling}
+    # The printed edition uses kef for both k and the old nasal sound,
+    # and writes vowel he in words which have no h in the transcription.
+    if spelling.startswith("ال") and len(spelling) > 2 and spelling[2] in SUN_LETTERS:
+        stems.add(spelling[2:])
+    if "ه" in spelling:
+        stems.update({spelling.replace("ه", ""), spelling.replace("ه", "ت")})
+    if "ڭك" in spelling or "نك" in spelling:
+        stems.update(stem.replace("ڭك", "ن").replace("نك", "ن") for stem in list(stems))
+    forms = set().union(*(arabic_skeletons(stem) for stem in stems))
+    if spelling.endswith("كك"):
+        forms.update(form + "n" for form in arabic_skeletons(spelling[:-1]))
+    return {repeated_letters(form.translate(CONSONANT_FOLD)) for form in forms}
+
+
+@lru_cache(maxsize=100_000)
+def recovery_score(spelling, reading):
+    if reading in FREQUENT.get(spelling, ()) or reading in READING_VARIANTS.get(spelling, ()):
+        return 8
+    standard = similarity(spelling, reading, False)
+    form = reading_skeleton(reading)
+    if standard >= 3.6:
+        return 7
+    if len(form) >= 2 and form in reading_skeletons(spelling):
+        return 6
+    return 0
+
+
+def close_reading(word, target):
+    """Allow a minor spelling difference when both immediate neighbors already align."""
+    form = reading_skeleton(target.key)
+    forms = reading_skeletons(word.key)
+    if word.quoted or target.arabic or len(form) < 3:
+        return False
+    if "\u064b" in word.surface and form.endswith("n") and form[:-1] in forms:
+        return True
+    for candidate in forms:
+        if len(candidate) >= 3 and candidate[0] == form[0] and candidate[-1] == form[-1] and one_edit(candidate, form):
+            return True
+        if len(form) >= 4 and len(candidate) == len(form) and (candidate[1:] == form[1:] or candidate[:-1] == form[:-1]):
+            return True
+    return False
+
+
+def word_groups(words, lines, limit):
+    """List candidate spans without crossing a paragraph or intervening punctuation."""
+    groups = []
+    for i, first in enumerate(words):
+        spans = []
+        for j in range(i, min(i + limit, len(words))):
+            word = words[j]
+            if word.line != first.line or word.quoted or word.arabic != first.arabic:
+                break
+            if j > i:
+                previous = words[j - 1]
+                between = lines[word.line][previous.end:word.start]
+                if not between.isspace() and (first.arabic or between):
+                    break
+            spans.append((j + 1, "".join(part.key for part in words[i:j + 1])))
+        groups.append(spans)
+    return groups
+
+
+def recover_gap(source, target, original, modern):
+    """Find spelling matches between established anchors, preferring individual words."""
+    if not source or not target:
+        return []
+    starts = word_groups(source, original, 4)
+    readings = word_groups(target, modern, 4)
+    width = len(target) + 1
+    best = [[0] * width for _ in range(len(source) + 1)]
+    chosen = {}
+    for i in range(len(source) - 1, -1, -1):
+        for j in range(len(target) - 1, -1, -1):
+            best[i][j] = max(best[i + 1][j], best[i][j + 1])
+            if target[j].arabic:
+                continue
+            for end_i, spelling in starts[i]:
+                for end_j, reading in readings[j]:
+                    extra = end_i - i + end_j - j - 2
+                    # Longer spans need more spelling evidence.
+                    score = recovery_score(spelling, reading)
+                    if not score or (score < 8 and extra > 1 and len(reading_skeleton(reading)) < extra + 1):
+                        continue
+                    value = best[end_i][end_j] + score - extra
+                    if value > best[i][j]:
+                        best[i][j] = value
+                        chosen[i, j] = end_i, end_j
+    matches = []
+    i = j = 0
+    while i < len(source) and j < len(target):
+        match = chosen.get((i, j))
+        if match:
+            end_i, end_j = match
+            matches.append((i, source[i:end_i], j, target[j:end_j]))
+            i, j = match
+        elif best[i + 1][j] >= best[i][j + 1]:
+            i += 1
+        else:
+            j += 1
+    # An isolated mismatch enclosed by accepted pairs can be assigned on
+    # the strength of its spelling and position together.
+    result = []
+    previous_source = previous_target = 0
+    for i, source_span, j, target_span in [*matches, (len(source), [], len(target), [])]:
+        if i - previous_source == j - previous_target == 1:
+            word, target_word = source[previous_source], target[previous_target]
+            if close_reading(word, target_word):
+                result.append((previous_source, [word], [target_word]))
+        if source_span:
+            result.append((i, source_span, target_span))
+        previous_source, previous_target = i + len(source_span), j + len(target_span)
+    return result
+
+
+def target_reading(target, line):
+    parts = [target[0].surface + target[0].suffix]
+    for previous, word in zip(target, target[1:]):
+        separator = "-" if word.start == previous.start else line[previous.end:word.start]
+        parts.append(separator + word.surface + word.suffix)
+    return "".join(parts).rstrip("’")
+
+
+def transcribed_rows(original, modern):
+    return {
+        i for i, (source, target) in enumerate(zip(original, modern))
+        if isinstance(source, dict) and isinstance(target, dict)
+        and source.get("kind") == target.get("kind")
+        and target.get("lang") in {"ar-Latn", "fa-Latn"}
+        and source.get("lang") in {None, target["lang"].removesuffix("-Latn")}
+    }
+
+
 def load_glossary(paths):
     glossary = {}
     aliases_by_key = {}
@@ -364,28 +549,45 @@ def build(glossary_paths, review_path):
                 if latin_key(note[0]) not in LATIN_BASIC:
                     record("latince", page_id, i, start, surface, note)
 
-        ottoman = text_words(original, True)
+        ottoman = text_words(original, True, transcribed_rows(original, modern))
         latin = text_words(modern, False)
         matches = align(ottoman, latin)
         source_is_ocr = page["osmanlica"]["status"] == "ocr"
         covered = set()
         untranscribed = set()
         aligned = []
+        anchors = []
         candidates[page_id] = (ottoman, covered, untranscribed)
         for index, (begin, end, latin_start, latin_end, score) in enumerate(matches):
             source = ottoman[begin:end]
             target = latin[latin_start:latin_end]
             if any(w.arabic for w in target):
                 untranscribed.update(range(begin, end))
+                anchors.append((begin, end, latin_start, latin_end))
                 continue
             if any(w.quoted for w in source) or (source_is_ocr and score < 3.6) or not supported(matches, index):
+                continue
+            if (latin_start > 0 and latin[latin_start - 1].line == target[0].line
+                and latin[latin_start - 1].start == target[0].start
+                and latin[latin_start - 1].key in ATTACHED_ARTICLES):
                 continue
             if len(source) > 1 and not original_text[source[0].line][source[0].end:source[-1].start].isspace():
                 continue
             aligned.append((begin, source, target))
+            anchors.append((begin, end, latin_start, latin_end))
             covered.update(range(begin, end))
             if len(source) == len(target) == 1 and score >= 5:
                 observations[source[0].key][target[0].surface + target[0].suffix] += 1
+
+        previous_source = previous_target = 0
+        for begin, end, latin_start, latin_end in [*anchors, (len(ottoman), len(ottoman), len(latin), len(latin))]:
+            for offset, source, target in recover_gap(ottoman[previous_source:begin], latin[previous_target:latin_start],
+                                                      original_text, modern_text):
+                start = previous_source + offset
+                aligned.append((start, source, target))
+                covered.update(range(start, start + len(source)))
+            previous_source, previous_target = end, latin_end
+        aligned.sort(key=lambda match: match[0])
 
         phrases = word_notes_for_span(aligned, original_text, modern_text, note_spans)
         consumed = -1
@@ -396,7 +598,7 @@ def build(glossary_paths, review_path):
                 consumed, source, reading, meaning = phrases[index]
                 note = (reading, meaning)
             else:
-                reading = " ".join(w.surface + w.suffix for w in target).rstrip("’")
+                reading = target_reading(target, modern_text[target[0].line])
                 note = (reading,)
                 for start, surface, (_, meaning) in glosses(reading, glossary, max_words):
                     if start == 0 and surface == reading:
