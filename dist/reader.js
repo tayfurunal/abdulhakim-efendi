@@ -802,7 +802,7 @@ function render() {
       $("library-rabita-contents").append(rabitaContents("latince"));
       $("library-riyaz-contents").append(sectionLinks("latince", "riyaz"));
     }
-    renderResume();
+    renderReadLinks();
     return;
   }
   const chapter = chapterById.get(page.chapter);
@@ -976,18 +976,21 @@ function positionKey(work) {
   return work === "riyaz" ? "arvasi.son-sayfa.riyaz" : "arvasi.son-sayfa";
 }
 
-function renderResume() {
-  for (const [work, detailLink] of [["rabita", "resume-reading"], ["riyaz", "riyaz-resume-reading"]]) {
+function renderReadLinks() {
+  for (const work of Object.keys(workPages)) {
     const saved = readLocal(positionKey(work));
     const section = sectionByHash.get(saved?.hash);
     const page = pageById.get(sectionPage(section, saved?.mode) || saved?.id);
-    for (const id of [detailLink, "library-" + work + "-resume"]) {
-      const link = $(id);
-      link.hidden = !page || !Object.hasOwn(modes, saved?.mode);
-      if (link.hidden) continue;
-      const pair = Array.isArray(saved.pair) ? validComparisonPair(saved.pair[0], saved.pair[1]) : undefined;
-      link.href = address(page.id, saved.mode, section, undefined, null, pair);
-      link.title = pageLabel(page.label) + " · " + modes[saved.mode];
+    const canResume = page && workOf(page) === work && Object.hasOwn(modes, saved?.mode);
+    const pair = Array.isArray(saved?.pair) ? validComparisonPair(saved.pair[0], saved.pair[1]) : validComparisonPair();
+    for (const link of document.querySelectorAll(`[data-read-work="${work}"]`)) {
+      if (canResume) {
+        link.href = address(page.id, saved.mode, section, undefined, null, pair);
+        link.title = pageLabel(page.label) + " · " + modes[saved.mode];
+      } else {
+        link.href = address(chapterById.get(work).start, "latince");
+        link.removeAttribute("title");
+      }
     }
   }
 }

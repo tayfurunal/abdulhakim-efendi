@@ -224,7 +224,7 @@ h1 {
 .library-works { border-block-start: 1px solid var(--rule); }
 .library-work {
   display: grid;
-  grid-row: span 4;
+  grid-row: span 3;
   grid-template-rows: subgrid;
   align-content: start;
   align-items: start;
@@ -260,8 +260,6 @@ h1 {
   text-wrap: pretty;
 }
 .library-actions { display: flex; flex-wrap: wrap; gap: .42rem; margin-top: .65rem; }
-.library-resume { align-self: start; width: fit-content; padding-block: .6rem; font: 580 .875rem/1.5 var(--sans); }
-.library-resume:hover { color: var(--rubric); }
 .library-catalog { min-width: 0; padding-block: 1.5rem; }
 .library-catalog h2 { margin: 0 0 .75rem; font: 580 1.28rem/1.25 var(--serif); }
 .library-catalog .section-links { margin: 0; border-block-start: 1px solid var(--rule); }
@@ -276,7 +274,6 @@ h1 {
 .book-subtitle { max-width: 54ch; margin: .8rem 0 0; color: var(--dim); font: 400 1rem/1.55 var(--serif); }
 .book-intro .eyebrow { color: var(--rubric); margin-bottom: .8rem; }
 .book-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .42rem; margin-top: 1.55rem; }
-.book-actions .library-resume { margin-inline: .45rem; }
 .primary-action, .secondary-action {
   display: inline-flex;
   align-items: center;
