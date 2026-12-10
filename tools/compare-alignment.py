@@ -162,11 +162,13 @@ def row_anchor_evidence(ottoman, latin, matches, supported):
 
 
 def aligned_row_boundary(row, latin_lines, ottoman_lines, strong_pairs):
-    """Use identical row structure only when lexical anchors bracket it."""
+    """Use paired index entries or corroborate matching prose rows with anchors."""
     if len(latin_lines) != len(ottoman_lines) or not (0 <= row < len(latin_lines)):
         return False
     if line_kind(latin_lines[row]) != line_kind(ottoman_lines[row]):
         return False
+    if line_kind(latin_lines[row]) == "index-entry":
+        return True
     if (row, row) in strong_pairs:
         return True
     # A same-kind row between two strongly aligned same-index rows is a

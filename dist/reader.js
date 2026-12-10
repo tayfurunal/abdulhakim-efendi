@@ -383,7 +383,7 @@ function formatParagraph(line, isOttoman, notes, references, startOffset, isPoem
   const style = source.kind ? {
     basmala: "basmala", title: "source-heading", signature: "signature",
     break: "transcript-break", script: "script-quote",
-    epigraph: "epigraph", verse: "verse", term: "glossary-term"
+    epigraph: "epigraph", verse: "verse", term: "glossary-term", "index-entry": "index-entry"
   }[source.kind] : "";
   const heading = current.mode === "karsilastir" ? "h3" : "h2";
   const paragraph = element(source.kind === "title" ? heading : "p", "", style);

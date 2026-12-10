@@ -440,6 +440,7 @@ h1 {
 }
 .reading-text.ottoman p { text-wrap: pretty; }
 .reading-text.ottoman p:not(:last-child) { margin-block-end: .74em; }
+.reading-text p.index-entry:not(:last-child) { margin-block-end: .28em; }
 .reading-text.ottoman .source-heading { font-weight: 590; }
 .reading-text.ottoman .transcript-break { font-family: var(--sans); }
 .reading-text .rtl-line { direction: rtl; text-align: center; }
