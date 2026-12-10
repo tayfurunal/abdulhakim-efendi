@@ -2,6 +2,7 @@
 
 The glossary has a headword, a Turkish explanation, and optional | separated forms.
 The reading variants record reviewed spellings and their Latin forms in context.
+Page-specific overrides restore reviewed readings where automatic matching misses a source span.
 The generated ranges include their source text so cached editions cannot mark the wrong word.
 """
 
@@ -272,6 +273,27 @@ def load_reading_variants(path):
         value = "".join(word.key for word in latin)
         variants[key].add(value)
     return variants
+
+
+def load_reading_overrides(path):
+    overrides = []
+    if not path.exists():
+        return overrides
+    for number, line in enumerate(path.read_text().splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        fields = line.split("\t")
+        if len(fields) != 5:
+            raise ValueError(f"{path.name}:{number}: sayfa, satır, başlangıç, yazım ve okunuş bekleniyor")
+        page, row, start, spelling, reading = fields
+        spelling = spelling.replace(r"\n", "\n")
+        source = text_words([spelling], True)
+        target = text_words([reading], False)
+        if (not page or not row.isdigit() or not start.isdigit() or not source or len(source) > 4
+                or not target or any(word.arabic for word in target)):
+            raise ValueError(f"{path.name}:{number}: geçersiz okunuş düzeltmesi")
+        overrides.append((page, int(row), int(start), spelling, reading))
+    return overrides
 
 
 def one_edit(first, second):
@@ -691,6 +713,7 @@ def word_notes_for_span(matches, original, modern, note_spans):
 
 def build(glossary_paths, review_path):
     reviewed_variants = load_reading_variants(ROOT / "tools/reading-variants.tsv")
+    reading_overrides = load_reading_overrides(ROOT / "tools/reading-overrides.tsv")
 
     @lru_cache(maxsize=100_000)
     def score_for_gap(spelling, reading):
@@ -820,6 +843,19 @@ def build(glossary_paths, review_path):
         for line, start, surface, reading in complete_formulas(words, original_text, notes_by_row):
             record("osmanlica", page_id, line, start, surface, (reading,))
             review.append(f"{page_id}\t{line}\t{surface}\t{reading}\tkalıp")
+
+    page_text = {
+        page["id"]: list(map(paragraph_text, page["osmanlica"]["text"]))
+        for page in corpus["pages"] if page.get("osmanlica", {}).get("text")
+    }
+    for page_id, line, start, spelling, reading in reading_overrides:
+        if page_id not in page_text or line >= len(page_text[page_id]) or not page_text[page_id][line].startswith(spelling, start):
+            raise ValueError(f"Okunuş düzeltmesi kaynak metinle eşleşmiyor: {page_id} satır {line} ofset {start} {spelling!r}")
+        end = start + len(spelling)
+        notes = records.setdefault(page_id, {}).setdefault("osmanlica", {}).setdefault(line, [])
+        notes[:] = [item for item in notes if item[0] + len(item[1]) <= start or item[0] >= end]
+        record("osmanlica", page_id, line, start, spelling, (reading,))
+        review.append(f"{page_id}\t{line}\t{spelling}\t{reading}\tmatbu-düzeltmesi")
 
     for variants in records.values():
         for lines in variants.values():
