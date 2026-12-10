@@ -106,7 +106,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
 
   reading.addEventListener("pointerover", (event) => {
     const word = wordAt(event.target);
-    if (word && event.pointerType === "mouse" && (!pinned || word === active || word.dataset.verseReference || inlineNotes.has(word))) {
+    if (word && event.pointerType === "mouse") {
       show(word, pinned && word === active, event.clientY);
     }
   });

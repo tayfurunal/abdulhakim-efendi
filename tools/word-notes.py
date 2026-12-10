@@ -456,6 +456,52 @@ def target_reading(target, line):
     return "".join(parts).rstrip("’")
 
 
+def restore_compound_readings(aligned, ottoman, latin, original, covered, untranscribed, reviewed):
+    """Extend a partial match when a reviewed Ottoman phrase forms one Latin word."""
+    latin_tokens = defaultdict(list)
+    for word in latin:
+        if not word.arabic:
+            latin_tokens[word.line, word.start, word.end].append(word)
+    source_matches = {}
+    target_matches = {}
+    for index, (start, source, target) in enumerate(aligned):
+        for position in range(start, start + len(source)):
+            source_matches[position] = index
+        for word in target:
+            target_matches[id(word)] = index
+
+    replacements = []
+    replaced = set()
+    for start, groups in enumerate(word_groups(ottoman, original, 4)):
+        for stop, spelling in groups:
+            if stop - start < 2 or spelling not in reviewed:
+                continue
+            positions = set(range(start, stop))
+            if positions <= covered or positions & untranscribed:
+                continue
+            matches = {source_matches[position] for position in positions if position in source_matches}
+            if len(matches) != 1 or matches & replaced:
+                continue
+            index = next(iter(matches))
+            anchor, source, target = aligned[index]
+            if anchor < start or anchor + len(source) > stop:
+                continue
+            word = target[0]
+            tokens = latin_tokens[word.line, word.start, word.end]
+            if len(tokens) < 2 or "".join(token.key for token in tokens) not in reviewed[spelling]:
+                continue
+            if any(target_matches.get(id(token), index) != index for token in tokens):
+                continue
+            if any(token not in tokens for token in target):
+                continue
+            replacements.append((start, ottoman[start:stop], tokens))
+            replaced.add(index)
+            covered.update(positions)
+            source_matches.update(dict.fromkeys(positions, index))
+            target_matches.update((id(token), index) for token in tokens)
+    return [match for index, match in enumerate(aligned) if index not in replaced] + replacements
+
+
 def transcribed_rows(original, modern):
     return {
         i for i, (source, target) in enumerate(zip(original, modern))
@@ -618,6 +664,8 @@ def build(glossary_paths, review_path):
                 aligned.append((start, source, target))
                 covered.update(range(start, start + len(source)))
             previous_source, previous_target = end, latin_end
+        aligned = restore_compound_readings(aligned, ottoman, latin, original_text,
+                                            covered, untranscribed, reviewed_variants)
         aligned.sort(key=lambda match: match[0])
 
         phrases = word_notes_for_span(aligned, original_text, modern_text, note_spans)
