@@ -1554,23 +1554,23 @@ window.ARVASI = {
           },
           {
             "kind": "basmala",
-            "lang": "ar-Latn",
-            "text": "Bismillâhirraḥmânirraḥîm."
+            "text": "بسم الله الرحمن الرحيم",
+            "lang": "ar"
           },
           {
             "kind": "script",
-            "lang": "ar-Latn",
-            "text": "Mine’l-ʿabdi’ẕ-ẕelîli ilâ ḳudveti aḥbâbihî fülân, ʿaṣamehullâhu ʿammâ vaṣamehû ve ṣânehû ʿammâ şânehû."
+            "lang": "ar",
+            "text": "من العبد الذليل إلى قدوة أحبابه فلان عصمه الله عما وصمه وصانه عما شانه."
           },
           {
             "kind": "script",
-            "lang": "ar-Latn",
-            "text": "Emmâ baʿdu. Fe-ḳad ḳâle kes̱îrun min nücûmi’l-ihtidâ’i ve meṣâbîḥi’l-iḳtidâ’i bi-enne’l-küfrâne hüve nisyânü’l-münʿimi bi-sebebi’l-iştiġâli bi-niʿamihî. Ve ṣarraḥa muḥaḳḳıḳû ṭarîḳatinâ bi-enne râbiṭate men lem yefne ʿan vücûdihî lâ tûris̱ü’l-fenâ’e li’s-sâliki bel ḳad tûriṭuhu’l-mehâlike. Ve entüm mâ kâne’l-me’mûlü minküm en taḳṭaʿû ʿanne’s-selâme ve’l-kelâme, bel kemâlü’l-mürüvveti ve’l-vefâ’i kâne muḳtaḍiyen en tüvâcihûnâ aḥyânen bi-enfüsiküm ve illâ fe-türâciʿûnâ bi’n-naḳîri ve’l-ḳıṭmîri ve tüẕekkirûnâ bi’t-taḥrîri maʿa’s-sefîr."
+            "lang": "ar",
+            "text": "أما بعد، فقد قال كثير من نجوم الاهتداء ومصابيح الاقتداء بأن الكفران هو نسيان المنعم بسبب الاشتغال بنعمه. وصرح محققوا طريقتنا بأن رابطة من لم يفن عن وجوده لا تورث الفناء للسالك بل قد تورطه المهالك. وأنتم ما كان المأمول منكم أن تقطعوا عنا السلام والكلام، بل كمال المروءة والوفاء كان مقتضياً أن تواجهونا أحياناً بأنفسكم وإلا فتراجعونا بالنقير والقطمير وتذكرونا بالتحرير مع السفير."
           },
           {
             "kind": "script",
-            "lang": "ar-Latn",
-            "text": "Ve min ḫuddâminâ men hüve ebʿadü meşaḳḳaten minküm ve aḳdemü ṣuḥbeten ve eks̱eru ḫidmeten lâ taḥarrüke bi-dûni işâretinâ. Ve lâ taḳis hâẕihi’ṭ-ṭarîḳate bi-ḫuzaʿbilâti müteşeyyiḫî’l-ʿaṣri ve türrehâti erbâbi’l-ḫudaʿi ve’l-mekr. Fe’ş-şeyḫu’l-muḥaḳḳıḳu vâsiṭatün beyne’l-mürîdi ve rabbihî. Ve’l-iʿrâḍu ʿanhü iʿrâḍun ʿanhü. Fe-lâ tüʿallimû râbiṭate ṣûretiküm li-eḥadin ve lev ẓaherat lehû, fe-innehû min telbîsi İblîs. Ve lâ testaḫlifû eḥaden illâ bi-emrî faḍlen ʿan müzâḥametihim li-ḫulefâ’i’l-eṭrâfi min naḥvi Erzincân ve Bidlîs. Ve le-in temâdeytüm fi’t-teġâfüli’lleẕî testaʿmilûnehû"
+            "lang": "ar",
+            "text": "ومن خدامنا من هو أبعد مشقة منكم وأقدم صحبة وأكثر خدمة لا تحرك بدون إشارتنا. ولا تقس هذه الطريقة بخزعبلات متشيخي العصر وترهات أرباب الخدع والمكر. فالشيخ المحقق واسطة بين المريد وربه والإعراض عنه إعراض عنه. فلا تعلموا رابطة صورتكم لأحد ولو ظهرت له فإنه من تلبيس إبليس. ولا تستخلفوا أحداً إلا بأمري فضلاً عن مزاحمتهم لخلفاء الأطراف من نحو أرزنجان وبدليس ولئن تماديتم في التغافل الذي تستعملونه"
           }
         ],
         "status": "proofread",
@@ -1587,30 +1587,20 @@ window.ARVASI = {
           "after": {
             "latince": 0
           },
-          "description": "Şeyh İsmâil eş-Şirvânî’ye gönderilen mektup.",
+          "description": "Şeyh İsmâil eş-Şirvânî’ye gönderilen Arapça mektup.",
           "translations": [
             {
-              "title": "Klasik Türkçe tercüme",
-              "paragraphs": [
-                "Bismillâhirrahmânirrahîm.",
-                "Zelîl kuldan, ahbâbının kıdvesi fülân zâta. Allah onu ayıplanacak kusurlardan ve şânını lekeleyecek işlerden korusun.",
-                "Bundan sonra ma‘lûm ola ki hidâyet yıldızlarının ve kendilerine iktidâ olunan kandillerin birçoğu, küfrân-ı ni‘meti, ni‘metlerle meşgul olup Mün‘im’i unutmak diye tarif etmişlerdir. Tarîkatımızın muhakkıkları da tasrîh etmişlerdir ki kendi vücûdundan fânî olmayan kimseye râbıta, sâlike fenâ hâlini kazandırmaz. Bilakis onu vartalara düşürür.",
-                "Sizden me’mûl olan, bizden selâmı ve kelâmı kesmeniz değildi. Kemâl-i mürüvvet ve vefâ muktezâsınca ara sıra bizzat huzûrumuza gelir, bu mümkün olmazsa en küçük hususlarda dahi bize mürâcaat eder, bir haberciyle yazı gönderip kendinizi bize hatırlatırdınız.",
-                "Hizmetimizde sizden daha çok meşakkat çeken, sohbeti daha kadîm ve hizmeti daha ziyâde kimseler vardır. Bizim işâretimiz olmadan hareket etmezler. Bu tarîkatı asrın müteşeyyihlerinin hurâfeleri ve hîle erbâbının türrehâtıyla kıyâs etme. Muhakkık şeyh, mürîd ile Rabbi arasında vâsıtadır. Şeyhten yüz çevirmek, Rabbinden yüz çevirmektir. Sûretiniz bir kimseye zâhir olsa dahi ona kendi sûretinize râbıtayı öğretmeyin. Bu, İblîs’in telbîsindendir. Benim emrim olmadan kimseyi halîfe tâyin etmeyin. Hele Erzincân ve Bidlîs taraflarındaki halîfelerle müzâhamete girişilmesine fırsat vermeyin.",
-                "Bu tegâfülde ısrâr ederseniz sizden bi’l-külliyye yüz çeviririz. Katâd dikenini elle sıyırmak bunun yanında daha kolay kalır. İkaz eden, üzerine düşeni yapmış olur. Sözün sonu selâmdır.",
-                "Bunu lisânıyla söyleyen ve parmaklarıyla yazan miskîn kul Hâlid en-Nakşbendî el-Müceddidî el-Kürdî el-Osmânî."
-              ]
-            },
-            {
-              "title": "Günümüz Türkçesiyle tercüme",
+              "title": "Türkçe tercüme",
               "paragraphs": [
                 "Rahmân ve Rahîm olan Allah’ın adıyla.",
-                "Âciz kuldan, dostlarının yol göstericisi olan filan kişiye. Allah onu ayıplanacak kusurlardan ve itibarını zedeleyecek işlerden korusun.",
-                "Doğru yolu gösteren ve örnek alınan birçok kimseye göre nankörlük, nimetlerle uğraşırken onları vereni unutmaktır. Tarikatımızın hakikat ehline göre kendi benliğinden sıyrılmamış bir kimseye rabıta etmek, müride fenâ hâlini kazandırmaz. Aksine onu tehlikeye sürükler.",
-                "Selâmı ve konuşmayı keseceğinizi beklemiyordum. Mertliğin ve vefanın gereği, ara sıra bizzat gelip görüşmenizdi. Gelemezseniz en küçük konuda bile bize danışmanız ve bir haberciyle mektup gönderip kendinizi hatırlatmanızdı.",
-                "Hizmetimizde sizden daha fazla zahmete katlanan, sohbetimize daha eskiden beri gelen ve daha çok emek veren kimseler var. Onlar bile işaretimiz olmadan hareket etmezler. Bu yolu, zamanımızda şeyhlik taslayanların uydurmalarıyla ve hilekârların boş sözleriyle bir tutma. Hakikate ermiş şeyh, müridi ile Rabbi arasında bir vesiledir. Şeyhten yüz çevirmek, Rabbinden yüz çevirmektir. Suretiniz birine kendiliğinden görünse bile o kişiye kendi suretinize rabıta etmeyi öğretmeyin. Bu, şeytanın aldatmasıdır. Benim emrim olmadan hiç kimseyi halife tayin etmeyin. Hele tayin ettiğiniz kimselerin Erzincan ve Bitlis taraflarındaki halifelerle çekişmesine yol açmayın.",
-                "Böyle görmezden gelmeye devam ederseniz sizden büsbütün yüz çeviririz. Bir dalın dikenlerini elle sıyırmak bunun yanında daha kolay kalır. Uyaran kişi üzerine düşeni yapmış olur. Sözün sonu selâmdır.",
-                "Bunu söyleyen ve kendi eliyle yazan âciz kul Hâlid en-Nakşbendî el-Müceddidî el-Kürdî el-Osmânî."
+                "Bu âciz kuldan, dostlarının örnek aldığı filan kişiye. Allah onu, adını lekeleyecek ve itibarını zedeleyecek işlerden korusun.",
+                "Doğru yolu gösteren ve örnek alınan nice kişi, nankörlüğü, nimetlerle meşgul olurken onları vereni unutmak diye tarif etmiştir. Tarikatımızın büyükleri, kendi varlığından fânî olmamış birine râbıta etmenin, bu yola giren kişiye fenâ hâlini kazandırmayacağını ve onu tehlikeye sürükleyebileceğini açıkça belirtmişlerdir.",
+                "Selamı sabahı keseceğinizi beklemezdik. Mertliğin ve vefanın gereği, ara sıra gelip bizimle yüz yüze görüşmenizdi. Gelemezseniz en küçük meselede bile bize başvurmanız, bir haberciyle mektup gönderip kendinizi hatırlatmanızdı.",
+                "Çevremizde sizden daha çok zahmete katlanan, sohbetimize daha eskiden beri gelen ve daha çok hizmet eden kimseler var. Onlar işaretimiz olmadan harekete geçmezler. Bu tarikatı, zamanımızda şeyhlik taslayanların uydurmalarıyla ve hilekârların boş sözleriyle bir tutmayın.",
+                "Hakikate ermiş şeyh, müridiyle Rabbi arasında bir aracıdır. Şeyhten yüz çevirmek, Rabbinden yüz çevirmektir. Sûretiniz birine görünse bile ona kendi sûretinize râbıta etmeyi öğretmeyin. Bu, İblis’in aldatmasıdır.",
+                "Emrim olmadan kimseyi halife tayin etmeyin. Hele tayin ettiğiniz kimselerin Erzincan ve Bitlis gibi yerlerdeki halifelerle çekişmelerine yol açmayın.",
+                "Böyle görmezden gelmeye devam ederseniz sizden büsbütün yüz çeviririz. Bir dalın dikenlerini elle sıyırmak bile bunun yanında kolay kalır. Önceden uyaran, üzerine düşeni yapmış olur. Son sözümüz selamdır.",
+                "Bunları söyleyen ve kendi eliyle yazan âciz kul Hâlid en-Nakşbendî el-Müceddidî el-Kürdî el-Osmânî."
               ]
             }
           ]
@@ -1660,13 +1650,13 @@ window.ARVASI = {
         "text": [
           {
             "kind": "script",
-            "lang": "ar-Latn",
-            "text": "le-nuʿriḍanne ʿanküm bi’l-külliyyeti ve ḫarṭu’l-ḳatâdi dûnehû. Ve men enẕera fe-ḳad aʿẕera, ve’s-selâmü ḫitâm."
+            "lang": "ar",
+            "text": "لنعرضن عنكم بالكلية وخرط القتاد دونه، ومن أنذر فقد أعذر، والسلام ختام."
           },
           {
             "kind": "signature",
-            "lang": "ar-Latn",
-            "text": "Ḳâlehû bi-lisânihî ve raḳḳamehû bi-benânihî el-ʿabdü’l-miskîn Ḫâlid en-Naḳşbendî el-Müceddidî el-Kürdî el-ʿOs̱mânî."
+            "lang": "ar",
+            "text": "قاله بلسانه ورقمه ببنانه العبد المسكين خالد النقشبندي المجددي الكردي العثماني"
           },
           "Fenâ-yı etemm ve bekā-yı ekmele vusûlüne şehâdet edilmeyen zevât her ne kadar ki ta‘lîm-i ezkâra me’mûr iseler de kendilerini râbıta etdiremezler. Bu nehy-i kat‘îyi irtikâb edenlere karşı «لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ» ile mukābele edilmişdir.",
           "Hazret-i Hâlid’in ve emsâlinin vefâtında ve dâr-ı âhirete intikāllerinden sonra dâr-ı dünyâya irtibât ve iltifâtları kalmaz fikrinde bulunanlar ve her hâlde hayâtdakilere râbıta etmek lâzımdır diye kāil olanlar, nefsinde kemâle erişdiğine zâhib olanların hatâsından eşedd bir hatâya düşdüklerine kāni‘ olsunlar. Zîrâ bu zehâb evliyânın ba‘de’l-mevt tasarrufâtını inkârı müstelzimdir. Bu tasarrufât Nebiyy-i Kerîm’den irsî olmak i‘tibâriyle olduğundan inkârın anlarda sirâyet ihtimâlinden Cenâb-ı Hakk’a istiâze olunur.",

@@ -585,10 +585,10 @@ function textView(mode, comparisonCuts) {
     }
     inlineParagraph = undefined;
     const chunks = isOttoman ? ottomanParagraphs(line, references, cuts.filter(offset => offset > 0)) : [{ line, offset: 0 }];
+    const matchOffset = Math.min(Number(hit?.[2] || 0), sourceText.length - 1);
     for (const chunk of chunks) {
       if (chunk.offset > 0 && cuts.includes(chunk.offset)) startPassage();
       const paragraph = formatParagraph(chunk.line, isOttoman, notes, references, chunk.offset, Boolean(translation), insertion);
-      const matchOffset = Number(hit?.[2] || 0);
       if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
           (line.kind === "break" && current.hit === "matbu-" + line.text.split(" ").at(-1))) {
         markHit(paragraph);
