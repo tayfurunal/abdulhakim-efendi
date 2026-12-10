@@ -1,6 +1,7 @@
-"""Run after updating dist/corpus.js: python3 tools/word-notes.py.
+"""Run after updating either corpus: python3 tools/word-notes.py.
 
 The glossary has a headword, a Turkish explanation, and optional | separated forms.
+The reading variants record reviewed spellings and their Latin forms in context.
 The generated ranges include their source text so cached editions cannot mark the wrong word.
 """
 
@@ -188,6 +189,23 @@ def text_words(lines, ottoman, transcribed_rows=()):
     return words
 
 
+def load_reading_variants(path):
+    variants = defaultdict(set)
+    for number, line in enumerate(path.read_text().splitlines(), 1):
+        if not line.strip() or line.startswith("#"):
+            continue
+        spelling, separator, reading = line.partition("\t")
+        ottoman = text_words([spelling], True)
+        latin = text_words([reading], False)
+        if (not separator or "\t" in reading or not ottoman or not latin or any(word.arabic for word in latin)
+                or len(ottoman) > 4 or len(latin) > 4):
+            raise ValueError(f"{path.name}:{number}: geçersiz okunuş kaydı")
+        key = "".join(word.key for word in ottoman)
+        value = "".join(word.key for word in latin)
+        variants[key].add(value)
+    return variants
+
+
 def one_edit(first, second):
     if abs(len(first) - len(second)) > 1:
         return False
@@ -370,8 +388,8 @@ def word_groups(words, lines, limit):
     return groups
 
 
-def recover_gap(source, target, original, modern):
-    """Find spelling matches between established anchors, preferring individual words."""
+def recover_matches(source, target, original, modern, score_for):
+    """Find spelling matches in a gap, preferring individual words."""
     if not source or not target:
         return []
     starts = word_groups(source, original, 4)
@@ -388,7 +406,7 @@ def recover_gap(source, target, original, modern):
                 for end_j, reading in readings[j]:
                     extra = end_i - i + end_j - j - 2
                     # Longer spans need more spelling evidence.
-                    score = recovery_score(spelling, reading)
+                    score = score_for(spelling, reading)
                     if not score or (score < 8 and extra > 1 and len(reading_skeleton(reading)) < extra + 1):
                         continue
                     value = best[end_i][end_j] + score - extra
@@ -407,15 +425,23 @@ def recover_gap(source, target, original, modern):
             i += 1
         else:
             j += 1
-    # An isolated mismatch enclosed by accepted pairs can be assigned on
-    # the strength of its spelling and position together.
+    return matches
+
+
+def recover_gap(source, target, original, modern, reviewed_score):
+    matches = recover_matches(source, target, original, modern, recovery_score)
     result = []
     previous_source = previous_target = 0
     for i, source_span, j, target_span in [*matches, (len(source), [], len(target), [])]:
-        if i - previous_source == j - previous_target == 1:
-            word, target_word = source[previous_source], target[previous_target]
-            if close_reading(word, target_word):
-                result.append((previous_source, [word], [target_word]))
+        source_gap = source[previous_source:i]
+        target_gap = target[previous_target:j]
+        if len(source_gap) == len(target_gap) == 1 and close_reading(source_gap[0], target_gap[0]):
+            result.append((previous_source, source_gap, target_gap))
+        else:
+            # Reviewed alternatives fill the remaining gaps without displacing
+            # an existing reading, including matches that span several words.
+            for start, words, _, readings in recover_matches(source_gap, target_gap, original, modern, reviewed_score):
+                result.append((previous_source + start, words, readings))
         if source_span:
             result.append((i, source_span, target_span))
         previous_source, previous_target = i + len(source_span), j + len(target_span)
@@ -516,6 +542,11 @@ def word_notes_for_span(matches, original, modern, note_spans):
 
 
 def build(glossary_paths, review_path):
+    reviewed_variants = load_reading_variants(ROOT / "tools/reading-variants.tsv")
+
+    def reviewed_score(spelling, reading):
+        return 8 if reading in reviewed_variants.get(spelling, ()) else 0
+
     corpus = json.loads((ROOT / "dist/corpus.js").read_text().removeprefix("window.ARVASI = ").strip().removesuffix(";"))
     riyaz = ROOT / "dist/riyaz.js"
     if riyaz.exists():
@@ -582,7 +613,7 @@ def build(glossary_paths, review_path):
         previous_source = previous_target = 0
         for begin, end, latin_start, latin_end in [*anchors, (len(ottoman), len(ottoman), len(latin), len(latin))]:
             for offset, source, target in recover_gap(ottoman[previous_source:begin], latin[previous_target:latin_start],
-                                                      original_text, modern_text):
+                                                      original_text, modern_text, reviewed_score):
                 start = previous_source + offset
                 aligned.append((start, source, target))
                 covered.update(range(start, start + len(source)))
