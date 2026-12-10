@@ -1585,8 +1585,7 @@ window.ARVASI = {
       "readingAsides": [
         {
           "after": {
-            "latince": 0,
-            "osmanlica": 0
+            "latince": 0
           },
           "description": "Şeyh İsmâil eş-Şirvânî’ye gönderilen mektup.",
           "translations": [
@@ -1685,8 +1684,7 @@ window.ARVASI = {
       "readingAsides": [
         {
           "after": {
-            "latince": 1,
-            "osmanlica": 1
+            "latince": 1
           },
           "backTo": "#mevlana-halidin-mektubu",
           "translations": [
