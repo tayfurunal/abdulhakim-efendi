@@ -69,6 +69,7 @@ def latin_key(word):
 
 
 LATIN_BASIC = frozenset(map(latin_key, ("Râbıta", "Râbıta-i şerîfe", "Zikr", "Zikir", "Dua", "Namaz", "Hadis", "Âyet")))
+LATIN_CONJUNCTIONS = frozenset({"ve", "u", "ü", "vü", "vu"})
 
 
 def arabic_key(word):
@@ -329,7 +330,7 @@ def align(ottoman, latin):
             best, step = (diagonal, 1) if diagonal >= max(up, left) else (up, 2) if up >= left else (left, 3)
             pair = latin_pairs[j - 1]
             if (pair and after_conjunction and not source.quoted
-                and latin[j - 2].key in {"ve", "u", "ü", "vü", "vu"} and latin_forms[j - 1] in after_conjunction):
+                and latin[j - 2].key in LATIN_CONJUNCTIONS and latin_forms[j - 1] in after_conjunction):
                 alternative = previous[j - 2] + 6
                 if alternative > best:
                     best, step = alternative, 4
@@ -418,6 +419,15 @@ def recovery_score(spelling, reading):
     if len(form) >= 2 and form in reading_skeletons(spelling):
         return 6
     return 0
+
+
+def gap_score(spelling, reading, reviewed):
+    if reading in reviewed.get(spelling, ()):
+        return 9
+    score = recovery_score(spelling, reading)
+    if not score and spelling.startswith("و") and reading.startswith("ve"):
+        score = recovery_score(spelling[1:], reading[2:])
+    return score
 
 
 def close_reading(word, target):
@@ -518,7 +528,7 @@ def recover_matches(source, target, original, modern, score_for):
     return matches
 
 
-def recover_gap(source, target, original, modern, reviewed_score):
+def recover_gap(source, target, original, modern, score_for):
     matches = recover_matches(source, target, original, modern, recovery_score)
     result = []
     previous_source = previous_target = 0
@@ -528,9 +538,7 @@ def recover_gap(source, target, original, modern, reviewed_score):
         if len(source_gap) == len(target_gap) == 1 and close_reading(source_gap[0], target_gap[0]):
             result.append((previous_source, source_gap, target_gap))
         else:
-            # Reviewed alternatives fill the remaining gaps without displacing
-            # an existing reading, including matches that span several words.
-            for start, words, _, readings in recover_matches(source_gap, target_gap, original, modern, reviewed_score):
+            for start, words, _, readings in recover_matches(source_gap, target_gap, original, modern, score_for):
                 result.append((previous_source + start, words, readings))
         if source_span:
             result.append((i, source_span, target_span))
@@ -684,8 +692,9 @@ def word_notes_for_span(matches, original, modern, note_spans):
 def build(glossary_paths, review_path):
     reviewed_variants = load_reading_variants(ROOT / "tools/reading-variants.tsv")
 
-    def reviewed_score(spelling, reading):
-        return 8 if reading in reviewed_variants.get(spelling, ()) else 0
+    @lru_cache(maxsize=100_000)
+    def score_for_gap(spelling, reading):
+        return gap_score(spelling, reading, reviewed_variants)
 
     corpus = json.loads((ROOT / "dist/corpus.js").read_text().removeprefix("window.ARVASI = ").strip().removesuffix(";"))
     riyaz = ROOT / "dist/riyaz.js"
@@ -758,7 +767,7 @@ def build(glossary_paths, review_path):
         previous_source = previous_target = 0
         for begin, end, latin_start, latin_end in [*anchors, (len(ottoman), len(ottoman), len(latin), len(latin))]:
             for offset, source, target in recover_gap(ottoman[previous_source:begin], latin[previous_target:latin_start],
-                                                      original_text, modern_text, reviewed_score):
+                                                      original_text, modern_text, score_for_gap):
                 start = previous_source + offset
                 aligned.append((start, source, target))
                 covered.update(range(start, start + len(source)))

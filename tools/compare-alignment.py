@@ -40,6 +40,24 @@ CHECKED_STARTS = {
         5: (0, "حديث\nشریفی"),
     },
 }
+CHECKED_OVERRIDES = {
+    # Riyâz, matbu s. 15: the paragraph naming Muhammet b. Ali El-Kassâb
+    # starts at the beginning of Ottoman row 4, despite the lexical anchor
+    # being found later in that row.
+    "riyaz-15": {
+        4: (4, "محمد بغ على القضاب"),
+        5: (5, "حنيده تصوفدن سؤال"),
+    },
+    # These paragraph starts are present at the beginning of the matching
+    # Ottoman row, but the lexical alignment selected a later word in it.
+    "riyaz-31": {1: (1, "ارادهلغة")},
+    "riyaz-32": {1: (1, "(استقامة)")},
+    "riyaz-56": {2: (2, "بونلزلغة")},
+    "riyaz-65": {2: (2, "مجماهده")},
+    "riyaz-71": {1: (1, "او حغحیسی: رحاء کاذیدر")},
+    # Riyâz s. 50 has a merged Ottoman row; start at the unique “Bu ise” phrase.
+    "riyaz-50": {3: (3, "بوايسه")},
+}
 
 
 def load_word_notes():
@@ -294,6 +312,7 @@ def build():
         cuts = []
         last_ottoman = (0, 0)
         checked_starts = CHECKED_STARTS.get(page_id)
+        checked_overrides = CHECKED_OVERRIDES.get(page_id, {})
         for latin_row in range(1, len(latin_lines)):
             if (latin_row in blocked or line_kind(latin_lines[latin_row - 1]) == "term"):
                 metrics["skipped_inline"] += 1
@@ -307,6 +326,12 @@ def build():
                     if source.count(anchor) != 1:
                         raise ValueError(f"{page_id}: checked paragraph start no longer matches: {anchor!r}")
                     candidate = (source_row, source.index(anchor))
+            elif latin_row in checked_overrides:
+                source_row, anchor = checked_overrides[latin_row]
+                source = ottoman_text[source_row]
+                if source.count(anchor) != 1:
+                    raise ValueError(f"{page_id}: checked paragraph start no longer matches: {anchor!r}")
+                candidate = (source_row, source.index(anchor))
             elif structural:
                 candidate = (latin_row, 0)
             else:
