@@ -1282,8 +1282,7 @@ window.ARVASI = {
       "readingAsides": [
         {
           "after": {
-            "latince": 1,
-            "osmanlica": 1
+            "latince": 1
           },
           "description": "Dünyâ hayâtıyla hayâtta olmayanların mezârlarına râbıta etmenin keyfiyyeti."
         }
