@@ -173,11 +173,12 @@ def text_words(lines, ottoman, transcribed_rows=()):
         assert not any(ord(c) > 0xffff for c in text)
         quote_ranges = [m.span() for m in re.finditer(r"\[[^\]]+\]|﴿[^﴾]+﴾|«[^»]+»", text)
                         if re.search(ARABIC_WORD, m.group()) and not re.search(PLAIN_LATIN, m.group())]
+        quoted_row = kind in {"basmala", "script"} or (kind == "epigraph" and not quote_ranges)
         for match in WORDS.finditer(text):
             value = match.group()
             is_arabic = bool(ARABIC_START.match(value))
             if is_arabic:
-                quoted = kind in {"basmala", "epigraph", "script"} and index not in transcribed_rows and line.get("lang") != "ota-Arab"
+                quoted = quoted_row and index not in transcribed_rows and line.get("lang") != "ota-Arab"
                 quoted = quoted or any(begin < match.start() < end for begin, end in quote_ranges)
                 words.append(Word(index, match.start(), match.end(), value, arabic_key(value), True, quoted))
             elif not ottoman:

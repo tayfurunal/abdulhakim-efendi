@@ -313,7 +313,7 @@ window.ARVASI = {
           "1. Yalnız zikr-i lisânî: Yani kalb beraber olmadığı halde yapılan zikirdir ki menfaati azdır.",
           {
             "kind": "epigraph",
-            "text": "[فويل للقاسية قلوبهم عن ذكر الله] âyet-i kerîmesi onun hakkında vârid olmuştur."
+            "text": "[فويل للقاسية قلوبهم عن ذكر الله] âyet-i kerîmesi onun hakkında vâriddir."
           }
         ],
         "status": "proofread",
