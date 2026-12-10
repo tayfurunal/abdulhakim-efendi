@@ -2541,15 +2541,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Ümmetim için en çok korktuğum şey hevâya uymaktır."
           ]
         ]
-      },
-      "osmanlica": {
-        "4": [
-          [
-            30,
-            "امتم اوزرینه اك زیاده خوف ایتدیکم شئ اتباع هوادر",
-            "Ümmetim için en çok korktuğum şey hevâya uymaktır."
-          ]
-        ]
       }
     },
     "riyaz-37": {
@@ -2631,7 +2622,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "2": [
           [
             204,
-            "نقسی نفسی",
+            "نفسی نفسی",
             "Kendim, kendim! Ümmetim, ümmetim!"
           ],
           [

@@ -129,6 +129,40 @@ READING_VARIANTS = {
 }
 READING_VARIANTS = {arabic_key(key): {latin_key(word) for word in words.split()}
                     for key, words in READING_VARIANTS.items()}
+
+# These formulas have fixed readings and are often abbreviated in the transcription.
+FORMULA_READINGS = {
+    arabic_key(spelling + ending): reading + suffix
+    for spelling, reading, genitive in (
+        ("صلى الله عليه وسلم", "sallallâhu aleyhi ve sellem", "in"),
+        ("صلى الله تعالى عليه وسلم", "sallallâhu teâlâ aleyhi ve sellem", "in"),
+        ("عليه الصلاة والسلام", "aleyhi’s-salâtü ve’s-selâm", "ın"),
+        ("عليه الصلوة والسلام", "aleyhi’s-salâtü ve’s-selâm", "ın"),
+        ("عليهم الصلاة والسلام", "aleyhimü’s-salâtü ve’s-selâm", "ın"),
+        ("عليهم الصلوة والسلام", "aleyhimü’s-salâtü ve’s-selâm", "ın"),
+    )
+    for ending, suffix in (("", ""), ("ك", genitive), ("ڭ", genitive))
+}
+FORMULA_READINGS.update({
+    arabic_key(spelling): reading
+    for spelling, reading in (
+        ("صلى الله عليه وسلمه", "sallallâhu aleyhi ve selleme"),
+        ("صلى الله تعالى عليه وسلمه", "sallallâhu teâlâ aleyhi ve selleme"),
+        ("صلى الله عليه وسلمى", "sallallâhu aleyhi ve sellemi"),
+        ("صلى الله عليه وسلمدن", "sallallâhu aleyhi ve sellemden"),
+        ("صلى الله عليه وسلمدر", "sallallâhu aleyhi ve sellemdir"),
+        ("عليهم السلام", "aleyhimüsselâm"),
+        ("عليه السلام", "aleyhisselâm"),
+        ("قدس سره", "kuddise sirruhû"),
+        ("قدس سرهم", "kuddise sirruhum"),
+        ("قدس اسرارهم", "kuddise esrâruhum"),
+        ("رضى الله عنه", "radıyallâhu anh"),
+        ("رضى الله تعالى عنه", "radıyallâhu teâlâ anh"),
+        ("رضى الله عنهم", "radıyallâhu anhum"),
+        ("رضى الله تعالى عنهم", "radıyallâhu teâlâ anhum"),
+        ("رضى الله عنهما", "radıyallâhu anhumâ"),
+    )
+})
 CONSONANT_FOLD = str.maketrans("gbdc", "kptç")
 SUN_LETTERS = "تثدذرزسشصضطظلن"
 ATTACHED_ARTICLES = frozenset({
@@ -162,24 +196,26 @@ def can_gloss_latin(line):
     )
 
 
-def text_words(lines, ottoman, transcribed_rows=()):
+def text_words(lines, ottoman, transcribed_rows=(), references=None):
     words = []
     for index, line in enumerate(lines):
         text = paragraph_text(line)
         kind = line.get("kind") if isinstance(line, dict) else None
+        language = line.get("lang") if isinstance(line, dict) else None
         if kind == "break":
             continue
         # Recorded positions are also JavaScript string positions for this corpus.
         assert not any(ord(c) > 0xffff for c in text)
         quote_ranges = [m.span() for m in re.finditer(r"\[[^\]]+\]|﴿[^﴾]+﴾|«[^»]+»", text)
                         if re.search(ARABIC_WORD, m.group()) and not re.search(PLAIN_LATIN, m.group())]
-        quoted_row = kind in {"basmala", "script"} or (kind == "epigraph" and not quote_ranges)
+        quoted_row = kind in {"basmala", "script"} or (kind == "epigraph" and (not quote_ranges or language in {"ar", "fa"}))
+        quote_ranges.extend((references or {}).get(index, ()))
         for match in WORDS.finditer(text):
             value = match.group()
             is_arabic = bool(ARABIC_START.match(value))
             if is_arabic:
-                quoted = quoted_row and index not in transcribed_rows and line.get("lang") != "ota-Arab"
-                quoted = quoted or any(begin < match.start() < end for begin, end in quote_ranges)
+                quoted = quoted_row and index not in transcribed_rows and language != "ota-Arab"
+                quoted = quoted or any(begin <= match.start() < end for begin, end in quote_ranges)
                 words.append(Word(index, match.start(), match.end(), value, arabic_key(value), True, quoted))
             elif not ottoman:
                 for part in value.split("-"):
@@ -188,6 +224,27 @@ def text_words(lines, ottoman, transcribed_rows=()):
                     else:
                         words.append(Word(index, match.start(), match.end(), part, latin_key(part), False))
     return words
+
+
+def quote_references(annotations, page_id, lines):
+    """Use the same Arabic quotation boundaries as the reader."""
+    ranges = defaultdict(list)
+    for family in ("quran", "hadith"):
+        for index, notes in annotations.get(family, {}).get(page_id, {}).get("osmanlica", {}).items():
+            row = int(index)
+            text = paragraph_text(lines[row])
+            for start, surface, *_ in notes:
+                if text.startswith(surface, start):
+                    ranges[row].append((start, start + len(surface)))
+    for note in annotations.get("quotations", {}).get(page_id, ()):
+        if note.get("modes") and "osmanlica" not in note["modes"]:
+            continue
+        for row, line in enumerate(lines):
+            text = paragraph_text(line)
+            surface = note["text"] if note["text"] in text else note.get("anchor")
+            if surface:
+                ranges[row].extend(match.span() for match in re.finditer(re.escape(surface), text))
+    return ranges
 
 
 def load_reading_variants(path):
@@ -389,6 +446,29 @@ def word_groups(words, lines, limit):
     return groups
 
 
+def complete_formulas(words, lines, notes_by_row):
+    """Produce complete readings for formulas with missing or partial markers."""
+    consumed = 0
+    for start, candidates in enumerate(word_groups(words, lines, 5)):
+        if start < consumed:
+            continue
+        for end, spelling in reversed(candidates):
+            reading = FORMULA_READINGS.get(spelling)
+            if not reading:
+                continue
+            first, last = words[start], words[end - 1]
+            notes = notes_by_row.setdefault(first.line, [])
+            intersecting = [note for note in notes if note[0] < last.end and first.start < note[0] + len(note[1])]
+            if any(offset < first.start or offset + len(surface) > last.end for offset, surface, _ in intersecting):
+                break
+            if not all(any(offset <= word.start and word.end <= offset + len(surface)
+                           for offset, surface, _ in intersecting) for word in words[start:end]):
+                notes[:] = [note for note in notes if note not in intersecting]
+                yield first.line, first.start, lines[first.line][first.start:last.end], reading
+            consumed = end
+            break
+
+
 def recover_matches(source, target, original, modern, score_for):
     """Find spelling matches in a gap, preferring individual words."""
     if not source or not target:
@@ -457,12 +537,10 @@ def target_reading(target, line):
     return "".join(parts).rstrip("’")
 
 
-def restore_compound_readings(aligned, ottoman, latin, original, covered, untranscribed, reviewed):
-    """Extend a partial match when a reviewed Ottoman phrase forms one Latin word."""
-    latin_tokens = defaultdict(list)
-    for word in latin:
-        if not word.arabic:
-            latin_tokens[word.line, word.start, word.end].append(word)
+def restore_compound_readings(aligned, ottoman, latin, original, modern, covered, untranscribed, reviewed):
+    """Extend a partial match to a reviewed compound in the same passage."""
+    latin_positions = {id(word): position for position, word in enumerate(latin)}
+    latin_groups = word_groups(latin, modern, 4)
     source_matches = {}
     target_matches = {}
     for index, (start, source, target) in enumerate(aligned):
@@ -487,14 +565,18 @@ def restore_compound_readings(aligned, ottoman, latin, original, covered, untran
             anchor, source, target = aligned[index]
             if anchor < start or anchor + len(source) > stop:
                 continue
-            word = target[0]
-            tokens = latin_tokens[word.line, word.start, word.end]
-            if len(tokens) < 2 or "".join(token.key for token in tokens) not in reviewed[spelling]:
+            first = latin_positions[id(target[0])]
+            last = latin_positions[id(target[-1])]
+            choices = [
+                latin[left:right]
+                for left in range(max(0, last - 3), first + 1)
+                for right, reading in latin_groups[left]
+                if right > last and reading in reviewed[spelling]
+                and all(target_matches.get(id(token), index) == index for token in latin[left:right])
+            ]
+            if len(choices) != 1:
                 continue
-            if any(target_matches.get(id(token), index) != index for token in tokens):
-                continue
-            if any(token not in tokens for token in target):
-                continue
+            tokens = choices[0]
             replacements.append((start, ottoman[start:stop], tokens))
             replaced.add(index)
             covered.update(positions)
@@ -599,6 +681,8 @@ def build(glossary_paths, review_path):
     if riyaz.exists():
         addition = json.loads(riyaz.read_text().removeprefix("window.ARVASI_RIYAZ = ").strip().removesuffix(";"))
         corpus["pages"].extend(page for page in addition["pages"] if not page.get("scanOnly"))
+    annotations_path = ROOT / "dist/text-annotations.js"
+    annotations = json.loads(annotations_path.read_text().removeprefix("window.ARVASI_TEXT_ANNOTATIONS = ").strip().removesuffix(";"))
 
     glossary, count = load_glossary(glossary_paths)
     max_words = max((len(key) for key in glossary), default=1)
@@ -627,7 +711,7 @@ def build(glossary_paths, review_path):
                 if latin_key(note[0]) not in LATIN_BASIC:
                     record("latince", page_id, i, start, surface, note)
 
-        ottoman = text_words(original, True, transcribed_rows(original, modern))
+        ottoman = text_words(original, True, transcribed_rows(original, modern), quote_references(annotations, page_id, original))
         latin = text_words(modern, False)
         matches = align(ottoman, latin)
         source_is_ocr = page["osmanlica"]["status"] == "ocr"
@@ -635,7 +719,7 @@ def build(glossary_paths, review_path):
         untranscribed = set()
         aligned = []
         anchors = []
-        candidates[page_id] = (ottoman, covered, untranscribed)
+        candidates[page_id] = (ottoman, covered, untranscribed, original_text)
         for index, (begin, end, latin_start, latin_end, score) in enumerate(matches):
             source = ottoman[begin:end]
             target = latin[latin_start:latin_end]
@@ -665,7 +749,7 @@ def build(glossary_paths, review_path):
                 aligned.append((start, source, target))
                 covered.update(range(start, start + len(source)))
             previous_source, previous_target = end, latin_end
-        aligned = restore_compound_readings(aligned, ottoman, latin, original_text,
+        aligned = restore_compound_readings(aligned, ottoman, latin, original_text, modern_text,
                                             covered, untranscribed, reviewed_variants)
         aligned.sort(key=lambda match: match[0])
 
@@ -696,7 +780,7 @@ def build(glossary_paths, review_path):
     for key, reading in unambiguous.items():
         known.setdefault(key, reading)
 
-    for page_id, (words, covered, untranscribed) in candidates.items():
+    for page_id, (words, covered, untranscribed, original_text) in candidates.items():
         for i, word in enumerate(words):
             if i in covered or i in untranscribed or word.quoted or word.key not in known:
                 continue
@@ -709,6 +793,10 @@ def build(glossary_paths, review_path):
                              if left == 0 and surface == reading), None)
             record("osmanlica", page_id, word.line, word.start, word.surface, (reading, inferred) if inferred else (reading,))
             review.append(f"{page_id}\t{word.line}\t{word.surface}\t{reading}\tkayıtlı")
+        notes_by_row = records.setdefault(page_id, {}).setdefault("osmanlica", {})
+        for line, start, surface, reading in complete_formulas(words, original_text, notes_by_row):
+            record("osmanlica", page_id, line, start, surface, (reading,))
+            review.append(f"{page_id}\t{line}\t{surface}\t{reading}\tkalıp")
 
     for variants in records.values():
         for lines in variants.values():
