@@ -718,7 +718,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "1": [
           [
-            157,
+            175,
             "فأوحى إلى عبده ما أوحى",
             "Necm sûresi, 10. âyet"
           ]
@@ -2393,7 +2393,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "1": [
           [
-            235,
+            254,
             "ذهب صفو الدنيا وبقي الكدر",
             "Dünyanın safası gitti, kederi kaldı."
           ]
@@ -2453,12 +2453,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "6": [
           [
-            61,
+            85,
             "فعلمت علم االولين و االخرين",
             "Öncekilerin ve sonrakilerin bilgisini öğrendim."
           ],
           [
-            135,
+            159,
             "إن الله رفع لي الدنيا فأنا أنظر إليها وإلى ما ىو كائن فيها إلى يوم القيامة كما أنظر إلى كفي",
             "Allah dünyayı bana gösterdi; kıyamet gününe kadar olacak şeyleri, avucuma baktığım gibi görüyorum."
           ]
@@ -2536,7 +2536,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "5": [
           [
-            25,
+            43,
             "Ümmetim üzerine en ziyâde hâvf ettiğim şey ittibâ-ı hevâdır",
             "Ümmetim için en çok korktuğum şey hevâya uymaktır."
           ]
@@ -2547,7 +2547,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "2": [
           [
-            157,
+            164,
             "ينزل إلى السماء الدنيا كل ليلة",
             "Rabbimiz her gece dünya semasına iner."
           ]
@@ -2731,7 +2731,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "1": [
           [
-            164,
+            165,
             "إن على رأس مائة لا يبقى على وجه الأرض ممن هو عليها أحد",
             "Yeryüzünde bulunanlardan yüz yıl sonra hiç kimse kalmaz."
           ]

@@ -23,6 +23,12 @@ LATIN_WORD = rf"[ʿʾ]?[{LATIN_LETTER}]+(?:(?:[’'‘ʼʿʾ]|-[ʿʾ]?)[{LATIN_L
 WORDS = re.compile(rf"{ARABIC_WORD}|{LATIN_WORD}")
 PLAIN_LATIN = re.compile(LATIN_WORD)
 ARABIC_START = re.compile(rf"^[{ARABIC_LETTER}]")
+TRANSCRIPTION_ABBREVIATION = re.compile(
+    rf"(?<![{LATIN_LETTER}])(?:"
+    r"(?:s\.\s*a\.\s*v\.|a\.\s*s\.|r\.\s*a\.(?:\s*e\.)?|k\.\s*s\.)"
+    r"|\((?:sav|as|ra|ks)\)|(?:Hz|b)\.(?=\s))",
+    re.IGNORECASE,
+)
 TURKISH = str.maketrans("âîûêôāīū‘’ʼʿʾ‐‑", "aiueoaiu'''''--")
 ARABIC_KEY = str.maketrans("کڪیيىېۀەةأإآٱ", "ككييييهههاااا")
 CONSONANTS = {
@@ -124,8 +130,6 @@ READING_VARIANTS = {
     "عليه الصلاة والسلام": "aleyhi’ssalâtüve’sselâm",
     "مشار اليه": "müşârunileyh", "خليفة الله": "halîfetullâh",
     "بالخصوص": "bilhusûs bâhusûs", "بالقوه": "bilkuvve", "الى الله": "ilallâh",
-    "قدس سره": "ks", "عليه السلام": "as", "رضى الله عنه": "ra", "رضى الله عنهما": "ra",
-    "صلى الله عليه وسلم": "sav", "صلى الله عليه وسلمك": "savin",
 }
 READING_VARIANTS = {arabic_key(key): {latin_key(word) for word in words.split()}
                     for key, words in READING_VARIANTS.items()}
@@ -153,7 +157,10 @@ FORMULA_READINGS.update({
         ("صلى الله عليه وسلمدر", "sallallâhu aleyhi ve sellemdir"),
         ("عليهم السلام", "aleyhimüsselâm"),
         ("عليه السلام", "aleyhisselâm"),
+        ("عليه السلامك", "aleyhisselâmın"),
+        ("عليه السلامى", "aleyhisselâmı"),
         ("قدس سره", "kuddise sirruhû"),
+        ("قدس سرهدن", "kuddise sirruhûdan"),
         ("قدس سرهم", "kuddise sirruhum"),
         ("قدس اسرارهم", "kuddise esrâruhum"),
         ("رضى الله عنه", "radıyallâhu anh"),
@@ -161,6 +168,8 @@ FORMULA_READINGS.update({
         ("رضى الله عنهم", "radıyallâhu anhum"),
         ("رضى الله تعالى عنهم", "radıyallâhu teâlâ anhum"),
         ("رضى الله عنهما", "radıyallâhu anhumâ"),
+        ("رضوان الله عليهم اجمعين", "rıdvânullâhi aleyhim ecma‘în"),
+        ("رضوان الله تعالى عليهم اجمعيندن", "rıdvânullâhi teâlâ aleyhim ecma‘înden"),
     )
 })
 CONSONANT_FOLD = str.maketrans("gbdc", "kptç")
@@ -553,10 +562,10 @@ def restore_compound_readings(aligned, ottoman, latin, original, modern, covered
     replaced = set()
     for start, groups in enumerate(word_groups(ottoman, original, 4)):
         for stop, spelling in groups:
-            if stop - start < 2 or spelling not in reviewed:
+            if spelling not in reviewed:
                 continue
             positions = set(range(start, stop))
-            if positions <= covered or positions & untranscribed:
+            if positions & untranscribed:
                 continue
             matches = {source_matches[position] for position in positions if position in source_matches}
             if len(matches) != 1 or matches & replaced:
@@ -577,6 +586,8 @@ def restore_compound_readings(aligned, ottoman, latin, original, modern, covered
             if len(choices) != 1:
                 continue
             tokens = choices[0]
+            if len(source) == stop - start and len(target) == len(tokens):
+                continue
             replacements.append((start, ottoman[start:stop], tokens))
             replaced.add(index)
             covered.update(positions)
@@ -702,6 +713,9 @@ def build(glossary_paths, review_path):
         modern = page["latince"]["text"]
         original_text = list(map(paragraph_text, original))
         modern_text = list(map(paragraph_text, modern))
+        for index, text in enumerate(modern_text):
+            if abbreviation := TRANSCRIPTION_ABBREVIATION.search(text):
+                raise ValueError(f"{page_id}, transkripsiyon satırı {index + 1}: {abbreviation.group()} kısaltmasını açın")
         note_spans = {}
         for i, line in enumerate(modern):
             if not can_gloss_latin(line):
