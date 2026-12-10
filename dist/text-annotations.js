@@ -271,7 +271,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            714,
+            712,
             "نور على نور",
             "Nûr Sûresi · 35. âyet"
           ]
@@ -453,7 +453,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            603,
+            604,
             "ليس للانسان الاماسعى",
             "Necm Sûresi · 39. âyet"
           ]
@@ -1301,9 +1301,9 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     },
     "riyaz-83": {
       "latince": {
-        "7": [
+        "6": [
           [
-            41,
+            0,
             "قل سيروا في الأرض فانظروا كيف كان عاقبة المكذبين",
             "En‘âm sûresi, 11. âyet"
           ]
@@ -1719,14 +1719,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "2": [
           [
-            469,
+            463,
             "ليس كمثله شيء",
             "Şûrâ sûresi, 11. âyet"
           ]
         ],
         "0": [
           [
-            503,
+            508,
             "والله يقول الحق وهو يهدي السبيل",
             "Ahzâb sûresi, 4. âyet"
           ]
@@ -1764,7 +1764,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ],
         "0": [
           [
-            328,
+            326,
             "إن الله لغني عن العالمين",
             "Ankebût sûresi, 6. âyet"
           ]
@@ -1780,7 +1780,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ],
         "0": [
           [
-            256,
+            259,
             "إن الله لغني عن العالمين",
             "Ankebût sûresi, 6. âyet"
           ]
@@ -2270,7 +2270,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            431,
+            432,
             "ينادى من كل ابواب الجنة اهل ابواب الجنة وقال ابو بكر رضى الله عنه هل يدخل احد من تلك الابواب كلها قال نعم وأرجوا ان تكون منهم",
             "Cennetin her kapısından o kapının ehli çağrılır. Ebû Bekir, “Bu kapıların hepsinden cennete giren biri var mı?” diye sordu. Resûlullah, “Evet; senin de onlardan olmanı umuyorum,” buyurdu."
           ]
@@ -2281,7 +2281,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            425,
+            427,
             "ثم حبب اليه الخلاء",
             "Sonra ona yalnızlık sevdirildi."
           ]
@@ -3696,41 +3696,41 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-23": [
       {
-        "text": "وجمع بعضهم عالمات حسن الخلق ان يكون كثير الحياء قليل االذي",
+        "text": "وجمع بعضهم علامات حسن الخلق أن يكون كثير الحياء، قليل الأذى،",
         "title": "Tercüme",
-        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; iyiliksever, sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
         "modes": [
           "latince"
         ]
       },
       {
-        "text": "اللماز, شفيق, عفيف, رفيق, حليم, شكور, رضى,وصول, وقور, صبور, قليل الزلل وىوبر, قليل الفضول, كثير العمل,الكالم",
+        "text": "كثير الصلاح، صدوق اللسان، قليل الكلام، كثير العمل، قليل الفضول، قليل الزلل وهو بر، صبور، وقور، وصول، رضي، شكور، حليم، رفيق، عفيف، شفيق، لا لماز، ولا سباب، ولا نمام،",
         "title": "Tercüme",
-        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; iyiliksever, sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
         "modes": [
           "latince"
         ]
       },
       {
-        "text": "يرضى في, يحب في الله و يبغض في الله, بشاش, ىشاش, والعجول والحقود والبخيل والحسود, والمغتاب, والنمام,والسباب",
+        "text": "ولا مغتاب، ولا عجول، ولا حقود، ولا بخيل، ولا حسود، هشاش، بشاش، يحب في الله ويبغض في الله،",
         "title": "Tercüme",
-        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; iyiliksever, sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
         "modes": [
           "latince"
         ]
       },
       {
-        "text": "الله و يبغض في الله فهذا ىو حسن الخلق و حققنا الله تعالى بمعاليو",
+        "text": "يرضى في الله ويغضب في الله، فهذا هو حسن الخلق وحققنا الله تعالى بمعاليه",
         "title": "Tercüme",
-        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; iyiliksever, sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
         "modes": [
           "latince"
         ]
       },
       {
-        "text": "وجمع بعضهم علامات حسن الخلق ان يكون كثیر الحياء، قليل الاذی، كسثير الصلاح، صدوق اللسان، قليل الكلام، كثيرالعمل،، قليل الفضول، قليل الزلل وهوبر، صبور، وقور، وصول، رضى، شكور، حلم ، رفيق، عفيف ، شفيق ، لالماز، ولاسباب، ولاتمام. ولا مغتاب، ولاعجول ولاحقود ولايخيل ولاحود، هشاش، بشاش، يحب فی الله ويبغض فی الله، يرضى فی الله ويغضب فی الله قهذاهو حسن الخلق وحققنا الله تعالى بمعاليه",
+        "text": "وجمع بعضهم علامات حسن الخلق أن يكون كثير الحياء، قليل الأذى، كثير الصلاح، صدوق اللسان، قليل الكلام، كثير العمل، قليل الفضول، قليل الزلل وهو بر، صبور، وقور، وصول، رضي، شكور، حليم، رفيق، عفيف، شفيق، لا لماز، ولا سباب، ولا نمام، ولا مغتاب، ولا عجول، ولا حقود، ولا بخيل، ولا حسود، هشاش، بشاش، يحب في الله ويبغض في الله، يرضى في الله ويغضب في الله، فهذا هو حسن الخلق وحققنا الله تعالى بمعاليه",
         "title": "Tercüme",
-        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
+        "translation": "İyi ahlâkın alâmetlerini şöyle sıralamışlardır: Çok hayâlı ve az incitici olmak; salih, doğru sözlü, az konuşan ve çok amel eden biri olmak; gereksiz şeylere az dalmak ve az hata etmek; iyiliksever, sabırlı, vakur, vefalı, kanaatkâr, şükreden, halîm, yumuşak huylu, iffetli ve şefkatli olmak; ayıplamamak, sövmemek, laf taşımamak ve gıybet etmemek; aceleci, kinci, cimri ve hasetçi olmamak; güler yüzlü olmak; Allah için sevmek, Allah için buğzetmek, O’nun için hoşnut olup O’nun için öfkelenmek. Allah bizi bu güzel ahlâkın en yüce derecelerine ulaştırsın.",
         "modes": [
           "osmanlica"
         ]
@@ -4050,7 +4050,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-84": [
       {
-        "text": "ملكن عين السخط تبدى المسا ويا لعين الرضا عن كل عيب كليلة",
+        "text": "لعين الرضا عن كل عيب كليلة * ولكن عين السخط تبدى المساويا",
         "title": "Tercüme",
         "translation": "Rıza gözü her kusuru görmezden gelir. Öfke gözü ise kusurları ortaya döker.",
         "modes": [
@@ -4058,7 +4058,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       {
-        "text": "المين الرضا عن كل عيب كلياة * ولكن عين السخط تبدى المساويا",
+        "text": "لعين الرضا عن كل عيب كليلة * ولكن عين السخط تبدى المساويا",
         "title": "Tercüme",
         "translation": "Rıza gözü her kusuru görmezden gelir. Öfke gözü ise kusurları ortaya döker.",
         "modes": [
@@ -4076,7 +4076,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       {
-        "text": "وماهرفوا الله حق معرقته",
+        "text": "وما عرفوا الله حق معرفته",
         "title": "Tercüme",
         "translation": "Allah’ı O’na yaraşır biçimde tanımadılar.",
         "modes": [
@@ -4657,20 +4657,45 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-156": [
       {
-        "text": "نودادی ىمو چيز من چيزتست نياوردم ازخانو چيزی نخست",
+        "text": "نیاوردم از خانه چیزی نخست\nتو دادی همه چیز من چیز تست",
         "title": "Tercüme",
-        "translation": "Evden hiçbir şey getirmedim; Sen verdin, her şeyim Senindir.",
+        "translation": "Başta evden hiçbir şey getirmedim. Sen verdin, her şeyim senindir.",
         "modes": [
           "latince"
         ]
       },
       {
-        "text": "ياوردم ازخانه چيزی نخست تودادی همه جين من جير تست",
+        "text": "نیاوردم از خانه چیزی نخست تو دادی همه چیز من چیز تست",
         "title": "Tercüme",
-        "translation": "Evden hiçbir şey getirmedim; Sen verdin, her şeyim Senindir.",
+        "translation": "Başta evden hiçbir şey getirmedim. Sen verdin, her şeyim senindir.",
         "modes": [
           "osmanlica"
         ]
+      }
+    ],
+    "riyaz-154": [
+      {
+        "text": "لأنه الواسع بالوسع المجهول الكيفية",
+        "title": "Tercüme",
+        "translation": "Çünkü O, keyfiyeti bilinmeyen bir genişlikle kuşatandır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لانه الواسع بالوسع المجهول الكيفيه",
+        "title": "Tercüme",
+        "translation": "Çünkü O, keyfiyeti bilinmeyen bir genişlikle kuşatandır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-157": [
+      {
+        "text": "الاثنان متغايران",
+        "title": "Tercüme",
+        "translation": "Bu ikisi birbirinden farklıdır."
       }
     ]
   }
