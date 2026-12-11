@@ -45,18 +45,35 @@ CHECKED_OVERRIDES = {
     # starts at the beginning of Ottoman row 4, despite the lexical anchor
     # being found later in that row.
     "riyaz-15": {
-        4: (4, "محمد بغ على القضاب"),
+        4: (4, "محمد بن على القصاب"),
         5: (5, "حنيده تصوفدن سؤال"),
     },
     # These paragraph starts are present at the beginning of the matching
     # Ottoman row, but the lexical alignment selected a later word in it.
-    "riyaz-31": {1: (1, "ارادهلغة")},
+    "riyaz-31": {1: (1, "اراده لغة")},
     "riyaz-32": {1: (1, "(استقامة)")},
     "riyaz-56": {2: (2, "بونلزلغة")},
     "riyaz-65": {2: (2, "مجماهده")},
     "riyaz-71": {1: (1, "او حغحیسی: رحاء کاذیدر")},
+    # Riyâz s. 78: the title and definition begin on distinct Ottoman rows.
+    "riyaz-78": {5: (4, "٥٢- (الذكر)"), 6: (5, "ذكر لقتده خاطر لامق")},
     # Riyâz s. 50 has a merged Ottoman row; start at the unique “Bu ise” phrase.
     "riyaz-50": {3: (3, "بوايسه")},
+    # Râbıta, matbu s. 53. Both Latin paragraph starts fall inside the
+    # preceding OCR row; anchor each at the printed phrase.
+    "28-b": {
+        2: (0, "تعبير ايدبلور"),
+        5: (4, "مقتضاسييله"),
+    },
+    # Râbıta, matbu s. 56–57. These starts also lie inside an earlier row.
+    "30": {3: (2, "گفت وكو")},
+    "30-b": {4: (3, "تعمير")},
+    # Riyâz checked paragraph starts found in the preceding Ottoman row.
+    "riyaz-24": {3: (2, "اكمل الرسل")},
+    "riyaz-27": {6: (6, "احكام مضره نفسك")},
+    "riyaz-47": {4: (3, "سوء خلقذن")},
+    "riyaz-92": {1: (0, "قسم ثانيه")},
+    "riyaz-122": {1: (2, "عابدلرك متشبه مبطلی")},
 }
 
 

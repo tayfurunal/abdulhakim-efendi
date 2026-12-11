@@ -523,8 +523,8 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            0,
-            "وَيَضِيقُ صَدْرِي وَلَا يَنْطَلِقُ لِسَانِي",
+            12,
+            "يضيق صدري ولا ينطلق لساني",
             "Şuarâ Sûresi · 13. âyet"
           ]
         ]
@@ -603,7 +603,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            678,
+            677,
             "وانا له لحا\nفظون",
             "Hicr Sûresi · 9. âyet"
           ]
@@ -1127,7 +1127,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Secde sûresi, 16. âyet"
           ]
         ],
-        "9": [
+        "5": [
+          [
+            74,
+            "وخافون إن كنتم مؤمنين",
+            "Âl-i İmrân Sûresi · 175. âyet"
+          ]
+        ],
+        "7": [
           [
             40,
             "إنما يخشى الله من عباده العلماء",
@@ -1135,29 +1142,8 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ],
           [
             129,
-            "ويحذركم اللو نفسو",
+            "ويحذركم الله نفسه",
             "Âl-i İmrân Sûresi · 28. ve 30. âyetler"
-          ]
-        ],
-        "5": [
-          [
-            74,
-            "وخافون",
-            "Âl-i İmrân Sûresi · 175. âyet"
-          ]
-        ],
-        "7": [
-          [
-            0,
-            "انكنتممؤم",
-            "Âl-i İmrân Sûresi · 175. âyet"
-          ]
-        ],
-        "6": [
-          [
-            0,
-            "نين",
-            "Âl-i İmrân Sûresi · 175. âyet"
           ]
         ]
       },
@@ -1172,6 +1158,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             17,
             "يخافون ربهم",
             "Nahl sûresi, 50. âyet"
+          ],
+          [
+            32,
+            "يدعون ربهم خوفا",
+            "Secde sûresi, 16. âyet"
           ]
         ],
         "5": [
@@ -1189,6 +1180,13 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             236,
             "ويحذركم الله نفسه",
             "Âl-i İmrân Sûresi · 28. ve 30. âyetler"
+          ]
+        ],
+        "4": [
+          [
+            0,
+            "وطمعا",
+            "Secde sûresi, 16. âyet"
           ]
         ]
       }
@@ -1497,7 +1495,15 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ]
         ]
       },
-      "osmanlica": {}
+      "osmanlica": {
+        "2": [
+          [
+            378,
+            "ان الله غنى وانتم الفقراء",
+            "Muhammed sûresi, 38. âyet"
+          ]
+        ]
+      }
     },
     "riyaz-124": {
       "latince": {
@@ -1672,7 +1678,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            307,
+            308,
             "ربنا لا تؤاخذنا إن نسينا أو أخطأنا",
             "Bakara sûresi, 286. âyet"
           ]
@@ -1819,17 +1825,15 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     },
     "riyaz-45": {
       "latince": {
-        "1": [
+        "0": [
           [
-            58,
-            "اك نعبدواي",
+            88,
+            "اياك نعبد",
             "Fâtiha Sûresi · 5. âyet"
-          ]
-        ],
-        "2": [
+          ],
           [
-            0,
-            "اك نست",
+            116,
+            "واياك نستعين",
             "Fâtiha Sûresi · 5. âyet"
           ]
         ]
@@ -1843,7 +1847,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ],
           [
             79,
-            "اياك نستمين",
+            "واياك نستعين",
             "Fâtiha Sûresi · 5. âyet"
           ]
         ]
@@ -1863,7 +1867,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "2": [
           [
             205,
-            "ولهم رزقهم قيها بكرة وعشيا",
+            "ولهم رزقهم فيها بكرة وعشيا",
             "Meryem Sûresi · 62. âyet"
           ]
         ]
@@ -1881,7 +1885,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "5": [
           [
             0,
-            "واياك نست",
+            "واياك نستعين",
             "Fâtiha Sûresi · 5. âyet"
           ]
         ]
@@ -1933,7 +1937,16 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "0": [
           [
             136,
-            "ومارب العالمين",
+            "وما رب العالمين",
+            "Şuarâ Sûresi · 23. âyet"
+          ]
+        ]
+      },
+      "latince": {
+        "2": [
+          [
+            31,
+            "وما رب العالمين",
             "Şuarâ Sûresi · 23. âyet"
           ]
         ]
@@ -2459,7 +2472,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ],
           [
             159,
-            "إن الله رفع لي الدنيا فأنا أنظر إليها وإلى ما ىو كائن فيها إلى يوم القيامة كما أنظر إلى كفي",
+            "إن الله قد رفع لي الدنيا فأنا أنظر إليها وإلى ما ىو كائن فيها إلى يوم القيامة كما أنظر إلى كفي",
             "Allah dünyayı bana gösterdi; kıyamet gününe kadar olacak şeyleri, avucuma baktığım gibi görüyorum."
           ]
         ]
@@ -2805,7 +2818,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "1": [
           [
             130,
-            "الكبرياء ردان والعظمة ازارى",
+            "الكبرياء ردائي والعظمة ازارى",
             "Büyüklük benim üst örtüm, azamet benim bel örtümdür."
           ]
         ]
@@ -2856,7 +2869,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "3": [
           [
             349,
-            "اتقوا فراسة المؤمن فإنو ينظر بنور الله",
+            "اتقوا فراسة المؤمنين فانه ينظر بنورالله",
             "Müminin ferasetinden sakının; çünkü o Allah’ın nuruyla bakar."
           ]
         ]
@@ -2876,7 +2889,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "3": [
           [
             159,
-            "كان الله ولم يكن معو شيء",
+            "كان الله ولم يكن معه شيء",
             "Allah vardı; O’nunla birlikte hiçbir şey yoktu."
           ]
         ]
@@ -2885,7 +2898,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "3": [
           [
             108,
-            "كان الله ولم بكن معه شیٔ",
+            "كان الله ولم يكن معه شیٔ",
             "Allah vardı; O’nunla birlikte hiçbir şey yoktu."
           ]
         ]
