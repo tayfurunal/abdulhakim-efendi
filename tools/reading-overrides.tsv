@@ -104,7 +104,7 @@ riyaz-62	3	75	اولديغنسدن	olduğundan
 riyaz-63	3	149	بابلريده	bâblarında
 riyaz-64	2	355	بيوولمشدر	buyurulmuşdur
 riyaz-68	1	228	ومشقبه	müştebih
-riyaz-69	1	201	منقج	müntîc-i
+riyaz-69	1	202	منقج	müntîc-i
 riyaz-70	6	12	منقم	münkasım
 riyaz-70	6	111	التجابی	ilticâyı
 riyaz-73	6	249	بولتمق	bulunmak
@@ -764,10 +764,10 @@ riyaz-20	1	44	بولناز	bulunan
 riyaz-20	1	105	وسا	vesâir
 riyaz-20	3	44	وصوريهد	ve suveriyyeden
 riyaz-20	3	52	قيرى	teberrî
-riyaz-20	3	156	مدلولنه	medlûlünce
-riyaz-20	3	164	اكمل	Ekmelü’r-Rusül
-riyaz-20	3	221	اخلا	ahlâk-ı
-riyaz-20	3	318	ييغمبريدر	peygamberîdir
+riyaz-20	3	155	مدلولنه	medlûlünce
+riyaz-20	3	163	اكمل	Ekmelü’r-Rusül
+riyaz-20	3	220	اخلا	ahlâk-ı
+riyaz-20	3	317	ييغمبريدر	peygamberîdir
 riyaz-21	3	44	وقأثرك	ve teessürün
 riyaz-21	3	724	حسته	hasene
 riyaz-21	3	874	ياقی	bâki
@@ -782,7 +782,7 @@ riyaz-24	2	111	اكمل	Ekmelü’r-Rusül
 riyaz-24	2	150	ورتهمى	veresesi
 riyaz-24	3	267	ويونلره	ve bunlara
 riyaz-24	5	26	تقلقی	telakkî
-riyaz-25	2	269	واتواع	envâ‘
+riyaz-25	2	272	واتواع	envâ‘
 riyaz-26	0	155	كشفا	keşfen
 riyaz-26	1	242	وتقليه	ve nakliyye
 riyaz-26	2	8	كتاف	kitabı
@@ -1268,10 +1268,10 @@ riyaz-68	4	247	مباحاف	mubâhâtı
 riyaz-68	4	258	لاشديرر	darlaştırır
 riyaz-68	6	92	قلمبفی	kalbini
 riyaz-68	6	99	جغاب	Cenâb-ı
-riyaz-69	1	95	لساتدمن	lisândan
-riyaz-69	1	143	ورزاثقدر	rezânettir
-riyaz-69	1	206	تدامتدر	nedâmettir
-riyaz-69	1	316	سکونی	sükûtu
+riyaz-69	1	96	لساتدمن	lisândan
+riyaz-69	1	144	ورزاثقدر	rezânettir
+riyaz-69	1	207	تدامتدر	nedâmettir
+riyaz-69	1	317	سکونی	sükûtu
 riyaz-70	0	0	وسكونی	ve sükûtu
 riyaz-70	6	60	ثواهیٔ	nevâhi-i
 riyaz-70	6	101	پروودکاوه	perverdegâra
@@ -2333,7 +2333,7 @@ riyaz-16	1	68	متاهیٔ	menâhi-i
 riyaz-16	8	87	يرحالدر	bir hâldir
 riyaz-20	1	408	عندالتعقل	inde’t-ta‘akkul
 riyaz-20	3	37	معتويه	maneviyye
-riyaz-20	3	330	ظاهراً	zâhiren
+riyaz-20	3	329	ظاهراً	zâhiren
 riyaz-21	1	77	سيحاته	Sübhânehû
 riyaz-21	3	206	وبعدالسلوك	ve ba‘de’s-sülûk
 riyaz-22	2	403	سته	sitte
@@ -2466,8 +2466,8 @@ riyaz-66	3	267	تصتعسز	tasannûsuz
 riyaz-66	4	38	واهبميسك	râhib misin?
 riyaz-67	2	41	واجع	râci‘
 riyaz-68	4	115	آ نجق	ancak
-riyaz-69	1	108	بجات	bâis-i necât
-riyaz-69	1	269	کوزه ثه رك	gözeterek
+riyaz-69	1	109	بجات	bâis-i necât
+riyaz-69	1	270	کوزه ثه رك	gözeterek
 riyaz-69	2	427	يوه	bu
 riyaz-70	7	85	ایددر	eder
 riyaz-70	9	9	ومقی	ve temennî

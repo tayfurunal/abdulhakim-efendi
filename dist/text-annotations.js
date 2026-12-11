@@ -1489,8 +1489,8 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "5": [
           [
-            684,
-            "والله الغني وأنتم الفقراء",
+            471,
+            "ان الله غنى وانتم الفقراء",
             "Muhammed sûresi, 38. âyet"
           ]
         ]
@@ -1858,7 +1858,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "3": [
           [
             0,
-            "ولهم رزقهم",
+            "ولهم رزقهم فيها بكرة وعشيا",
             "Meryem Sûresi · 62. âyet"
           ]
         ]
@@ -2420,7 +2420,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "4": [
           [
             10,
-            "بعثت ألتمم مكارم األخالق",
+            "بعثت لأتمم مكارم الأخلاق",
             "Ben güzel ahlâkı tamamlamak için gönderildim."
           ]
         ]
@@ -2429,7 +2429,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "3": [
           [
             118,
-            "بعثت لاتممم مكارم الاخلاق",
+            "بعثت لاتمم مكارم الاخلاق",
             "Ben güzel ahlâkı tamamlamak için gönderildim."
           ]
         ]
@@ -2440,7 +2440,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "2": [
           [
             323,
-            "من أحب شيئا أكثرذكره",
+            "من أحب شيئا أكثر ذكره",
             "Kim bir şeyi severse, onu çok anar."
           ]
         ]
@@ -2460,12 +2460,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "6": [
           [
             85,
-            "فعلمت علم االولين و االخرين",
+            "فعلمت علم الاولين والاخرين",
             "Öncekilerin ve sonrakilerin bilgisini öğrendim."
           ],
           [
-            159,
-            "إن الله قد رفع لي الدنيا فأنا أنظر إليها وإلى ما ىو كائن فيها إلى يوم القيامة كما أنظر إلى كفي",
+            158,
+            "إن الله قد رفع لي الدنيا فأنا أنظر إليها وإلى ما هو كائن فيها إلى يوم",
             "Allah dünyayı bana gösterdi; kıyamet gününe kadar olacak şeyleri, avucuma baktığım gibi görüyorum."
           ]
         ]
@@ -2495,14 +2495,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ],
           [
             66,
-            "قام فينا رسول الله ص مقاما فما ترك شيئا الى قيام الساعة االحدثنا بو",
+            "قام فينا رسول الله صلى الله عليه وسلم مقاماً فما ترك شيئاً الى قيام الساعة إلا حدثنا به",
             "Resûlullah aramızda öyle bir konuşma yaptı ki kıyamete kadar olacak hiçbir şeyi bize anlatmadan bırakmadı."
           ]
         ],
         "2": [
           [
             170,
-            "ما صب الله في صدري شيئا إال وصببتو في صدر أبو بكر",
+            "ما صب الله في صدري شيئاً إلا وصببته في صدر أبي بكر",
             "Allah’ın göğsüme akıttığı her şeyi ben de Ebû Bekir’in göğsüne akıttım."
           ]
         ],
@@ -2523,14 +2523,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ],
           [
             60,
-            "قام فينا رسول الله صلى الله عليه وسلم مقاماً فماترك شيئأ الى قيام الساعة الاحدثنايه",
+            "قام فينا رسول الله صلى الله عليه وسلم مقاماً فما ترك شيئاً الى قيام الساعة إلا حدثنا به",
             "Resûlullah aramızda öyle bir konuşma yaptı ki kıyamete kadar olacak hiçbir şeyi bize anlatmadan bırakmadı."
           ]
         ],
         "2": [
           [
             129,
-            "ماصب الله فى صدرى شيئاً الاوصيبته فی صدرابی بكر",
+            "ما صب الله فى صدرى شيئاً الا وصببته فى صدر ابى بكر",
             "Allah’ın göğsüme akıttığı her şeyi ben de Ebû Bekir’in göğsüne akıttım."
           ]
         ],
@@ -2588,7 +2588,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "0": [
           [
             144,
-            "انو ليغان على قلبى",
+            "انه ليغان على قلبي",
             "Kalbime bir bulanıklık gelir."
           ]
         ]
@@ -2597,7 +2597,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "0": [
           [
             118,
-            "انه ليغان على قلبی",
+            "انه ليغان على قلبي",
             "Kalbime bir bulanıklık gelir."
           ]
         ]
@@ -2608,7 +2608,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "0": [
           [
             97,
-            "إلحسان أن تعبد الله كأنك تراه فإن لم تكن تراه فإنو يراك",
+            "الإحسان أن تعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك",
             "İhsan, Allah’ı görüyormuş gibi O’na kulluk etmendir. Sen O’nu görmesen de O seni görür."
           ]
         ]
@@ -2678,7 +2678,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "4": [
           [
             0,
-            "احب العباد الى الله االخفياء و االتقياء",
+            "احب العباد الى الله الاخفياء والاتقياء",
             "Allah’ın en sevdiği kullar, göze çarpmayan ve takvâ sahibi olanlardır."
           ]
         ]
@@ -2816,7 +2816,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "2": [
           [
             27,
-            "الكبرياء رداءى والعظمة ازارى",
+            "الكبرياء ردائي والعظمة ازارى",
             "Büyüklük benim üst örtüm, azamet benim bel örtümdür."
           ]
         ]
@@ -2835,17 +2835,17 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "1": [
           [
-            34,
+            46,
             "الصمت حكمة",
             "Susmak hikmettir."
           ],
           [
-            45,
-            "من كثر كالمو كثر سقطو",
+            58,
+            "من كثر كلامه كثر سقطه",
             "Çok konuşanın hatası artar."
           ],
           [
-            67,
+            34,
             "من صمت نجاء",
             "Susan kurtulur."
           ]
@@ -2865,7 +2865,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           ],
           [
             50,
-            "من كثركلامه كثر سقطه",
+            "من كثر كلامه كثر سقطه",
             "Çok konuşanın hatası artar."
           ]
         ]
