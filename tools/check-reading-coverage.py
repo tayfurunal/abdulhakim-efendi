@@ -509,6 +509,27 @@ def coverage_rows(word_notes, corpora, notes, annotations, reviewed_variants):
     return rows, counts, failures
 
 
+def validate_manual_overrides(word_notes, notes):
+    """Ensure every reviewed page-specific reading survives generation exactly."""
+    overrides = word_notes.load_reading_overrides(ROOT / "tools/reading-overrides.tsv")
+    failures = []
+    for page, row, start, spelling, reading in overrides:
+        items = notes.get("pages", {}).get(page, {}).get("osmanlica", {}).get(str(row), ())
+        marker = next((item for item in items if item[0] == start and item[1] == spelling), None)
+        if marker is None:
+            failures.append((page, row, start, spelling, reading, "marker-missing"))
+            continue
+        entry_index = marker[2]
+        entries = notes.get("entries", ())
+        actual = ""
+        if (isinstance(entry_index, int) and 0 <= entry_index < len(entries)
+                and entries[entry_index]):
+            actual = entries[entry_index][0]
+        if actual != reading:
+            failures.append((page, row, start, spelling, reading, f"reading-mismatch:{actual}"))
+    return len(overrides), failures
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -528,6 +549,7 @@ def main():
     annotations = load_js(ROOT / "dist/text-annotations.js", "window.ARVASI_TEXT_ANNOTATIONS = ")
     reviewed_variants = word_notes.load_reading_variants(ROOT / "tools/reading-variants.tsv")
     rows, counts, failures = coverage_rows(word_notes, corpora, notes, annotations, reviewed_variants)
+    override_count, override_failures = validate_manual_overrides(word_notes, notes)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
@@ -555,12 +577,20 @@ def main():
             f"{row['support_context']}"
         )
     print(f"--check missing-marker failures: {len(failures)}")
-    if args.check and failures:
+    print(f"manual reading overrides verified: {override_count - len(override_failures)}/{override_count}")
+    if args.check and (failures or override_failures):
         sample = ", ".join(
             f"{row['page']}:{row['row']}:{row['offset']} {row['surface']} → {row['latin_target']}"
             for row in failures[:12]
         )
-        print(f"--check failed for {len(failures)} confidently aligned words: {sample}", file=sys.stderr)
+        if failures:
+            print(f"--check failed for {len(failures)} confidently aligned words: {sample}", file=sys.stderr)
+        if override_failures:
+            detail = ", ".join(
+                f"{page}:{row}:{start} {spelling} → {reading} ({reason})"
+                for page, row, start, spelling, reading, reason in override_failures[:12]
+            )
+            print(f"--check failed for {len(override_failures)} manual overrides: {detail}", file=sys.stderr)
         return 1
     return 0
 
