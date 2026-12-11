@@ -1910,14 +1910,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "3": [
           [
             0,
-            "سعن الهوى",
-            "Nâziât Sûresi · 40. âyet"
-          ]
-        ],
-        "4": [
-          [
-            0,
-            "ونهى النف",
+            "ونهى النفس عن الهوى",
             "Nâziât Sûresi · 40. âyet"
           ]
         ]
@@ -2496,7 +2489,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "0": [
           [
-            38,
+            0,
+            "القيامة كما انظرالى كفی هذه",
+            "… kıyamet gününe kadar olacakları avucuma baktığım gibi görüyorum."
+          ],
+          [
+            66,
             "قام فينا رسول الله ص مقاما فما ترك شيئا الى قيام الساعة االحدثنا بو",
             "Resûlullah aramızda öyle bir konuşma yaptı ki kıyamete kadar olacak hiçbir şeyi bize anlatmadan bırakmadı."
           ]
@@ -2551,6 +2549,15 @@ window.ARVASI_TEXT_ANNOTATIONS = {
           [
             43,
             "Ümmetim üzerine en ziyâde hâvf ettiğim şey ittibâ-ı hevâdır",
+            "Ümmetim için en çok korktuğum şey hevâya uymaktır."
+          ]
+        ]
+      },
+      "osmanlica": {
+        "4": [
+          [
+            30,
+            "امتم اوزرینه اك زیاده خوف ایتدیکم شئ اتباع هوادر",
             "Ümmetim için en çok korktuğum şey hevâya uymaktır."
           ]
         ]
