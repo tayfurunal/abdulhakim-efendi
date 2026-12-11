@@ -41,7 +41,7 @@ riyaz-8	2	121	بولتمشلردر	bulunmuşlardır
 riyaz-9	0	170	فلسسقهيه	felsefeye
 riyaz-9	0	179	مناسيتی	münasebeti
 riyaz-13	1	474	قوللاتيلماسنك	kullanılmasının
-riyaz-13	2	168	شرائعك	şerîatın
+riyaz-13	2	170	شرائعك	şerîatın
 riyaz-15	5	85	ویرمشلر	vermiştir
 riyaz-18	1	129	محيتله	muhabbetle
 riyaz-19	0	498	وتفير	tefsîr
@@ -728,10 +728,10 @@ riyaz-10	2	16	سنه	seneye
 riyaz-10	2	101	بعناية	bi-i‘nâyetillâhi
 riyaz-10	2	127	يرنسبت	bir nisbet
 riyaz-13	1	349	فاتك	Fâ’nın
-riyaz-13	2	50	معنويه. لريتك	mâneviyelerinin
-riyaz-13	2	64	مزيایلهده	meziyâtıyla
-riyaz-13	3	30	بوطا	bu tâifeye
-riyaz-13	3	101	ومتصوقهدر	ve mutasavvıfadır
+riyaz-13	2	52	معنويه. لريتك	mâneviyelerinin
+riyaz-13	2	66	مزيایلهده	meziyâtıyla
+riyaz-13	3	30	بو طائفه يه	Bu tâifeye
+riyaz-13	3	102	ومتصوقهدر	ve mutasavvıfadır
 riyaz-14	2	111	يوكدن	yünden
 riyaz-14	2	272	يدرى	Bedri
 riyaz-14	4	57	يونلر	bunlar
@@ -744,7 +744,7 @@ riyaz-17	1	0	اكمل	Ekmelü’r-Rusül
 riyaz-17	1	66	صكرهده	sonra da
 riyaz-17	1	425	آراستذه	arasında
 riyaz-17	1	476	وعاید	ve âbid
-riyaz-17	3	105	اوتدن	ondan
+riyaz-17	3	105	اوندن	ondan
 riyaz-18	1	136	كوروشدكلريى	görüştüklerini
 riyaz-18	1	191	وداعلاشدقاريتی	vedalaştıklarını
 riyaz-18	1	518	اجتماعكاهك	ictima‘-gâhın
@@ -2324,10 +2324,10 @@ riyaz-150	3	47	وجود	mutlakın
 riyaz-9	0	65	الاجوبة	el-Ecvibetü’l
 riyaz-9	0	73	المسكة	Müsekkitü
 riyaz-9	2	185	يو	bu
-riyaz-13	2	24	معمولیه	ma’mûlün-bih
-riyaz-13	2	175	معتویانی	maneviyyatını
+riyaz-13	2	26	معمولیه	ma’mûlün-bih
+riyaz-13	2	177	معتویانی	maneviyyatını
 riyaz-13	3	6	ايوالقاسم	Ebu’l-Kasım
-riyaz-13	3	95	صوقيه	sufîyye
+riyaz-13	3	96	صوقيه	sufîyye
 riyaz-14	0	0	دینیلور	denilir
 riyaz-16	1	68	متاهیٔ	menâhi-i
 riyaz-16	8	87	يرحالدر	bir hâldir
@@ -2614,3 +2614,4 @@ riyaz-158	0	1255	صاجيدرکه	sâhibidir ki
 riyaz-158	0	1280	عمباراتخده	ibârâtında
 riyaz-159	1	48	ه	-yı
 riyaz-159	1	67	بی	-e
+riyaz-13	2	0	هر نبينك	Her nebînin
