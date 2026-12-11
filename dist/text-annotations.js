@@ -2360,7 +2360,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "1": [
           [
             213,
-            "أنا حجيجه",
+            "أنا حجيجة",
             "Onun karşısında davacı ben olurum."
           ]
         ]
