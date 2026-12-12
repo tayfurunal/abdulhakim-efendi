@@ -103,8 +103,6 @@ riyaz-62	3	75	اولديغنسدن	olduğundan
 riyaz-64	2	355	بيوولمشدر	buyurulmuşdur
 riyaz-68	1	228	ومشقبه	müştebih
 riyaz-69	1	202	منقج	müntîc-i
-riyaz-70	6	15	منقم	münkasım
-riyaz-70	6	114	التجابی	ilticâyı
 riyaz-73	6	249	بولتمق	bulunmak
 riyaz-75	2	7	عبداه	Abdullah
 riyaz-77	7	73	متماقب	müteâkîb
@@ -1246,8 +1244,6 @@ riyaz-69	1	144	ورزاثقدر	rezânettir
 riyaz-69	1	207	تدامتدر	nedâmettir
 riyaz-69	1	317	سکونی	sükûtu
 riyaz-70	0	0	وسكونی	ve sükûtu
-riyaz-70	6	63	ثواهیٔ	nevâhi-i
-riyaz-70	6	104	پروودکاوه	perverdegâra
 riyaz-71	0	40	ابدلمشدر	edilmiştir
 riyaz-71	0	76	مجيسى	birincisi
 riyaz-71	0	98	قبولف	kabûlünü
@@ -2635,11 +2631,10 @@ riyaz-61	2	95	ومطروحدو	metrûhtur
 riyaz-61	5	4	الخواطر	el-havâtır
 riyaz-64	2	934	توجه تامه در ديمشلردر	teveccüh-i tâmmedir demişlerdir
 riyaz-64	2	1004	توبه نك	Tevbenin
-riyaz-65	6	119	موجب ومستوجبدر	mûcib ve müstevcibdir
+riyaz-65	6	112	موجب ومستوجبدر	mûcib ve müstevcibdir
 riyaz-66	0	15	اهمى	ehemmi
 riyaz-66	3	238	من	mine’l-vücûh
 riyaz-67	4	5	تقوى	takvâ
-riyaz-70	6	9	ايكيه	ikiye
 riyaz-72	2	7	خضوع	hudû‘
 riyaz-72	2	178	رب متعاله	Rabb-i müte‘âle
 riyaz-74	0	68	ناموس	nâmûs
@@ -2767,3 +2762,12 @@ riyaz-55	3	95	نعت	na‘t
 riyaz-57	0	76	ايسه	ise
 riyaz-58	2	45	حزن و کدر در	hüzün ve kederdir
 riyaz-60	4	127	الكيفيه دره	mechûlü’l-keyfiyyedir
+riyaz-18	2	0	برخانقاه بنا ايتمشدر)	bir hangâh bina edilmiştir.)
+riyaz-18	2	22	مذكور بنا حقنده	Mezkûr bina hakkında
+riyaz-18	2	38	شيخ الاسلام ديمشدر كه	Şeyhü’l-İslâm demişlerdir ki
+riyaz-65	6	105	سرائرى	serâiri
+riyaz-70	6	4	ايكيه	ikiye
+riyaz-70	6	10	منقسم	münkasım
+riyaz-70	6	59	ثواهیٔ	nevâhi-i
+riyaz-70	6	100	پروودکاوه	perverdegâra
+riyaz-70	6	110	التجابی	ilticâyı
