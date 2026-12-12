@@ -1285,12 +1285,12 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ],
         "2": [
           [
-            91,
+            92,
             "وهو يتولى الصالحين",
             "A‘râf sûresi, 196. âyet"
           ],
           [
-            117,
+            118,
             "ألا إن أولياء الله لا خوف عليهم",
             "Yûnus sûresi, 62. âyet"
           ]
@@ -1310,7 +1310,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "5": [
           [
-            97,
+            101,
             "قل سيروا في الأرض فانظروا كيف كان عاقبة المكذبين",
             "En‘âm sûresi, 11. âyet"
           ]
@@ -1638,7 +1638,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "3": [
           [
-            232,
+            233,
             "فأينما تولوا فثم وجه الله",
             "Bakara sûresi, 115. âyet"
           ]
@@ -1678,7 +1678,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            308,
+            307,
             "ربنا لا تؤاخذنا إن نسينا أو أخطأنا",
             "Bakara sûresi, 286. âyet"
           ]
@@ -2824,7 +2824,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            130,
+            129,
             "الكبرياء ردائي والعظمة ازارى",
             "Büyüklük benim üst örtüm, azamet benim bel örtümdür."
           ]
@@ -2835,6 +2835,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "latince": {
         "1": [
           [
+            34,
+            "من صمت نجاء",
+            "Susan kurtulur."
+          ],
+          [
             46,
             "الصمت حكمة",
             "Susmak hikmettir."
@@ -2843,11 +2848,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             58,
             "من كثر كلامه كثر سقطه",
             "Çok konuşanın hatası artar."
-          ],
-          [
-            34,
-            "من صمت نجاء",
-            "Susan kurtulur."
           ]
         ]
       },
