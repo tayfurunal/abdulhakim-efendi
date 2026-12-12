@@ -887,7 +887,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "1": [
           [
-            533,
+            527,
             "وأن لو استقاموا على الطريقة لأسقيناهم ماء غدقا",
             "Cin sûresi, 16. âyet"
           ]
@@ -927,7 +927,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "2": [
           [
-            621,
+            617,
             "وترى الجبال جامدة وهي تمر مر السحاب",
             "Neml sûresi, 88. âyet"
           ]
