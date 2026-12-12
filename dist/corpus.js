@@ -71,7 +71,8 @@ window.ARVASI = {
       "page": "13",
       "folio": 22,
       "title": "Râbıtanın âdâbı",
-      "paragraph": 3
+      "paragraph": 3,
+      "ottomanParagraph": 2
     },
     {
       "id": "mevlana-halidin-mektubu",
@@ -121,7 +122,9 @@ window.ARVASI = {
       "page": "31-b",
       "folio": 59,
       "title": "Bir Fâide",
-      "paragraph": 1
+      "paragraph": 1,
+      "ottomanParagraph": 0,
+      "ottomanOffset": 222
     },
     {
       "id": "murad-ozbeki",
@@ -142,7 +145,9 @@ window.ARVASI = {
       "page": "34",
       "folio": 64,
       "title": "İcâzet",
-      "paragraph": 1
+      "paragraph": 1,
+      "ottomanParagraph": 0,
+      "ottomanOffset": 81
     },
     {
       "id": "naksbendiyye-icmal",
@@ -156,14 +161,17 @@ window.ARVASI = {
       "page": "36",
       "folio": 68,
       "title": "Semâ‘",
-      "paragraph": 3
+      "paragraph": 3,
+      "ottomanParagraph": 4
     },
     {
       "id": "kuranin-hak-tilaveti",
       "page": "37-b",
       "folio": 71,
       "title": "Kur’ân-ı Azîmü’ş-şân’ın hak tilâveti",
-      "paragraph": 4
+      "paragraph": 4,
+      "ottomanParagraph": 0,
+      "ottomanOffset": 402
     },
     {
       "id": "silsile-i-serife",

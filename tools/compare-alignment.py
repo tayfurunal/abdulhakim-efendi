@@ -74,6 +74,8 @@ CHECKED_OVERRIDES = {
     "riyaz-47": {4: (3, "سوء خلقذن")},
     "riyaz-92": {1: (0, "قسم ثانيه")},
     "riyaz-122": {1: (2, "عابدلرك متشبه مبطلی")},
+    # Riyâz, matbu s. 137: the quotation's Ottoman heading begins row 2.
+    "riyaz-137": {9: (2, "اميرالمؤمنين على این")},
 }
 
 
@@ -297,9 +299,64 @@ def all_page_data():
     return corpus, riyaz, pages
 
 
+def section_starts(corpus, riyaz):
+    starts = defaultdict(list)
+    for entry in corpus["sections"] + riyaz["sections"]:
+        starts[entry["page"]].append(entry)
+    return starts
+
+
+def align_section_starts(page_id, cuts, sections, latin_lines, ottoman_lines):
+    """Move each next comparison cut to the start of its section heading."""
+    allowed_offsets = set()
+    ordered = sorted(sections, key=lambda item: (item.get("paragraph", 0), item.get("ottomanParagraph", 0)))
+    for section in ordered:
+        latin_row = section.get("paragraph", 0)
+        ottoman_row = section.get("ottomanParagraph", latin_row)
+        offset = section.get("ottomanOffset", 0)
+        if latin_row == 0:
+            if ottoman_row != 0 or offset != 0:
+                raise ValueError(f"{page_id}: page-start section has a nonzero Ottoman anchor: {section['id']}")
+            continue
+        if not (0 < latin_row < len(latin_lines)):
+            raise ValueError(f"{page_id}: invalid section Latin start {latin_row}: {section['id']}")
+        if not (0 <= ottoman_row < len(ottoman_lines)):
+            raise ValueError(f"{page_id}: invalid section Ottoman start {ottoman_row}: {section['id']}")
+        source_text = line_text(ottoman_lines[ottoman_row])
+        if not (0 <= offset <= len(source_text)):
+            raise ValueError(f"{page_id}: invalid section Ottoman offset {ottoman_row}:{offset}: {section['id']}")
+
+        target = (ottoman_row, offset)
+        allowed_offsets.add((ottoman_row, offset))
+        index = next((i for i, cut in enumerate(cuts) if cut[0] >= latin_row), len(cuts))
+        if index < len(cuts) and cuts[index] == [latin_row, ottoman_row, offset]:
+            continue
+
+        previous = cuts[index - 1] if index else [0, 0, 0]
+        following = cuts[index + 1] if index < len(cuts) - 1 else None
+        if not (latin_row > previous[0] and target > (previous[1], previous[2])
+                and (following is None or (latin_row < following[0]
+                                           and target < (following[1], following[2])))):
+            raise ValueError(
+                f"{page_id}: section start cannot be aligned without crossing another cut: "
+                f"{section['id']} at {latin_row}/{ottoman_row}:{offset}"
+            )
+
+        # Keep the number of comparison passages stable: the existing cut
+        # following the title becomes the start cut for title plus definition.
+        if index < len(cuts):
+            cuts[index] = [latin_row, ottoman_row, offset]
+        else:
+            cuts.append([latin_row, ottoman_row, offset])
+
+    cuts.sort(key=lambda cut: cut[0])
+    return allowed_offsets
+
+
 def build():
     wn = load_word_notes()
     corpus, riyaz, pages = all_page_data()
+    starts_by_page = section_starts(corpus, riyaz)
     annotations = load_js(ROOT / "dist/text-annotations.js", "window.ARVASI_TEXT_ANNOTATIONS = ")
     word_notes = load_js(ROOT / "dist/word-notes.js", "window.ARVASI_WORD_NOTES = ")
     output = {}
@@ -376,17 +433,25 @@ def build():
             last_ottoman = (row, offset)
             metrics["structural" if structural else "lexical"] += 1
 
+        heading_offsets = align_section_starts(
+            page_id, cuts, starts_by_page.get(page_id, ()), latin_lines, ottoman_lines
+        )
+
         if cuts:
             output[page_id] = cuts
             metrics["pages"] += 1
             metrics["cuts"] += len(cuts)
-        validate_page(page_id, cuts, latin_lines, ottoman_lines, source_words, protected, blocked)
+        validate_page(
+            page_id, cuts, latin_lines, ottoman_lines, source_words, protected, blocked,
+            heading_offsets,
+        )
 
     payload = "window.ARVASI_COMPARE_CUTS = " + json.dumps(output, ensure_ascii=False, separators=(",", ":")) + ";\n"
     return output, payload, metrics, pages, annotations, word_notes
 
 
-def validate_page(page_id, cuts, latin_lines, ottoman_lines, source_words, protected, blocked):
+def validate_page(page_id, cuts, latin_lines, ottoman_lines, source_words, protected, blocked,
+                  heading_offsets=()):
     last_latin = 0
     last_ottoman = (0, 0)
     for latin_row, ottoman_row, offset in cuts:
@@ -411,7 +476,10 @@ def validate_page(page_id, cuts, latin_lines, ottoman_lines, source_words, prote
             # punctuation is accepted only when it meets that same boundary.
             boundaries = {point for word in source_words if word.line == ottoman_row
                           for point in (word.start, word.end)}
-            if offset not in boundaries:
+            overlaps_word = any(word.line == ottoman_row and word.start < offset < word.end
+                                for word in source_words)
+            if offset not in boundaries and not ((ottoman_row, offset) in heading_offsets
+                                                  and not overlaps_word):
                 raise ValueError(f"{page_id}: cut is not an Ottoman token boundary at {ottoman_row}:{offset}")
             spans = protected.get(ottoman_row, ())
             if is_protected(offset, spans, paired_quote_spans(text)):

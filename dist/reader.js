@@ -553,6 +553,8 @@ function textView(mode, comparisonCuts) {
     // Removed OCR-only rows keep their index so existing paragraph links stay valid.
     if (line === "") continue;
     const cuts = cutsByLine.get(index) || [];
+    const sectionOffset = isOttoman && section && index === section.ottomanParagraph
+      ? section.ottomanOffset || 0 : 0;
     if (cuts[0] === 0) startPassage();
     const notes = wordNotes.notesFor(page.id, mode, index);
     const sourceText = typeof line === "string" ? line : line.text;
@@ -586,7 +588,10 @@ function textView(mode, comparisonCuts) {
       continue;
     }
     inlineParagraph = undefined;
-    const chunks = isOttoman ? ottomanParagraphs(line, references, cuts.filter(offset => offset > 0)) : [{ line, offset: 0 }];
+    const paragraphCuts = isOttoman
+      ? [...new Set([...cuts.filter(offset => offset > 0), ...(sectionOffset > 0 ? [sectionOffset] : [])])].sort((a, b) => a - b)
+      : [];
+    const chunks = isOttoman ? ottomanParagraphs(line, references, paragraphCuts) : [{ line, offset: 0 }];
     const matchOffset = Math.min(Number(hit?.[2] || 0), sourceText.length - 1);
     for (const chunk of chunks) {
       if (chunk.offset > 0 && cuts.includes(chunk.offset)) startPassage();
@@ -594,7 +599,8 @@ function textView(mode, comparisonCuts) {
       if ((thisLine && chunk.offset <= matchOffset && matchOffset < chunk.offset + (chunk.line.text || chunk.line).length) ||
           (line.kind === "break" && current.hit === "matbu-" + line.text.split(" ").at(-1))) {
         markHit(paragraph);
-      } else if (section && chunk.offset === 0 && index === (isOttoman ? section.ottomanParagraph : section.paragraph)) {
+      } else if (section && chunk.offset === (isOttoman ? sectionOffset : 0)
+          && index === (isOttoman ? section.ottomanParagraph : section.paragraph)) {
         setSectionTarget(paragraph, section);
       }
       passage.append(paragraph);
