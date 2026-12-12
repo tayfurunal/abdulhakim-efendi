@@ -13,8 +13,8 @@ window.ARVASI = {
     {
       "id": "cevap",
       "start": "cevap",
-      "label": "Ehıbbâdan bir zâtın bu mektûba cevâbı",
-      "title": "Ehıbbâdan bir zâtın bu mektûba cevâbı",
+      "label": "Ehibbâdan bir zâtın bu mektûba cevâbı",
+      "title": "Ehibbâdan bir zâtın bu mektûba cevâbı",
       "margin": "10 Haziran 1339",
       "group": "1342 baskısı",
       "byline": "Said Efendi",
@@ -746,7 +746,7 @@ window.ARVASI = {
         "text": [
           {
             "kind": "title",
-            "text": "Ehıbbâdan Bir Zâtın Bu Mektûba Cevâbı Sûreti"
+            "text": "Ehibbâdan Bir Zâtın Bu Mektûba Cevâbı Sûreti"
           },
           "Sertâcım, nûr-ı kalbim Efendim Hazretleri!",
           "Mücerred himem ve imdâd-ı mürşidâneleriyle suhûletle okudum. Tamâmen yazdım. Güzel yazı ile bir nüshasının Efendimizin kütübhânesinde bulunması bi’l-âhare iktizâ ederse gönderilmesi akl-ı kâsırâneme muvâfık geliyor. Zîrâ bu mektûb-ı âlî kıymeti pek âlîdir. Pek uzun zamanlarda sâlik sâ‘îlerin vâkıf olamadıkları esrârı câmi‘dir. Pek mücmel, ziyâde mufassaldır.",
