@@ -550,6 +550,8 @@ function textView(mode, comparisonCuts) {
 
   if (comparisonCuts) startPassage();
   for (const [index, line] of text.entries()) {
+    // Removed OCR-only rows keep their index so existing paragraph links stay valid.
+    if (line === "") continue;
     const cuts = cutsByLine.get(index) || [];
     if (cuts[0] === 0) startPassage();
     const notes = wordNotes.notesFor(page.id, mode, index);

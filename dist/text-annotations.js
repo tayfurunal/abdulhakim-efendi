@@ -689,6 +689,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             34,
             "خلقه من تراب",
             "Âl-i İmrân sûresi, 59. âyet"
+          ],
+          [
+            15,
+            "خلقته من طين",
+            "A‘râf Sûresi · 12. âyet, Sâd Sûresi · 76. âyet"
           ]
         ]
       },
@@ -710,6 +715,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             33,
             "خلقه من تراب",
             "Âl-i İmrân sûresi, 59. âyet"
+          ],
+          [
+            16,
+            "خلقته من طين",
+            "A‘râf Sûresi · 12. âyet, Sâd Sûresi · 76. âyet"
           ]
         ]
       }
@@ -927,7 +937,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "2": [
           [
-            617,
+            614,
             "وترى الجبال جامدة وهي تمر مر السحاب",
             "Neml sûresi, 88. âyet"
           ]
@@ -1115,14 +1125,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Bakara sûresi, 40. âyet"
           ],
           [
-            14,
+            16,
             "يخافون ربهم",
             "Nahl sûresi, 50. âyet"
           ]
         ],
         "4": [
           [
-            0,
+            3,
             "يدعون ربهم خوفا وطمعا",
             "Secde sûresi, 16. âyet"
           ]
@@ -1290,7 +1300,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "A‘râf sûresi, 196. âyet"
           ],
           [
-            118,
+            112,
             "ألا إن أولياء الله لا خوف عليهم",
             "Yûnus sûresi, 62. âyet"
           ]
@@ -1493,6 +1503,13 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "ان الله غنى وانتم الفقراء",
             "Muhammed sûresi, 38. âyet"
           ]
+        ],
+        "2": [
+          [
+            0,
+            "وفيها ما تشتهيه الأنفس",
+            "Zuhruf Sûresi · 71. âyet"
+          ]
         ]
       },
       "osmanlica": {
@@ -1501,6 +1518,13 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             378,
             "ان الله غنى وانتم الفقراء",
             "Muhammed sûresi, 38. âyet"
+          ]
+        ],
+        "0": [
+          [
+            191,
+            "وفيها ما تشتهيه الأنفس",
+            "Zuhruf Sûresi · 71. âyet"
           ]
         ]
       }
@@ -1518,7 +1542,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "2": [
           [
-            658,
+            657,
             "والله يقول الحق وهو يهدي السبيل",
             "Ahzâb sûresi, 4. âyet"
           ]
@@ -1929,18 +1953,68 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       "osmanlica": {
         "0": [
           [
-            136,
+            137,
             "وما رب العالمين",
             "Şuarâ Sûresi · 23. âyet"
+          ],
+          [
+            468,
+            "ان كنتم تعقلون",
+            "Şuarâ Sûresi · 28. âyet"
           ]
         ]
       },
       "latince": {
         "2": [
           [
-            31,
+            87,
             "وما رب العالمين",
             "Şuarâ Sûresi · 23. âyet"
+          ],
+          [
+            489,
+            "ان كنتم تعقلون",
+            "Şuarâ Sûresi · 28. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-39": {
+      "osmanlica": {
+        "2": [
+          [
+            180,
+            "والله يقبض ويبسط",
+            "Bakara Sûresi · 245. âyet"
+          ]
+        ]
+      },
+      "latince": {
+        "4": [
+          [
+            0,
+            "والله يقبض ويبسط",
+            "Bakara Sûresi · 245. âyet"
+          ]
+        ]
+      }
+    },
+    "riyaz-126": {
+      "osmanlica": {
+        "0": [
+          [
+            285,
+            "ذلك فضل الله يؤتيه من يشاء",
+            "Mâide Sûresi · 54. âyet, Hadîd Sûresi · 21. âyet, Cum‘a Sûresi · 4. âyet"
+          ]
+        ]
+      },
+      "latince": {
+        "1": [
+          [
+            0,
+            "ذلك فضل الله يؤتيه من يشاء",
+            "Mâide Sûresi · 54. âyet, Hadîd Sûresi · 21. âyet, Cum‘a Sûresi · 4. âyet"
           ]
         ]
       }
@@ -2152,6 +2226,18 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "از درون شو آشنا و از برون بیگانه‌وش\nاین چنین زیبا روش کم می‌بود اندر جهان",
         "İçinden dost ol, dışından yabancı gibi görün. Böylesine güzel bir yol dünyada az bulunur."
       ]
+    },
+    "riyaz-57": {
+      "1": [
+        "أبرق بدا من جانب الغور لامع\nأم ارتفعت عن وجه ليلى البراقع",
+        "Gavr tarafından parlayan bir şimşek mi belirdi, yoksa Leylâ’nın yüzündeki örtüler mi kalktı?"
+      ]
+    },
+    "riyaz-151": {
+      "4": [
+        "همسایه و همنشین و همره همه اوست\nدر دلق گدا و اطلس شه همه اوست\nدر انجمن فرق و نهانخانهٔ جمع\nبالله همه اوست ثم بالله همه اوست",
+        "Komşu da sohbet arkadaşı da yol arkadaşı da hep O’dur. Dilencinin hırkasında da padişahın atlasında da hep O’dur. Fark meclisinde ve cem‘in gizli odasında, Allah’a yemin olsun ki hep O’dur, yine Allah’a yemin olsun ki hep O’dur."
+      ]
     }
   },
   "errata": {
@@ -2328,7 +2414,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
             "Onlar, görüldüklerinde Allah’ın hatırlandığı kimselerdir."
           ],
           [
-            151,
+            152,
             "هم جلساء الله",
             "Onlar Allah’ın sohbet ehlidir."
           ]
@@ -2926,6 +3012,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "فَلَا تَكُنْ مِنَ الْغَافِلِينَ فَإِنَّ هَذَا مِنْ مَزَالِقِ الْأَقْدَامِ",
         "title": "Tercüme",
         "translation": "Gafillerden olma. Zira bu meselede insanın ayağı kolayca kayabilir."
+      },
+      {
+        "text": "مر كرا روی به بهبود نداشت\nديدن روی نبی سود نداشت",
+        "title": "Tercüme",
+        "translation": "Yüzünü iyiliğe çevirmeyene\nPeygamber’in yüzünü görmek de fayda vermez.",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ],
     "33-b": [
@@ -2948,7 +3042,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-53": [
       {
-        "text": "ما رجع من رجع االمن الطريق",
+        "text": "ما رجع من رجع إلا من الطريق",
         "title": "Tercüme",
         "translation": "Geri dönen, daha menzile varmadan yoldan dönmüştür.",
         "modes": [
@@ -2964,20 +3058,9 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         ]
       },
       {
-        "text": "ينكشف للقلوب عن انوار الغيوب",
+        "text": "ما يكشف للقلوب عن أنوار الغيوب",
         "title": "Tercüme",
-        "translation": "Tezellî, gayb nurlarından kalplere açılan şeydir.",
-        "modes": [
-          "latince"
-        ]
-      },
-      {
-        "text": "مايكشف للقلوب عن انوار الغيوب",
-        "title": "Tercüme",
-        "translation": "Tezellî, gayb nurlarından kalplere açılan şeydir.",
-        "modes": [
-          "osmanlica"
-        ]
+        "translation": "Gayb nurlarından kalplere açılan şey."
       }
     ],
     "riyaz-135": [
@@ -3114,6 +3197,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "هدانا الله سبحانه وتعالى إلى سواء الطريق.",
         "title": "Tercüme",
         "translation": "Allah Sübhânehû ve Teâlâ bizi dosdoğru yola iletsin."
+      },
+      {
+        "text": "فافهم",
+        "title": "Tercüme",
+        "translation": "Bunu iyi anla."
       }
     ],
     "27": [
@@ -3128,6 +3216,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "خير الكلام ما قل ودل",
         "title": "Tercüme",
         "translation": "Sözün hayırlısı kısa ve öz olandır."
+      },
+      {
+        "text": "والسلام على من اتبع الهدى والتزم متابعة المصطفى عليه التحية",
+        "title": "Tercüme",
+        "translation": "Selâm, hidayete uyan ve Hazret-i Mustafa’nın izinden ayrılmayan kimseye olsun. Ona selâm olsun."
       }
     ],
     "35": [
@@ -3192,6 +3285,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "حسنات الأبرار سيئات المقربين",
         "title": "Tercüme",
         "translation": "İyilerin güzel amelleri, Allah’a yakın kullar için kusur sayılır."
+      },
+      {
+        "text": "بسم الله الرحمن الرحيم",
+        "title": "Tercüme",
+        "translation": "Rahmân ve Rahîm olan Allah’ın adıyla.",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ],
     "12-b": [
@@ -3217,6 +3318,22 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "modes": [
           "osmanlica"
         ]
+      },
+      {
+        "text": "لنعرضن عنكم بالكلية وخرط القتاد دونه، ومن أنذر فقد أعذر، والسلام ختام.",
+        "title": "Tercüme",
+        "translation": "Böyle görmezden gelmeye devam ederseniz sizden büsbütün yüz çeviririz. Bir dalın dikenlerini elle sıyırmak bile bunun yanında kolay kalır. Önceden uyaran, üzerine düşeni yapmış olur. Son sözümüz selamdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "قاله بلسانه ورقمه ببنانه العبد المسكين خالد النقشبندي المجددي الكردي العثماني",
+        "title": "Tercüme",
+        "translation": "Bunları söyleyen ve kendi eliyle yazan âciz kul Hâlid en-Nakşbendî el-Müceddidî el-Kürdî el-Osmânî.",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ],
     "15-b": [
@@ -3232,6 +3349,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "الطريقة كلها أدب",
         "title": "Tercüme",
         "translation": "Tarîkatin bütünü edepten ibarettir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "از خدا جوییم توفیق ادب / بی‌ادب محروم ماند از لطف رب\nبی‌ادب تنها نه خود را داشت بد / بلکه آتش در همه آفاق زد",
+        "title": "Tercüme",
+        "translation": "Edebi gözetebilmek için Allah’tan yardım dileyelim.\nEdepsiz, Rabbin lütfundan yoksun kalır.\nEdepsiz, kendi başını belâya sokar,\ndört bir yanı da ateşe verir.",
         "modes": [
           "osmanlica"
         ]
@@ -3258,6 +3383,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "انه سمع",
         "title": "Tercüme",
         "translation": "…şöyle işittiği:",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "والله هو الهادى الى سواء الطريق",
+        "title": "Tercüme",
+        "translation": "Doğru yola ileten Allah’tır.",
         "modes": [
           "osmanlica"
         ]
@@ -3297,6 +3430,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "modes": [
           "osmanlica"
         ]
+      },
+      {
+        "text": "این دولتیست کنون تا کرا دهند",
+        "title": "Tercüme",
+        "translation": "Bu saâdet şimdi kime nasip olur?",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ],
     "23-b": [
@@ -3315,6 +3456,22 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "modes": [
           "osmanlica"
         ]
+      },
+      {
+        "text": "همه شیران جهان بسته این سلسله را روبه از حیله چه‌سان بگسلد این سلسله را قاصری گر کند این طایفه را طعن و قصور حاش لله که برآرم به زبان این گله را",
+        "title": "Tercüme",
+        "translation": "Dünyanın bütün arslanları bu zincire bağlı.\nTilki bu zinciri hileyle nasıl koparsın?\nDar görüşlü biri bu topluluğu yerip onda kusur bulsa da\nAllah korusun, bu sitemi dilime almam.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "چراغی را که ایزد برفروزد * هر آن کسی پف کند ریشش بسوزد",
+        "title": "Tercüme",
+        "translation": "Allah’ın yaktığı kandili kim üfleyip söndürmeye kalksa,\nkendi sakalı tutuşur.",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ],
     "25-b": [
@@ -3322,6 +3479,11 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "حقّقنا الله سبحانه وتعالى بحقيقة أسرار ذكره.",
         "title": "Tercüme",
         "translation": "Allah Sübhânehû ve Teâlâ bizi zikrinin sırlarının hakikatine eriştirsin."
+      },
+      {
+        "text": "صلى الله تعالى على سيد الأنبياء والمرسلين عليهم الصلاة والسلام",
+        "title": "Tercüme",
+        "translation": "Allah Teâlâ nebîlerin ve resullerin efendisine salât eylesin. Hepsine salât ve selâm olsun."
       }
     ],
     "28": [
@@ -3350,6 +3512,19 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "ليس الاسم غير المسمى",
         "title": "Tercüme",
         "translation": "İsim, isimlendirilenden başka değildir."
+      },
+      {
+        "text": "من حيث",
+        "title": "Tercüme",
+        "translation": "Bakımından, yönünden.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "انتهى",
+        "title": "Tercüme",
+        "translation": "Alıntı burada sona erdi."
       }
     ],
     "40": [
@@ -3364,6 +3539,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "الحمد لله رب العالمين، الحمد لله حق حمده وثنائه، والصلاة والسلام على خير خلقه محمد وآله وصحبه أجمعين. بلّغ اللهم وأوصل وقدّم مثل ثواب هذه الختمة الشريفة المباركة بعد القبول منا بالفضل والكرم إلى روح منبع الصدق والصفا أشرف الورى سيدنا محمد المصطفى صلى الله تعالى عليه وسلم، وإلى أرواح كل من سادات السلسلة العلية النقشبندية والقادرية والسهروردية والكبروية والچشتية قدّس الله تعالى أسرارهم العزيز، وعلى الخصوص والخلوص إلى روح شيخنا وقدوتنا وإمامنا وإمام الطريقة وغوث الخليقة وشمس فلك الحقيقة ذي الفيض الجاري والنور الساري الشيخ بهاء الحق والحقيقة والدين الشيخ محمد الأويسي البخاري المعروف بشاه نقشبند قدّس الله تعالى أسراره",
         "title": "Silsile-i Şerîfe",
         "translation": "Âlemlerin Rabbi Allah’a hamd olsun; O’na hakkıyla hamd ve senâ olsun. Yaratılmışların en hayırlısı Muhammed’e, âline ve ashabına salât ve selâm olsun. Allah’ım, bu mübarek hatmin sevabının bir mislini lütuf ve kereminle bizden kabul buyurduktan sonra, doğruluk ve safâ kaynağı, yaratılmışların en şereflisi Efendimiz Muhammed el-Mustafâ’nın ruhuna ulaştırıp hediye eyle. Nakşibendî, Kâdirî, Sühreverdî, Kübrevî ve Çiştî büyüklerinin ruhlarına da ulaştır. Bilhassa şeyhimizin, örneğimizin ve imamımızın; tarikatın imamı, mahlûkatın imdadına yetişen, hakikat feleğinin güneşi, feyzi akıp nuru yayılan Şeyh Bahâü’l-Hak ve’l-Hakîka ve’d-Dîn, Şâh-ı Nakşibend diye bilinen Şeyh Muhammed el-Üveysî el-Buhârî’nin ruhuna da ulaştır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "بسم الله الرحمن الرحيم",
+        "title": "Tercüme",
+        "translation": "Rahmân ve Rahîm olan Allah’ın adıyla.",
         "modes": [
           "osmanlica"
         ]
@@ -3821,7 +4004,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-40": [
       {
-        "text": "قف على اليساط اياك واالنبساط",
+        "text": "قف على البساط إياك والانبساط",
         "title": "Tercüme",
         "translation": "Edep yaygısında sabit dur, teklifsizliğe kapılma.",
         "modes": [
@@ -3954,14 +4137,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "translation": "Gözyaşı döken göz, bakmaya doymamıştır.",
         "modes": [
           "osmanlica"
-        ]
-      },
-      {
-        "text": "ام ارتفعت عن وجو ليلى البراقع أبرق بدا من جانب الغور المع",
-        "title": "Tercüme",
-        "translation": "Gavr tarafından parlayan bir şimşek mi belirdi, yoksa Leylâ’nın yüzündeki örtüler mi kalktı?",
-        "modes": [
-          "latince"
         ]
       },
       {
@@ -4287,19 +4462,19 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-127": [
       {
-        "text": "األبدال في ىذه األمة ثالثون مثل إبراىيم خليل الرحمن عز و جل كلما مات رجل أبدل الله تبارك وتعالى مكانو رجال",
-        "title": "Tercüme",
-        "translation": "Bu ümmette otuz abdâl vardır; kalpleri Rahmân’ın dostu İbrahim’in kalbi üzeredir. Onlardan biri ölünce Allah onun yerine bir başkasını getirir.",
-        "modes": [
-          "latince"
-        ]
-      },
-      {
         "text": "الابدال فى هذه الامة ثلاثون رجلاً قلوبهم على قلب ابراهیم خليل الرحمن كلما مات رجل منهم ابدل الله مكانه رجلاً",
         "title": "Tercüme",
         "translation": "Bu ümmette otuz abdâl vardır; kalpleri Rahmân’ın dostu İbrahim’in kalbi üzeredir. Onlardan biri ölünce Allah onun yerine bir başkasını getirir.",
         "modes": [
           "osmanlica"
+        ]
+      },
+      {
+        "text": "الأبدال في هذه الأمة ثلاثون رجلاً قلوبهم على قلب إبراهيم خليل الرحمن كلما مات رجل منهم أبدل الله مكانه رجلاً",
+        "title": "Tercüme",
+        "translation": "Bu ümmette otuz abdâl vardır; kalpleri Rahmân’ın dostu İbrahim’in kalbi üzeredir. Onlardan biri ölünce Allah onun yerine bir başkasını getirir.",
+        "modes": [
+          "latince"
         ]
       }
     ],
@@ -4408,6 +4583,19 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "وما اخترت حق اخترت حبك موهبا",
         "title": "Tercüme",
         "translation": "Aşkını yol edininceye dek hayrete düşmemiştim. Ah, hayretim sende olmasaydı, vay hâlime!",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "العجز عن درك الادراك ادراك",
+        "title": "Tercüme",
+        "translation": "İdrak edemediğini bilmek de bir idraktir."
+      },
+      {
+        "text": "ان الله",
+        "title": "Tercüme",
+        "translation": "Allah Teâlâ kullarına, onlar kendisini görmeden tecellî eder. Kullarına tecellî etmeden de kendisini onlara gösterir.",
         "modes": [
           "osmanlica"
         ]
@@ -4576,18 +4764,7 @@ window.ARVASI_TEXT_ANNOTATIONS = {
       {
         "text": "الشيء اذا جاوز حده انعكس الى ضده",
         "title": "Tercüme",
-        "translation": "Bir şey sınırını aşınca zıddına döner.",
-        "modes": [
-          "latince"
-        ]
-      },
-      {
-        "text": "اذاجاوز حده انعكس الی ضده",
-        "title": "Tercüme",
-        "translation": "Bir şey sınırını aşınca zıddına döner.",
-        "modes": [
-          "osmanlica"
-        ]
+        "translation": "Bir şey sınırını aşınca zıddına döner."
       },
       {
         "text": "آن ياركو غير اومرايارى نيست وزكلشنى وصل او مراخارى نيست",
@@ -4634,22 +4811,6 @@ window.ARVASI_TEXT_ANNOTATIONS = {
     ],
     "riyaz-151": [
       {
-        "text": "ىمسايو و ىمنشين و ىمره ىمو اوست دردلق كدا و اطلس شو ىمو اوست",
-        "title": "Tercüme",
-        "translation": "Komşu, yoldaş ve yol arkadaşı hep O’dur; dilencinin hırkası da padişahın atlası da O’dur.",
-        "modes": [
-          "latince"
-        ]
-      },
-      {
-        "text": "همسایه وهمنشین وهمره همه اوست دردلق کدا واطلس شه همه اوست",
-        "title": "Tercüme",
-        "translation": "Komşu, yoldaş ve yol arkadaşı hep O’dur; dilencinin hırkası da padişahın atlası da O’dur.",
-        "modes": [
-          "osmanlica"
-        ]
-      },
-      {
         "text": "اللهم أرنا الحق حقا وارزقنا اتباعه وأرنا الباطل باطلا وارزقنا اجتنابه",
         "title": "Tercüme",
         "translation": "Allah’ım, bize hakkı hak olarak göster ve ona uymayı nasip et; bâtılı bâtıl olarak göster ve ondan sakınmayı nasip et.",
@@ -4661,6 +4822,14 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "اللهم ارنا الحق حقا وارزقنا اتباعه وارنا الباطل باطلا وارزقنا اجتنابه",
         "title": "Tercüme",
         "translation": "Allah’ım, bize hakkı hak olarak göster ve ona uymayı nasip et; bâtılı bâtıl olarak göster ve ondan sakınmayı nasip et.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "همسایه و همنشین و همره همه اوست در دلق گدا و اطلس شه همه اوست در انجمن فرق و نهانخانهٔ جمع بالله همه اوست ثم بالله همه اوست",
+        "title": "Tercüme",
+        "translation": "Komşu da sohbet arkadaşı da yol arkadaşı da hep O’dur. Dilencinin hırkasında da padişahın atlasında da hep O’dur. Fark meclisinde ve cem‘in gizli odasında, Allah’a yemin olsun ki hep O’dur, yine Allah’a yemin olsun ki hep O’dur.",
         "modes": [
           "osmanlica"
         ]
@@ -4707,6 +4876,1950 @@ window.ARVASI_TEXT_ANNOTATIONS = {
         "text": "الاثنان متغايران",
         "title": "Tercüme",
         "translation": "Bu ikisi birbirinden farklıdır."
+      }
+    ],
+    "28-b": [
+      {
+        "text": "تأويل هذا اللفظ",
+        "title": "Tercüme",
+        "translation": "Bu lafzın yorumu."
+      },
+      {
+        "text": "إِذَا رُؤُوا ذُكِرَ اللَّهُ",
+        "title": "Tercüme",
+        "translation": "Görüldüklerinde Allah hatırlanır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "33": [
+      {
+        "text": "قدس الله أسرارها العلية السنية",
+        "title": "Tercüme",
+        "translation": "Allah onların yüce ve şerefli sırlarını mukaddes kılsın."
+      }
+    ],
+    "riyaz-42": [
+      {
+        "text": "فإن لم تجدوا ماء",
+        "title": "Tercüme",
+        "translation": "Eğer su bulamazsanız. Nisâ sûresinin 43. ve Mâide sûresinin 6. âyetlerindeki “فلم تجدوا ماء” ibaresi burada bu şekilde aktarılmıştır."
+      },
+      {
+        "text": "فإن لم تقدروا على الماء",
+        "title": "Tercüme",
+        "translation": "Eğer suya erişmeye gücünüz yetmezse."
+      },
+      {
+        "text": "وجد له وجداً أي أحبه",
+        "title": "Tercüme",
+        "translation": "Ona karşı vecd duydu, yani onu sevdi."
+      }
+    ],
+    "riyaz-52": [
+      {
+        "text": "شربت الحب كأساً بعد كأس فما نفد الشراب ولا رويت",
+        "title": "Tercüme",
+        "translation": "Aşkı kâse kâse içtim. Ne içki tükendi ne de susuzluğum dindi."
+      }
+    ],
+    "riyaz-54": [
+      {
+        "text": "إن الله إذا تجلى لشيء خشع له",
+        "title": "Tercüme",
+        "translation": "Allah bir şeye tecellî ettiğinde o şey O’nun huzurunda boyun eğer."
+      }
+    ],
+    "riyaz-145": [
+      {
+        "text": "مراتب الوجود كثيرة لا تحصى",
+        "title": "Tercüme",
+        "translation": "Varlık mertebeleri sayılamayacak kadar çoktur."
+      }
+    ],
+    "8": [
+      {
+        "text": "عليه رحمة ربه الرحيم",
+        "title": "Tercüme",
+        "translation": "Rahîm olan Rabbinin rahmeti üzerine olsun."
+      }
+    ],
+    "9": [
+      {
+        "text": "قال الله تعالى",
+        "title": "Tercüme",
+        "translation": "Allah Teâlâ buyurdu."
+      },
+      {
+        "text": "بسم الله الرحمن الرحيم",
+        "title": "Tercüme",
+        "translation": "Rahmân ve Rahîm olan Allah’ın adıyla.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "19-b": [
+      {
+        "text": "السلام عليك ايها النبي ورحمة الله وبركاته",
+        "title": "Tercüme",
+        "translation": "Ey Peygamber, selâm, Allah’ın rahmeti ve bereketleri üzerine olsun.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "20": [
+      {
+        "text": "السلام عليك ايها النبي",
+        "title": "Tercüme",
+        "translation": "Ey Peygamber, selâm üzerine olsun.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "40-b": [
+      {
+        "text": "اللهم صل وسلم على سيدنا محمد وعلى آل سيدنا محمد",
+        "title": "Tercüme",
+        "translation": "Allah’ım, Efendimiz Muhammed’e ve onun âline salât ve selâm eyle."
+      }
+    ],
+    "riyaz-131": [
+      {
+        "text": "إن الخضر مات",
+        "title": "Tercüme",
+        "translation": "Hızır vefat etmiştir."
+      }
+    ],
+    "riyaz-74": [
+      {
+        "text": "من القی جلباب الحياء عن وجهه فلا غيبة له",
+        "title": "Tercüme",
+        "translation": "Hayâ perdesini yüzünden atan kimse hakkında gıybet olmaz.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-25": [
+      {
+        "text": "ما اوحى",
+        "title": "Tercüme",
+        "translation": "Vahyettiği şey."
+      }
+    ],
+    "riyaz-13": [
+      {
+        "text": "اصطفاء، اصطفی يصطفی ، مصطفی",
+        "title": "Tercüme",
+        "translation": "Seçme, seçti, seçer, seçilmiş.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "10-b": [
+      {
+        "text": "بر لب افتاده زبان سگم و تشنه‌لب\nآرزومند نمی از بحر احسان توام",
+        "title": "Tercüme",
+        "translation": "Dilim dışarı sarkmış, susuz bir köpeğim.\nİhsan denizinden bir çiy damlası dilerim.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "23": [
+      {
+        "text": "ولو نظر الندمان ختم انائها لأسكرهم من دونها ذلك الختم",
+        "title": "Tercüme",
+        "translation": "Şarap meclisindekiler kabın mührüne bir baksalar,\no mühür onları şarabı içmeden de sarhoş ederdi.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "35-b": [
+      {
+        "text": "با خودی کفر، بی‌خودی دین است",
+        "title": "Tercüme",
+        "translation": "Benliğe tutunmak küfür, benlikten geçmek dindir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "دائم همه جا با همه کس در همه کار\nمیدان نهان گوشهٔ چشم جانب یار\nاز درون شو آشنا و ز بیرون بیگانه‌وش\nاینچنین زیبا روش کم می‌بود اندر جهان",
+        "title": "Tercüme",
+        "translation": "Her vakit, her yerde, herkesle, her işte\ngöz ucun gizlice yâre dönük olsun.\nİçten âşinâ ol, dışarıdan yabancı görün.\nBöylesi güzel bir yol dünyada ender bulunur.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "37": [
+      {
+        "text": "ازان افیون که ساقی در می افتاد\nحریفان را نه سر ماند و نه دستار",
+        "title": "Tercüme",
+        "translation": "Sâkînin şaraba kattığı o afyon yüzünden\nmeclistekilerin ne başı kaldı ne sarığı.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-110": [
+      {
+        "text": "همچو نابینا مبر هر سوی دست\nبا تو در زیر گلیم است هر چه هست",
+        "title": "Tercüme",
+        "translation": "Kör gibi her yana el uzatma. Aradığın ne varsa kilimin altında, senin yanındadır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "از درون شو آشنا و از برون بیگانه‌وش",
+        "title": "Tercüme",
+        "translation": "İçinden dost ol, dışından yabancı gibi görün. Böylesine güzel bir yol dünyada az bulunur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "این چنین زیبا روش کم می‌بود اندر جهان",
+        "title": "Tercüme",
+        "translation": "İçinden dost ol, dışından yabancı gibi görün. Böylesine güzel bir yol dünyada az bulunur.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-55": [
+      {
+        "text": "وجود الحق مع فقدانك",
+        "title": "Tercüme",
+        "translation": "Senin kendinden geçişinle birlikte Hakk’ın varlığını bulman."
+      }
+    ],
+    "14-b": [
+      {
+        "text": "بسم الله الرحمن الرحيم",
+        "title": "Tercüme",
+        "translation": "Bu âciz kuldan, dostlarının örnek aldığı filan kişiye. Allah onu, adını lekeleyecek ve itibarını zedeleyecek işlerden korusun.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "من العبد الذليل إلى قدوة أحبابه فلان عصمه الله عما وصمه وصانه عما شانه.",
+        "title": "Tercüme",
+        "translation": "Doğru yolu gösteren ve örnek alınan nice kişi, nankörlüğü, nimetlerle meşgul olurken onları vereni unutmak diye tarif etmiştir. Tarikatımızın büyükleri, kendi varlığından fânî olmamış birine râbıta etmenin, bu yola giren kişiye fenâ hâlini kazandırmayacağını ve onu tehlikeye sürükleyebileceğini açıkça belirtmişlerdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "أما بعد، فقد قال كثير من نجوم الاهتداء ومصابيح الاقتداء بأن الكفران هو نسيان المنعم بسبب الاشتغال بنعمه. وصرح محققوا طريقتنا بأن رابطة من لم يفن عن وجوده لا تورث الفناء للسالك بل قد تورطه المهالك.",
+        "title": "Tercüme",
+        "translation": "Doğru yolu gösteren ve örnek alınan nice kişi, nankörlüğü, nimetlerle meşgul olurken onları vereni unutmak diye tarif etmiştir. Tarikatımızın büyükleri, kendi varlığından fânî olmamış birine râbıta etmenin, bu yola giren kişiye fenâ hâlini kazandırmayacağını ve onu tehlikeye sürükleyebileceğini açıkça belirtmişlerdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "وأنتم ما كان المأمول منكم أن تقطعوا عنا السلام والكلام، بل كمال المروءة والوفاء كان مقتضياً أن تواجهونا أحياناً بأنفسكم وإلا فتراجعونا بالنقير والقطمير وتذكرونا بالتحرير مع السفير.",
+        "title": "Tercüme",
+        "translation": "Selamı sabahı keseceğinizi beklemezdik. Mertliğin ve vefanın gereği, ara sıra gelip bizimle yüz yüze görüşmenizdi. Gelemezseniz en küçük meselede bile bize başvurmanız, bir haberciyle mektup gönderip kendinizi hatırlatmanızdı.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ومن خدامنا من هو أبعد مشقة منكم وأقدم صحبة وأكثر خدمة لا تحرك بدون إشارتنا. ولا تقس هذه الطريقة بخزعبلات متشيخي العصر وترهات أرباب الخدع والمكر.",
+        "title": "Tercüme",
+        "translation": "Çevremizde sizden daha çok zahmete katlanan, sohbetimize daha eskiden beri gelen ve daha çok hizmet eden kimseler var. Onlar işaretimiz olmadan harekete geçmezler. Bu tarikatı, zamanımızda şeyhlik taslayanların uydurmalarıyla ve hilekârların boş sözleriyle bir tutmayın.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "فالشيخ المحقق واسطة بين المريد وربه والإعراض عنه إعراض عنه. فلا تعلموا رابطة صورتكم لأحد ولو ظهرت له فإنه من تلبيس إبليس.",
+        "title": "Tercüme",
+        "translation": "Hakikate ermiş şeyh, müridiyle Rabbi arasında bir aracıdır. Şeyhten yüz çevirmek, Rabbinden yüz çevirmektir. Sûretiniz birine görünse bile ona kendi sûretinize râbıta etmeyi öğretmeyin. Bu, İblis’in aldatmasıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ولا تستخلفوا أحداً إلا بأمري فضلاً عن مزاحمتهم لخلفاء الأطراف من نحو أرزنجان وبدليس",
+        "title": "Tercüme",
+        "translation": "Emrim olmadan kimseyi halife tayin etmeyin. Hele tayin ettiğiniz kimselerin Erzincan ve Bitlis gibi yerlerdeki halifelerle çekişmelerine yol açmayın.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ولئن تماديتم في التغافل الذي تستعملونه",
+        "title": "Tercüme",
+        "translation": "Böyle görmezden gelmeye devam ederseniz sizden büsbütün yüz çeviririz. Bir dalın dikenlerini elle sıyırmak bile bunun yanında kolay kalır. Önceden uyaran, üzerine düşeni yapmış olur. Son sözümüz selamdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-94": [
+      {
+        "text": "ایمان حقيقی - از فنا و بقا رفتن وعين وحدت شدن",
+        "title": "Istılah notu",
+        "translation": "Hakikî iman, fenâ ve bekā mertebelerini aşarak birliğin kendisi olmaktır."
+      },
+      {
+        "text": "اخلاص - آن که ازغير حق مبراباشد ودرسخن قطع نظر از خلق کند",
+        "title": "Istılah notu",
+        "translation": "İhlâs, gönlü Hak’tan başkasına bağlamamak ve konuşurken insanların beğenisini gözetmemektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "- آن که ازغير حق مبراباشد ودرسخن قطع نظر از خلق کند",
+        "title": "Istılah notu",
+        "translation": "İhlâs, gönlü Hak’tan başkasına bağlamamak ve konuşurken insanların beğenisini gözetmemektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ایمان مرتبه عالم را بفنا کویتد ابر و حجاب ربوبیت و عبودیت وهمم اشاوت بقاب قوسين استه",
+        "title": "Istılah notu",
+        "translation": "İman burada âlemin fâniliği, kullukla Rablik arasındaki perde ve kābe kavseyn makamıyla açıklanır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مرتبهٔ عالم را بفنا کویتد ابر و حجاب ربوبیت و عبودیت وهمم اشاوت بقاب قوسين استه",
+        "title": "Istılah notu",
+        "translation": "İman burada âlemin fâniliği, kullukla Rablik arasındaki perde ve kābe kavseyn makamıyla açıklanır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "اعيان صور علميه راكويند",
+        "title": "Istılah notu",
+        "translation": "A‘yân, ilimdeki sûretlerdir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "صور علميه راكويند",
+        "title": "Istılah notu",
+        "translation": "A‘yân, ilimdeki sûretlerdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "بقا آن كه بعداز فنا باقی ماندور هنمان کند وجود يافتن ذات خوه بدات خود",
+        "title": "Istılah notu",
+        "translation": "Bekā, fenâdan sonra bâki kalmaktır. Rehberlik anlamında da kullanılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "بقا آن كه بعداز فنا",
+        "title": "Istılah notu",
+        "translation": "Bekā, fenâdan sonra bâki kalmaktır. Rehberlik anlamında da kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ماندور هنمان کند وجود يافتن ذات خوه بدات خود",
+        "title": "Istılah notu",
+        "translation": "Bekā, fenâdan sonra bâki kalmaktır. Rehberlik anlamında da kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "بوسه تلذه روح است بی جسم ودوام مراقیه و انیز کویند پیر خرابات مرشد کامل که افعال وصفات سیئه را محو و افعال وصفات الهيه را گرداند. بیاله کنایت از ادراك وعرفان و کنایت از هر ذره ذرات است قکوبن نودونه مرتبه دار دوعدم مرتجه تکوین است مراد از تمکین زوال بشریت است که آن رافقر و فنا کویند",
+        "title": "Istılah notu",
+        "translation": "Bûse, ruhun beden aracılığı olmadan aldığı hazdır. Sürekli murakabeyi de anlatır. Pîr-i harâbât, müridin kötü huylarını dönüştüren kâmil mürşiddir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "تلذه روح است بی جسم ودوام مراقیه و انیز کویند پیر خرابات مرشد کامل که افعال وصفات سیئه را محو و افعال وصفات الهيه را گرداند. بیاله  کنایت از ادراك وعرفان و کنایت از هر ذرهٔ ذرات است قکوبن نودونه مرتبه دار دوعدم مرتجهٔ تکوین است مراد از تمکین زوال بشریت است که آن رافقر و فنا کویند",
+        "title": "Istılah notu",
+        "translation": "Bûse, ruhun beden aracılığı olmadan aldığı hazdır. Sürekli murakabeyi de anlatır. Pîr-i harâbât, müridin kötü huylarını dönüştüren kâmil mürşiddir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "توحید تخدص دل وتجريد اورا ز آ كاهى بغير حق تعالى",
+        "title": "Istılah notu",
+        "translation": "Tevhid, kalbi Hak’tan başka her türlü meşguliyetten arındırmaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "تخدص دل وتجريد اورا ز آ كاهى بغير حق تعالى",
+        "title": "Istılah notu",
+        "translation": "Tevhid, kalbi Hak’tan başka her türlü meşguliyetten arındırmaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "تفرقه يعق ديدن خلق بدون حق يعنى براكندکی دل بسبب تعلق باهور عتعدده یجلی شهودی ظهور موجودات عین ظهور حق است",
+        "title": "Istılah notu",
+        "translation": "Tefrika, yaratılmışları Hak’tan ayrı görmek ve gönlün başka şeylerle dağılmasıdır. Şühûdî tecellîde varlıkların görünüşü Hakk’ın zuhuru olarak görülür.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "يعق ديدن خلق بدون حق يعنى براكندکیٔ دل بسبب تعلق باهور عتعدده یجلیٔ شهودی ظهور موجودات عین ظهور حق است",
+        "title": "Istılah notu",
+        "translation": "Tefrika, yaratılmışları Hak’tan ayrı görmek ve gönlün başka şeylerle dağılmasıdır. Şühûdî tecellîde varlıkların görünüşü Hakk’ın zuhuru olarak görülür.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-95": [
+      {
+        "text": "ترسا مرشد کامل که توجه جمیع موجودات باوست خواه بطبع خواه یاواده ترسا بچه بچه کامل باشدکه دز ارادت معنوی بکامل دیکر محتاج باشد و نجرد و انقطاع بوده باشد و آن کامل بکامل دیکر بطن بعد بطن كه طريق اوليا است تاسلسله حضرت وسالتيناه صلی الله علیه وسلم ببرند وعلم و درايت باین طراق میمر نمیشود",
+        "title": "Istılah notu",
+        "translation": "Tersâ, varlıkların isteyerek veya tabiatları gereği yöneldiği kâmil mürşiddir. Tersâ-beççe, başka bir kâmilin terbiyesine muhtaç olan kişidir. Bu bağ silsile yoluyla Peygamber’e ulaşır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ترسا مرشد کامل که توجه جمیع موجودات باوست خواه بطبع خواه یاواده",
+        "title": "Istılah notu",
+        "translation": "Tersâ, varlıkların isteyerek veya tabiatları gereği yöneldiği kâmil mürşiddir. Tersâ-beççe, başka bir kâmilin terbiyesine muhtaç olan kişidir. Bu bağ silsile yoluyla Peygamber’e ulaşır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "بچه   بچه کامل باشدکه دز ارادت معنوی بکامل دیکر محتاج باشد و نجرد و انقطاع بوده باشد و آن کامل بکامل دیکر بطن بعد بطن كه طريق اوليا است تاسلسلهٔ حضرت وسالتيناه",
+        "title": "Istılah notu",
+        "translation": "Tersâ, varlıkların isteyerek veya tabiatları gereği yöneldiği kâmil mürşiddir. Tersâ-beççe, başka bir kâmilin terbiyesine muhtaç olan kişidir. Bu bağ silsile yoluyla Peygamber’e ulaşır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ببرند وعلم و درايت باین طراق میمر نمیشود",
+        "title": "Istılah notu",
+        "translation": "Tersâ, varlıkların isteyerek veya tabiatları gereği yöneldiği kâmil mürşiddir. Tersâ-beççe, başka bir kâmilin terbiyesine muhtaç olan kişidir. Bu bağ silsile yoluyla Peygamber’e ulaşır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "جمع. شهود حق ب خلق",
+        "title": "Istılah notu",
+        "translation": "Cem‘, halkı aradan çıkarıp Hakk’ı müşahede etmektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": ". شهود حق ب خلق",
+        "title": "Istılah notu",
+        "translation": "Cem‘, halkı aradan çıkarıp Hakk’ı müşahede etmektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "جمع الجمع شهود خلق قاتم حق",
+        "title": "Istılah notu",
+        "translation": "Cem‘ü’l-cem‘, yaratılmışların Hak ile var olduğunu müşahede etmektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "شهود خلق قاتم حق",
+        "title": "Istılah notu",
+        "translation": "Cem‘ü’l-cem‘, yaratılmışların Hak ile var olduğunu müşahede etmektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "جلال حجاب حق است از نظائر ونیز صفت قهاری مراد دارند جمال: تتجلی حق است بوجه حق يرای حق",
+        "title": "Istılah notu",
+        "translation": "Celâl, Hakk’ın benzerlikten münezzeh oluşunu ve kahır sıfatını anlatır. Cemâl ise Hakk’ın kendi zâtına tecellîsidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "حجاب حق است از نظائر ونیز صفت قهاری مراد دارند جمال: تتجلی حق است بوجه حق يرای حق",
+        "title": "Istılah notu",
+        "translation": "Celâl, Hakk’ın benzerlikten münezzeh oluşunu ve kahır sıfatını anlatır. Cemâl ise Hakk’ın kendi zâtına tecellîsidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "جمعیت آنکه همه از همه بمشاهده واحد بر دازی حق که ازوجود غافل شوی بدانکه وجود نو فرقه نفس توست بوففس سه هستند يكی اماره که طبيعت مائل بشهوت سفلی بماند دوم لوامه يعتی از غفلت پرهيز کرده بسوی حکمت کراید سوم مطمثنه که از اخلاق ردیه یاك کرده ودریاد اوتعالی آسوده شود",
+        "title": "Istılah notu",
+        "translation": "Cem‘iyyet, bütün dikkati bir olan Hakk’a verip kendi varlığını unutmaktır. Nefsin kötülüğe yönelen, kendini kınayan ve huzura eren hâlleri de anlatılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آنکه همه از همه بمشاهدهٔ واحد بر دازی حق که ازوجود غافل شوی بدانکه وجود نو فرقهٔ نفس توست بوففس سه هستند يكی اماره که طبيعت مائل بشهوت سفلی بماند دوم لوامه يعتی از غفلت پرهيز کرده بسوی حکمت کراید سوم مطمثنه که از اخلاق ردیه یاك کرده ودریاد اوتعالی آسوده شود",
+        "title": "Istılah notu",
+        "translation": "Cem‘iyyet, bütün dikkati bir olan Hakk’a verip kendi varlığını unutmaktır. Nefsin kötülüğe yönelen, kendini kınayan ve huzura eren hâlleri de anlatılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "چشم اشارت بشهودحق ججزا عياثرا وجود مطلق غير مقید بهچ قيد «.ا عال آفکه از حالت بحالت ووند خظ مقام امفی در مواهب وهاب کاه ترقی کند وکاه تتزل و ماتند سيف قاطع کفتند زیراکه رفته باز نیاید وفر وماندرا اعتبار نشابد. پس وقترا صاید باید بودکه دیر ثه يابد",
+        "title": "Istılah notu",
+        "translation": "Çeşm, eşyayı aradan çıkarıp Hakk’ı görmeye işaret eder. Hak, hiçbir kayıtla sınırlanmayan varlıktır. Geçip giden hâlin kıymetini bilmek gerekir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اشارت بشهودحق ججزا عياثرا وجود مطلق غير مقید بهچ قيد «.ا عال آفکه از حالت بحالت ووند خظ مقام امفی در مواهب وهاب کاه ترقی کند وکاه تتزل و ماتند سيف قاطع کفتند زیراکه رفته باز نیاید وفر وماندرا اعتبار نشابد. پس وقترا صاید باید بودکه دیر ثه يابد",
+        "title": "Istılah notu",
+        "translation": "Çeşm, eşyayı aradan çıkarıp Hakk’ı görmeye işaret eder. Hak, hiçbir kayıtla sınırlanmayan varlıktır. Geçip giden hâlin kıymetini bilmek gerekir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-96": [
+      {
+        "text": "حجاب صفت ذميمه",
+        "title": "Istılah notu",
+        "translation": "Hicâb, insanı Hak’tan perdeleyen kötü huydur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "صفت ذميمه",
+        "title": "Istılah notu",
+        "translation": "Hicâb, insanı Hak’tan perdeleyen kötü huydur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "خال مراد از لفظ باشدكه مبدا منتهاى كثرت است",
+        "title": "Istılah notu",
+        "translation": "Farsçada ben anlamındaki hâl, çokluğun başlangıç ve bitiş noktasına işaret eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مراد از لفظ باشدكه مبدا منتهاى كثرت است",
+        "title": "Istılah notu",
+        "translation": "Farsçada ben anlamındaki hâl, çokluğun başlangıç ve bitiş noktasına işaret eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": ". خر ابات عبارت از آن که سالك بسبب تجلی قهاری محو وفانی کردد وکاء مراد از آستانه پیرباشد",
+        "title": "Istılah notu",
+        "translation": "Harâbât, kahır tecellîsiyle sâlikin benliğinden geçişini anlatır. Mürşidin eşiği için de kullanılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "عبارت از آن که سالك بسبب تجلیٔ قهاری محو وفانی کردد وکاء مراد از آستانهٔ پیرباشد",
+        "title": "Istılah notu",
+        "translation": "Harâbât, kahır tecellîsiyle sâlikin benliğinden geçişini anlatır. Mürşidin eşiği için de kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "خمار مقام تکوین باشد",
+        "title": "Istılah notu",
+        "translation": "Humâr burada tekvin makamını ifade eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مقام تکوین باشد",
+        "title": "Istılah notu",
+        "translation": "Humâr burada tekvin makamını ifade eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "خط اشارت بحقيقت محمدی وكاه مراد ازعالم ارواح نیز باشد",
+        "title": "Istılah notu",
+        "translation": "Hat, hakîkat-i Muhammediyye’ye, bazen de ruhlar âlemine işaret eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اشارت بحقيقت محمدی وكاه مراد ازعالم ارواح نیز باشد",
+        "title": "Istılah notu",
+        "translation": "Hat, hakîkat-i Muhammediyye’ye, bazen de ruhlar âlemine işaret eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "دهان سرخفی ذوق لذت عشق وشوق اوعاشق را ازحق محیجوب شدن روح مكرم جبريل عليه السلام است ز يك رند آن که شراب نيستى می فروشند ونقدهستی سالك می‌ستاند روىيعنى كشف انوار ايمان وعرفان. رسم وعادت هر عبادت که بی آخلاص بود اشارت از تتحلی جلال ومشكلات طريقت است",
+        "title": "Istılah notu",
+        "translation": "Dehân, aşk ve şevkin gizli zevkini anlatır. Riyâ Hak’tan perdelenmek, rûh-ı mükerrem Cebrâil, resim ve âdet ise ihlâstan uzak ibadettir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "سرخفی ذوق لذت عشق وشوق اوعاشق را ازحق محیجوب شدن روح مكرم جبريل",
+        "title": "Istılah notu",
+        "translation": "Dehân, aşk ve şevkin gizli zevkini anlatır. Riyâ Hak’tan perdelenmek, rûh-ı mükerrem Cebrâil, resim ve âdet ise ihlâstan uzak ibadettir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "است ز يك رند آن که شراب نيستى می فروشند ونقدهستیٔ سالك می‌ستاند روىيعنى كشف انوار ايمان وعرفان. رسم وعادت هر عبادت که بی آخلاص بود اشارت از تتحلیٔ جلال ومشكلات طريقت است",
+        "title": "Istılah notu",
+        "translation": "Dehân, aşk ve şevkin gizli zevkini anlatır. Riyâ Hak’tan perdelenmek, rûh-ı mükerrem Cebrâil, resim ve âdet ise ihlâstan uzak ibadettir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ساقی پیر کامل",
+        "title": "Istılah notu",
+        "translation": "Sâkî, kâmil mürşidi temsil eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "پیر کامل",
+        "title": "Istılah notu",
+        "translation": "Sâkî, kâmil mürşidi temsil eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "سالك آن که درسلوك ازقید بر اطلاق رود یعفی از ممکن بواجب پردازد",
+        "title": "Istılah notu",
+        "translation": "Sâlik, yol alırken kayıtlardan sıyrılıp mümkün varlıklardan varlığı zorunlu olan Hakk’a yönelir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آن که درسلوك ازقید بر اطلاق رود یعفی از ممکن بواجب پردازد",
+        "title": "Istılah notu",
+        "translation": "Sâlik, yol alırken kayıtlardan sıyrılıp mümkün varlıklardan varlığı zorunlu olan Hakk’a yönelir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "صكر مقام جبروت ودهشت درمشاهده حق شاهدحق راكويند ياعتبار ظهور آنکه کامل در شریعت و طالب فان در طلب مولا باشد",
+        "title": "Istılah notu",
+        "translation": "Sekr, Hakk’ı müşahede ederken yaşanan hayret ve heybet hâlidir. Şâhid, zuhuru bakımından Hakk’a işaret eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مقام جبروت ودهشت درمشاهدهٔ حق شاهدحق راكويند ياعتبار ظهور آنکه کامل در شریعت و طالب فان در طلب مولا باشد",
+        "title": "Istılah notu",
+        "translation": "Sekr, Hakk’ı müşahede ederken yaşanan hayret ve heybet hâlidir. Şâhid, zuhuru bakımından Hakk’a işaret eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-97": [
+      {
+        "text": "شراب عشق محبت مفرط شمع پرتو انوار الهى صوفیآن كه ازخود رفته محو (تخلقوا باخلاق الله) كر دیده باشد وازغير خدا خودرانكاه دارد وكوبند",
+        "title": "Istılah notu",
+        "translation": "Şarap, aşk ve taşkın sevgiyi, mum ise ilâhî nurların parıltısını anlatır. Sûfî, kendinden geçerek gönlünü Allah’tan başkasından korur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "عشق محبت مفرط شمع پرتو انوار الهى صوفیآن كه ازخود رفته محو (تخلقوا باخلاق الله) كر دیده باشد وازغير خدا خودرانكاه دارد وكوبند",
+        "title": "Istılah notu",
+        "translation": "Şarap, aşk ve taşkın sevgiyi, mum ise ilâhî nurların parıltısını anlatır. Sûfî, kendinden geçerek gönlünü Allah’tan başkasından korur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "صوفی آن باشد که نه باشد یعنی درییر خودورسول الله صلی الله عليه وسلم محو كرديده باشدمانند ووشناتی صتاره نسبت بضیای شمح",
+        "title": "Istılah notu",
+        "translation": "Sûfînin kendi varlığından geçişi, yıldızların güneş ışığında görünmez oluşuna benzetilir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آن باشد که نه باشد یعنی درییر خودورسول الله",
+        "title": "Istılah notu",
+        "translation": "Sûfînin kendi varlığından geçişi, yıldızların güneş ışığında görünmez oluşuna benzetilir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "محو كرديده باشدمانند ووشناتی صتاره نسبت بضیای شمح",
+        "title": "Istılah notu",
+        "translation": "Sûfînin kendi varlığından geçişi, yıldızların güneş ışığında görünmez oluşuna benzetilir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "عشق ذات حق را كوبند در اصطلاح متاخرين صوفيه آثرا عالم احديت وعالم لاهوت حوانند",
+        "title": "Istılah notu",
+        "translation": "Aşk, Hakk’ın zâtına işaret eder. Sonraki sûfîler bu sözü ehadiyyet ve lâhût âlemi için de kullanırlar.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ذات حق را كوبند در اصطلاح متاخرين صوفيه آثرا عالم احديت وعالم لاهوت حوانند",
+        "title": "Istılah notu",
+        "translation": "Aşk, Hakk’ın zâtına işaret eder. Sonraki sûfîler bu sözü ehadiyyet ve lâhût âlemi için de kullanırlar.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "عاشق اسمارا نامند ومرسية واحديت وعالم ماصوا وعلم صعانى وغيره كويند عقل کل کاه نراد بجبریل و کاه عرض وکاه ام الكتاب وکاه قسم باشد عالم مثال بالاثر اذ عالم شهادت وفراتر از عالم ارواح وعالم. شهادت سايه عالم مثال اصت",
+        "title": "Istılah notu",
+        "translation": "Âşık, ilâhî isimlere ve vâhidiyyet mertebesine işaret eder. Misal âlemi, görünen âlem ile ruhlar âlemi arasında yer alır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اسمارا نامند ومرسيةٔ واحديت وعالم ماصوا وعلم صعانى وغيره كويند عقل کل    کاه نراد بجبریل و کاه عرض وکاه ام الكتاب وکاه قسم باشد عالم مثال  بالاثر اذ عالم شهادت وفراتر از عالم ارواح وعالم. شهادت سايهٔ عالم مثال اصت",
+        "title": "Istılah notu",
+        "translation": "Âşık, ilâhî isimlere ve vâhidiyyet mertebesine işaret eder. Misal âlemi, görünen âlem ile ruhlar âlemi arasında yer alır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "عدم عباوقث ازحوو علميه اصت",
+        "title": "Istılah notu",
+        "translation": "Adem, burada ilimdeki sûretler bakımından ele alınır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "عباوقث ازحوو علميه اصت",
+        "title": "Istılah notu",
+        "translation": "Adem, burada ilimdeki sûretler bakımından ele alınır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "عشوه نجلی جمال",
+        "title": "Istılah notu",
+        "translation": "İşve, cemâlin tecellîsidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "نجلی جمال",
+        "title": "Istılah notu",
+        "translation": "İşve, cemâlin tecellîsidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "عشرت لذت كه سالك باحق تعالى دريابد درحال",
+        "title": "Istılah notu",
+        "translation": "İşret, sâlikin Hak ile beraberlik hâlinde duyduğu zevktir."
+      },
+      {
+        "text": "عارف مشاهد صفات واسماء الهى را كويند يعفى از خودرسته محو (تخلقوا باخلاق الله) كرديده باشد",
+        "title": "Istılah notu",
+        "translation": "Ârif, ilâhî isim ve sıfatları müşahede eden, ilâhî ahlâkla ahlâklanıp benliğinden geçen kişidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مشاهد صفات واسماء الهى را كويند يعفى از خودرسته محو (تخلقوا باخلاق الله) كرديده باشد",
+        "title": "Istılah notu",
+        "translation": "Ârif, ilâhî isim ve sıfatları müşahede eden, ilâhî ahlâkla ahlâklanıp benliğinden geçen kişidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "علم مطلع ذات صفات واسماى النهى را كويند",
+        "title": "Istılah notu",
+        "translation": "İlim, ilâhî zâtın, sıfatların ve isimlerin açığa çıktığı yerdir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مطلع ذات صفات واسماى النهى را كويند",
+        "title": "Istılah notu",
+        "translation": "İlim, ilâhî zâtın, sıfatların ve isimlerin açığa çıktığı yerdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-98": [
+      {
+        "text": "غيب غائب شدن ازخويش وظهور حضور عمزه عبارت از خوف ورجا باشد فيض اقدس فيض حق تعالى است بواسطة روح اعظم فیض مقدس يعفی تجلیات اسماکه موجب است ظهور خیر را که تقاضا کرده است استعداد خارج وجود عباوت است از زائل شدن تفرقه وتميز ميان قدم وحدوث که از يس محويت در فاعل حقيقت سالك درميان تماند",
+        "title": "Istılah notu",
+        "translation": "Gayb, insanın kendini unutup huzura ermesidir. Gamze korku ve ümidi, feyz-i akdes en yüce ruh vasıtasıyla gelen feyzi, feyz-i mukaddes ise hayrı ortaya çıkaran isim tecellîlerini anlatır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "غائب شدن ازخويش وظهور حضور عمزه عبارت از خوف ورجا باشد فيض اقدس      فيض حق تعالى است بواسطةٔ روح اعظم فیض مقدس يعفی تجلیات اسماکه موجب است ظهور خیر را که تقاضا کرده است استعداد خارج وجود عباوت است از زائل شدن تفرقه وتميز ميان قدم وحدوث که از يس محويت در فاعل حقيقت سالك درميان تماند",
+        "title": "Istılah notu",
+        "translation": "Gayb, insanın kendini unutup huzura ermesidir. Gamze korku ve ümidi, feyz-i akdes en yüce ruh vasıtasıyla gelen feyzi, feyz-i mukaddes ise hayrı ortaya çıkaran isim tecellîlerini anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "فراق غيبت وا كويند از مقام وحدت",
+        "title": "Istılah notu",
+        "translation": "Firâk, birlik makamından uzak kalmaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "غيبت وا كويند از مقام وحدت",
+        "title": "Istılah notu",
+        "translation": "Firâk, birlik makamından uzak kalmaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "فقر عبارت از فنا فی الله است فقير آنست که اورا بهیچ چیز احقیاج نماند مکر بخدای عز و حيل قربوفای عهد است میان حق وبنده يعتى تبعيت شریعت وطریقت وحقیقت نکاه دارد",
+        "title": "Istılah notu",
+        "translation": "Fakr, Allah’ta fâni olmaktır. Fakir yalnız Allah’a muhtaçtır. Kurb, kulun Hakk’a verdiği sözü tutmasıyla açıklanır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "فقر عبارت از فنا فی الله است",
+        "title": "Istılah notu",
+        "translation": "Fakr, Allah’ta fâni olmaktır. Fakir yalnız Allah’a muhtaçtır. Kurb, kulun Hakk’a verdiği sözü tutmasıyla açıklanır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "آنست که اورا بهیچ چیز احقیاج نماند مکر بخدای عز و حيل قربوفای عهد است میان حق وبنده يعتى تبعيت شریعت وطریقت وحقیقت نکاه دارد",
+        "title": "Istılah notu",
+        "translation": "Fakr, Allah’ta fâni olmaktır. Fakir yalnız Allah’a muhtaçtır. Kurb, kulun Hakk’a verdiği sözü tutmasıyla açıklanır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "قرب نوافل ا نست كه سالك فاعل ومدرك باشد وحق تعالى الهوى قرب فرائض حق تعالى فاعل باشد",
+        "title": "Istılah notu",
+        "translation": "Nâfilelerle yakınlıkta sâlik fiili işler ve idrak eder. Farzlarla yakınlıkta ise fiilin sahibi Hak’tır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "قرب نوافل ا نست كه سالك فاعل ومدرك باشد وحق تعالى الهوى",
+        "title": "Istılah notu",
+        "translation": "Nâfilelerle yakınlıkta sâlik fiili işler ve idrak eder. Farzlarla yakınlıkta ise fiilin sahibi Hak’tır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "فرائض حق تعالى فاعل باشد",
+        "title": "Istılah notu",
+        "translation": "Nâfilelerle yakınlıkta sâlik fiili işler ve idrak eder. Farzlarla yakınlıkta ise fiilin sahibi Hak’tır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "قهر عبارت از محبت که باصل خودبود",
+        "title": "Istılah notu",
+        "translation": "Kahr, kişinin kendi aslına duyduğu sevgiyi anlatır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "عبارت از محبت که باصل خودبود",
+        "title": "Istılah notu",
+        "translation": "Kahr, kişinin kendi aslına duyduğu sevgiyi anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "قلندر. آنکه تجرید و تفرید باکمال دارد عبارت است از امتداد الهى که برزخ وجوب امكان است",
+        "title": "Istılah notu",
+        "translation": "Kalender, gönlünü bütün bağlardan sıyırıp yalnız Hakk’a yönelmiş kişidir. Kadd, zorunlu ve mümkün varlık arasındaki geçişi ifade eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": ". آنکه تجرید و تفرید باکمال دارد عبارت است از امتداد الهى که برزخ وجوب امكان است",
+        "title": "Istılah notu",
+        "translation": "Kalender, gönlünü bütün bağlardan sıyırıp yalnız Hakk’a yönelmiş kişidir. Kadd, zorunlu ve mümkün varlık arasındaki geçişi ifade eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-99": [
+      {
+        "text": "كفر کنایت از عقل وخدمت وطاعت محبوب حقيقی",
+        "title": "Istılah notu",
+        "translation": "Küfür kelimesi burada remiz olarak kullanılır. Akıl, hizmet ve gerçek sevgiliye itaatle ilişkilendirilir."
+      },
+      {
+        "text": "لطيفة انسان دل را كويند بالفتح عاشقاتزا درقیض وبسط نوازش فرموديد المب بالضم عقل بود منور بنور قدس خداوتدی لطف هواققت معشوق عاشق را",
+        "title": "Istılah notu",
+        "translation": "İnsanın latifesi gönüldür. Leb, gönül darlığında ve ferahlığında âşığa gösterilen şefkati, lübb ilâhî nurla aydınlanmış aklı, lütuf ise sevgilinin âşığa uyumunu anlatır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لطيفةٔ انسان دل را كويند بالفتح عاشقاتزا درقیض وبسط نوازش فرموديد المب بالضم عقل بود منور بنور قدس خداوتدی",
+        "title": "Istılah notu",
+        "translation": "İnsanın latifesi gönüldür. Leb, gönül darlığında ve ferahlığında âşığa gösterilen şefkati, lübb ilâhî nurla aydınlanmış aklı, lütuf ise sevgilinin âşığa uyumunu anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "هواققت معشوق عاشق را",
+        "title": "Istılah notu",
+        "translation": "İnsanın latifesi gönüldür. Leb, gönül darlığında ve ferahlığında âşığa gösterilen şefkati, lübb ilâhî nurla aydınlanmış aklı, lütuf ise sevgilinin âşığa uyumunu anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "معشوق صقات حق باشد و ان عالم جبروت و وحدت وتعين اول وغير است",
+        "title": "Istılah notu",
+        "translation": "Ma‘şûk, Hakk’ın sıfatlarına işaret eder. Ceberût âlemi, vahdet ve ilk taayyün de bu bağlamda anılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "صقات حق باشد و ان عالم جبروت و وحدت وتعين اول وغير است",
+        "title": "Istılah notu",
+        "translation": "Ma‘şûk, Hakk’ın sıfatlarına işaret eder. Ceberût âlemi, vahdet ve ilk taayyün de bu bağlamda anılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "موحد آتکه از دروی رسته باشد",
+        "title": "Istılah notu",
+        "translation": "Muvahhid, ikilikten kurtulan kişidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آتکه از دروی رستّه باشد",
+        "title": "Istılah notu",
+        "translation": "Muvahhid, ikilikten kurtulan kişidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "مبدأ اسماء كلئ كونيست معاد اسماء كلئ الهى كه آمدن سالك ازاسماء كلئ كون بودکه مبدا اوست ورجوع او ازره الهى باشد مجمحد مظهر تجلی راكويند استانة پيررا نيز دويند",
+        "title": "Istılah notu",
+        "translation": "Mebde’ sâlikin geldiği başlangıcı, meâd ise ilâhî isimlere dönüşünü ifade eder. Tecellînin göründüğü yer için mürşidin eşiği benzetmesi de kullanılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "مبدأ اسماء كلئ كونيست",
+        "title": "Istılah notu",
+        "translation": "Mebde’ sâlikin geldiği başlangıcı, meâd ise ilâhî isimlere dönüşünü ifade eder. Tecellînin göründüğü yer için mürşidin eşiği benzetmesi de kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "اسماء كلئ الهى كه آمدن سالك ازاسماء كلئ كون بودکه مبدا اوست ورجوع او ازره الهى باشد مجمحد مظهر تجلی راكويند استانة پيررا نيز دويند",
+        "title": "Istılah notu",
+        "translation": "Mebde’ sâlikin geldiği başlangıcı, meâd ise ilâhî isimlere dönüşünü ifade eder. Tecellînin göründüğü yer için mürşidin eşiği benzetmesi de kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "مكاشفه كاه اسرار ناسوت وجبروت و ملكوت ولاهوت اسمت مز كان حجاب سالك است وتقصير او در آن حجمال سرا وجهرا بحكم الهى ميل رجوع باصل خود باشعور وآكاهى مثل بتان بر حوعم طبيعی مسقی عبارت از چیز است که درهشاهده جمال معشوق رو د ل حيضانه خایقاه يير مرشداست",
+        "title": "Istılah notu",
+        "translation": "Mükâşefe, âlemlerin sırlarının açılmasıdır. Kirpik sâlikin perdesini, meyil aslına bilinçli dönüşünü, mestlik sevgilinin güzelliğini seyredişini, meyhâne mürşidin dergâhını anlatır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "كاه اسرار ناسوت وجبروت و ملكوت ولاهوت اسمت مز كان حجاب سالك است وتقصير او در آن حجمال سرا وجهراً بحكم الهى ميل رجوع باصل خود باشعور وآكاهى مثل بتان بر حوعم طبيعی مسقی عبارت از چیز است که درهشاهدهٔ جمال معشوق رو د ل حيضانٔه خایقاه يير مرشداست",
+        "title": "Istılah notu",
+        "translation": "Mükâşefe, âlemlerin sırlarının açılmasıdır. Kirpik sâlikin perdesini, meyil aslına bilinçli dönüşünü, mestlik sevgilinin güzelliğini seyredişini, meyhâne mürşidin dergâhını anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-100": [
+      {
+        "text": "مطرب نيز بير كامل ملامقیآنکه در کتم عبادب کوشد",
+        "title": "Istılah notu",
+        "translation": "Mutrib, kâmil mürşidi simgeler. Melâmetî, ibadetini gizlemeye çalışır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "نيز بير كامل ملامقیآنکه در کتم عبادب کوشد",
+        "title": "Istılah notu",
+        "translation": "Mutrib, kâmil mürşidi simgeler. Melâmetî, ibadetini gizlemeye çalışır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "مجذوب آنكه درشکر فنا باشد چون بمقام جمع الجمع نرسیده است اختلاط را نشاید قش کل لوح محفوظ وعرش رانیز کوپند",
+        "title": "Istılah notu",
+        "translation": "Meczûb, fenânın sarhoşluğu içinde olup henüz cem‘ü’l-cem‘ makamına ulaşmamıştır. Nakş-ı küll, levh-i mahfûz ve arş için kullanılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "آنكه درشکر فنا باشد چون بمقام جمع الجمع نرسیده است اختلاط را نشاید قش کل   لوح محفوظ وعرش رانیز کوپند",
+        "title": "Istılah notu",
+        "translation": "Meczûb, fenânın sarhoşluğu içinde olup henüz cem‘ü’l-cem‘ makamına ulaşmamıştır. Nakş-ı küll, levh-i mahfûz ve arş için kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ناز قوت دادن عاشق معشوق را",
+        "title": "Istılah notu",
+        "translation": "Nâz, âşığın sevgiliye kuvvet vermesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "قوت دادن عاشق معشوق را",
+        "title": "Istılah notu",
+        "translation": "Nâz, âşığın sevgiliye kuvvet vermesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ناقوس عبارت از انتباه که سوى توبه وانابه آود نقوش سماويه افلاك وكواكب واكوبند ننك وناموس آوازه نيك نامی خواستن وصلوحدت حقيقی كويندكه واسطه اصت میان ظهور شئون",
+        "title": "Istılah notu",
+        "translation": "Nâkus, kalbi tövbeye ve Allah’a dönüşe çağıran uyanıştır. Semavî nakışlar gökleri ve yıldızları, vasl hakikî birliği anlatır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "عبارت از انتباه که سوى توبه وانابه آود نقوش سماويه افلاك وكواكب واكوبند ننك وناموس آوازه نيك نامی خواستن وصلوحدت حقيقی كويندكه واسطه اصت میان ظهور شئون",
+        "title": "Istılah notu",
+        "translation": "Nâkus, kalbi tövbeye ve Allah’a dönüşe çağıran uyanıştır. Semavî nakışlar gökleri ve yıldızları, vasl hakikî birliği anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-101": [
+      {
+        "text": "الاتحاد شهود الوجود الحق الواحد المطلق",
+        "title": "Istılah notu",
+        "translation": "İttihad, bir ve mutlak olan Hakk’ın varlığını müşahede etmektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "شهود الوجود الحق الواحد المطلق",
+        "title": "Istılah notu",
+        "translation": "İttihad, bir ve mutlak olan Hakk’ın varlığını müşahede etmektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاتصال. ملاحظة العبد عينه متصلا بالوجود الاحدى بقطع النظر عن قيد وجوده بعينه واسقاط إضافته إليه",
+        "title": "Istılah notu",
+        "translation": "İttisal, kulun kendi varlığını kendine nispet etmeyi bırakıp onu bir olan Hakk’ın varlığıyla bağlantılı görmesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": ". ملاحظة العبد عينه متصلا بالوجود الاحدى بقطع النظر عن قيد وجوده بعينه واسقاط إضافته إليه",
+        "title": "Istılah notu",
+        "translation": "İttisal, kulun kendi varlığını kendine nispet etmeyi bırakıp onu bir olan Hakk’ın varlığıyla bağlantılı görmesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاحد اسم الذات باعتبار انتفاه تعددالصفات والاسماه والنسب والتعينات عنها الاحدية اعتبار الذات مع اسقاط الجميع احدية الجمع اعتبار الذات من عبده هى هی احصاء الاسماء الالبهيه هو التحقق بها فی الحضرة الواحدية بالفناه عن الرسوم الخلقیه-",
+        "title": "Istılah notu",
+        "translation": "Ehad, isim ve sıfatların çokluğu dikkate alınmaksızın ilâhî zâta verilen addır. Ehadiyyet, bütün kayıtlar kaldırılarak yalnız zâtın düşünülmesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الاحد اسم الذات باعتبار انتفاه تعددالصفات والاسماه والنسب والتعينات عنها الاحدية     اعتبار الذات مع اسقاط الجميع احدية الجمع  اعتبار الذات من عبده هى هی احصاء الاسماء الالبهيه هو التحقق بها فی الحضرة الواحدية بالفناه عن الرسوم الخلقیه-",
+        "title": "Istılah notu",
+        "translation": "Ehad, isim ve sıfatların çokluğu dikkate alınmaksızın ilâhî zâta verilen addır. Ehadiyyet, bütün kayıtlar kaldırılarak yalnız zâtın düşünülmesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاحوال المواهب الفائضة على العبد من ربه",
+        "title": "Istılah notu",
+        "translation": "Hâller, kulun Rabbinden gelen ihsanlardır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "المواهب الفائضة على العبد من ربه",
+        "title": "Istılah notu",
+        "translation": "Hâller, kulun Rabbinden gelen ihsanlardır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاحسان التحقق بالعبوديه على مشاهدة حضره الربوبية بغناء البصيرة",
+        "title": "Istılah notu",
+        "translation": "İhsan, kalp gözüyle Rabbin huzurunda olduğunu görerek kulluğun hakkını vermektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التحقق بالعبوديه على مشاهدة حضره الربوبية بغناء البصيرة",
+        "title": "Istılah notu",
+        "translation": "İhsan, kalp gözüyle Rabbin huzurunda olduğunu görerek kulluğun hakkını vermektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الارادة جمرة من نار المحبة فى القلب ار انك التوحيد الاسماء الذانيه",
+        "title": "Istılah notu",
+        "translation": "İrade, kalpteki sevgi ateşinden bir kordur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "جمرة من نار المحبة فى القلب ار انك التوحيد الاسماء الذانيه",
+        "title": "Istılah notu",
+        "translation": "İrade, kalpteki sevgi ateşinden bir kordur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاسم ليس هو الذات بل الذات المسمى الاسماء الذاتيه هی التی لاتتوقف وجودها على وجود الغير",
+        "title": "Istılah notu",
+        "translation": "İsim ile adlandırılan zât birbirinden ayrılır. Zâtî isimlerin varlığı başka bir şeyin varlığına bağlı değildir."
+      },
+      {
+        "text": "الاسم الاعظم هو الاسم الجامع لجميع الاسماء قيل هوالله",
+        "title": "Istılah notu",
+        "translation": "İsm-i a‘zam bütün ilâhî isimleri kendinde toplar. Bunun Allah ismi olduğu da söylenmiştir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "هو الاسم الجامع لجميع الاسماء قيل هوالله",
+        "title": "Istılah notu",
+        "translation": "İsm-i a‘zam bütün ilâhî isimleri kendinde toplar. Bunun Allah ismi olduğu da söylenmiştir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-102": [
+      {
+        "text": "الاصطلاح الوله الغالب على القلب قريب الهيمان الاعرافالمطلع ومقام الاشراف على الاطراف الاعيان الثابته حقايق الممكنات فى علم الله تعالى",
+        "title": "Istılah notu",
+        "translation": "Kalbi kaplayan hayranlık, yüksekten çevreyi gören makam ve mümkün varlıkların Allah’ın ilmindeki hakikatleri olan a‘yân-ı sâbite anlatılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الوله الغالب على القلب قريب الهيمان الاعرافالمطلع ومقام الاشراف على الاطراف الاعيان الثابته حقايق الممكنات فى علم الله تعالى",
+        "title": "Istılah notu",
+        "translation": "Kalbi kaplayan hayranlık, yüksekten çevreyi gören makam ve mümkün varlıkların Allah’ın ilmindeki hakikatleri olan a‘yân-ı sâbite anlatılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الافراد هم الرجال خارجون عن نظر القلب",
+        "title": "Istılah notu",
+        "translation": "Efrâd, kalbin nazarı dışında kalan kimselerdir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "هم الرجال خارجون عن نظر القلب",
+        "title": "Istılah notu",
+        "translation": "Efrâd, kalbin nazarı dışında kalan kimselerdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الافق المبين نهاية مقام القلب الافق الاعلى نهاية مقام الروح وهى الحضرة الواحدية والحضرة",
+        "title": "Istılah notu",
+        "translation": "Ufuk-ı mübîn kalp makamının, ufuk-ı a‘lâ ise ruh makamının son sınırıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الافق المبين  نهاية مقام القلب الافق الاعلى نهاية مقام الروح وهى الحضرة الواحدية والحضرة",
+        "title": "Istılah notu",
+        "translation": "Ufuk-ı mübîn kalp makamının, ufuk-ı a‘lâ ise ruh makamının son sınırıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الالوهية العلية كل اسم الهى مضاف الى ملك اوروحانى",
+        "title": "Istılah notu",
+        "translation": "Bir meleğe veya ruhanî varlığa nispet edilen ilâhî isimler kastedilir."
+      },
+      {
+        "text": "الأمناء الملامية هم الذين لم يظهر مما في بواطنهم أثر على ظواهرهم",
+        "title": "Istılah notu",
+        "translation": "Ümenâ, içlerinde yaşadıkları hâlleri dışarıya yansıtmayan Melâmîlerdir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الملامية هم الذين لم يظهر مما في بواطنهم أثر على ظواهرهم",
+        "title": "Istılah notu",
+        "translation": "Ümenâ, içlerinde yaşadıkları hâlleri dışarıya yansıtmayan Melâmîlerdir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الامامان هما الشخصان اللذان على يمين الغوث ويساره",
+        "title": "Istılah notu",
+        "translation": "İki imam, gavsın sağında ve solunda bulunan iki kişidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الامامان  هما الشخصان اللذان على يمين الغوث ويساره",
+        "title": "Istılah notu",
+        "translation": "İki imam, gavsın sağında ve solunda bulunan iki kişidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "ام الكتاب العقل الاول الآن الدائم امتداد الحضرة الآ لهية الذى يندرج به الازل فى الابد الاثانيه الحقيقة التي يضاف إليها كل شيء من العبد كقوله روحى ونفسى وقلبى ويدی",
+        "title": "Istılah notu",
+        "translation": "Ümmü’l-kitâb ilk akıldır. Dâimî an, ezeli ebedde toplayan ilâhî huzurdur. Benlik, insanın “ruhum, kalbim, elim” derken kendisine nispet ettiği hakikattir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "العقل الاول الآن الدائم     امتداد الحضرة الآ لهية الذى يندرج به الازل فى الابد الاثانيه   الحقيقة التي يضاف إليها كل شيء من العبد كقوله روحى ونفسى وقلبى ويدی",
+        "title": "Istılah notu",
+        "translation": "Ümmü’l-kitâb ilk akıldır. Dâimî an, ezeli ebedde toplayan ilâhî huzurdur. Benlik, insanın “ruhum, kalbim, elim” derken kendisine nispet ettiği hakikattir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الأنية تحقق الوجود العينية",
+        "title": "Istılah notu",
+        "translation": "İnniyyet, varlığın somut olarak gerçekleşmesidir."
+      },
+      {
+        "text": "الانزعاج تحرك القلب الى الله تعالى بتائير حكايات الاولياء",
+        "title": "Istılah notu",
+        "translation": "İnziâc, velîlerin hikâyelerini dinleyen kalbin Allah’a yönelmesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "تحرك القلب الى الله تعالى بتائير حكايات الاولياء",
+        "title": "Istılah notu",
+        "translation": "İnziâc, velîlerin hikâyelerini dinleyen kalbin Allah’a yönelmesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "انصداع الجمع الفرق بعد الجمع",
+        "title": "Istılah notu",
+        "translation": "Cem‘in açılması, birlik müşahedesinden sonra yeniden farklılıkları görmektir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الفرق بعد الجمع",
+        "title": "Istılah notu",
+        "translation": "Cem‘in açılması, birlik müşahedesinden sonra yeniden farklılıkları görmektir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاوتاد الرجال الاربعة الذبن على منازل الجهات اثمة الاسماء الاسماء السبعة الالهية الحى العالم المريد القادر السمبع البصيرالمتكلم",
+        "title": "Istılah notu",
+        "translation": "Evtâd dört yönde bulunan dört kişidir. Yedi temel isim hayat, ilim, irade, kudret, işitme, görme ve kelâma karşılık gelir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الرجال الاربعة الذبن على منازل الجهات اثٔمة الاسماء   الاسماء السبعة الالهية الحى العالم المريد القادر السمبع البصيرالمتكلم",
+        "title": "Istılah notu",
+        "translation": "Evtâd dört yönde bulunan dört kişidir. Yedi temel isim hayat, ilim, irade, kudret, işitme, görme ve kelâma karşılık gelir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-103": [
+      {
+        "text": "باب الابواب التوبة",
+        "title": "Istılah notu",
+        "translation": "Kapıların kapısı tövbedir."
+      },
+      {
+        "text": "البارقة لايحة تردمن الجناب الاقدس",
+        "title": "Istılah notu",
+        "translation": "Bârika, ilâhî huzurdan kalbe gelen parıltıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "لايحة تردمن الجناب الاقدس",
+        "title": "Istılah notu",
+        "translation": "Bârika, ilâhî huzurdan kalbe gelen parıltıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الباطل سوى الحق وهو العدم اى لا وجود في الحقيقة إلا الحق البدلاء سبعة رجال",
+        "title": "Istılah notu",
+        "translation": "Bâtıl, gerçek varlığı olmayan şeydir. Hak’tan başka hiçbir şeyin kendi başına varlığı yoktur. Büdelâ yedi kişidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "سوى الحق وهو العدم اى لا وجود في الحقيقة إلا الحق البدلاء سبعة رجال",
+        "title": "Istılah notu",
+        "translation": "Bâtıl, gerçek varlığı olmayan şeydir. Hak’tan başka hiçbir şeyin kendi başına varlığı yoktur. Büdelâ yedi kişidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البدنة البرق أول ما يبدأ للعبد من اللامع النورى",
+        "title": "Istılah notu",
+        "translation": "Berk, kulun gördüğü nurun ilk parıltısıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "البرق أول ما يبدأ للعبد من اللامع النورى",
+        "title": "Istılah notu",
+        "translation": "Berk, kulun gördüğü nurun ilk parıltısıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البرزخ الحائل بين الشيئين",
+        "title": "Istılah notu",
+        "translation": "Berzah, iki şeyi birbirinden ayıran perdedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الحائل بين الشيئين",
+        "title": "Istılah notu",
+        "translation": "Berzah, iki şeyi birbirinden ayıran perdedir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البرزخ الجامع التعين الاول",
+        "title": "Istılah notu",
+        "translation": "Birleştirici berzah, ilk taayyündür.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "التعين الاول",
+        "title": "Istılah notu",
+        "translation": "Birleştirici berzah, ilk taayyündür.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البسط فى مقام القلب بمثابة الرجاء",
+        "title": "Istılah notu",
+        "translation": "Bast, kalp makamında ümit gibidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "فى مقام القلب بمثابة الرجاء",
+        "title": "Istılah notu",
+        "translation": "Bast, kalp makamında ümit gibidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البسط فی مقام الخفى أن يبسط الحق للعبد ظاهرا وباطنا البصيرة قوة القلب منورة بنورالقدس يرى بها حقيقة الاشیاء",
+        "title": "Istılah notu",
+        "translation": "Bast, Hakk’ın kula iç ve dış dünyasında ferahlık vermesidir. Basîret, ilâhî nurla aydınlanan kalbin eşyanın hakikatini görme gücüdür.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "البسط  فی مقام الخفى أن يبسط الحق للعبد ظاهراً وباطناً البصيرة  قوة القلب منورة بنورالقدس يرى بها حقيقة الاشیاء",
+        "title": "Istılah notu",
+        "translation": "Bast, Hakk’ın kula iç ve dış dünyasında ferahlık vermesidir. Basîret, ilâhî nurla aydınlanan kalbin eşyanın hakikatini görme gücüdür.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البقرة كناية عن النفس",
+        "title": "Istılah notu",
+        "translation": "Bakara, nefsi simgeler.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "كناية عن النفس",
+        "title": "Istılah notu",
+        "translation": "Bakara, nefsi simgeler.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "البيت المقدس القلب الطاهر عن الاغيار بيت الحكمة القلب الغالب عليه الإخلاص البيت المحرم قلب الانسان الكامل",
+        "title": "Istılah notu",
+        "translation": "Beyt-i mukaddes, Hak’tan başkasından arınmış kalptir. Hikmet evi ihlâsın hâkim olduğu kalbi, harem ise kâmil insanın kalbini anlatır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "القلب الطاهر عن الاغيار بيت الحكمة القلب الغالب عليه الإخلاص البيت المحرم قلب الانسان الكامل",
+        "title": "Istılah notu",
+        "translation": "Beyt-i mukaddes, Hak’tan başkasından arınmış kalptir. Hikmet evi ihlâsın hâkim olduğu kalbi, harem ise kâmil insanın kalbini anlatır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "بيت العزة القلب الواصل الى مقام الجمع حال الفناء فى الحق",
+        "title": "Istılah notu",
+        "translation": "İzzet evi, Hak’ta fâni olurken cem‘ makamına ulaşan kalptir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "القلب الواصل الى مقام الجمع حال الفناء فى الحق",
+        "title": "Istılah notu",
+        "translation": "İzzet evi, Hak’ta fâni olurken cem‘ makamına ulaşan kalptir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الجذب تقريب العبد بمقتضى العناية",
+        "title": "Istılah notu",
+        "translation": "Cezb, ilâhî inayetle kulun Hakk’a yaklaştırılmasıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "تقريب العبد بمقتضى العناية",
+        "title": "Istılah notu",
+        "translation": "Cezb, ilâhî inayetle kulun Hakk’a yaklaştırılmasıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الجرس اجمال الخطاب",
+        "title": "Istılah notu",
+        "translation": "Ceres, hitabın ayrıntılarıyla açılmadan bir bütün olarak duyulmasıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اجمال الخطاب",
+        "title": "Istılah notu",
+        "translation": "Ceres, hitabın ayrıntılarıyla açılmadan bir bütün olarak duyulmasıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الجد ماظهر من الارواح وتمثل فی جسم نارى اونورى",
+        "title": "Istılah notu",
+        "translation": "Ruhların ateşten veya nurdan bir sûrete bürünüp görünmesi anlatılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ماظهر من الارواح وتمثل فی جسم نارى اونورى",
+        "title": "Istılah notu",
+        "translation": "Ruhların ateşten veya nurdan bir sûrete bürünüp görünmesi anlatılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الجلا ظهور الذات",
+        "title": "Istılah notu",
+        "translation": "Celâ, zâtın açığa çıkmasıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ظهور الذات.",
+        "title": "Istılah notu",
+        "translation": "Celâ, zâtın açığa çıkmasıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الاستجلاء ظهور الذات للذات فی تعيناته",
+        "title": "Istılah notu",
+        "translation": "İsticlâ, zâtın kendi taayyünlerinde kendisine görünmesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ظهور الذات للذات فی تعيناته",
+        "title": "Istılah notu",
+        "translation": "İsticlâ, zâtın kendi taayyünlerinde kendisine görünmesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الجلال احتجاب الحق تعالى عنا بعزته",
+        "title": "Istılah notu",
+        "translation": "Celâl, Hakk’ın izzetiyle bizden perdelenmesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "احتجاب الحق تعالى عنا بعزته",
+        "title": "Istılah notu",
+        "translation": "Celâl, Hakk’ın izzetiyle bizden perdelenmesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-104": [
+      {
+        "text": "الجمال تجليه بوجهه لذاته الجمعيه اجتماع الهم فى التوجه الى الله",
+        "title": "Istılah notu",
+        "translation": "Cemâl, Hakk’ın kendi zâtına tecellîsidir. Cem‘iyyet, insanın bütün dikkatini Allah’a yöneltmesidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "تجليه بوجهه لذاته الجمعيه اجتماع الهم فى التوجه الى الله",
+        "title": "Istılah notu",
+        "translation": "Cemâl, Hakk’ın kendi zâtına tecellîsidir. Cem‘iyyet, insanın bütün dikkatini Allah’a yöneltmesidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "جمع الجمع شهود الحق قائما بالحق ويسمى الفرق بعد الجمع جنة الافعال الجنة الصورية جنة الوراثة جنة الاخلاق الحاصله بحسن متابعة النبى صلى الله عليه وسلم جنة الصفات الجنة المعنوية من تجليات الصفات والاسماء جنة الانداد مشاهدة الجمال الاحدى",
+        "title": "Istılah notu",
+        "translation": "Cem‘ü’l-cem‘, Hakk’ı Hak ile kāim görmektir. Peygamber’e uymakla kazanılan güzel ahlâk ve ilâhî sıfatların tecellîsi de ayrı cennet mertebeleri olarak anılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "شهود الحق قائما بالحق ويسمى الفرق بعد الجمع جنة الافعال الجنة الصورية جنة الوراثة  جنة الاخلاق الحاصله بحسن متابعة النبى",
+        "title": "Istılah notu",
+        "translation": "Cem‘ü’l-cem‘, Hakk’ı Hak ile kāim görmektir. Peygamber’e uymakla kazanılan güzel ahlâk ve ilâhî sıfatların tecellîsi de ayrı cennet mertebeleri olarak anılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "جنة الصفات الجنة المعنوية من تجليات الصفات والاسماء جنة الانداد  مشاهدة الجمال الاحدى",
+        "title": "Istılah notu",
+        "translation": "Cem‘ü’l-cem‘, Hakk’ı Hak ile kāim görmektir. Peygamber’e uymakla kazanılan güzel ahlâk ve ilâhî sıfatların tecellîsi de ayrı cennet mertebeleri olarak anılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الجنائيه هم السائرون الى الله تعالى جهة الضيق والسعة اعتبارات للذات جهة الطلب جهة الوجوبية والامكان جواهر العلوم هي الحقائق التي لا تتبدل ولا تتغير باختلافهم والاتباء والمعارف الدبور صولة داعية هوى النفس الدرة البيضاء العقل الاول",
+        "title": "Istılah notu",
+        "translation": "Allah’a yol alanlar ve talebin yönleri anlatılır. İlimlerin cevherleri değişmeyen hakikatlerdir. Beyaz inci ilk aklı simgeler.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "هم السائرون الى الله تعالى جهة الضيق والسعة اعتبارات للذات جهة الطلب  جهة الوجوبية والامكان جواهر العلوم هي الحقائق التي لا تتبدل ولا تتغير باختلافهم والاتباء والمعارف الدبور صولة داعية هوى النفس الدرة البيضاء العقل الاول",
+        "title": "Istılah notu",
+        "translation": "Allah’a yol alanlar ve talebin yönleri anlatılır. İlimlerin cevherleri değişmeyen hakikatlerdir. Beyaz inci ilk aklı simgeler.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الهاه اعتبار الذات بحسي الظهوو والوجود",
+        "title": "Istılah notu",
+        "translation": "Zât, görünüş ve varlık yönünden ele alınır."
+      },
+      {
+        "text": "الهواء اعتبار الذات بحسب الغيبة والفقد",
+        "title": "Istılah notu",
+        "translation": "Zât, görünmeyiş ve yokluk yönünden ele alınır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اعتبار الذات بحسب الغيبة والفقد",
+        "title": "Istılah notu",
+        "translation": "Zât, görünmeyiş ve yokluk yönünden ele alınır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الهياء المادة التى فتح الله فيها صورة العالم وهى العنقاء المسمى بالهيولا همة الآفة اول درجات الهمة الباعث على طلب الباقی وترك الفانی همة الانفة الدرجة الثانية المورثة طلب الاجر على العمل",
+        "title": "Istılah notu",
+        "translation": "Âlemin sûretinin açıldığı ilk maddeye heyûlâ da denir. Himmetin ilk derecesi fâniyi bırakıp bâkiyi istemek, ikincisi amelin karşılığını aramaktır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الهياء المادة التى فتح الله فيها صورة العالم وهى العنقاء المسمى بالهيولا همة الآفة اول درجات الهمة الباعث على طلب الباقی وترك الفانی همة الانفة  الدرجة الثانية المورثة طلب الاجر على العمل",
+        "title": "Istılah notu",
+        "translation": "Âlemin sûretinin açıldığı ilk maddeye heyûlâ da denir. Himmetin ilk derecesi fâniyi bırakıp bâkiyi istemek, ikincisi amelin karşılığını aramaktır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-105": [
+      {
+        "text": "همةارباب الهمة العليه الدرجة الثالثة التي لا تتعلق إلا به ولا تلتفت إلى غيره فهى اعلى الهمم",
+        "title": "Istılah notu",
+        "translation": "Himmetin en yüksek derecesi yalnız Hakk’a bağlanıp başkasına yönelmemektir."
+      },
+      {
+        "text": "الهواء ميل النفس.",
+        "title": "Istılah notu",
+        "translation": "Hevâ, nefsin eğilimidir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "ميل النفس.",
+        "title": "Istılah notu",
+        "translation": "Hevâ, nefsin eğilimidir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الهواجس الخواطر النفسانيه الهواجم ما يرد على القلب بقوة الوقت",
+        "title": "Istılah notu",
+        "translation": "Hevâcis, nefisten gelen düşüncelerdir. Hevâcim ise içinde bulunulan hâlin kuvvetiyle aniden kalbe gelir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الخواطر النفسانيه الهواجم ما يرد على القلب بقوة الوقت",
+        "title": "Istılah notu",
+        "translation": "Hevâcis, nefisten gelen düşüncelerdir. Hevâcim ise içinde bulunulan hâlin kuvvetiyle aniden kalbe gelir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الهيولى اسم الشئ بنسبة الى مايظهر فيه من الصورة الواحدية اعتبار الذات",
+        "title": "Istılah notu",
+        "translation": "Heyûlâ, kendisinde beliren sûrete nispetle maddeye verilen addır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اسم الشئ بنسبة الى مايظهر فيه من الصورة الواحدية اعتبار الذات",
+        "title": "Istılah notu",
+        "translation": "Heyûlâ, kendisinde beliren sûrete nispetle maddeye verilen addır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الواحد اسم الذات باعتباره",
+        "title": "Istılah notu",
+        "translation": "Vâhid, birlik bakımından zâtın adıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "اسم الذات باعتباره",
+        "title": "Istılah notu",
+        "translation": "Vâhid, birlik bakımından zâtın adıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الوارد كل مايرد على القلب من المعانى من غير تعمل الواقعة مايرد على القلب من عالم الغيب باى طريق كان واسطة الفيض الانسان الكامل الرابطة بين الحق والخلق بمناسبته.وواسطة المدد. للطرفين كماقال لولاك... الخ",
+        "title": "Istılah notu",
+        "translation": "Vârid, çaba göstermeden kalbe gelen mânâdır. Vâkıa, gayb âleminden kalbe gelendir. İnsan-ı kâmil, Hak ile halk arasında feyze ve yardıma aracılık eder.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "كل مايرد على القلب من المعانى من غير تعمل الواقعة   مايرد على القلب من عالم الغيب باى طريق كان واسطة الفيض الانسان الكامل الرابطة بين الحق والخلق بمناسبته .وواسطة المدد. للطرفين كماقال لولاك... الخ",
+        "title": "Istılah notu",
+        "translation": "Vârid, çaba göstermeden kalbe gelen mânâdır. Vâkıa, gayb âleminden kalbe gelendir. İnsan-ı kâmil, Hak ile halk arasında feyze ve yardıma aracılık eder.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الوجود وجدان الحق ذاته بذاته المسمى بحضرة الوجود وجهة العنايه الجذب والسلوك وجهة الاطلاق جهة باعتبار الذات بحسب سقوط الاعتبارات وبحسب اثباتها",
+        "title": "Istılah notu",
+        "translation": "Vücûd, Hakk’ın kendi zâtını kendi zâtıyla bulmasıdır. İnayet yönü cezbe ve seyrüsülûk ile açıklanır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الوجود   وجدان الحق ذاته بذاته المسمى بحضرة الوجود وجهة العنايه الجذب والسلوك وجهة الاطلاق جهة باعتبار الذات بحسب سقوط الاعتبارات وبحسب اثباتها",
+        "title": "Istılah notu",
+        "translation": "Vücûd, Hakk’ın kendi zâtını kendi zâtıyla bulmasıdır. İnayet yönü cezbe ve seyrüsülûk ile açıklanır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "وجه الحق ما به الشيء حقا إذ لا حقيقة بشيء إلا به وجهة جميع العابد الحضرة الالهيه",
+        "title": "Istılah notu",
+        "translation": "Vech-i Hak, bir şeyin hakikatini kendisinden aldığı yöndür. Bütün kulların yöneldiği yer ilâhî huzurdur.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "وجه الحق  ما به الشيء حقا إذ لا حقيقة بشيء إلا به وجهة جميع العابد الحضرة الالهيه",
+        "title": "Istılah notu",
+        "translation": "Vech-i Hak, bir şeyin hakikatini kendisinden aldığı yöndür. Bütün kulların yöneldiği yer ilâhî huzurdur.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الورقاء النفس الكلية التى هى قلب العالم وهو اللوح المحفوظ والكتاب المبين الوصف الذاتي للحق احدية الجمع او الوجوب الذاتى",
+        "title": "Istılah notu",
+        "translation": "Verkā, âlemin kalbi sayılan küllî nefistir. Levh-i mahfûz ve apaçık kitap da bu anlamda kullanılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "النفس الكلية التى هى قلب العالم وهو اللوح المحفوظ والكتاب المبين الوصف الذاتي للحق احدية الجمع او الوجوب الذاتى",
+        "title": "Istılah notu",
+        "translation": "Verkā, âlemin kalbi sayılan küllî nefistir. Levh-i mahfûz ve apaçık kitap da bu anlamda kullanılır.",
+        "modes": [
+          "osmanlica"
+        ]
+      }
+    ],
+    "riyaz-106": [
+      {
+        "text": "وراء اللبس هوالحق فی حضرة الاحدية الوصف الذاتي للخلق الإمكان الذاتي والفقر الذاتي",
+        "title": "Istılah notu",
+        "translation": "Ehadiyyet mertebesinde Hak her türlü karışıklığın ötesindedir. Yaratılmışların özelliği, varlıklarının mümkün olması ve başkasına muhtaç bulunmalarıdır."
+      },
+      {
+        "text": "الوصل الوحدة الحقيقيه الواصلة بين البطون والظهور وصل الفصل ظهور الكثرة فی الوحدة وصل الوصل العروج بعد النزول الوفاء بالعهد الخروج من عهدة ما قبل هذا الإقرار بالربوبية ای بلی الوفاء يحفظ عن التفرق أن لا تذهل عن عبوديتك",
+        "title": "Istılah notu",
+        "translation": "Vasl, gizli olanla görüneni birleştiren hakikî birliktir. Ahde vefa, kulun Allah’ın Rabliğini kabul ederken verdiği söze bağlı kalması ve kulluğunu unutmamasıdır."
+      },
+      {
+        "text": "الوقت ما حضرك فی الحال الوقت الدائم الوقفة التوقف بين المقامين الوقوف الصادق الوقوف مع مراد الحق",
+        "title": "Istılah notu",
+        "translation": "Vakit, şu anda içinde bulunduğun hâldir. Vakfe iki makam arasında durmak, sadık duruş Hakk’ın muradına uymaktır."
+      },
+      {
+        "text": "الولى من يتولى الحق الو الى",
+        "title": "Istılah notu",
+        "translation": "Velî, velâyet işini üstlenen kimsedir.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "من يتولى الحق الو الى",
+        "title": "Istılah notu",
+        "translation": "Velî, velâyet işini üstlenen kimsedir.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الوالى من يتولاه الحق الولاية قيام العبد بالحق عندالفناء",
+        "title": "Istılah notu",
+        "translation": "Vâlî, Hakk’ın işlerini üzerine aldığı kimsedir. Velâyet, kulun fenâ hâlinde Hak ile var olmasıdır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "الوالى من يتولاه الحق الولاية   قيام العبد بالحق عندالفناء",
+        "title": "Istılah notu",
+        "translation": "Vâlî, Hakk’ın işlerini üzerine aldığı kimsedir. Velâyet, kulun fenâ hâlinde Hak ile var olmasıdır.",
+        "modes": [
+          "osmanlica"
+        ]
+      },
+      {
+        "text": "الزاجر واعظ القلب الزمان الماضى الآن النادى",
+        "title": "Istılah notu",
+        "translation": "Zâcir, kalbin içindeki öğütçüdür. Geçmiş zaman, insana seslenen an olarak anılır.",
+        "modes": [
+          "latince"
+        ]
+      },
+      {
+        "text": "واعظ القلب الزمان الماضى الآن النادى",
+        "title": "Istılah notu",
+        "translation": "Zâcir, kalbin içindeki öğütçüdür. Geçmiş zaman, insana seslenen an olarak anılır.",
+        "modes": [
+          "osmanlica"
+        ]
       }
     ]
   }

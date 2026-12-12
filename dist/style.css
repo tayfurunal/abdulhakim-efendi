@@ -592,6 +592,10 @@ h1 {
   text-underline-offset: .19em;
 }
 .reading-text .script-quote .verse-reference, .reading-text .epigraph .verse-reference { font-size: inherit; }
+.reading-text .definition-note:not(.word-mark-active):not(:focus-visible) {
+  color: inherit;
+  text-decoration: none;
+}
 .word-mark-active, .word-mark:focus-visible { background: var(--chosen); color: var(--rubric); }
 .word-mark:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
 .word-note {

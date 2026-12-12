@@ -193,6 +193,7 @@ window.createReaderWordNotes = function createReaderWordNotes(reading) {
   function appendInlineNote(node, text, note) {
     const marker = makeMarker(text);
     marker.classList.add("inline-reference");
+    if (note.title === "Istılah notu") marker.classList.add("definition-note");
     marker.tabIndex = 0;
     if (note.revision) marker.dataset.revision = note.revision;
     inlineNotes.set(marker, note);

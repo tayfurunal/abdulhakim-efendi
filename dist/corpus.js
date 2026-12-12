@@ -2068,7 +2068,7 @@ window.ARVASI = {
       },
       "latince": {
         "text": [
-          "Biz mukassırlar ise bu mefsedet ve hırmândan dâimâ Cenâb-ı Hakk’a ilticâ ve tezarru‘ makâmındayız. Evliyâ-yı kirâmın ahvâl-i aliyyelerine i‘tikâd edenlerden isek, onların râbıtanın emr-i nâfi‘ ve müstahsen olduğuna kâil olmalarına delîl olarak te’lîf buyurdukları kütüb ve resâili kâfî görürüz. Belki kelimât-ı kudsiyelerini tetebbu‘ ve istikrâ, nefehât-ı ünsiyelerini istişnâk ve istişmâm buyuran nîk-bahtlar, nev‘-i insâna hafî değildir ki, râbıtaya ri‘âyete emr ü fermân ve ittifâk u kerrât unvânında bulunmuşlardır.",
+          "Biz mukassırlar ise bu mefsedet ve hırmândan dâimâ Cenâb-ı Hakk’a ilticâ ve tezarru‘ makâmındayız. Evliyâ-yı kirâmın ahvâl-i aliyyelerine i‘tikâd edenlerden isek, onların râbıtanın emr-i nâfi‘ ve müstahsen olduğuna kâil olmalarına delîl olarak te’lîf buyurdukları kütüb ve resâili kâfî görürüz. Belki kelimât-ı kudsiyelerini tetebbu‘ ve istikrâ ve nefehât-ı ünsiyelerini istişnâk ve istişmâm buyuran nîk-bahtlar, nev‘-i insâna hafî değildir ki, râbıtaya ri‘âyete emr ü fermân ve ittifâk u kerrât unvânında bulunmuşlardır.",
           "Eimme-i şer‘ ve esâtîn-i asl u fer‘in kelâmlarına mu‘tekid olanlardan isek, mezâhib-i erba‘adan e’imme-i izâm tasrîh ve telvîhlerinde râbıta-i şerîfe ile ârâyiş-i ruhsâre-i hitâb olmuşlardır. Buna dâ’ir akvâlden ba‘zısını mahall-i irâe etmekle berâber bu makâmda imlâ ederim ki, kalbleri maraz-ı gafletle haste olanlar kütüb-i mezkûreye mürâca‘atla mücerred hevâ ve garaz-ı nefsânîye uymak misillü evliyâ-yı kirâmın vaz‘ eyledikleri esâsı inkâr gibi âkıbeti hüsrân ve hızlân olan bir beliyye ve musîbete giriftâr olmayalar.",
           {
             "kind": "script",
@@ -2256,7 +2256,7 @@ window.ARVASI = {
             "lang": "ar",
             "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
           },
-          "’in musallîlere hâzır gibi bulunup emr-i risâletine imtisâlen bu mektûbe-i mefrûzayı kemâ-hakkıhâ edâ ve kendisi dahi edâya şâhid ve hâzır bulunduğunu ve bu cihetle de ümmetin efâzıl-i a‘mâline şehâdet buyurup, ümmet-i merhûmeye dahi huzûr-ı felâh-neşûrunu tezkîr ederek mezîd-i huşû‘ ve huzû‘a mübâderet etmek irâde-i ezeliyye-i ilâhiyye ile Cenâb-ı Hakk’ın ümmet-i Muhammediyye’nin musallîlerinden hicâbı ref‘ edip zât-ı şefâ‘at-âyât-ı Muhammediyye’yi namazda bulunmalarını gösterdiğine işâret olması me’mûldür. Bu sûretle Şihâb, Gazâlî’nin kelâmını te’yîd etmişdir.",
+          "’in musallîlere hâzır gibi bulunup emr-i risâletine imtisâlen bu mektûbe-i mefrûzayı kemâ-hakkıhâ edâ ve kendisi dahi edâya şâhid ve hâzır bulunduğunu ve bu cihetle de ümmetin efâzıl-i a‘mâline şehâdet buyurup ve ümmet-i merhûmeye dahi huzûr-ı felâh-neşûrunu tezkîr ederek mezîd-i huşû‘ ve huzû‘a mübâderet etmek irâde-i ezeliyye-i ilâhiyye ile Cenâb-ı Hakk’ın ümmet-i Muhammediyye’nin musallîlerinden hicâbı ref‘ edip zât-ı şefâ‘at-âyât-ı Muhammediyye’yi namazda bulunmalarını gösterdiğine işâret olması me’mûldür. Bu sûretle Şihâb, Gazâlî’nin kelâmını te’yîd etmişdir.",
           "Ke-zâlik e’imme-i Şâfi‘iyye’den İmâm Sühreverdî ‘Avârifü’l-Me‘ârif’inde ehl-i kurbun namazlarına âid olan bâbda bu mes’eleye müte‘allik kelâmından birisi, ehl-i kurb namazlarında Fahr-i Âlem’i ",
           {
             "kind": "script",
@@ -2269,7 +2269,7 @@ window.ARVASI = {
             "lang": "ar",
             "text": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
           },
-          "’i âlem-i menâmda gördüm. İzhâr-ı şefkat ve muhabbet buyurdular. Ba‘dehû ümmehât-ı mü’minînden birisini ziyâret etdim. Âyîne Resûlullâh’ı bana gösterdi. Baktığımda sûret-i nûrâniyye-i Muhammediyye’yi gördüm; kendi sûretimi görmedim. İşte bu hâl ıstılâh-ı sûfiyyede râbıtanın netîce ve semeresidir. Ve fenâ fî sûreti’r-râbıta bu demekdir. Bu nakillere göre i‘tirâz sûret-i"
+          "’i âlem-i menâmda gördüm. İzhâr-ı şefkat ve muhabbet buyurdular. Ba‘dehû ümmehât-ı mü’minînden birisini ziyâret etdim. Âyîne Resûlullâh’ı bana gösterdi. Baktığımda sûret-i nûrâniyye-i Muhammediyye’yi gördüm; kendi sûretimi görmedim. İşte bu hâl ıstılâh-ı sûfiyyedeki râbıtanın netîce ve semeresidir. Ve fenâ fî sûreti’r-râbıta bu demekdir. Bu nakillere göre i‘tirâz sûret-i"
         ],
         "status": "proofread",
         "credit": "Matbu nüsha, s. 36."
@@ -2373,7 +2373,7 @@ window.ARVASI = {
       "latince": {
         "text": [
           "Ve sâ’ir buna benzer vukū‘âtı nakl edip bu nev‘-i kerâmâtdan ‘add etmişlerdir.",
-          "Ke-zâlik e’imme-i Şâfi‘iyye’den İmâm Abdülvehhâb Şa‘rânî Nefehâtü’l-Kudsiyye’sinde âdâb-ı zikri ta‘dâd ederken diyor ki: Yedincisi, sâlikin şeyhini iki gözünün ortasında tahayyül etmekdir. İşte bu âdâb, sâdât-ı sûfiyye indinde âdâb-ı zikrin en ziyâde müekkedidir, buyurmuşlardır. Ma‘şer-i Nakşbendiyye indinde râbıtanın ancak bu ma‘nâdan ibâret olduğu kütüb-i mu‘teberelerinin cümle tasrîhâtındandır.",
+          "Ke-zâlik e’imme-i Şâfi‘iyye’den İmâm Abdülvehhâb Şa‘rânî Nefehâtü’l-Kudsiyye’sinde âdâb-ı zikri ta‘dâd ederken diyor ki: Yedincisi, sâlikin şeyhini iki gözünün ortasında tahayyül etmekdir. İşte bu edeb, sâdât-ı sûfiyyenin indinde âdâb-ı zikrin en ziyâde müekkedidir, diye buyurmuşlardır. Ma‘şer-i Nakşbendiyye indinde râbıtanın ancak bu ma‘nâdan ibâret olduğu kütüb-i mu‘teberelerinin cümle tasrîhâtındandır.",
           "E’imme-i Şâfi‘iyye’den Allâme Cîlî Şerh-i Buhârî’sinde ",
           {
             "kind": "script",
@@ -2418,7 +2418,7 @@ window.ARVASI = {
       ],
       "osmanlica": {
         "text": [
-          "اولمش اولان کامله رابطه در زیرا بو صفتله متصف اولان شیخ کاملی رؤيت هم الذين اذا رؤا ذكر الله كلامنك مقتضا سنجه فائدة ذكرى قلب مريدده پيدا و اونکه صحبت هم جلساء الله حدیث شريفك موجبنجه . مذكور حقيقتك صحتنى انتاج ايدر.",
+          "اولمش اولان کامله رابطه در زیرا بو صفتله متصف اولان شیخ کاملی رؤيت هم الذين اذا رؤا ذكر الله كلامنك مقتضا سنجه فائدة ذكرى قلب مريدده پيدا و اونكله صحبت هم جلساء الله حدیث شريفك موجبنجه . مذكور حقيقتك صحتنى انتاج ايدر.",
           "اى سالك راه خدا سڭا لازمدر كه شيخ كامل ومكملك صورت شريفه سنى خزانه خیالنده حفظ ايدوب اول وجهله قلب صنوبرينكه متوجه اوله سن تا که غيبت و فنا و بى‌خودلق حصول بوله اگر ترقیدن كيرو قلور یعنی مظهر ترقی اولاماد که صورت شیخی كتف ايمنده يعنى صاغ اوموزنده فرض ايدوب اوموزندن قلبه طوغری بر امر ممتد یعنی خط موهوم فرض ایدر صورت شیخی اول خط اوزرندن قلبه اينديرر قلبكده محافظه ايدر ايسا ك غيبت وفنا ويخودلق حصولى قوتلي اوله رق مأمولدر . بویله جه سنه قدوة محققين زبدة متأخرين عبدالغنى النابلسى تاجيه نام رساله - نك اوزرنده کی شرحنده بيان بيورمشلردر : اى سالك بونك حصولى سعى و غیرت ثمره سیدر بو دولتی بوش بوشنه ويرمزلر ليس للانسان الاماسعى ، ائمه حنابله دن امام افخم عبدالقادر جیلی سادات صوفیه به انتساب ايدن مريدانه اولیایه رابطه قلبيه يى شرط قليمشدر اشبو رابطه وسیله سیله اولیاء کرامدن ًاباطن استفاده ابدیله بیلمسی در کار در . ظاهرده جانب اوليادن مظهر التفات اولونمامسنده بأس يوقدر . حضرات اولیا ایله بو نوع رابطه سی اولمیان يابانجيلر ایسه *"
         ],
         "status": "ocr"
@@ -2431,7 +2431,7 @@ window.ARVASI = {
             "lang": "ar",
             "text": "هُمُ الَّذِينَ إِذَا رُؤُوا ذُكِرَ اللَّهُ"
           },
-          " kelâmının muktezâsınca fâ’ide-i zikri kalb-i mürîdde peydâ eder. Onun sohbeti dahi ",
+          " kelâmının muktezâsınca fâ’ide-i zikri kalb-i mürîdde peydâ ve onunla sohbet ",
           {
             "kind": "script",
             "lang": "ar",
@@ -3045,7 +3045,7 @@ window.ARVASI = {
         "text": [
           "جلال وكلمه توحيدك لسان ایله تلفظی آننده قلب آنلرك مدلول و مسمالرندن فارغ وغافل ايسه بوذكر لغو اولور . يعني ذكر دكلدر . ذكره توقف ایدن ثواب وفضيلته نائل اولماز . كلام نائمك لغو اولديغنه مشابهدر . فخر عالم صلى الله تعالى عليه وسلم حضرت حیدره بوذکری تعلیم بیور مشلر در انك طريقتنده بولنان قادری ، شاذلی ، کبروی مولوی بوطریقی یعنی بو ذكرى اختيار بيور مشلر در . بو ذکر ایله تصفيه قلب ، رياضات شاقه ومجاهدات كثيره يه متوقفدر .",
           "ذكرك بر قسمى ده بالكز ذكر لسانیدر که بوده ذکره دال اولان اسم جلال و كلمة توحيدك ًالسان تكلمى ايله اولورکه عوام انجق بونوع ذکری ایده بیلور بوایسه اساسات طرق عليه ده قیمتسز در بوزمانه ده حقیقتدن دور اولان كيمسه لر همتلری نقصان اولديغندن بونكله اكتفا ايتمشلردر وطرق عليه ده ذکر آنجق بودرد یه عوامی اغفال وخلقى شبهه و ترددلرده بيراقمشلردر اصلحهم الله تعالى كلمة جلاله",
-          "( الله ) كنه و حقيقتى وراء حجب نورانی و ظلمانی ده بولنان و کیف و کیفیتدن منزه وخاطر وخياله وعقل ودرك و وهم وفهمه داخل اولمیان برذات اقدسدن عبارتدر",
+          "( الله ) كنه و حقيقتى وراء حجب نورانی و ظلمانی‌ده بولنان و کیف و کیفیتدن منزه وخاطر وخياله وعقل ودرك و وهم وفهمه داخل اولمیان برذات اقدسدن عبارتدر",
           {
             "kind": "script",
             "text": "إن الله سبعين ألف حجاب إلى أمره فهو وراء الوراء ثم وراء الوراء ثم وراء الوراء وكلما خطر ببالك فإنه غير ذلك",
@@ -3060,7 +3060,7 @@ window.ARVASI = {
           "Celâl ve Kelime-i Tevhîd'in lisân ile telaffuzu ânında kalb onların medlûl ve müsemmâlarından fâriğ ve gâfil ise bu zikr lağv olur; ya‘nî zikr değildir. Zikre tevakkuf eden sevâb ve fazîlete nâil olmaz. Kelâm-ı nâimin lağv olduğuna müşâbihdir.",
           "Fahr-i Âlem sallallâhu teâlâ aleyhi ve sellem Hazret-i Haydar'a bu zikri ta‘lîm buyurmuşlardır. Anın tarîkinde bulunan Kâdirî, Şâzelî, Kübrevî, Mevlevî bu tarîki, ya‘nî bu zikri ihtiyâr buyurmuşlardır. Bu zikr ile tasfiye-i kalb, riyâzât-ı şâkka ve mücâhedât-ı kesîreye mütevakkıfdır.",
           "Zikrin bir kısmı dahî yalnız zikr-i lisânîdir ki bu da zikre delâlet eden ism-i Celâl ve Kelime-i Tevhîd'in lisânen tekellümü ile olur ki avâm ancak bu nev‘i zikr edebilir. Bu ise esâsât-ı turuk-ı aliyye'de kıymetsizdir. Bu zemânda hakîkatden dûr olan kimselerin himmetleri noksân olduğundan bununla iktifâ etmişlerdir. Ve turuk-ı aliyye'de zikr ancak budur diye avâmı iğfâl ve halkı şübhe ve tereddüde bırakmışlardır. Aslahahumullâhu Teâlâ!",
-          "İsm-i Celâl (Allâh) künh ve hakîkati, nûrânî ve zulmânî hicâbların ötesinde bulunan ve keyf ve keyfiyyetden münezzeh, hâtıra ve hayâl ve akl ve derk ve vehm ve fehme dâhil olmayan bir Zât-ı Akdes'den ibâretdir.",
+          "İsm-i Celâl (Allâh) künh ve hakîkati, verâ-yı hücüb-i nûrânî ve zulmânîde bulunan ve keyf ve keyfiyyetden münezzeh, hâtıra ve hayâl ve akl ve derk ve vehm ve fehme dâhil olmayan bir Zât-ı Akdes'den ibâretdir.",
           {
             "kind": "script",
             "lang": "ar",
@@ -3105,7 +3105,7 @@ window.ARVASI = {
         "text": [
           "صالحينك مرغوبی اولان ذكر ذات بحت يعنى جميع اسما و صفاتدن وشؤن واعتباراندن معرا اولان بر ذات تصور ايديه جكدر . وجميع قيود حتى قيد اطلاق دخی تصور ابدلميه جکدر بوکا ًءبنا بر اسمك مسمى سى اولمسی دخی بر قید اولديغندن ذکرده تصورو ملاحظه ايد لميه جکدر و ايدلمه مك لازمدر . بوحال سالك",
           "متوسطك حاليدر . . معلو مدركه او ذات عوام يعنى سالك مبتدى الجون غیر قابل ذکر در . بناء عليه مبتدينك بر عنوان ایله اوذاتی در خاطر اہتمسي لازم كلير . او ذات بر جنسك انواع و افرادندن اولماديغندن حدورسم ايله تصور ایدلمز . بر فرد واحد مطلق در . فردك تعريفى قابل اولماديغندن اشارت حسیه ایله تعين اتمسي لازم كلور . مشهود و محسوس دخی اولمامسی حسبیله اشارت حسیه ایله ده تعيين اولنه ماز . اسم جليل الله او ذاته دلالت ایتدیکندن اولی ولازم اولان بو",
-          "اسم واسطه سیله یاد اتمك لازم كالدى سالك مبتدى ذات مطلقى كثرت ایله بو اسم واسطه سیله خاطر لادینی حالده حالده تدريجي ذات اقدس اویله جه متصورى يعنى ملحوظ ومذکوری اولورکه عادتا اسمی مسمى نك يا بانجیسی اوله رق آكلار . البته اسمك لفظ ونقشى وحتى قليده خطوری حادندر . مسمی ایسه قدیم و از لیدر . آره لرنده كى مناسبت انجق دالیت و مدلوليتده قالور . اسم عين ذات اولماديغندن اسملری ، ذات مذكورك مغايرى ديه دوشو نمز كه غير اللهي الله تصور ايتمش اولسونده کفر اولسون . بوتفصيلك تمام ايضاحى آنجق ذوق ايله حاصل اولمی حسبیله في"
+          "اسم واسطه سیله یاد اتمك لازم كالدى سالك مبتدى ذات مطلقى كثرت ایله بو اسم واسطه سیله خاطر لادینی حالده حالده تدريجي ذات اقدس اویله جه متصورى يعنى ملحوظ ومذکوری اولورکه عادتا اسمی مسمى نك يا بانجیسی اوله رق آكلار . البته اسمك لفظ ونقشى وحتى قليده خطوری حادندر . مسمی ایسه قدیم و از لیدر . آره لرنده كى مناسبت انجق دالیت و مدلوليتده قالور . اسم عين ذات اولماديغندن اسملری ، ذات مذكورك مغايرى ديه دوشو نمز كه غير اللهي الله تصور ايتمش اولسونده کفر اولسون . بوتفصيلك تمام ايضاحى آنجق ذوق ايله حاصل اولمسی حسبیله"
         ],
         "note": "50. sayfadaki Arapça nakil baskıdaki şekliyle verildi. Kalan Osmanlıca metin OCR okumaları içeriyor."
       },
@@ -3182,7 +3182,7 @@ window.ARVASI = {
           {
             "kind": "script",
             "lang": "ar",
-            "text": "«من حيث الذات عين المسمى ومن حيث الصفات غير» — انتهى"
+            "text": "«من حيث الذات عين المسمى ومن حيث الصفات غير»dır. — انتهى"
           },
           "İsm-i Celâl ve Kelime-i Tevhîd ve esmâ-i sâire, velev ki kalben ve rûhan ve sırran yâd edilse dahî zikr değildir; âlet-i zikrdir. Zîrâ bunlar ism ve mezkûr olan ismlerin medlûlü bulunan müsemmâ olacaktır.",
           {
@@ -3227,7 +3227,7 @@ window.ARVASI = {
       "osmanlica": {
         "status": "ocr",
         "text": [
-          "کندی نفسته موضوع او لمسی که نحوده تأويل هذا للفظ تعبير ايدبلور . او وقت اسم مسمانك عینیدر دينله بيلور . بو مسئله بر مسئله كلاميه اولديغندن الزام خصم ايجون ايراد ايدلمش بردليلك نتيجه سي اولمق اعتباريله بزم موضوع بحثمزه داخل دكلدر . اقرب واسهل واقوى واكمل وافضل اولان طريق نقشبندينك سرفراز لرى تعليم طريقتده",
+          "کندی نفسته موضوع او لمسی که نحوده تأويل هذا اللفظ تعبير ايدبلور . او وقت اسم مسمانك عینیدر دينله بيلور . بو مسئله بر مسئله كلاميه اولديغندن الزام خصم ايجون ايراد ايدلمش بردليلك نتيجه سي اولمق اعتباريله بزم موضوع بحثمزه داخل دكلدر . اقرب واسهل واقوى واكمل وافضل اولان طريق نقشبندينك سرفراز لرى تعليم طريقتده",
           "مبتدی به شو وجهله تعلیم ایدرلر ابتداده ذکر کر کدر چاره بوقدر . کر کدر که قلبه متوجه اولوب اوطوره سين والله اسم مباركني او قلب اوزره على طريق الخيال كذار ابتديره سين . يعنى ايده سين اولوقت ًاقصد هیچ برعضوبي تحريك ايتميه سين ، مقصود اولان قلبه توجهدر",
           "قلبك صورتي تصور دكلدر . والله لفظ مباركتك معنى ومدلول و مسمی سنی بيچون وبيچه كونكى ابله ملاحظه ایدوب هیچ بر صفتی آنا ضم قيلمييه سين حاضر وناظر اولمسنی دخی ملاحظه ایتمه سین زیرا هر نه که مرآت چونده ظهور ایدر ایسه چوندر . يجون دكلدر . جونى وراء جونیده اولوب بسيط حقيقيتى ملاحظة كترندن خارج طلب اينك کرکدر . اگر ذکر و قتنده صورت پیربى تكلف ظاهر اولورایسه آنى دخى قلبه حفظ ايدرك الله كلمهٔ مباركه‌سييله مشغول اوله.",
           {
@@ -3236,7 +3236,7 @@ window.ARVASI = {
             "lang": "ar"
           },
           "مقتضاسييله ذكرده باشقه بر حلاوت و باشقه بر تأثير حاصل اولور.",
-          "بو تفصیل مطالعۀ عالیه کردن کچرایسه مشکل حل اولور ظن ایدرم بو انناده هو الرك تأثيريله آزيجق انحراف مزاج حاصل اولديغندن جوابك تأخير نده معذور کورور سکز افندیم حضرتلری",
+          "بو تفصیل مطالعۀ عالیه‌ڭزدن کچرایسه مشکل حل اولور ظن ایدرم بو انناده هو الرك تأثيريله آزيجق انحراف مزاج حاصل اولديغندن جوابك تأخير نده معذور کورور سکز افندیم حضرتلری",
           {
             "kind": "signature",
             "text": "الداعي السيّد عبدالحكيم"
@@ -3259,7 +3259,7 @@ window.ARVASI = {
             "lang": "ar",
             "text": "[إذا رؤوا ذكر الله]"
           },
-          "muktezâsıyla zikrde başka bir halâvet ve başka bir te’sîr hâsıl olur. Bu tafsîlât mütâlaa-i âliyelerinden geçerse müşkil hall olur zann ederim. Bu esnâda havânın te’sîriyle azıcık inhırâf-ı mizâc hâsıl olduğundan cevâbın te’hîrini ma‘zûr görürsünüz, Efendim Hazretleri!",
+          "muktezâsıyla zikrde başka bir halâvet ve başka bir te’sîr hâsıl olur. Bu tafsîl mütâlaa-i âliyenizden geçerse müşkil hall olur zann ederim. Bu esnâda havânın te’sîriyle azıcık inhırâf-ı mizâc hâsıl olduğundan cevâbın te’hîrini ma‘zûr görürsünüz, Efendim Hazretleri!",
           {
             "kind": "signature",
             "text": "ed-Dâ‘î es-Seyyid Abdülhakîm"
@@ -3306,7 +3306,7 @@ window.ARVASI = {
             "text": "شيخ مظهر جان جانانڭ مكتوباتندن اون برنجى مكتوب"
           },
           "ذكر جهر ايله ذكر خفينڭ بياننده‌در.",
-          "بعد الحمد والصلاة : مخفى دكلدرکه فقهای حنفیه دن برطائفه ذکر جهرك انكارنده غلو ايتمشلر وحرمتنه فتوا ويرمشلر ؛ محدثيندن بعضيسى ذكر جهرك مشروعيتنى أثبات ايدوب ذکر خفی يه افضلیتی فكرينى تعقیبه دو شمشلر در بوهرایکی فريق افراط وتفریط بوانه دو شمشلر و انصافجه سنه بو مبحثده سوز سويله مه مشلردر بومقام تنقيح أيستر محاكمه طلبنده اولور . معلوم اولسون كه لفظ ذكرك",
+          "بعد الحمد والصلاة : مخفى دكلدرکه فقهای حنفیه دن برطائفه ذکر جهرك انكارنده غلو ايتمشلر وحرمتنه فتوا ويرمشلر ؛ محدثيندن بعضيسى ذكر جهرك مشروعيتنى أثبات ايدوب ذکر خفی يه افضلیتی فكرينى تعقیبه دو شمشلر در بوهرایکی فريق افراط وتفریط يولنه دوشمشلر و انصافجه‌سنه بو مبحثده سوز سويله‌ممش‌لردر بومقام تنقيح أيستر محاكمه طلبنده اولور . معلوم اولسون كه لفظ ذكرك",
           "معناسی - که خاطر لا مقدن عبارتدر - اوج قسمه منقسمدر بریسی آكاهى قلبك ضميمه سى اولمقسزين يا لكن ذكر لسانيدر . بومعنا ایسه اعتبار دن ساقطدر ، غفلتك اقسامنه داخلدر ایکنجیسی حرکت لسانيه اولمقسزين ذكر قلبيدر . بوايسه اصطلاح صوفيه ده ذکر خفی ايله تعبیر اولنور . طائفة صوفيه نك مراقباتی بوذکر قلبی به ابتنا ايديلير .",
           "طرق عليه نك كافه سنده معمول به اولانده بودر بوذکر دخی ابکی وجه اوزره در بر وجهی ؛ مذکور اولان ذات بحتك هيچ بر صفات ایله ملاحظه ايتميه رك قلب سالكده حضور يدر . وباخود ملاحظه صفات ایله برابر مذكورك قلبده حضوری در و هرایکی وجه دخی بو آيت كريمه‌دن مأخوذدر:",
           {
@@ -3323,7 +3323,7 @@ window.ARVASI = {
             "kind": "title",
             "text": "Şeyh Mazhar Cân-ı Cânân'ın Mektûbâtından on birinci mektûb: Zikr-i cehr ile zikr-i hafînin beyânındadır."
           },
-          "Ba‘de’l-hamd ve’s-salât: Mahfî değildir ki fukahâ-yı Hanefiyye'den bir tâife zikr-i cehrin inkârında gulüv etmişler ve hurmetine fetvâ vermişlerdir. Muhaddisînden ba‘zısı zikr-i cehrin meşrû‘iyyetini isbât edip zikr-i hafîye efdaliyyeti fikrini ta‘kîb etmişlerdir. Bu her iki ferîk ifrât ve tefrîte düşmüşlerdir. Ve insâfâne bu bahsde söz söylenmemişdir. Bu makam tenkîh ister, muhâkeme taleb eder.",
+          "Ba‘de’l-hamd ve’s-salât: Mahfî değildir ki fukahâ-yı Hanefiyye'den bir tâife zikr-i cehrin inkârında gulüv etmişler ve hurmetine fetvâ vermişlerdir. Muhaddisînden ba‘zısı zikr-i cehrin meşrû‘iyyetini isbât edip zikr-i hafîye efdaliyyeti fikrini ta‘kîb etmişlerdir. Bu her iki ferîk ifrât ve tefrît yoluna düşmüşler ve insâfçasına bu mebhasde söz söylememişlerdir. Bu makam tenkîh ister, muhâkeme taleb eder.",
           "Ma‘lûm olsun ki lafz-ı zikrin ma‘nâsı hâtırlamakdan ibâretdir; üç kısma münkasimdir. Birincisi, âgâhî-i kalbin zamîmesi olmaksızın yalnız zikr-i lisânîdir. Bu ma‘nâ i‘tibârdan sâkıtdır, aksâm-ı gafletdendir. İkincisi, hareket-i lisâniyye olmaksızın zikr-i kalbîdir. Bu ise ıstılâh-ı sûfiyyede zikr-i hafî ile ta‘bîr olunur. Tâife-i sûfiyyenin murâkabâtı bu zikr-i kalbî üzerine binâ edilir. Turuk-ı aliyyenin kâffesinden ma‘mûlün bih olan da budur. Bu zikrin dahî iki vechi üzeredir: Bir vechi, mezkûr olan Zât-ı Baht'ı hiçbir sıfat ile mülâhaza etmeyerek kalb-i sâlikde huzûrudur. Veyâhud mülâhaza-i sıfât ile beraber mezkûrun kalbde huzûrudur. Her iki vech dahî bu âyet-i kerîmeden me’hûzdur:",
           {
             "kind": "script",
@@ -3692,7 +3692,7 @@ window.ARVASI = {
             "text": "Kayyûm-i Rabbânî Şeyh Muhammed Ma‘sûm Hazretleri’nin hulefâ-yı kirâmından Mekke-i Mükerreme’nin mürşid-i âm-i mutlakı bulunan Şeyh Ahmed Yek-dest Cûryânî’nin halîfesi Şeyh Muhammed Murâd Özbekî’nin risâlesinin matlaından alınmışdır"
           },
           "Sırr-ı hilkat ve îcâdın gāye-i kusvâsı kemâl-i îmân, kemâl-i İslâm ve kemâl-i ihsân ile tahakkukdur. İhsân tarîk-i istihlâk üzere devâm-ı ubûdiyyetin tahakkuku demek olan hakkü’l-yakîn ile ta‘bîr ve îzâh edilmişdir.",
-          "Bunun kemâl-i cemâli bu hâl ile mütehakkık olanların meclâlarından kendileriyle berâber bulunanlara ve kendilerine mürâbıt olanlara ıstıfâ ve ictibâ tarîkiyle ve hubb ve muhabbet ve ittibâ‘ sûretiyle in‘ikâs eyler. Fi’l-hakîka bu hâlât-ı hasene meclâlarından etrâfındakilere in‘ikâs ve insıbâğ sûretiyle sereyân eylemişdir. Bu tahakkuk ile tâife-i sûfiyye ale’l-umûm tehallî etmişdir. Bu tâifenin sıddîklarını sâbıka-i inâyet-i ilâhiyye bu bâbda cezbe-i muhabbet-i zâtiyyenin tezâyüdüyle tahsîs ve temyîz eyledi. Bu cezbe-i muhabbet-i zâtiyyenin nihâyeti bidâyetinde mündericdir.",
+          "Bunun kemâl-i cemâli bu hâl ile mütehakkık olanların meclâlarından kendileriyle berâber bulunanlara ve kendilerine mürâbıt olanlara ıstıfâ ve ictibâ tarîkiyle ve hubb ve sohbet ve ittibâ‘ sûretiyle in‘ikâs eyler. Fi’l-hakîka bu hâlât-ı hasene meclâlarından etrâfındakilere in‘ikâs ve insıbâğ sûretiyle sereyân eylemişdir. Bu tahakkuk ile tâife-i sûfiyye ale’l-umûm tehallî etmişdir. Bu tâifenin sıddîklarını sâbıka-i inâyet-i ilâhiyye bu bâbda cezbe-i muhabbet-i zâtiyyenin tezâyüdüyle tahsîs ve temyîz eyledi. Bu cezbe-i muhabbet-i zâtiyyenin nihâyeti bidâyetinde mündericdir.",
           "Bu tahakkuk ile bi’l-hâssa tâife-i Nakşbendiyye ihtisâs eylediler. Onlar bu hâlât-ı haseneyi sünnet ve azîmet üzere amel ile tezyîn etdiler, ruhsat ve bid‘atdan ictinâb ile tathîr eylediler. Onun in‘ikâsı için devâm-ı huzûr ve kemâl-i ittibâ‘ ile vakf-ı nefs etdiler. Tâm ikbâl ve teveccüh sûretiyle meclâlarından zevk-i iltifâtı tecerru‘ ederek insıbâğ için ihtiyâr-ı i‘tikâf etdiler."
         ],
         "status": "proofread",
@@ -3729,7 +3729,7 @@ window.ARVASI = {
       ],
       "osmanlica": {
         "text": [
-          "٦٢\nو تحققك صباحتی اونلره تجلی ایلدی اونك ملا حتى ايله تحلى ايلديلر\nبوعروة وثقى ايله استمساك ايدنلره نه موطلو\nشیخ محمد مراد اوزبكى قدس سره بر عباره دن صکره شویله بیورر\nبیل که طريقة نقشبنديه ( قدس الله اسرارها العلية السنية ) هيچ\nزیاده و هیچ نقصان اولمامق شرطيله صحابي كرام رضى الله عنهم\nحضر اتنك طريقتيدر . بوطريقت سنت وعزيمتى كمال التزام ايله دوام\nعبودیتدن ، عادات و عبادات و معاملاته عائد كافة حركات و سكناتده بدعه دن\nاجتناب ، تامدن وفنا واستهلاك صورتيله دوام حضور باللهدن عبار تدر .\nبو طريقت مجاهدة زكية مستوره يه جداً كمال ارتباط صورتيله\nاستفاضة انعكاس وانصباغ طريقتيدر بوندن استفاضه ده شیوخ وصبيان\nمساوی اولدینی کی بونی افاضه ده حی وميت دخی سیاندر . بوطريقة\nشريفه نك انتهاسی ابتدا سنده مندرج اولوب ابتداسنده ایسه واسطه\nنسبتى اولان صديق اكبر رضى الله عنهم افضال بيوريلان انجذاب\nمحبت ذاتیه دن اونده موجود اولان ذوقده ديكرك انتهاسی مندر جدر\nمندرجدر\nبوطریقتده ايكى اساس مبتنى و اصل اصیل واردر که بونلردن نصیبه دار\nاولان کشی به هرشی اکرام ايدلمش ديمكدر او ایکی اساس بهینده\nكمال اتباع نبي عليه الصلوة والسلام ايله محبت شيخ كاملدر . فقط\nبو محبتى تكلف ايله الده ايله مك ممكن دكلدر . بلکه بونده تكلف\nاماره زندقه در بواساس بخشایش الهيدر اول ذات ذوالجلال بوعطا .\nياسيله قوللرندن دیلدیکنی امتنانه دو شورر بوایکی اساس رصینه کافه\nشرائطى ايله محبته مقارن اولورسه انعکاس وانصباغك حصولى تأمين\nایدلمش اولور\nمترجمی شرف الدین"
+          "٦٢\nو تحققك صباحتی اونلره تجلی ایلدی اونك ملا حتى ايله تحلى ايلديلر\nبوعروة وثقى ايله استمساك ايدنلره نه موطلو\nشیخ محمد مراد اوزبكى قدس سره بر عباره دن صکره شویله بیورر\nبیل که طريقة نقشبنديه ( قدس الله أسرارها العلية السنية ) هيچ\nزیاده و هیچ نقصان اولمامق شرطيله صحابي كرام رضى الله عنهم\nحضر اتنك طريقتيدر . بوطريقت سنت وعزيمتى كمال التزام ايله دوام\nعبودیتدن ، عادات و عبادات و معاملاته عائد كافة حركات و سكناتده بدعه دن\nاجتناب ، تامدن وفنا واستهلاك صورتيله دوام حضور باللهدن عبار تدر .\nبو طريقت مجاهدة زكية مستوره يه جداً كمال ارتباط صورتيله\nاستفاضة انعكاس وانصباغ طريقتيدر بوندن استفاضه ده شیوخ وصبيان\nمساوی اولدینی کی بونی افاضه ده حی وميت دخی سیاندر . بوطريقة\nشريفه نك انتهاسی ابتدا سنده مندرج اولوب ابتداسنده ایسه واسطه\nنسبتى اولان صديق اكبر رضى الله عنهم افضال بيوريلان انجذاب\nمحبت ذاتیه دن اونده موجود اولان ذوقده ديكرك انتهاسی مندر جدر\nمندرجدر\nبوطریقتده ايكى اساس مبتنى و اصل اصیل واردر که بونلردن نصیبه دار\nاولان کشی به هرشی اکرام ايدلمش ديمكدر او ایکی اساس بهینده\nكمال اتباع نبي عليه الصلوة والسلام ايله محبت شيخ كاملدر . فقط\nبو محبتى تكلف ايله الده ايله مك ممكن دكلدر . بلکه بونده تكلف\nاماره زندقه در بواساس بخشایش الهيدر اول ذات ذوالجلال بوعطا .\nياسيله قوللرندن دیلدیکنی امتنانه دو شورر بوایکی اساس رصینه کافه\nشرائطى ايله محبته مقارن اولورسه انعکاس وانصباغك حصولى تأمين\nایدلمش اولور\nمترجمی شرف الدین"
         ],
         "status": "ocr",
         "note": "Folyo 62–63 ayrımı baskıya göre eklendi; Osmanlıca gövde OCR taslağıdır."
@@ -3741,9 +3741,9 @@ window.ARVASI = {
           {
             "kind": "script",
             "lang": "ar",
-            "text": "قدس الله أسرارها العلية"
+            "text": "قدس الله أسرارها العلية السنية"
           },
-          " hiç ziyâde ve noksân olmamak şartıyla ashâb-ı kirâm ",
+          " hiç ziyâde ve hiç noksân olmamak şartıyla ashâb-ı kirâm ",
           {
             "kind": "script",
             "lang": "ar",
@@ -3845,7 +3845,7 @@ window.ARVASI = {
       ],
       "osmanlica": {
         "text": [
-          "٦٤\n- ٦٤ -\nمرجح اولان بوخوابك كيفيتندن بر قاج كون هیچ صوسزلق واشتها\nحس ايله مدم .\nاجازه\nبوطريقتده ؛ دوام حضور ، فنای قلبه وصول ، تهذیب اخلاق\nو اتباع پیغمبریده استقامت حاصل اولماينجه اجازه قابل اولماز .\nبونلرك حصوليله اجازتك ادنا مرتبه سنه ايريشمك ممكن اولور اوسط\nمرتبه سى لطيفة نفسك فناسيله حصوله كلير . او مرتبه ده سالك ، بر\nانسانك كنج ایکن اشتهای نفسنه آتيلديغى كبى مقتضای شرع شریفه\nاویله جه آتیلیر . معصيتى آنجق جبر نفس ايله يابار . وحتى ياباماز\nفنای نفس بودر ( آنا ) كلمه سنك موضوعنى بولامازكه ( بن ) سويلسون\nو ( انا ) كلمه سنى او موضوعه اطلاق ایده بيلسون . اویله بر سالك\nروحنده انوار نسبت تموج ايدر .\nاجازتك مرتبه اعلاسى نفس وقلبك فنا و بقاسى ايله يعنى هيأت\nوحدانية انسانيه يه عارض اولان فنای اتم و بقای اكمله وصول ايله\nحاصل اولور . اولوقت آتش طلب سونر ، فقط اطمئنان حاصل اولور .\nبومرتبه به واصل اولنجه دنباده رؤیت جمال لا يزال الهيدن عاجز قالير\nفقط [ لَنْ يُؤْمِنَ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَابِعًا لِمَا جِئْتُ بِهِ ] حديث\nشریفی منطوقنجه هو اوهوسى احکام قرانیه به تابع و موافق بولنور . ایشته\nبو حالده اجازه نك اعلا مرتبه سیله مجاز اولور\nبو مراتب ثلثه نك حصولندن اول اجازه و پریلیرسه هم مجازی مغرور\nايتمك وهم مستفیدانی استفاده دن محروم قيلمق ورطه لرینه دوشولور ."
+          "٦٤\n- ٦٤ -\nمرجح اولان بوخوابك كيفيتندن بر قاج كون هیچ صوسزلق واشتها\nحس ايله مدم .\nاجازه\nبوطريقتده ؛ دوام حضور ، فنای قلبه وصول ، تهذیب اخلاق\nو اتباع پیغمبریده استقامت حاصل اولماينجه اجازه قابل اولماز .\nبونلرك حصوليله اجازتك ادنا مرتبه سنه ايريشمك ممكن اولور اوسط\nمرتبه سى لطيفة نفسك فناسيله حصوله كلير . او مرتبه ده سالك ، بر\nانسانك كنج ایکن اشتهای نفسنه آتيلديغى كبى مقتضای شرع شریفه\nاویله جه آتیلیر . معصيتى آنجق جبر نفس ايله يابار . وحتى ياباماز\nفنای نفس بودر ( آنا ) كلمه سنك موضوعنى بولامازكه ( بن ) سويلسون\nو ( انا ) كلمه سنى او موضوعه اطلاق ایده بيلسون . اویله بر سالك\nروحنده انوار نسبت تموج ايدر .\nاجازتك مرتبه اعلاسى نفس وقلبك فنا و بقاسى ايله يعنى هيأت\nوحدانية انسانيه يه عارض اولان فنای اتم و بقای اكمله وصول ايله\nحاصل اولور . اولوقت آتش طلب سونر ، فقط اطمئنان حاصل اولور .\nبومرتبه به واصل اولنجه دنياده رؤیت جمال لا يزال الهيدن عاجز قالير\nفقط [ لَنْ يُؤْمِنَ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَابِعًا لِمَا جِئْتُ بِهِ ] حديث\nشریفی منطوقنجه هو اوهوسى احکام قرانیه به تابع و موافق بولنور . ایشته\nبو حالده اجازه نك اعلا مرتبه سیله مجاز اولور\nبو مراتب ثلثه نك حصولندن اول اجازه و پریلیرسه هم مجازی مغرور\nايتمك وهم مستفیدانی استفاده دن محروم قيلمق ورطه لرینه دوشولور ."
         ],
         "status": "ocr",
         "note": "Folyo 64–65 ayrımı baskıya göre eklendi; Osmanlıca OCR taslağı olarak bırakıldı."
@@ -3858,7 +3858,7 @@ window.ARVASI = {
             "text": "İcâze"
           },
           "Bu tarîkatde devâm-ı huzûr, fenâ-yı kalbe vusûl, tehzîb-i ahlâk ve ittibâ‘-ı Peygamberîde istikâmet hâsıl olmayınca icâzet kâbil olmaz. Bunların husûlü ile icâzetin ednâ mertebesine erişmek mümkün olur. Evsat mertebesi latîfe-i nefsin fenâsıyla husûle gelir. Ol mertebede sâlik, bir insanın genç iken iştihâ-yı nefsine atıldığı gibi, muktezâ-yı şer‘-i şerîfe öylece atılır. Ma‘siyetini ancak cebr-i nefs ile yapar; hattâ yapamaz. Fenâ-yı nefs budur: “Enâ” kelimesinin mevzû‘unu bulamaz ki “ben” söylesin ve “enâ” kelimesini o mevzû‘a ıtlâk edebilsin. Öyle bir sâlikin rûhunda envâr-ı nisbet temevvüc eder.",
-          "İcâzetin mertebe-i a‘lâsı nefs ve kalbin fenâ ve bekāsı ile, ya‘nî hey’et-i vahdâniyye-i insâniyye’ye ârız olan fenâ-yı etem ve bekā-yı ekmele vusûl ile hâsıl olur. Ol vakit âteş-i taleb söner, fakat itmi’nân hâsıl olur. Bu mertebeye vâsıl olunca dîdâr-ı cemâl-i lâyezâlden âciz kalır. Fakat",
+          "İcâzetin mertebe-i a‘lâsı nefs ve kalbin fenâ ve bekāsı ile, ya‘nî hey’et-i vahdâniyye-i insâniyye’ye ârız olan fenâ-yı etem ve bekā-yı ekmele vusûl ile hâsıl olur. Ol vakit âteş-i taleb söner, fakat itmi’nân hâsıl olur. Bu mertebeye vâsıl olunca dünyâda rü’yet-i cemâl-i lâyezâl-i İlâhîden âciz kalır. Fakat",
           {
             "kind": "script",
             "lang": "ar",
@@ -3900,7 +3900,7 @@ window.ARVASI = {
       ],
       "osmanlica": {
         "text": [
-          "٦٥\nطريقة نقشبنديه\nيه عائد بر اجمال\nيعني نقشبنديلك يوليله حق جل وعلى حضر تلرينه\nوصولك\nكيفيت\nحصولى\nطائفة عليه نقشبنديه نسبت باطنيه سنك فيضانى وتوجهلرينك اسلوبى\nشویله در که سالك بويولده مشغول اولمق آرزوسنده\nبولوندینی\nزمان\nاولا بونسبتی\nاکا افاضه بیوران ذاتك صورتنى آنلرك عنديده معهود\nاولان كيفيت و حرارتك أثرى ظاهر اولنجيه قدر خیالنده طور دیرر .\nآندنصکره مذکور رابطه ایله حواس ظاهریه و جميع قواسیله برابر\nقلبنه متوجه\nاولور . بوراده\nقلب كلمه سندن مراد ، حقیقت\nجامعه\nانسانیه در مجموع کائنات ؛ علویسی و سفليسمى اول حقيقتك مفصليدر\nحقیقت جامعۀ مذکوره\nهر شيده حلولدن منزه ایسه ده آنكله قلب صنوبري اطلاق اولنان قطعة لحمك آراسنده کی نسبتدن طولايى قوای ظاهریه و باطنیه ایله او قطعه به متوجه اولمق لازم ولا بددر\nبوتوجهدن ولو بر لحظه دخی اولسه غافل اولمادینی تقدیرده بر غیبت\nوبيخودلك كيفيتى ظاهر اولمغه باشلار بوغيبت ويخودلك ، بوقومك .\nبرحال شريفه اطلاق بیورد فکری برد اصطلا حدر . بوكيفيتي بريول\nفرض ایدوب آنى تعقیب و وارد اولان خواطری حقیقت قلبيه لرینه\nتوجهله نفى اتمك لازمدر جزئى اولان خاطره يى نفى كلى اولان\nقلبه توجهله مشغول بولمی لابد در بوصور تله جزئی اولان خاطره\nانتفایه یوز طوتمازسه صورت رابطه به التجا و نسبت معهوده حاصل في"
+          "٦٥\nطريقة نقشبنديه\nيه عائد بر اجمال\nيعني نقشبنديلك يوليله حق جل وعلى حضر تلرينه\nوصولك\nكيفيت\nحصولى\nطائفة عليه نقشبنديه نسبت باطنيه سنك فيضانى وتوجهلرينك اسلوبى\nشویله در که سالك بويولده مشغول اولمق آرزوسنده\nبولوندینی\nزمان\nاولا بونسبتی\nاکا افاضه بیوران ذاتك صورتنى آنلرك عنديده معهود\nاولان كيفيت و حرارتك أثرى ظاهر اولنجيه قدر خیالنده طور دیرر .\nآندنصکره مذکور رابطه ایله حواس ظاهریه و جميع قواسیله برابر\nقلبنه متوجه\nاولور . بوراده\nقلب كلمه سندن مراد ، حقیقت\nجامعه\nانسانیه در مجموع کائنات ؛ علویسی و سفليسمى اول حقيقتك مفصليدر\nحقیقت جامعۀ مذکوره\nهر شيده حلولدن منزه ایسه ده آنكله قلب صنوبري اطلاق اولنان قطعة لحمك آراسنده کی نسبتدن طولايى قوای ظاهریه و باطنیه ایله او قطعه به متوجه اولمق لازم ولا بددر\nبوتوجهدن ولو بر لحظه دخی اولسه غافل اولمادینی تقدیرده بر غیبت\nوبيخودلك كيفيتى ظاهر اولمغه باشلار بوغيبت ويخودلك ، بو قومك بر حال شريفه‌يه اطلاق بیوردقلری بر اصطلاحدر . بوكيفيتي بريول\nفرض ایدوب آنى تعقیب و وارد اولان خواطری حقیقت قلبيه لرینه\nتوجهله نفى اتمك لازمدر جزئى اولان خاطره يى نفى كلى اولان\nقلبه توجهله مشغول بولمی لابد در بوصور تله جزئی اولان خاطره\nانتفایه یوز طوتمازسه صورت رابطه به التجا و نسبت معهوده حاصل"
         ],
         "status": "ocr",
         "note": "Folyo 64–65 ayrımı baskıya göre eklendi; Osmanlıca OCR taslağı olarak bırakıldı."
@@ -3917,7 +3917,7 @@ window.ARVASI = {
           },
           "Tâ’ife-i ‘aliyye-i Nakşbendiyye nisbet-i bâtıniyyesinin feyzânı ve teveccühlerinin üslûbu şöyledir ki, sâlik bu yolda meşgûl olmak arzûsunda bulunduğu zaman evvelâ bu nisbeti ona ifâza buyuran zâtın sûretini, anların indinde ma‘hûd olan keyfiyyet ve harâretin eseri zâhir oluncaya kadar hayâlinde tutar. Ondan sonra mezbûr râbıta ile havâss-ı zâhire ve cemî‘-i kuvâsıyla beraber kalbe müteveccih olur.",
           "Burada kalb kelimesinden murâd hakîkat-i câmi‘a-i insâniyyedir. Mecmû‘-ı kâinât, ‘ulvîsi ve süflîsi, ol hakîkatin mufassalıdır. Hakîkat-i câmi‘a-i mezbûre bir şeyde hulûlden münezzeh ise de anın kalb-i sanûberî ıtlâk olunan kıt‘a-i lahmin arasındaki nisbetden dolayı kuvâ-yı zâhire ve bâtıniyye ile o kıt‘aya müteveccih olmak lâzım ve lâbüddür.",
-          "Bu teveccühden velev bir lahza dahî olsa gâfil olunduğu takdîrde bir gaybet ve bî-hûdluk keyfiyeti zâhir olmaya başlar. Bu gaybet ve bî-hûdluk, bir hâl-i şerîfeye ıtlâk buyurulan fikrî bir ıstılâhdır. Bu keyfiyeti bir yol farz edip onu ta‘kîb ve vârid olan havâtırı hakîkat-i kalbiyeye teveccühle nefy etmek lâzımdır. Cüz’î olan hâtırayı küllî olan kalbe teveccühle meşgûl olmak lâbüddür. Bu sûretle cüz’î olan hâtıra intifâya yüz tutmazsa, sûret-i râbıta ile ilticâ ve nisbet-i ma‘hûde hâsıl"
+          "Bu teveccühden velev bir lahza dahî olsa gâfil olunduğu takdîrde bir gaybet ve bî-hûdluk keyfiyeti zâhir olmaya başlar. Bu gaybet ve bî-hûdluk, bu kavmin bir hâl-i şerîfeye ıtlâk buyurdukları bir ıstılâhdır. Bu keyfiyeti bir yol farz edip onu ta‘kîb ve vârid olan havâtırı hakîkat-i kalbiyeye teveccühle nefy etmek lâzımdır. Cüz’î olan hâtırayı küllî olan kalbe teveccühle meşgûl olmak lâbüddür. Bu sûretle cüz’î olan hâtıra intifâya yüz tutmazsa, sûret-i râbıta ile ilticâ ve nisbet-i ma‘hûde hâsıl"
         ],
         "status": "proofread",
         "credit": "Matbu nüsha, s. 65."
@@ -3959,7 +3959,7 @@ window.ARVASI = {
           "کندیسنه تشویش ویرن وساوس و خواطر هر نه نوعدن اولورسه اولسون موجودات ذهنیه دن بر موجود در حقیقتده اونی حق سبحانه وتعالى ايله قائم كورورسه شك يوقدر که بو تأمل ايله برشوق حاصل اولور",
           "خواجگان نسبتى بوصورته قوت بولور ایسه خاطره و وسوسه زواله معروض اولوب بيخودلك حقيقتنه ًامتوجه آنی تعقیب ایدر",
           "سؤال : باطل اولان برخاطره حق سبحانه ايله قائم اولمق نه ديمك اولور ؟ جواب : امور باطله دخی اشیای حقه كي حق سبحانه و تعالى نك بعض ظهوراتندن اولديغنى تصریح بيورمشلردر بوكلامك حقيقتنى آناره حواله ایدرز . علم و عقلمز انك حلنه كافي و كافل دكلدر",
-          "بوصور تله قلب حضور بولماز ایسه برقاج كره كلمه توحیدی جهر عالى ايله والله لفظنه برمد ویروب معنای توحیدی قلبنده اثبات الله يه ذکرندن ملالت و کسل حاصل اولوب مشاهده ایتدیکی تقدیرده ذكرى ترك ايدر ، بيراقير . غيبت وبيخودى ترقیده ایکن حقایق و حقايق"
+          "بوصور تله قلب حضور بولماز ایسه برقاج كره كلمه توحیدی جهر عالى ايله والله لفظنه برمد ویروب معنای توحیدی قلبنده اثبات الله يه ذکرندن ملالت و کسل حاصل اولوب مشاهده ایتدیکی تقدیرده ذكرى ترك ايدر ، بيراقير . غيبت وبيخودى ترقیده ایکن حقایق"
         ]
       },
       "latince": {
@@ -3988,7 +3988,7 @@ window.ARVASI = {
           "Hâcegân nisbeti bu sûretle kuvvet bulursa hâtıra ve vesvese zevâle ma‘rûz olup bî-hûdluk hakîkatine müteveccih olur; anı ta‘kîb eder.",
           "Su’âl: Bâtıl olan bir hâtıranın Hakk Sübhânehû ve Teâlâ ile kāim olması ne demek olur?",
           "Cevâb: Umûr-ı bâtıla dahî eşyâ-yı Hakk’dan, Hakk Sübhânehû ve Teâlâ’nın ba‘zı zuhûrâtından olduğunu tasrîh buyurmuşlardır. Bu kelâmın hakîkatini anlara havâle ederiz. İlmimiz ve aklımız anın halline kâfî ve kâfil değildir.",
-          "Bu sûretle kalb huzûr bulmaz ise birkaç kere Kelime-i Tevhîd’i cehr-i âlî ile ve Allâh lafzına bir medd verip, ya‘nî lâm harfini uzatarak, ma‘nâ-yı tevhîdi kalbinde isbât eder. Allâh’a zikrinden melâl ve kesel hâsıl olduğunu müşâhede ettiği takdîrde zikri terk eder, bırakır. Gaybet ve bî-hûdî terakkîde iken hakāyık ve"
+          "Bu sûretle kalb huzûr bulmaz ise birkaç kere Kelime-i Tevhîd’i cehr-i âlî ile ve Allâh lafzına bir medd verip, ya‘nî lâm harfini uzatarak, ma‘nâ-yı tevhîdi kalbinde isbât eder. Allâh’a zikrinden melâl ve kesel hâsıl olduğunu müşâhede ettiği takdîrde zikri terk eder, bırakır. Gaybet ve bî-hûdî terakkîde iken hakāyık"
         ],
         "status": "proofread",
         "credit": "Matbu nüsha, s. 66."
@@ -4026,7 +4026,7 @@ window.ARVASI = {
         "status": "ocr",
         "note": "66 ve 67. sayfalar matbu nüshaya göre ayrıldı, Farsça mısralar yeniden okundu. Düzyazıda OCR okumaları vardır.",
         "text": [
-          "و اشیایی تفکر و جزئیاته توجه نه درجه شنيع اولديغى بومصراعلرندن معلوم اولور :",
+          "اشیایی تفکر و جزئیاته توجه نه درجه شنيع اولديغى بومصراعلرندن معلوم اولور :",
           {
             "kind": "script",
             "lang": "fa",
