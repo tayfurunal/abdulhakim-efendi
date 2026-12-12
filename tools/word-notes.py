@@ -289,7 +289,7 @@ def load_reading_overrides(path):
         spelling = spelling.replace(r"\n", "\n")
         source = text_words([spelling], True)
         target = text_words([reading], False)
-        if (not page or not row.isdigit() or not start.isdigit() or not source or len(source) > 4
+        if (not page or not row.isdigit() or not start.isdigit() or not source or len(source) > 6
                 or not target or any(word.arabic for word in target)):
             raise ValueError(f"{path.name}:{number}: geçersiz okunuş düzeltmesi")
         overrides.append((page, int(row), int(start), spelling, reading))

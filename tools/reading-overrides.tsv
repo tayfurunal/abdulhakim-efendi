@@ -16,12 +16,12 @@ riyaz-47	5	0	آنلرك	Onların
 28	0	0	ارباب ذوقڭ	erbâb-ı zevkin
 30-b	4	130	حمید ، دن	hamîdeden
 31-b	0	961	اجد ًاوجديد	cidden ve cedîden
-33	0	1149	بوعطا .\nياسيله	bu atâsı ile
+33	0	1148	بوعطا .\nياسيله	bu atâsı ile
 33-b	0	617	بنم امتمده	benim ümmetimde
 35	0	219	ایده بوصور تله	eder Bu sûretle
 37	0	175	ایسته مزلو\nطريقة	istemezler Tarîkat-i
 37	0	887	عوارف المعار .\nفنده	Avârifü’l Ma‘ârif’inde
-37-b	0	966	آننده منهى اولان	ânında nehy olunan
+37-b	0	965	آننده منهى اولان	ânında nehy olunan
 40	5	164	بر كه جمعاً	bir kere cem‘an
 13	2	51	روحانيتدن	rûhâniyyetinden
 18	0	360	عبارندر	ibâretdir
@@ -306,11 +306,11 @@ riyaz-137	1	106	چه	çi
 34-b	0	982	نفى	nefy
 35	0	327	اوله	olur
 35	4	131	ملالت	melâl
-35	4	235	حقايق	hakāyık
+35	4	236	حقايق	hakāyık
 35-b	4	48	اكل	ekl
 35-b	4	68	حالات	ahvâl
 36-b	0	398	عمل	amel
-37-b	0	641	اضاعتدن	fezâyihten
+37-b	0	640	اضاعتدن	fezâyihten
 38	0	1046	کلام الله در	Kelâmullâh’dır
 38	0	1061	زیراکه	Zîrâ ki
 38-b	0	391	اولمی در	olmasıdır
@@ -1395,8 +1395,8 @@ riyaz-80	3	754	مخصیص	tahsîs
 20-b	0	1151	اتمش	etmişlerdir
 21	0	6	بومثللو	buna benzer
 21-b	0	62	رؤيت	görmek
-22	1	668	حدر الملوى	hazer eylemeleri
-22	1	813	تحقق	mütehakkık
+22	1	667	حدر الملوى	hazer eylemeleri
+22	1	812	تحقق	mütehakkık
 22-b	0	332	آكلار	anlarlar
 22-b	0	368	مسائل ساره ده	mesâil-i sâirede
 27	1	47	دال اولان	delâlet eden
@@ -1427,8 +1427,8 @@ riyaz-80	3	754	مخصیص	tahsîs
 31	0	1006	برحقنى	bir hakkı
 33	0	759	افضال	ifâza
 33	0	870	مبتنى	müstenid
-33	0	961	اساس	esâs
-33	0	966	بهینده	birincisi
+33	0	960	اساس	esâs
+33	0	965	بهینده	birincisi
 33-b	0	339	صوکتیر مکی	su getirmesi için
 33-b	0	692	مكتوبات ) ى	Mektûbât’ı
 33-b	0	798	کی	olan
@@ -1437,7 +1437,7 @@ riyaz-80	3	754	مخصیص	tahsîs
 35	3	200	علم	ilmimiz
 35-b	4	37	گفت و کوده	söyleşmede
 37	0	765	متفقد رلر	müttefikdir
-37-b	0	938	بولونمق	bulunup
+37-b	0	937	بولونمق	bulunup
 38-b	0	227	حق سبحانه وتعالى يه	Hak Sübhânehû ve Teâlâ’ya
 40	2	46	أنت الباقى	ente’l-Bâkî
 40-b	2	176	أنت الباقى	ente’l-Bâkî
@@ -2615,3 +2615,54 @@ riyaz-158	0	1280	عمباراتخده	ibârâtında
 riyaz-159	1	48	ه	-yı
 riyaz-159	1	67	بی	-e
 riyaz-13	2	0	هر نبينك	Her nebînin
+6-b	3	86	در	denilmiştir
+18-b	0	704	غرض	garaz-ı
+18-b	0	708	نفسانی یه	nefsânîye
+18-b	0	718	اویمق	uymak
+19-b	0	1069	بیور را بد و کنى	buyuracağına
+22	1	202	ويرسه	verse
+27-b	0	50	صفاتدن	sıfât
+27-b	1	29	او ذات	bu zât
+27-b	1	289	اتمسي	ta‘yîni
+27-b	1	325	اولمامسی	olmadığından
+27-b	2	29	كالدى	lâzım gelir
+27-b	2	84	خاطر لادینی	hâtırladığı
+27-b	2	362	اسملری	ismi zikr olunan
+28	4	291	و	ism-i Celâl ve Kelime-i Tevhîd
+28	4	364	بونو ایسه	Bunu ise
+28-b	0	55	ايدبلور	ta‘bîr olunur
+28-b	1	63	کر کدر	gerekir ki
+28-b	2	65	بيچون	bî-çûn
+28-b	2	71	وبيچه كونكى	ve bî-çûnî
+28-b	2	83	ابله	olup
+29	2	189	دو شمشلر در	etmişlerdir
+29	2	234	دو شمشلر	düşmüşlerdir
+29	2	271	سويله	söz söyle-
+29	2	277	مه	söylememişdir
+29	2	280	مشلردر	söylenmemişdir
+29	2	313	طلبنده	taleb eder
+29	3	140	غفلتك اقسامنه داخلدر	aksâm-ı gafletdendir
+29	3	291	به	üzerine binâ edilir
+29	4	211	و	bu zikrin dahî iki vechi
+29	6	48	في	mülâhazasıyla
+29-b	0	28	فکر	tefekkür
+29-b	4	208	مبتنى اولمشدركه	müsteniddir ki
+29-b	4	252	جهر	zikr-i cehrînin
+29-b	4	339	و	Fâtiha ve zamm-ı sûrenin
+33	0	842	مندرجدر	mündericdir
+33	0	896	بونلردن	bu iki esâsdan
+33	0	1063	مك	elde edilmek mümkün değildir
+33-b	0	386	صلى عليه وسلم	aleyhi’s-salâtü ve’s-selâm
+33-b	0	556	ثانی	Sânî
+34	0	814	رؤیت	dîdâr-ı cemâl
+34	0	944	منطوقنجه	mûcibince
+34	0	953	هو	o hevâ ve hevesi
+34-b	0	570	آنكله	anın
+34-b	0	933	لرینه	kalbiyeye
+35	4	143	حاصل اولوب	hâsıl olduğunu
+36-b	0	228	نكاح	nikâh
+37	0	248	نك	neş’enin
+37	0	864	احياسيله	İhyâ’sında
+37-b	0	464	بیه	edebiyye
+37-b	0	620	ایتدکدن سوکره	ettikden sonra
+37-b	0	655	و	tahliye ve zâhirini
